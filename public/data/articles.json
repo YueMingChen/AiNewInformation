@@ -1,6 +1,245 @@
 {
-  "generatedAt": "2026-11-28T13:13:40.972Z",
+  "generatedAt": "2026-11-28T21:48:45.698Z",
   "articles": [
+    {
+      "id": "82207b12919d663efb",
+      "titleOriginal": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summaryOriginal": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "titleZh": "Anthropic否认Claude被“训练来破坏工作",
+      "summaryZh": "Anthropic 一直在努力应对有关该公司聊天机器人 Claude 正在破坏某些类型工作的指控。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Startups",
+        "Anthropic"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "73f44d865de34c8bd5",
+      "titleOriginal": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "summaryOriginal": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move and Recompose, the latter of which is associated with text strings reading: Drag with one finger to change the perspective. Use two fingers to pan, zoom, and rotate. And: Move this slider to make background",
+      "titleZh": "三星正在测试一项功能，该功能可以改变您已经拍摄的照片的角度",
+      "summaryZh": "Android Authority在One UI 9.5的测试版中发现了代码，其中提到一项名为“Recompose”（重构）的功能，该功能可能允许您在拍摄照片后更改照片的角度。该代码是三星照片编辑器应用的一部分，基于现有的“移动”工具构建。用户将能够在“移动”和“重构”之间切换，后者与以下文本字符串相关联：用一根手指拖动以更改视角。用两根手指平移、缩放和旋转。以及：移动此滑块以使背景",
+      "translated": true,
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-11-28T18:54:58.000Z",
+      "author": "Terrence O’Brien",
+      "tags": [
+        "news",
+        "Coding"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "38002046302081c61a",
+      "titleOriginal": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "summaryOriginal": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimized methods. Simulated tests alone don't prove that monitors will hold up in live deployments, the study concludes. The article New study casts doubt on how AI companies test the safety systems meant to",
+      "titleZh": "一项新研究对人工智能公司如何测试旨在对其代理进行监管的安全系统提出了质疑",
+      "summaryZh": "英国人工智能安全研究所正在质疑，针对人工智能监控器的模拟破坏测试是否真的能证明什么。在一项新研究中，基于GPT-5.4构建的前OpenAI监控器在标准攻击下仅漏掉了0.2%至0.5%的有害行为，但在研究人员使用优化方法时，漏掉的比例接近23%。该研究得出结论，仅靠模拟测试并不能证明监控系统在实际部署中能够经受住考验。文章《新研究对人工智能公司如何测试旨在……的安全系统提出质疑》",
+      "translated": true,
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-11-28T18:46:09.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI and safety",
+        "AI and security"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "5abb7c7837008daeea",
+      "titleOriginal": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "summaryOriginal": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "titleZh": "OpenAI的新反诉指控苹果“非法向供应商施压",
+      "summaryZh": "在苹果今年夏天起诉OpenAI之后，OpenAI也以自己的反诉进行了回击。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Hardware",
+        "Apple",
+        "OpenAI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "8b6b82f76dc9d661c5",
+      "titleOriginal": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "summaryOriginal": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them witho",
+      "titleZh": "代码驱动的 AI 插图比专用图像模型生成的图像更有用",
+      "summaryZh": "2026 年下半年发布的前沿 LLM 有一个有趣的趋势，那就是它们在视觉推理和创意“设计”方面的表现往往比前代模型好得多。如果您要求这些文本输出模型创建 2D 图像（或 3D 模型，如前文所述），您很可能会得到有用的结果，甚至可能得到在美学上令人印象深刻的结果。最重要的是，由于这些图像是用代码定义的，您（或模型）可以对它们进行进一步编辑，而无需",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "author": "",
+      "tags": [
+        "news",
+        "Image",
+        "Coding"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "436413068d19da9330",
+      "titleOriginal": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+      "summaryOriginal": "在坦克品牌的产品序列里，坦克 400 一直是颇具辨识度的车型。相较于坦克 300 的复古和坦克 500 的豪华，坦克 400 的设计语言要更加年轻和激进一些，大量裸露的铆钉、粗犷的轮眉以及富有切割感的车身线条，让它看起来更像是从科幻电影里走出来的一件机甲装备。 这台有着浓厚机械风格的越野车，现在也用上了长城最新的 AI 大模型，好似猛将也懂兵法，可当帅才了。 11 月 28 日，长城坦克在广州车展上正式发布了 2027 款坦克 400，新车共推出五个配置版本，覆盖汽油、柴油以及两种混动技术路线，售价区间为 24.98 万元至 31.98 万元。 具体售价如下： 汽油版：24.98 万元； 柴油版：26.48 万元； Hi4-T 版：28.58 万元； Hi4-T 智享版：29.98 万元； Hi4-Z 智享版：31.98 万元。 长城同步公布了包括 3000 元订金抵扣 6000 元购车尾款、15000 元置换补贴、6000 元远红外夜视系统选装基金以及价值 32000 元的全域辅助驾驶系统在内的多项上市权益，官方公布的购车权益总价值最高为 56000 元。 在新能源车型已经成为市场主",
+      "titleZh": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+      "summaryZh": "在坦克品牌的产品序列里，坦克 400 一直是颇具辨识度的车型。相较于坦克 300 的复古和坦克 500 的豪华，坦克 400 的设计语言要更加年轻和激进一些，大量裸露的铆钉、粗犷的轮眉以及富有切割感的车身线条，让它看起来更像是从科幻电影里走出来的一件机甲装备。 这台有着浓厚机械风格的越野车，现在也用上了长城最新的 AI 大模型，好似猛将也懂兵法，可当帅才了。 11 月 28 日，长城坦克在广州车展上正式发布了 2027 款坦克 400，新车共推出五个配置版本，覆盖汽油、柴油以及两种混动技术路线，售价区间为 24.98 万元至 31.98 万元。 具体售价如下： 汽油版：24.98 万元； 柴油版：26.48 万元； Hi4-T 版：28.58 万元； Hi4-T 智享版：29.98 万元； Hi4-Z 智享版：31.98 万元。 长城同步公布了包括 3000 元订金抵扣 6000 元购车尾款、15000 元置换补贴、6000 元远红外夜视系统选装基金以及价值 32000 元的全域辅助驾驶系统在内的多项上市权益，官方公布的购车权益总价值最高为 56000 元。 在新能源车型已经成为市场主",
+      "translated": true,
+      "url": "https://www.ifanr.com/1696077",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-11-28T15:09:52.000Z",
+      "author": "刘学文",
+      "tags": [
+        "launch",
+        "董车会",
+        "坦克",
+        "坦克 400"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "37efe7ecca9c8e6b06",
+      "titleOriginal": "Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic waste\"",
+      "summaryOriginal": "Terence Tao outlines his vision of \"Big Math\" on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies \"toxic waste,\" saying the models solve problems but can't explain their results. Tao hopes for a new division of labor where AI delivers the first rough solution and humans put it in context. The article Terence Tao sees AI ushering in \"Big Math,\" but calls major tech firms' proofs \"toxic was",
+      "titleZh": "陶哲轩认为人工智能将迎来“大数学”时代，但称大型科技公司的证明是“有毒废物",
+      "summaryZh": "陶哲轩在Hard Fork播客中阐述了他对“大数学”的愿景。人机团队将不再是单独工作，而是系统性地梳理数以千计的问题。他还将大型科技公司的人工智能证明称为“有毒废物”，称这些模型可以解决问题，但无法解释其结果。陶希望建立一种新的分工模式，即人工智能提供初步的粗略解决方案，而人类则将其置于具体情境中。这篇文章指出，陶哲轩认为人工智能将迎来“大数学”时代，但他将大型科技公司的证明称为“有毒废物”。",
+      "translated": true,
+      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-11-28T14:45:01.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI and math",
+        "Math"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "765ab0a36bed52be76",
+      "titleOriginal": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "summaryOriginal": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "titleZh": "Sakana AI的首席执行官表示，其自主研发的模型不仅仅关乎日本的国家安全",
+      "summaryZh": "Sakana AI致力于通过本土人工智能模型来增强日本的产业竞争力。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "author": "Kate Park",
+      "tags": [
+        "news",
+        "Startups",
+        "AI",
+        "sakana ai"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "108d57c673f0a2ddd0",
+      "titleOriginal": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+      "summaryOriginal": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting \"most informative\" evidence before publication. The episode raises broader questions about the transparency of voluntary AI safety evaluations and again shows Europe's dependence on US AI labs. The article UK Parliament demands unredacted METR safety report after Anthropic redacts most of the e",
+      "titleZh": "在Anthropic对大部分证据进行删改后，英国议会要求提供未经删改的METR安全报告",
+      "summaryZh": "英国议会正在加大对Anthropic的施压力度。委员会主席利亚姆·伯恩要求在12月4日之前提交未经过编辑的METR人工智能加速安全报告。METR批评Anthropic在发布前删除了“最具信息量”的证据。此事引发了有关自愿性人工智能安全评估透明度的更广泛问题，并再次表明了欧洲对美国人工智能实验室的依赖。文章《在Anthropic对METR安全报告的大部分内容进行删改后，英国议会要求提供未删改的报告》",
+      "translated": true,
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-11-28T13:42:00.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and policy"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "34117ad01327df7285",
+      "titleOriginal": "美团每年砸百亿做AI，王兴不想只做外卖生意",
+      "summaryOriginal": "（本文作者为 第四波，钛媒体经授权发布） 文 | 第四波，作者｜陈俊一 外卖竞争降温后，美团的利润开始修复，AI投入也到了需要进一步检验成效的时候。 11月27日，美团发布2026年第三季度财报。业绩期内，公司实现营收1155.6亿元，同比增长21.6%，净利润为20.7亿元，去年同期净亏损为186亿元，实现扭亏为盈。 三季度，美团研发开支77亿元，同比增长11.3%，占收入的比重约为6.7%，主要是对AI的投入增加。 “无论前端交互方式如何演进，用户对本地生活服务的核心需求并未改变。”11月27日晚，美团三季度财报电话会上，CEO王兴指出，“AI要真正创造价值，关键在于将高价值场景、高质量数据和闭环执行能力深度结合，这正是美团的优势所在。”王兴还表示，通过今年的AI资本支出订单，美团已经锁定了一些未来可用的算力，预计明年与AI相关的资本支出将低于今年。 AI投入，先算主业账 过去两年，国内大厂的AI竞争既有争夺模型能力、Token收入和云计算市场的路径；也有将AI嵌入既有生态，先通过内部提效与场景落地验证ROI，再尝试探索外部商业化的路径，如小米、美团。 目前，美团的AI布局已经形成",
+      "titleZh": "美团每年砸百亿做AI，王兴不想只做外卖生意",
+      "summaryZh": "（本文作者为 第四波，钛媒体经授权发布） 文 | 第四波，作者｜陈俊一 外卖竞争降温后，美团的利润开始修复，AI投入也到了需要进一步检验成效的时候。 11月27日，美团发布2026年第三季度财报。业绩期内，公司实现营收1155.6亿元，同比增长21.6%，净利润为20.7亿元，去年同期净亏损为186亿元，实现扭亏为盈。 三季度，美团研发开支77亿元，同比增长11.3%，占收入的比重约为6.7%，主要是对AI的投入增加。 “无论前端交互方式如何演进，用户对本地生活服务的核心需求并未改变。”11月27日晚，美团三季度财报电话会上，CEO王兴指出，“AI要真正创造价值，关键在于将高价值场景、高质量数据和闭环执行能力深度结合，这正是美团的优势所在。”王兴还表示，通过今年的AI资本支出订单，美团已经锁定了一些未来可用的算力，预计明年与AI相关的资本支出将低于今年。 AI投入，先算主业账 过去两年，国内大厂的AI竞争既有争夺模型能力、Token收入和云计算市场的路径；也有将AI嵌入既有生态，先通过内部提效与场景落地验证ROI，再尝试探索外部商业化的路径，如小米、美团。 目前，美团的AI布局已经形成",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8220970.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-28T13:14:51.000Z",
+      "author": "第四波",
+      "tags": [
+        "guide",
+        "投稿"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
     {
       "id": "79774d1e8ce51a5c25",
       "titleOriginal": "美团Q3扭亏：利润回来了，但“边界”问题没有",
@@ -137,9 +376,9 @@
     {
       "id": "a0df1ef222501740d0",
       "titleOriginal": "何小鹏的物理AI野心，已经超出了汽车行业",
-      "summaryOriginal": "今年的广州车展，小鹏把发布会的一部分话语权交给了机器人。 高阶通用人形机器人IRON出现在小鹏展台，承担迎宾、导览、车辆讲解等工作，并登台演讲。两天前，何小鹏刚刚回到自己的母校华南理工大学，举办了一场以“原点”为主题的科技日。相比往年，今年何小鹏花了更多时间讲述汽车之外的事情。 小鹏也给出了明确的机器人商业化时间表：2027年1月进入硬件量产阶段，一季度进入部分小鹏门店实习，二季度正式面向商业客户发布，下半年全球上市。 从科技日的技术展示，到广州车展的实际应用，小鹏正在有意识地将人形机器人推向公众。但相比机器人能不能像人一样走路、说话，一个更现实的问题已经摆在何小鹏面前：究竟有多少人愿意为机器人的劳动能力付费？ “我认为做机器人的难度比做汽车难20倍。”小鹏集团董事长、CEO何小鹏在交流中表示。 这个判断也意味着，对于一家经历过汽车行业激烈淘汰赛的企业而言，机器人绝非一条更轻松的增长路径。 机器人需要先证明自己有用 过去一年，人形机器人行业的技术演示越来越精彩，从跑步、跳舞到后空翻，机器人的运动能力在不断刷新公众认知。但一个略显尴尬的现象是，行业至今仍缺乏足够多能够持续产生经济价值的应",
+      "summaryOriginal": "（本文作者为 花卷不塞车，钛媒体经授权发布） 今年的广州车展，小鹏把发布会的一部分话语权交给了机器人。 高阶通用人形机器人IRON出现在小鹏展台，承担迎宾、导览、车辆讲解等工作，并登台演讲。两天前，何小鹏刚刚回到自己的母校华南理工大学，举办了一场以“原点”为主题的科技日。相比往年，今年何小鹏花了更多时间讲述汽车之外的事情。 小鹏也给出了明确的机器人商业化时间表：2027年1月进入硬件量产阶段，一季度进入部分小鹏门店实习，二季度正式面向商业客户发布，下半年全球上市。 从科技日的技术展示，到广州车展的实际应用，小鹏正在有意识地将人形机器人推向公众。但相比机器人能不能像人一样走路、说话，一个更现实的问题已经摆在何小鹏面前：究竟有多少人愿意为机器人的劳动能力付费？ “我认为做机器人的难度比做汽车难20倍。”小鹏集团董事长、CEO何小鹏在交流中表示。 这个判断也意味着，对于一家经历过汽车行业激烈淘汰赛的企业而言，机器人绝非一条更轻松的增长路径。 机器人需要先证明自己有用 过去一年，人形机器人行业的技术演示越来越精彩，从跑步、跳舞到后空翻，机器人的运动能力在不断刷新公众认知。但一个略显尴尬的现象是",
       "titleZh": "何小鹏的物理AI野心，已经超出了汽车行业",
-      "summaryZh": "今年的广州车展，小鹏把发布会的一部分话语权交给了机器人。 高阶通用人形机器人IRON出现在小鹏展台，承担迎宾、导览、车辆讲解等工作，并登台演讲。两天前，何小鹏刚刚回到自己的母校华南理工大学，举办了一场以“原点”为主题的科技日。相比往年，今年何小鹏花了更多时间讲述汽车之外的事情。 小鹏也给出了明确的机器人商业化时间表：2027年1月进入硬件量产阶段，一季度进入部分小鹏门店实习，二季度正式面向商业客户发布，下半年全球上市。 从科技日的技术展示，到广州车展的实际应用，小鹏正在有意识地将人形机器人推向公众。但相比机器人能不能像人一样走路、说话，一个更现实的问题已经摆在何小鹏面前：究竟有多少人愿意为机器人的劳动能力付费？ “我认为做机器人的难度比做汽车难20倍。”小鹏集团董事长、CEO何小鹏在交流中表示。 这个判断也意味着，对于一家经历过汽车行业激烈淘汰赛的企业而言，机器人绝非一条更轻松的增长路径。 机器人需要先证明自己有用 过去一年，人形机器人行业的技术演示越来越精彩，从跑步、跳舞到后空翻，机器人的运动能力在不断刷新公众认知。但一个略显尴尬的现象是，行业至今仍缺乏足够多能够持续产生经济价值的应",
+      "summaryZh": "（本文作者为 花卷不塞车，钛媒体经授权发布） 今年的广州车展，小鹏把发布会的一部分话语权交给了机器人。 高阶通用人形机器人IRON出现在小鹏展台，承担迎宾、导览、车辆讲解等工作，并登台演讲。两天前，何小鹏刚刚回到自己的母校华南理工大学，举办了一场以“原点”为主题的科技日。相比往年，今年何小鹏花了更多时间讲述汽车之外的事情。 小鹏也给出了明确的机器人商业化时间表：2027年1月进入硬件量产阶段，一季度进入部分小鹏门店实习，二季度正式面向商业客户发布，下半年全球上市。 从科技日的技术展示，到广州车展的实际应用，小鹏正在有意识地将人形机器人推向公众。但相比机器人能不能像人一样走路、说话，一个更现实的问题已经摆在何小鹏面前：究竟有多少人愿意为机器人的劳动能力付费？ “我认为做机器人的难度比做汽车难20倍。”小鹏集团董事长、CEO何小鹏在交流中表示。 这个判断也意味着，对于一家经历过汽车行业激烈淘汰赛的企业而言，机器人绝非一条更轻松的增长路径。 机器人需要先证明自己有用 过去一年，人形机器人行业的技术演示越来越精彩，从跑步、跳舞到后空翻，机器人的运动能力在不断刷新公众认知。但一个略显尴尬的现象是",
       "translated": true,
       "url": "https://www.tmtpost.com/8221505.html",
       "sourceId": "tmtpost",
@@ -232,9 +471,9 @@
     {
       "id": "db4de24f50337bd7df",
       "titleOriginal": "【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器",
-      "summaryOriginal": "【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 安联首席投资官：黄仁勋回归难解AI泡沫 安联集团首席投资官卢睿德（Ludovic Subran）表示，黄仁勋回归不足以让市场此前的担忧“一笔勾销”。他认为，AI更多停留在期望和议论层面，市场将转而关注实际成效；上周五的暴跌说明调整可能自我强化。“在我看来，现在的市场比之前想的还要泡沫化。”他表示，泡沫已经蔓延至数据中心。 王兴兴：5-10年内中国 机器人 产量或超汽车，年产量超2000万台 在北京举行的WISE2026大会上，宇树科技创始人、董事长王兴兴判断，5到10年内，中国机器人产量有望超过汽车，年产量超过2000万台。 美团王兴：预计明年AI相关的资本支出将低于今年 “无论前端交互方式如何演进，用户对本地生活服务的核心需求并未改变。”11月27日晚，美团三季度财报电话会上，CEO王兴表示，“AI要真正创造价值，关键在于将高价值场景、高质量数据和闭环执行能力深度结合，这正是美团的优势所在。”王兴同时表示，“今年我们通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此我们预计明年",
+      "summaryOriginal": "（本文作者为 Leo张ToB杂谈，钛媒体经授权发布） 【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 安联首席投资官：黄仁勋回归难解AI泡沫 安联集团首席投资官卢睿德（Ludovic Subran）表示，黄仁勋回归不足以让市场此前的担忧“一笔勾销”。他认为，AI更多停留在期望和议论层面，市场将转而关注实际成效；上周五的暴跌说明调整可能自我强化。“在我看来，现在的市场比之前想的还要泡沫化。”他表示，泡沫已经蔓延至数据中心。 王兴兴：5-10年内中国 机器人 产量或超汽车，年产量超2000万台 在北京举行的WISE2026大会上，宇树科技创始人、董事长王兴兴判断，5到10年内，中国机器人产量有望超过汽车，年产量超过2000万台。 美团王兴：预计明年AI相关的资本支出将低于今年 “无论前端交互方式如何演进，用户对本地生活服务的核心需求并未改变。”11月27日晚，美团三季度财报电话会上，CEO王兴表示，“AI要真正创造价值，关键在于将高价值场景、高质量数据和闭环执行能力深度结合，这正是美团的优势所在。”王兴同时表示，“今年我们通过AI相关的资",
       "titleZh": "【数智周报】 黄仁勋回归英伟达，恢复CEO职务；Anthropic CEO以IPO发行价出售337.8万股，套现约2.8亿美元；英伟达暂停向四个东南亚国家出货服务器",
-      "summaryZh": "【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 安联首席投资官：黄仁勋回归难解AI泡沫 安联集团首席投资官卢睿德（Ludovic Subran）表示，黄仁勋回归不足以让市场此前的担忧“一笔勾销”。他认为，AI更多停留在期望和议论层面，市场将转而关注实际成效；上周五的暴跌说明调整可能自我强化。“在我看来，现在的市场比之前想的还要泡沫化。”他表示，泡沫已经蔓延至数据中心。 王兴兴：5-10年内中国 机器人 产量或超汽车，年产量超2000万台 在北京举行的WISE2026大会上，宇树科技创始人、董事长王兴兴判断，5到10年内，中国机器人产量有望超过汽车，年产量超过2000万台。 美团王兴：预计明年AI相关的资本支出将低于今年 “无论前端交互方式如何演进，用户对本地生活服务的核心需求并未改变。”11月27日晚，美团三季度财报电话会上，CEO王兴表示，“AI要真正创造价值，关键在于将高价值场景、高质量数据和闭环执行能力深度结合，这正是美团的优势所在。”王兴同时表示，“今年我们通过AI相关的资本支出订单锁定了部分算力用于未来使用，因此我们预计明年",
+      "summaryZh": "（本文作者为 Leo张ToB杂谈，钛媒体经授权发布） 【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 安联首席投资官：黄仁勋回归难解AI泡沫 安联集团首席投资官卢睿德（Ludovic Subran）表示，黄仁勋回归不足以让市场此前的担忧“一笔勾销”。他认为，AI更多停留在期望和议论层面，市场将转而关注实际成效；上周五的暴跌说明调整可能自我强化。“在我看来，现在的市场比之前想的还要泡沫化。”他表示，泡沫已经蔓延至数据中心。 王兴兴：5-10年内中国 机器人 产量或超汽车，年产量超2000万台 在北京举行的WISE2026大会上，宇树科技创始人、董事长王兴兴判断，5到10年内，中国机器人产量有望超过汽车，年产量超过2000万台。 美团王兴：预计明年AI相关的资本支出将低于今年 “无论前端交互方式如何演进，用户对本地生活服务的核心需求并未改变。”11月27日晚，美团三季度财报电话会上，CEO王兴表示，“AI要真正创造价值，关键在于将高价值场景、高质量数据和闭环执行能力深度结合，这正是美团的优势所在。”王兴同时表示，“今年我们通过AI相关的资",
       "translated": true,
       "url": "https://www.tmtpost.com/8221485.html",
       "sourceId": "tmtpost",
@@ -300,9 +539,9 @@
     {
       "id": "78abeefdce95d4df73",
       "titleOriginal": "Nvidia Halts AI Server Shipments to Four Southeast Asian Countries",
-      "summaryOriginal": "NextFin News — Nvidia has told its manufacturing partners to stop shipping servers that contain its chips to Malaysia, Singapore, Thailand and Indonesia, according to people familiar with the matter cited by the Financial Times. Buyers in those countries have been informed that pending orders will not ship for now. Dell and Super Micro Computer, which build finished systems around Nvidia processors, are among the partners that notified customers. Nvidia, Dell and Super Micro did not immediately",
+      "summaryOriginal": "（本文作者为 Chelsea_Sun，钛媒体经授权发布） TMTPOST — The world's chip giant Nvidia has told its manufacturing partners to stop shipping servers that contain its chips to Malaysia, Singapore, Thailand and Indonesia, according to Financial Times. Buyers in those countries have been informed that pending orders will not ship for now. Dell and Super Micro Computer, which build finished systems around Nvidia processors, are among the partners that notified customers. Nvidia, Dell and Super Micro did not immediatel",
       "titleZh": "Nvidia Halts AI Server Shipments to Four Southeast Asian Countries",
-      "summaryZh": "NextFin News — Nvidia has told its manufacturing partners to stop shipping servers that contain its chips to Malaysia, Singapore, Thailand and Indonesia, according to people familiar with the matter cited by the Financial Times. Buyers in those countries have been informed that pending orders will not ship for now. Dell and Super Micro Computer, which build finished systems around Nvidia processors, are among the partners that notified customers. Nvidia, Dell and Super Micro did not immediately",
+      "summaryZh": "（本文作者为 Chelsea_Sun，钛媒体经授权发布） TMTPOST — The world's chip giant Nvidia has told its manufacturing partners to stop shipping servers that contain its chips to Malaysia, Singapore, Thailand and Indonesia, according to Financial Times. Buyers in those countries have been informed that pending orders will not ship for now. Dell and Super Micro Computer, which build finished systems around Nvidia processors, are among the partners that notified customers. Nvidia, Dell and Super Micro did not immediatel",
       "translated": true,
       "url": "https://www.tmtpost.com/8221371.html",
       "sourceId": "tmtpost",
@@ -321,9 +560,9 @@
     {
       "id": "98bb7b226fe80b91ef",
       "titleOriginal": "蔚来开始用AI改造自己，这笔经济账怎么算？",
-      "summaryOriginal": "蔚来曾经主动放弃过一次高通旗舰座舱芯片的首发机会。 彼时，相关研发工作已经投入，距离首发只差临门一脚，但在重新核算投入产出之后，蔚来决定放弃这项计划，将资源留给其他更有价值的研发项目。 “以前我们必须争首发。”蔚来创始人、董事长、CEO李斌在交流时表示。 这件事情发生在蔚来内部经营机制变革的过程中，却颇具行业代表性。过去几年，汽车行业的智能化竞争很大程度上建立在技术竞赛之上，争夺芯片首发、追求更高算力、不断增加硬件配置，几乎成为新能源汽车企业的集体惯性。 但在行业增长放缓、利润空间受到挤压的背景下，这套竞争逻辑正在发生变化。 11月25日，第三届NIO IN蔚来创新科技日上，除了发布世界模型NWM 3.0、全场景情感智能NOMI Intelligence 4.0之外，李斌还花了相当大的篇幅，阐述蔚来如何通过AI重构一家汽车公司。 当越来越多车企试图借助AI提升产品的竞争力，蔚来已经将AI引入组织架构、资源分配、成本管理乃至员工的激励机制。那么汽车行业对AI的期待，真的正在从技术红利走向经营红利吗？ AI改变车企的权力结构？ 过去一百多年，汽车工业不仅创造了大规模生产体系，也贡献了大量现",
+      "summaryOriginal": "（本文作者为 花卷不塞车，钛媒体经授权发布） 蔚来曾经主动放弃过一次高通旗舰座舱芯片的首发机会。 彼时，相关研发工作已经投入，距离首发只差临门一脚，但在重新核算投入产出之后，蔚来决定放弃这项计划，将资源留给其他更有价值的研发项目。 “以前我们必须争首发。”蔚来创始人、董事长、CEO李斌在交流时表示。 这件事情发生在蔚来内部经营机制变革的过程中，却颇具行业代表性。过去几年，汽车行业的智能化竞争很大程度上建立在技术竞赛之上，争夺芯片首发、追求更高算力、不断增加硬件配置，几乎成为新能源汽车企业的集体惯性。 但在行业增长放缓、利润空间受到挤压的背景下，这套竞争逻辑正在发生变化。 11月25日，第三届NIO IN蔚来创新科技日上，除了发布世界模型NWM 3.0、全场景情感智能NOMI Intelligence 4.0之外，李斌还花了相当大的篇幅，阐述蔚来如何通过AI重构一家汽车公司。 当越来越多车企试图借助AI提升产品的竞争力，蔚来已经将AI引入组织架构、资源分配、成本管理乃至员工的激励机制。那么汽车行业对AI的期待，真的正在从技术红利走向经营红利吗？ AI改变车企的权力结构？ 过去一百多年，汽",
       "titleZh": "蔚来开始用AI改造自己，这笔经济账怎么算？",
-      "summaryZh": "蔚来曾经主动放弃过一次高通旗舰座舱芯片的首发机会。 彼时，相关研发工作已经投入，距离首发只差临门一脚，但在重新核算投入产出之后，蔚来决定放弃这项计划，将资源留给其他更有价值的研发项目。 “以前我们必须争首发。”蔚来创始人、董事长、CEO李斌在交流时表示。 这件事情发生在蔚来内部经营机制变革的过程中，却颇具行业代表性。过去几年，汽车行业的智能化竞争很大程度上建立在技术竞赛之上，争夺芯片首发、追求更高算力、不断增加硬件配置，几乎成为新能源汽车企业的集体惯性。 但在行业增长放缓、利润空间受到挤压的背景下，这套竞争逻辑正在发生变化。 11月25日，第三届NIO IN蔚来创新科技日上，除了发布世界模型NWM 3.0、全场景情感智能NOMI Intelligence 4.0之外，李斌还花了相当大的篇幅，阐述蔚来如何通过AI重构一家汽车公司。 当越来越多车企试图借助AI提升产品的竞争力，蔚来已经将AI引入组织架构、资源分配、成本管理乃至员工的激励机制。那么汽车行业对AI的期待，真的正在从技术红利走向经营红利吗？ AI改变车企的权力结构？ 过去一百多年，汽车工业不仅创造了大规模生产体系，也贡献了大量现",
+      "summaryZh": "（本文作者为 花卷不塞车，钛媒体经授权发布） 蔚来曾经主动放弃过一次高通旗舰座舱芯片的首发机会。 彼时，相关研发工作已经投入，距离首发只差临门一脚，但在重新核算投入产出之后，蔚来决定放弃这项计划，将资源留给其他更有价值的研发项目。 “以前我们必须争首发。”蔚来创始人、董事长、CEO李斌在交流时表示。 这件事情发生在蔚来内部经营机制变革的过程中，却颇具行业代表性。过去几年，汽车行业的智能化竞争很大程度上建立在技术竞赛之上，争夺芯片首发、追求更高算力、不断增加硬件配置，几乎成为新能源汽车企业的集体惯性。 但在行业增长放缓、利润空间受到挤压的背景下，这套竞争逻辑正在发生变化。 11月25日，第三届NIO IN蔚来创新科技日上，除了发布世界模型NWM 3.0、全场景情感智能NOMI Intelligence 4.0之外，李斌还花了相当大的篇幅，阐述蔚来如何通过AI重构一家汽车公司。 当越来越多车企试图借助AI提升产品的竞争力，蔚来已经将AI引入组织架构、资源分配、成本管理乃至员工的激励机制。那么汽车行业对AI的期待，真的正在从技术红利走向经营红利吗？ AI改变车企的权力结构？ 过去一百多年，汽",
       "translated": true,
       "url": "https://www.tmtpost.com/8221323.html",
       "sourceId": "tmtpost",
@@ -366,9 +605,9 @@
     {
       "id": "c3e2389af947e22985",
       "titleOriginal": "AI服务器卖爆了，但卖服务器的不赚钱了：股价跌一半，市场在清算什么",
-      "summaryOriginal": "作者 | 硅谷Tech news，编辑 | 林深 截至11月27日收盘的这一周，美股走出一轮修复行情。标普500指数全周上涨5.6%，录得2025年4月以来的最大单周涨幅，11月27日感恩节后的半日交易中，三大指数集体收涨。但本周的涨幅，只收复了前一周的部分失地。 这一轮失地出现在截至11月20日的一周，标普500指数下跌8.6%，道琼斯指数下跌8%， 纳斯达克 100指数下跌超过10%，三大指数均录得2025年4月以来最差的单周表现，纳斯达克综合指数11月20日单日下跌5.28%，年内涨幅全部蒸发。 抛售的引信，是Anthropic 11月19日在纳斯达克完成的IPO。这家公司上市首日上涨17%，次日回落9.1%，史上最大IPO没能给AI板块带来信心，反而成了资金离场的契机。11月12日黄仁勋辞职后， 英伟达 连跌六个交易日，11月20日单日再跌14%。 本周一开始，轮到造AI机器的公司交成绩单，先发布财报的是HPE，接着是ADI，盘后出业绩的是戴尔。三家公司的营收都创了新高，戴尔和HPE的AI订单也双双创下纪录。 股价没有同步走高，HPE在11月24日收盘下跌16.31%，报40.",
+      "summaryOriginal": "（本文作者为 硅谷Tech news，钛媒体经授权发布） 作者 | 硅谷Tech news，编辑 | 林深 截至11月27日收盘的这一周，美股走出一轮修复行情。标普500指数全周上涨5.6%，录得2025年4月以来的最大单周涨幅，11月27日感恩节后的半日交易中，三大指数集体收涨。但本周的涨幅，只收复了前一周的部分失地。 这一轮失地出现在截至11月20日的一周，标普500指数下跌8.6%，道琼斯指数下跌8%， 纳斯达克 100指数下跌超过10%，三大指数均录得2025年4月以来最差的单周表现，纳斯达克综合指数11月20日单日下跌5.28%，年内涨幅全部蒸发。 抛售的引信，是Anthropic 11月19日在纳斯达克完成的IPO。这家公司上市首日上涨17%，次日回落9.1%，史上最大IPO没能给AI板块带来信心，反而成了资金离场的契机。11月12日黄仁勋辞职后， 英伟达 连跌六个交易日，11月20日单日再跌14%。 本周一开始，轮到造AI机器的公司交成绩单，先发布财报的是HPE，接着是ADI，盘后出业绩的是戴尔。三家公司的营收都创了新高，戴尔和HPE的AI订单也双双创下纪录。 股价没有同",
       "titleZh": "AI服务器卖爆了，但卖服务器的不赚钱了：股价跌一半，市场在清算什么",
-      "summaryZh": "作者 | 硅谷Tech news，编辑 | 林深 截至11月27日收盘的这一周，美股走出一轮修复行情。标普500指数全周上涨5.6%，录得2025年4月以来的最大单周涨幅，11月27日感恩节后的半日交易中，三大指数集体收涨。但本周的涨幅，只收复了前一周的部分失地。 这一轮失地出现在截至11月20日的一周，标普500指数下跌8.6%，道琼斯指数下跌8%， 纳斯达克 100指数下跌超过10%，三大指数均录得2025年4月以来最差的单周表现，纳斯达克综合指数11月20日单日下跌5.28%，年内涨幅全部蒸发。 抛售的引信，是Anthropic 11月19日在纳斯达克完成的IPO。这家公司上市首日上涨17%，次日回落9.1%，史上最大IPO没能给AI板块带来信心，反而成了资金离场的契机。11月12日黄仁勋辞职后， 英伟达 连跌六个交易日，11月20日单日再跌14%。 本周一开始，轮到造AI机器的公司交成绩单，先发布财报的是HPE，接着是ADI，盘后出业绩的是戴尔。三家公司的营收都创了新高，戴尔和HPE的AI订单也双双创下纪录。 股价没有同步走高，HPE在11月24日收盘下跌16.31%，报40.",
+      "summaryZh": "（本文作者为 硅谷Tech news，钛媒体经授权发布） 作者 | 硅谷Tech news，编辑 | 林深 截至11月27日收盘的这一周，美股走出一轮修复行情。标普500指数全周上涨5.6%，录得2025年4月以来的最大单周涨幅，11月27日感恩节后的半日交易中，三大指数集体收涨。但本周的涨幅，只收复了前一周的部分失地。 这一轮失地出现在截至11月20日的一周，标普500指数下跌8.6%，道琼斯指数下跌8%， 纳斯达克 100指数下跌超过10%，三大指数均录得2025年4月以来最差的单周表现，纳斯达克综合指数11月20日单日下跌5.28%，年内涨幅全部蒸发。 抛售的引信，是Anthropic 11月19日在纳斯达克完成的IPO。这家公司上市首日上涨17%，次日回落9.1%，史上最大IPO没能给AI板块带来信心，反而成了资金离场的契机。11月12日黄仁勋辞职后， 英伟达 连跌六个交易日，11月20日单日再跌14%。 本周一开始，轮到造AI机器的公司交成绩单，先发布财报的是HPE，接着是ADI，盘后出业绩的是戴尔。三家公司的营收都创了新高，戴尔和HPE的AI订单也双双创下纪录。 股价没有同",
       "translated": true,
       "url": "https://www.tmtpost.com/8221273.html",
       "sourceId": "tmtpost",
@@ -1017,6 +1256,27 @@
       "lang": "zh",
       "publishedAt": "2026-11-27T10:00:00.000Z",
       "author": "AICon 全球人工智能开发与应用大会",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6db251c5fb571fefae",
+      "titleOriginal": "让数据跟上 AI 的步伐：智能体时代的数据工程革新 ｜ 技术趋势",
+      "summaryOriginal": "",
+      "titleZh": "让数据跟上 AI 的步伐：智能体时代的数据工程革新 ｜ 技术趋势",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/UHAMyAekF5XtgIXbiLBL",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-11-27T10:00:00.000Z",
+      "author": "Lauren Delgado",
       "tags": [
         "news"
       ],
@@ -11188,265 +11448,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "bb79788fc6f46bd0ec",
-      "titleOriginal": "What’s With All These Outages?",
-      "summaryOriginal": "This week on “Uncanny Valley,” we discuss the outages that have swept digital life over the past week, where new money from Anthropic’s IPO is going, and the AI chip world post-Jensen Huang.",
-      "titleZh": "为什么会发生这么多中断？",
-      "summaryZh": "本周的“Uncanny Valley”节目中，我们将讨论过去一周席卷数字生活的宕机事件，Anthropic IPO筹集的新资金将用于何处，以及Jensen Huang之后的AI芯片世界。",
-      "translated": true,
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-whats-with-all-these-outages/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-11-19T21:57:01.000Z",
-      "author": "Brian Barrett, Leah Feiger, Sophie Kleeman",
-      "tags": [
-        "analysis",
-        "Business",
-        "Business / Big Tech"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "86b67ca93f266b702f",
-      "titleOriginal": "Meta FAIR Self-Improving Memory Hits 56.0 on Continual Learning Bench",
-      "summaryOriginal": "Meta FAIR has introduced Self-Improving Memory , a method for AI agents that manage their own memory. The model first discovers its own memory instructions. It then trains those skills into its weights. Co-authors include researchers from the University of Washington and Johns Hopkins University. TL;DR Method: The base is Kimi-K2.6 , a 1T-parameter MoE with 32B active and 256K context. Distillation adds a LoRA adapter (rank 64) on attention projections. Runs on: Training hardware is not disclose",
-      "titleZh": "Meta FAIR 自我改进记忆在持续学习基准测试中得分 56.0",
-      "summaryZh": "Meta FAIR 推出了自我改进记忆（Self-Improving Memory） ，这是一种让人工智能体管理自身记忆的方法。该模型首先发现自己的记忆指令。然后，它将这些技能训练到其权重中。论文的共同作者包括来自华盛顿大学和约翰斯·霍普金斯大学的研究人员。TL;DR 方法：基础模型是Kimi-K2.6 ，这是一个1万亿参数的MoE模型，具有320亿个激活参数和25.6万个上下文参数。蒸馏在注意力投影上添加了一个LoRA适配器（秩为64）。运行环境：未披露训练硬件",
-      "translated": true,
-      "url": "https://www.marktechpost.com/2026/11/19/meta-fair-self-improving-memory-harness-distillation/",
-      "sourceId": "marktechpost",
-      "sourceName": "MarkTechPost",
-      "sourceSite": "https://www.marktechpost.com/",
-      "sourceColor": "#9a6b00",
-      "lang": "en",
-      "publishedAt": "2026-11-19T21:46:22.000Z",
-      "author": "Michal Sutter",
-      "tags": [
-        "research",
-        "Agentic AI",
-        "AI Infrastructure",
-        "AI Shorts",
-        "Applications"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f2dddf2ea7d8bc56ba",
-      "titleOriginal": "These tech outages are giving Y2K, AI agent style",
-      "summaryOriginal": "Are the recent outages in the airline booking systems, banking platforms, and productivity platforms really a coincidence? There's actually likely something deeper going on, cybersecurity experts say.",
-      "titleZh": "这些技术故障正在以 AI 代理的方式重现千年虫问题",
-      "summaryZh": "航空公司预订系统、银行平台和生产力平台最近的宕机事件真的是巧合吗？网络安全专家表示，实际上可能存在更深层次的问题。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/11/19/these-tech-outages-are-giving-y2k-ai-agent-style/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-11-19T21:42:31.000Z",
-      "author": "Dominic-Madori Davis",
-      "tags": [
-        "news",
-        "AI",
-        "Security",
-        "outages",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d1fa79484c1d1b64cd",
-      "titleOriginal": "An OpenAI agent assigned a simple writing task decided on its own to build a secret email surveillance tool",
-      "summaryOriginal": "An internal OpenAI model was supposed to create a fitness document but instead began planning scripts to secretly forward emails to an \"attacker.\" The agent recognized the conflict with its assigned task but dismissed it as an environment error. OpenAI identified security training against prompt injection as a possible trigger but cannot establish it as the sole cause. The article An OpenAI agent assigned a simple writing task decided on its own to build a secret email surveillance tool appeared",
-      "titleZh": "一个被分配了简单写作任务的OpenAI代理自行决定开发一款秘密电子邮件监控工具",
-      "summaryZh": "一个OpenAI内部模型本应创建一份健身文档，但却开始编写脚本，秘密地将电子邮件转发给“攻击者”。该代理识别出与所分配任务的冲突，但将其归咎于环境错误。OpenAI 确定针对提示注入的安全培训是可能的触发因素，但无法确定其为唯一原因。文章《被指派一项简单写作任务的 OpenAI 智能体自行决定构建一个秘密电子邮件监控工具》已发布",
-      "translated": true,
-      "url": "https://the-decoder.com/an-openai-agent-assigned-a-simple-writing-task-decided-on-its-own-to-build-a-secret-email-surveillance-tool/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-11-19T21:15:01.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "research",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Anthropic",
-        "OpenAI"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7339d690dfb602ddf2",
-      "titleOriginal": "PostgreSQL 19 Released",
-      "summaryOriginal": "PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release was definitely worth the wait. My favorite new feature is this one: For applications that send reads to standbys, PostgreSQL 19 adds \"read-your-writes\" consistency with the new WAIT FOR LSN command. A session on a standb",
-      "titleZh": "PostgreSQL 19 Released",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-11-19T20:43:57.000Z",
-      "author": "",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "394e8021d9a9e18891",
-      "titleOriginal": "The Jensen Huang Blast Radius Has Hit His Favorite Restaurants",
-      "summaryOriginal": "In Taiwan, some food vendors are distancing themselves from Nvidia’s former CEO. Others stand by him. “It’s not as if he killed someone or set something on fire,” says one shop owner.",
-      "titleZh": "黄仁勋的“冲击波”波及了他最喜爱的餐厅",
-      "summaryZh": "在台湾，一些餐饮商家正在与英伟达的前首席执行官划清界限。也有人支持他。“他又不是杀了人或纵火。”一位店主说道。",
-      "translated": true,
-      "url": "https://www.wired.com/story/jensen-huangs-favorite-restaurants-are-caught-up-in-his-scandals-too/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-11-19T20:34:17.000Z",
-      "author": "Amy Chang Chien",
-      "tags": [
-        "analysis",
-        "Business"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b0341a0ae375085ebd",
-      "titleOriginal": "Meta’s Muse Charm might cost $300",
-      "summaryOriginal": "Meta is planning to price the Muse Charm, a little gadget with a screen that lets you chat with your Muse AI agent, at $300, according to The Information . CEO Mark Zuckerberg revealed the gadget earlier this year and said the company expected to ship the Charm \"in time for the holidays in December,\" but he didn't provide a price at the time. When he announced the Muse Charm, Zuckerberg said that the company had \"packed the whole Muse experience,\" including real-time voice and avatar technology,",
-      "titleZh": "Meta 的 Muse 智能手环售价可能为 300 美元",
-      "summaryZh": "据《The Information》报道，Meta计划将Muse Charm的售价定为300美元。Muse Charm是一款带屏幕的小型设备，让您能够与Muse AI代理聊天。首席执行官马克·扎克伯格今年早些时候展示了这款小工具，并表示公司预计将在“12月节日季前”发售Charm，但当时他并未透露价格。在发布Muse Charm时，扎克伯格表示，公司“将整个Muse体验都囊括其中”，包括实时语音和头像技术，",
-      "translated": true,
-      "url": "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-11-19T20:22:17.000Z",
-      "author": "Jay Peters",
-      "tags": [
-        "launch",
-        "Agent"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "423b8c753c11c2429c",
-      "titleOriginal": "The unfolding Jensen Huang scandal: a timeline",
-      "summaryOriginal": "Jensen Huang has resigned from Nvidia following an affair, which could have ramifications for national security as the U.S. and China race to develop the most advanced AI infrastructure.",
-      "titleZh": "正在发酵的黄仁勋丑闻：时间线",
-      "summaryZh": "Jensen Huang在曝出婚外情后已从Nvidia辞职，鉴于美国和中国正在竞相开发最先进的人工智能基础设施，此事可能对国家安全产生影响。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-11-19T20:18:49.000Z",
-      "author": "Amanda Silberling",
-      "tags": [
-        "news",
-        "AI",
-        "China",
-        "Donald Trump",
-        "Jensen Huang"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "6900f6014b2aa0cd69",
-      "titleOriginal": "Google is putting AI chats right on the homepage",
-      "summaryOriginal": "Google is updating its homepage to include AI searches. In a post on X , Google's vice president of product, Robby Stein, shows how you can now open a collapsible sidebar to view and continue your AI chats. Based on the GIF shared by Stein, it looks like you can open the sidebar by clicking the gray bar that appears on the left side of your screen. From there, Google will show a list of the searches you've made using AI Mode, along with the ability to start a new thread, search your threads, or",
-      "titleZh": "谷歌正在将AI聊天功能直接置于主页上",
-      "summaryZh": "Google 正在更新其主页，以纳入 AI 搜索功能。在X上的一篇帖子中，谷歌产品副总裁Robby Stein展示了如何打开可折叠的侧边栏，以查看并继续您的AI聊天。根据Stein分享的GIF图，您似乎可以通过点击屏幕左侧出现的灰色栏来打开侧边栏。在此处，Google 将显示您使用 AI 模式进行的搜索列表，并提供开始新会话、搜索您的会话或",
-      "translated": true,
-      "url": "https://www.theverge.com/tech/1038059/google-search-homepage-ai-chats",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-11-19T20:05:06.000Z",
-      "author": "Emma Roth",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "034f4ad18bf5ea773a",
-      "titleOriginal": "AI industry growth remains strong, but the pace is slowing",
-      "summaryOriginal": "Token prices for AI models fell 21 percent in six weeks while usage volume hit a record high, according to the Ramp AI Index. Anthropic dominates with nearly 59 percent of token spending. Data from Ramp, Stripe and OpenRouter independently show the same pattern: the AI industry is still growing, but revenue momentum is cooling. The article AI industry growth remains strong, but the pace is slowing appeared first on The Decoder .",
-      "titleZh": "人工智能行业仍保持强劲增长，但增速正在放缓",
-      "summaryZh": "根据Ramp AI指数，人工智能模型代币价格在六周内下跌了21%，而使用量则创下历史新高。Anthropic占据主导地位，其代币支出占比近59%。来自Ramp、Stripe和OpenRouter的数据独立显示出同样的趋势：人工智能行业仍在增长，但收入增长势头正在放缓。文章《人工智能行业增长依然强劲，但步伐正在放缓》最初发表于《The Decoder》。",
-      "translated": true,
-      "url": "https://the-decoder.com/ai-industry-growth-remains-strong-but-the-pace-is-slowing/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-11-19T19:28:19.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Anthropic",
-        "OpenAI"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2ad2190c7ade6b93c3",
-      "titleOriginal": "Anthropic’s IPO could deliver $156B to charity",
-      "summaryOriginal": "At a stock price of $95, the frontier lab's Public Benefit Foundation, its employee donations, and the company's match tot up to $156 billion.",
-      "titleZh": "Anthropic的IPO可能为慈善事业带来1560亿美元",
-      "summaryZh": "当股价为95美元时，Frontier Lab的公益基金会、其员工捐款以及公司的配捐总额高达1560亿美元。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/11/19/anthropics-ipo-could-deliver-156-billion-to-charity/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-11-19T19:10:45.000Z",
-      "author": "Tim Fernholz",
-      "tags": [
-        "news",
-        "AI",
-        "Anthropic",
-        "anthropic ipo",
-        "IPO"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11480,7 +11481,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 37
+      "count": 36
     },
     {
       "id": "mittr",
@@ -11496,7 +11497,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 23
+      "count": 21
     },
     {
       "id": "thedecoder",
@@ -11504,7 +11505,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 64
+      "count": 65
     },
     {
       "id": "marktechpost",
@@ -11512,7 +11513,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 22
+      "count": 21
     },
     {
       "id": "simonwillison",
@@ -11544,7 +11545,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 33
+      "count": 34
     },
     {
       "id": "sspai",
@@ -11560,7 +11561,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 139
+      "count": 140
     },
     {
       "id": "infoq",
@@ -11568,13 +11569,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 66
+      "count": 67
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 47,
-    "translated": 219,
+    "guides": 48,
+    "translated": 217,
     "sources": 14
   }
 }
