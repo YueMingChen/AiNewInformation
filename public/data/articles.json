@@ -1,6 +1,133 @@
 {
-  "generatedAt": "2026-11-28T21:48:45.698Z",
+  "generatedAt": "2026-11-29T03:06:10.751Z",
   "articles": [
+    {
+      "id": "79f14130ff7d11c2df",
+      "titleOriginal": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "summaryOriginal": "",
+      "titleZh": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T10:00:00.000Z",
+      "author": "作者：Craig Risi",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a9f4bf721c84da29a5",
+      "titleOriginal": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "summaryOriginal": "",
+      "titleZh": "如何构建并实践生产级 SRE Agent？｜AICon北京",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T10:00:00.000Z",
+      "author": "AICon 全球人工智能开发与应用大会",
+      "tags": [
+        "guide",
+        "Agent"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "4788597a7ef4cc3ca0",
+      "titleOriginal": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "summaryOriginal": "",
+      "titleZh": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/SIbrDUHW0RWVoNaKDGbA",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T08:00:00.000Z",
+      "author": "Steef-Jan Wiggers",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "057d5cbe7f399c7d47",
+      "titleOriginal": "价值判断：涨停板的投资机会和风险提示（11月27日）｜上市公司观察",
+      "summaryOriginal": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 一、市场概览 11月27日，A 股三大指数集体放量大涨。上证指数涨 3.73% 报 3606.49 点，深证成指涨 7.24% 报 10814.02 点，创业板指涨 11.61% 报 2443.96 点。沪深京三市成交额 20173 亿元，较前一交易日放量 6913 亿元。5300余只个股上涨、180余只下跌，涨停 426 只、跌停为零。 盘面上半导体、通信设备、CPO 与算力领涨，银行、煤炭与家电走弱。本期6只标的分为两端：3只首板折价，收在济安定价40%一线，分别落在通信设备、零售与存储芯片方向；3只连板溢价，克来机电6连板收在定价的2倍一线，利君股份、全筑股份同为4连板，分别落在约1.7倍。 二、首次涨停板的投资机会 1. 长江通信（600345）：通信设备板块拉动的通信服务深度折价标的 长江通信主营光通信设备、通信网络工程与系统集成，处于通信设备环节。受国常会稳市定调与通信设备板块整体走强推动，资金涌入通信方向，股价高开后逐级上行、盘中回探后回封，以首板报收，近五日累计涨 6.74%。收盘约在济安定价的38%，折价反映传统通",
+      "titleZh": "价值判断：涨停板的投资机会和风险提示（11月27日）｜上市公司观察",
+      "summaryZh": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 一、市场概览 11月27日，A 股三大指数集体放量大涨。上证指数涨 3.73% 报 3606.49 点，深证成指涨 7.24% 报 10814.02 点，创业板指涨 11.61% 报 2443.96 点。沪深京三市成交额 20173 亿元，较前一交易日放量 6913 亿元。5300余只个股上涨、180余只下跌，涨停 426 只、跌停为零。 盘面上半导体、通信设备、CPO 与算力领涨，银行、煤炭与家电走弱。本期6只标的分为两端：3只首板折价，收在济安定价40%一线，分别落在通信设备、零售与存储芯片方向；3只连板溢价，克来机电6连板收在定价的2倍一线，利君股份、全筑股份同为4连板，分别落在约1.7倍。 二、首次涨停板的投资机会 1. 长江通信（600345）：通信设备板块拉动的通信服务深度折价标的 长江通信主营光通信设备、通信网络工程与系统集成，处于通信设备环节。受国常会稳市定调与通信设备板块整体走强推动，资金涌入通信方向，股价高开后逐级上行、盘中回探后回封，以首板报收，近五日累计涨 6.74%。收盘约在济安定价的38%，折价反映传统通",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8221720.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T01:59:00.000Z",
+      "author": "Barrons巴伦",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "542ccbd478cee04642",
+      "titleOriginal": "Anthropic上市历险记 ——一场AI资产的公开定价实验",
+      "summaryOriginal": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 内容提要 2026 年 11 月 19 日，Anthropic 以每股 83 美元挂牌纳斯达克。开盘 111.50 美元，盘中最高 115.10 美元，收盘 97.17 美元。按总股本算，收盘市值约 1.27 万亿美元，按完全稀释算约 1.76 万亿美元。开盘不到半小时，1,897 亿美元市值从盘面上消失，比大多数人的反应更快。把 260 亿美元同步私募算进去，这次交易的总规模是 1,073.4 亿美元，超过 SpaceX 六月的 862.5 亿美元；只算公开发行的话，813.4 亿美元还低于 SpaceX，而且 Anthropic 手里最多 1.47 亿股的超额配售权尚未行使。 贵不贵可以慢慢吵。更要紧的是，这是第一家把账本摊在公开市场面前的前沿模型公司。此前，这类公司的价格只由一级市场的少数人给，没有可比对象，就只能靠类比和叙事撑着。所谓摸石头过河，说的正是这种局面：河必须过，石头在哪、哪一块踩得住，事先并不知道。 作者的判断分三层。必要性和可行性成立：未来十二个月有 707 亿美元要付，相当于 2026 年全年收入指引的 1.",
+      "titleZh": "Anthropic上市历险记 ——一场AI资产的公开定价实验",
+      "summaryZh": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 内容提要 2026 年 11 月 19 日，Anthropic 以每股 83 美元挂牌纳斯达克。开盘 111.50 美元，盘中最高 115.10 美元，收盘 97.17 美元。按总股本算，收盘市值约 1.27 万亿美元，按完全稀释算约 1.76 万亿美元。开盘不到半小时，1,897 亿美元市值从盘面上消失，比大多数人的反应更快。把 260 亿美元同步私募算进去，这次交易的总规模是 1,073.4 亿美元，超过 SpaceX 六月的 862.5 亿美元；只算公开发行的话，813.4 亿美元还低于 SpaceX，而且 Anthropic 手里最多 1.47 亿股的超额配售权尚未行使。 贵不贵可以慢慢吵。更要紧的是，这是第一家把账本摊在公开市场面前的前沿模型公司。此前，这类公司的价格只由一级市场的少数人给，没有可比对象，就只能靠类比和叙事撑着。所谓摸石头过河，说的正是这种局面：河必须过，石头在哪、哪一块踩得住，事先并不知道。 作者的判断分三层。必要性和可行性成立：未来十二个月有 707 亿美元要付，相当于 2026 年全年收入指引的 1.",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8221701.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T01:49:03.000Z",
+      "author": "Barrons巴伦",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "4f1396eeb943afbf39",
+      "titleOriginal": "Edge AI Daily 早报（11月29日）",
+      "summaryOriginal": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 硅谷前沿： 一、马斯克把SpaceX变成算力卖水人 1.11月28日马斯克称谷歌已表达意向、计划从SpaceX追加租用AI算力；其披露算力租赁价格分化——面向高带宽训练的大规模连贯集群租金走高，5000张GPU以内中小订单租金下降，综合单GPU平均租赁价格呈上行趋势。 2.SpaceX业务重心转向：据《纽约时报》援引知情人士，马斯克内部表示公司AI研发落后于OpenAI、Anthropic，对外出租算力商业回报优于将GPU全部投入自研Grok；既有大客户包括谷歌（约每月9.2亿美元、约11万张英伟达GPU）与订单更大的Anthropic，协议均至2029年、可提前90天通知终止。 3.出租算力放大优势也放大风险：SpaceX坚持现货定价、不签长约，价格波动更显著（SemiAnalysis称其已将中小集群Blackwell现货价从约15至15.5美元／时下调至10至12美元／时）；且同时拥有自有模型与客户模型，既是供应商又是潜在竞争者，须处理数据隔离、资源优先级与商业冲突，护城河最终取决于集群利用率、网络性能、能源成本与客户续",
+      "titleZh": "Edge AI Daily 早报（11月29日）",
+      "summaryZh": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 硅谷前沿： 一、马斯克把SpaceX变成算力卖水人 1.11月28日马斯克称谷歌已表达意向、计划从SpaceX追加租用AI算力；其披露算力租赁价格分化——面向高带宽训练的大规模连贯集群租金走高，5000张GPU以内中小订单租金下降，综合单GPU平均租赁价格呈上行趋势。 2.SpaceX业务重心转向：据《纽约时报》援引知情人士，马斯克内部表示公司AI研发落后于OpenAI、Anthropic，对外出租算力商业回报优于将GPU全部投入自研Grok；既有大客户包括谷歌（约每月9.2亿美元、约11万张英伟达GPU）与订单更大的Anthropic，协议均至2029年、可提前90天通知终止。 3.出租算力放大优势也放大风险：SpaceX坚持现货定价、不签长约，价格波动更显著（SemiAnalysis称其已将中小集群Blackwell现货价从约15至15.5美元／时下调至10至12美元／时）；且同时拥有自有模型与客户模型，既是供应商又是潜在竞争者，须处理数据隔离、资源优先级与商业冲突，护城河最终取决于集群利用率、网络性能、能源成本与客户续",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8221674.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T00:44:14.000Z",
+      "author": "Edge AI Daily",
+      "tags": [
+        "research"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
     {
       "id": "82207b12919d663efb",
       "titleOriginal": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -551,6 +678,27 @@
       "lang": "zh",
       "publishedAt": "2026-11-28T07:51:04.000Z",
       "author": "Chelsea_Sun",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "03ae51522c063f0779",
+      "titleOriginal": "datasette-charts-pie 0.1a0",
+      "summaryOriginal": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization",
+      "titleZh": "datasette-charts-pie 0.1a0",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-11-28T06:28:23.000Z",
+      "author": "",
       "tags": [
         "launch"
       ],
@@ -11292,162 +11440,6 @@
       ],
       "category": "research",
       "readingMinutes": 2
-    },
-    {
-      "id": "f4784c30400364a228",
-      "titleOriginal": "Can AI help scientists identify promising drug candidates?",
-      "summaryOriginal": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-      "titleZh": "人工智能能否帮助科学家识别有前景的候选药物？",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://openai.com/index/introducing-medchembench",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "author": "",
-      "tags": [
-        "launch",
-        "Research"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "53258ed2c52a8e7557",
-      "titleOriginal": "Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO",
-      "summaryOriginal": "Open video on YouTube ↗ Linear was founded to build a better issue tracker. Seven years and $134 million in funding later, its CEO Karri Saarinen published a post titled \"Issue tracking is dead.\" In this episode, we chat with Cristina Cordova , COO of Linear , about how the company navigated that and how its go-to-market changed along the way. Cristina spent seven and a half years at Stripe, led platform and partnerships at Notion, and was a partner at First Round before joining Linear in 2023.",
-      "titleZh": "将 Linear 的 GTM 扩展至 1 亿美元 ARR — Cristina Cordova，首席运营官",
-      "summaryZh": "在 YouTube 上打开视频 ↗ Linear 的成立初衷是打造一款更好的问题跟踪工具。七年后，在获得了 1.34 亿美元的融资后，其首席执行官 Karri Saarinen 发布了一篇题为“问题跟踪已死”的文章。在本期节目中，我们与 Linear 的首席运营官 Cristina Cordova 聊了聊公司是如何应对这一情况的，以及其入市策略在此过程中发生了怎样的变化。Cristina 在 Stripe 工作了七年半，在 Notion 负责平台和合作伙伴关系，并在加入 Linear 之前曾是 First Round 的合伙人。",
-      "translated": true,
-      "url": "https://latent.space/p/linear-scaling/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-11-19T23:58:21.000Z",
-      "author": "Basil Chatha",
-      "tags": [
-        "analysis",
-        "Video"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "5b01a336fcd3544af9",
-      "titleOriginal": "Why Linear says Issue Tracking is Dead — Cristina Cordova, COO",
-      "summaryOriginal": "Linear was founded to build a better issue tracker. Seven years and $134 million in funding later, its CEO Karri Saarinen published a post titled \"Issue tracking is dead.\" In this episode, we chat with Cristina Cordova , COO of Linear , about how the company navigated that and how its go-to-market changed along the way. Cristina spent seven and a half years at Stripe, led platform and partnerships at Notion, and was a partner at First Round before joining Linear in 2023. Linear's founders built",
-      "titleZh": "为什么 Linear 认为问题跟踪已死 — 首席运营官 Cristina Cordova",
-      "summaryZh": "Linear 的成立初衷是打造一款更好的问题跟踪工具。七年后，在获得了 1.34 亿美元的融资后，其首席执行官 Karri Saarinen 发布了一篇题为“问题跟踪已死”的文章。在本期节目中，我们与 Linear 的首席运营官 Cristina Cordova 聊了聊公司是如何应对这一情况的，以及其入市策略在此过程中发生了怎样的变化。Cristina 在 Stripe 工作了七年半，在 Notion 负责平台和合作伙伴关系，并在 2023 年加入 Linear 之前是 First Round 的合伙人。Linear 的创始人打造了",
-      "translated": true,
-      "url": "https://latent.space/p/why_linear_says_issue_tracking_is_dead_cristina_cordova_coo/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-11-19T23:38:57.000Z",
-      "author": "Latent.Space",
-      "tags": [
-        "analysis"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3bbbb7f571a0c55e36",
-      "titleOriginal": "Sam Altman罕见发声：我不担心Anthropic先上市，市场上不缺投资者",
-      "summaryOriginal": "",
-      "titleZh": "Sam Altman罕见发声：我不担心Anthropic先上市，市场上不缺投资者",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/Mf3Zbm9JF3RWbkvjMKYZ",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-19T22:57:55.000Z",
-      "author": "褚杏娟",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a22c687c439c6aed0f",
-      "titleOriginal": "Apple is hiring engineers to build its own AI agent",
-      "summaryOriginal": "Apple is working on its own AI agent that can perform a range of tasks for you, including browsing the web, working across apps, writing code, and calling services. That's according to a now-removed job listing spotted by Bloomberg , which said Apple is looking for an engineer to lead the creation of an agentic AI assistant. An AI agent from Apple would put the iPhone maker in the running to compete with the likes of Meta's Muse , OpenAI's Dots , Anthropic's Duet , and Google's Tasks . Muse, Cha",
-      "titleZh": "苹果正在招聘工程师，以打造自己的AI代理",
-      "summaryZh": "苹果正在开发自己的AI代理，它可以为您执行一系列任务，包括浏览网页、跨应用程序工作、编写代码和调用服务。这是彭博社发现的一则招聘信息所透露的，该信息称苹果正在寻找一名工程师来领导智能体AI助手的开发工作。苹果的AI代理将使这家iPhone制造商能够与Meta的Muse、OpenAI的Dots、Anthropic的Duet和谷歌的Tasks等产品展开竞争。Muse、ChatGPT 和 Pe",
-      "translated": true,
-      "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-11-19T22:31:41.000Z",
-      "author": "Emma Roth",
-      "tags": [
-        "news",
-        "Agent",
-        "Coding"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "74e2df77898470ffba",
-      "titleOriginal": "A brief history of Nvidia’s recent stock fluctuations",
-      "summaryOriginal": "Traders work on the floor of the New York Stock Exchange during morning trading on November 18, 2026 in New York City. | Image: Getty Images \"We've got this,\" Colette Kress, interim CEO of Nvidia, said Tuesday night as she closed out the embattled chip company's third quarter earnings call. By Thursday, the company's stock price was hovering at around $150 per share, a nearly 40 percent drop from its all-time high on October 6th, and wiping out a brief post-earnings pop on Tuesday night. Meanwhi",
-      "titleZh": "英伟达近期股价波动的简史",
-      "summaryZh": "2026年11月18日，交易员在纽约市纽约证券交易所的交易大厅进行晨间交易。|图片来源：Getty Images“我们能行。”英伟达临时首席执行官科莱特·克雷斯（Colette Kress）周二晚在结束这家陷入困境的芯片公司第三季度财报电话会议时表示。截至周四，该公司股价徘徊在每股150美元左右，较10月6日历史高点下跌近40%，周二晚间财报发布后的短暂上涨也被抹平。与此同时，",
-      "translated": true,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1038063/nvidia-stock-market-price-earnings",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-11-19T21:59:35.000Z",
-      "author": "Ellen Thomas",
-      "tags": [
-        "news",
-        "Image"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "6f0f2d869f0fe635e8",
-      "titleOriginal": "Meta’s new Muse Charm device may cost $300",
-      "summaryOriginal": "Meta hasn't denied the reporting from The Information, saying only that it will \"have more to share soon\" about its upcoming AI wearable.",
-      "titleZh": "Meta 的新款 Muse Charm 设备售价可能为 300 美元",
-      "summaryZh": "Meta并未否认The Information的报道，只是表示其即将推出的AI可穿戴设备“很快将有更多信息可以分享”。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-11-19T21:58:06.000Z",
-      "author": "Lucas Ropek",
-      "tags": [
-        "news",
-        "AI",
-        "AI wearables",
-        "hardware",
-        "In Brief"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11457,7 +11449,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 12
+      "count": 11
     },
     {
       "id": "deepmind",
@@ -11473,7 +11465,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 55
+      "count": 54
     },
     {
       "id": "theverge",
@@ -11481,7 +11473,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 36
+      "count": 34
     },
     {
       "id": "mittr",
@@ -11521,7 +11513,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 22
+      "count": 23
     },
     {
       "id": "oneusefulthing",
@@ -11537,7 +11529,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 12
+      "count": 10
     },
     {
       "id": "ifanr",
@@ -11561,7 +11553,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 140
+      "count": 143
     },
     {
       "id": "infoq",
@@ -11569,13 +11561,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 67
+      "count": 69
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 48,
-    "translated": 217,
+    "guides": 49,
+    "translated": 211,
     "sources": 14
   }
 }
