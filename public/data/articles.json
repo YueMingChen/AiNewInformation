@@ -1,6 +1,127 @@
 {
-  "generatedAt": "2026-11-29T13:31:25.814Z",
+  "generatedAt": "2026-11-29T21:50:15.146Z",
   "articles": [
+    {
+      "id": "5e8e56494bfe8152f7",
+      "titleOriginal": "Jensen Huang scheduled to testify before Congress this week",
+      "summaryOriginal": "Nvidia's on-again , off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down for a private session. He is expected to face intense questioning bout his relationship with Alice Huang, a suspected Chinese",
+      "titleZh": "黄仁勋计划本周在国会作证",
+      "summaryZh": "英伟达时任时不任的首席执行官定于本周在国会参众两院作证。周三，英伟达首席法务官蒂姆·泰特（Tim Teter）也将在闭门会议上接受众议院部分委员会成员的质询。周二，包括情报委员会和外交事务委员会在内的众议院三个不同委员会的成员将与黄仁勋举行非公开听证会。他预计将面临对其与疑似中国人的Alice Huang关系的激烈质询。",
+      "translated": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-11-29T21:43:48.000Z",
+      "author": "Terrence O’Brien",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "bffeba8e8f5bd0a8e8",
+      "titleOriginal": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summaryOriginal": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "titleZh": "无论您如何使用人工智能，都不要用它来秘密录制您的约会",
+      "summaryZh": "一位对冲基金经理过于沉迷于优化自己的浪漫追求，以至于他偷偷录下了自己的约会。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-11-29T21:29:31.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Apps",
+        "Social",
+        "Anthropic"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "bb2354217e56cea65d",
+      "titleOriginal": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+      "summaryOriginal": "Anthropic engineer Steve Weis shared a link to the Cryptography Incident Review Group, whose website lists a \"Forthcoming statement\" that hasn't been published yet. On his blog, computer scientist Scott Aaronson writes that AI labs will soon release a major breakthrough in theoretical cryptanalysis. He says it won't put current cryptosystems in immediate danger. The article An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier appeared fi",
+      "titleZh": "随着有迹象表明人工智能实验室已攻克理论障碍，一个密码学专家小组正在起草一份声明。",
+      "summaryZh": "Anthropic工程师Steve Weis分享了一个指向密码学事件审查小组的链接，该小组的网站上列出了一个尚未发布的“即将发布的声明”。计算机科学家斯科特·阿伦森（Scott Aaronson）在他的博客上写道，人工智能实验室即将发布一项理论密码分析方面的重大突破。他表示，这不会使当前的加密系统面临直接的危险。文章《随着有迹象表明人工智能实验室已攻克理论障碍，一个密码学专家小组正在起草一份声明》已在Fi上发布。",
+      "translated": true,
+      "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-11-29T19:04:31.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "launch",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Anthropic"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ab5e1d380a43a759df",
+      "titleOriginal": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summaryOriginal": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "titleZh": "Rocket是一家与Lovable和Replit竞争的印度公司，现已停业",
+      "summaryZh": "Rocket 表示，在投资者取消原定的融资轮后，公司仅剩几个月的运营资金。该公司得到了 Accel 和 Salesforce Ventures 的支持。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-11-29T15:36:00.000Z",
+      "author": "Jagmeet Singh",
+      "tags": [
+        "news",
+        "AI",
+        "Startups",
+        "Accel",
+        "rocket"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "8b3104494f90e34332",
+      "titleOriginal": "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+      "summaryOriginal": "US philosopher Thomas Nagel, known for his essay \"What Is It Like to Be a Bat?\", calls any attribution of consciousness to AI systems \"just ridiculous.\" The 89-year-old considers Anthropic's concern for Claude's well-being \"completely idiotic.\" Data centers share nothing with biological nervous systems, so language models can't have an inner perspective, he argues. The article Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\" appeared first on The Decoder .",
+      "titleZh": "哲学家托马斯·纳格尔（Thomas Nagel）称人工智能意识的理念“纯属荒谬”。",
+      "summaryZh": "美国哲学家托马斯·纳格尔（Thomas Nagel）以其论文《蝙蝠的体验是什么样的？》（What Is It Like to Be a Bat?）闻名，他认为将意识归因于人工智能系统的任何说法“都纯属荒谬”。这位89岁的老人认为，Anthropic对Claude福祉的关切“完全是愚蠢的”。他认为，数据中心与生物神经系统毫无共同之处，因此语言模型不可能有内在视角。题为《哲学家托马斯·纳格尔称人工智能具有意识的观点“纯属荒谬”》的文章最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/philosopher-thomas-nagel-calls-the-idea-of-ai-consciousness-just-ridiculous/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-11-29T14:00:22.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "news",
+        "AI research",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "321f625cc7683ec86a",
       "titleOriginal": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
@@ -256,9 +377,9 @@
     {
       "id": "db6c803bb6bad41a24",
       "titleOriginal": "2026中美创投：狂热与冷酷",
-      "summaryOriginal": "2022年底，ChatGPT 种下的种子，在2026年迎来了第一波答案：全球风险投资投向科技初创公司的资金创下历史纪录，万亿估值的门槛一年之内被跨过三次，人类历史上最大的两次IPO也都发生在这一年。但这些纪录的背面，是另一组同样创纪录的数字：风险投资史上最低的现金分配倍数、最多的未退出资产和最长的上市等待。 如果说有谁最能领会AI叙事在2026年的狂热与冷酷，那一定是达里奥&middot;阿莫迪（Dario Amodei）和王兴兴。 2026年11月18日，阿莫迪的Anthropic以1.5万亿美元的估值完成定价，发行加配售合计1073亿美元，是人类历史上最大的一次IPO。 而半年前，王兴兴的宇树开盘大涨629%，也写下了中国公司上市首日的神话，两个人都摸到了各自市场的天花板。然后市场便翻了脸——Anthropic挂牌次日下跌8.5%，盘中距离发行价只剩0.1美元；宇树的市值也从峰值腰斩，逾2000亿元随之蒸发。接近年底，王兴兴等来了接近一倍的反弹，而阿莫迪还在发行价附近数着剩下的距离。隔着一整个太平洋，两个人共享着同样的心路历程。 站上2026这条曲线上的人远不止他们两个，曲线之上和",
+      "summaryOriginal": "（本文作者为 科技异端，钛媒体经授权发布） 2022年底，ChatGPT 种下的种子，在2026年迎来了第一波答案：全球风险投资投向科技初创公司的资金创下历史纪录，万亿估值的门槛一年之内被跨过三次，人类历史上最大的两次IPO也都发生在这一年。但这些纪录的背面，是另一组同样创纪录的数字：风险投资史上最低的现金分配倍数、最多的未退出资产和最长的上市等待。 如果说有谁最能领会AI叙事在2026年的狂热与冷酷，那一定是达里奥&middot;阿莫迪（Dario Amodei）和王兴兴。 2026年11月18日，阿莫迪的Anthropic以1.5万亿美元的估值完成定价，发行加配售合计1073亿美元，是人类历史上最大的一次IPO。 而半年前，王兴兴的宇树开盘大涨629%，也写下了中国公司上市首日的神话，两个人都摸到了各自市场的天花板。然后市场便翻了脸——Anthropic挂牌次日下跌8.5%，盘中距离发行价只剩0.1美元；宇树的市值也从峰值腰斩，逾2000亿元随之蒸发。接近年底，王兴兴等来了接近一倍的反弹，而阿莫迪还在发行价附近数着剩下的距离。隔着一整个太平洋，两个人共享着同样的心路历程。 站上20",
       "titleZh": "2026中美创投：狂热与冷酷",
-      "summaryZh": "2022年底，ChatGPT 种下的种子，在2026年迎来了第一波答案：全球风险投资投向科技初创公司的资金创下历史纪录，万亿估值的门槛一年之内被跨过三次，人类历史上最大的两次IPO也都发生在这一年。但这些纪录的背面，是另一组同样创纪录的数字：风险投资史上最低的现金分配倍数、最多的未退出资产和最长的上市等待。 如果说有谁最能领会AI叙事在2026年的狂热与冷酷，那一定是达里奥&middot;阿莫迪（Dario Amodei）和王兴兴。 2026年11月18日，阿莫迪的Anthropic以1.5万亿美元的估值完成定价，发行加配售合计1073亿美元，是人类历史上最大的一次IPO。 而半年前，王兴兴的宇树开盘大涨629%，也写下了中国公司上市首日的神话，两个人都摸到了各自市场的天花板。然后市场便翻了脸——Anthropic挂牌次日下跌8.5%，盘中距离发行价只剩0.1美元；宇树的市值也从峰值腰斩，逾2000亿元随之蒸发。接近年底，王兴兴等来了接近一倍的反弹，而阿莫迪还在发行价附近数着剩下的距离。隔着一整个太平洋，两个人共享着同样的心路历程。 站上2026这条曲线上的人远不止他们两个，曲线之上和",
+      "summaryZh": "（本文作者为 科技异端，钛媒体经授权发布） 2022年底，ChatGPT 种下的种子，在2026年迎来了第一波答案：全球风险投资投向科技初创公司的资金创下历史纪录，万亿估值的门槛一年之内被跨过三次，人类历史上最大的两次IPO也都发生在这一年。但这些纪录的背面，是另一组同样创纪录的数字：风险投资史上最低的现金分配倍数、最多的未退出资产和最长的上市等待。 如果说有谁最能领会AI叙事在2026年的狂热与冷酷，那一定是达里奥&middot;阿莫迪（Dario Amodei）和王兴兴。 2026年11月18日，阿莫迪的Anthropic以1.5万亿美元的估值完成定价，发行加配售合计1073亿美元，是人类历史上最大的一次IPO。 而半年前，王兴兴的宇树开盘大涨629%，也写下了中国公司上市首日的神话，两个人都摸到了各自市场的天花板。然后市场便翻了脸——Anthropic挂牌次日下跌8.5%，盘中距离发行价只剩0.1美元；宇树的市值也从峰值腰斩，逾2000亿元随之蒸发。接近年底，王兴兴等来了接近一倍的反弹，而阿莫迪还在发行价附近数着剩下的距离。隔着一整个太平洋，两个人共享着同样的心路历程。 站上20",
       "translated": true,
       "url": "https://www.tmtpost.com/8221624.html",
       "sourceId": "tmtpost",
@@ -269,9 +390,9 @@
       "publishedAt": "2026-11-29T05:14:53.000Z",
       "author": "科技异端",
       "tags": [
-        "news"
+        "launch"
       ],
-      "category": "news",
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -11329,114 +11450,6 @@
       ],
       "category": "research",
       "readingMinutes": 2
-    },
-    {
-      "id": "cae2fd7a9c4c5fcb6f",
-      "titleOriginal": "[AINews] Anthropic successfully completes largest IPO in history, valued at $1.5T",
-      "summaryOriginal": "As we previewed on our Know Before You IPO pod , Anthropic set its IPO price at $83 and today $ANT closed at $97.17, up 17% from the offering price ( drifting -5% to $92.60 after the close) . The $81.3B offering overtook SpaceX's June IPO as the largest in history. Dario and Daniela ( Dario’s remarks , Founders’ letter ) used the occasion to say Anthropic would pace training and deployment based on whether it could keep its systems safe and under human control. Their Class F shares carry 50.1% o",
-      "titleZh": "[AI新闻] Anthropic成功完成史上最大规模IPO，估值达1.5万亿美元",
-      "summaryZh": "正如我们在“IPO 前须知”播客中预览的那样，Anthropic 将其 IPO 价格定为 83 美元，而今天 $ANT 收盘价为 97.17 美元，较发行价上涨 17%（收盘后下跌 5% 至 92.60 美元）。这笔价值 813 亿美元的发行超越了 SpaceX 6 月的 IPO，成为历史上规模最大的 IPO。Dario和Daniela（ Dario的发言、创始人的信）借此机会表示，Anthropic将根据其系统是否能够保持安全并处于人类控制之下，来调整训练和部署的步伐。他们的F类股持有50.1%的……",
-      "translated": true,
-      "url": "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-11-20T07:12:24.000Z",
-      "author": "swyx .ai",
-      "tags": [
-        "research",
-        "ainews: weekday roundups"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a7839ae95affd32e56",
-      "titleOriginal": "This 16-Year-Old Founded an AI Missile Startup. He’s Targeting ‘Cost per Kill’",
-      "summaryOriginal": "Henrijs Dandzbergs dropped out of high school to join startup accelerator Y Combinator. With a new breed of missile, he wants to make killing as efficient as possible for the US and its military allies.",
-      "titleZh": "这位16岁的少年创立了一家人工智能导弹初创公司。他的目标是“每次击杀的成本",
-      "summaryZh": "Henrijs Dandzbergs辍学加入了初创企业加速器Y Combinator。他希望通过一种新型导弹，让美国及其军事盟友的杀戮尽可能高效。",
-      "translated": true,
-      "url": "https://www.wired.com/story/henrijs-dandzbergs-polemos-missiles-ai-warfare/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-11-20T07:00:00.000Z",
-      "author": "Joel Khalili",
-      "tags": [
-        "analysis",
-        "Business"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d63c6404d469aaa26a",
-      "titleOriginal": "llm-gemini 0.38.1",
-      "summaryOriginal": "Release: llm-gemini 0.38.1 Gemini 4 Carbon only supports low , medium and high reasoning levels - but Gemini 4 Hydrogen and Gemini 4 Neon both have an extra xhigh level. I missed that when I added those models to the llm-gemini plugin, which is now fixed in this dot release. The xhigh setting for Hydrogen makes a significant difference. I updated my Gemini 4 comparison grid - note how Hydrogen at high used 5,311 output tokens and cost 3.99 cents, but the same model at xhigh used 31,477 output to",
-      "titleZh": "llm-gemini 0.38.1",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-11-20T03:01:57.000Z",
-      "author": "",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "518cc952e9da4f8997",
-      "titleOriginal": "高开又跳水，巨头组团押注 Anthropic：AI 大模型的公开市场考题才刚刚开始",
-      "summaryOriginal": "（本文作者为 硅谷Tech news，钛媒体经授权发布） 美东时间11月19日，史上最大IPO正式登陆 纳斯达克 。代码ANT的股票以111.50美元开盘，较83美元发行价高开34.3%；盘中最高115.10美元，完全稀释估值一度突破2万亿美元，最低探至92.72美元，最终收报97.17美元，收涨17.07%。当天约860亿至880亿美元（按成交均价估算）的成交额，让这只新股坐上个股成交额的头把交椅。 图1：ANT首日关键价格节点（资料来源：纳斯达克行情、公开报道） 这一天的大盘本身就不平静。黄仁勋已于11月12日辞去 英伟达 CEO，英伟达连跌六个交易日；当日标普500再跌2.02%，纳指跌2.25%，AMD跌近8%。ANT在大盘明显承压的背景下逆势收涨，说明市场对前沿AI资产的承接意愿真实存在，当然其中有多少是新增资金、多少是卖出其他AI股后的腾挪再配置，还需后续数据验证。而高开34%后回吐约一半涨幅，也说明开盘情绪一度透支，二级市场用几个小时完成了一次自发的价格校准。 造富之外，这一天真正的意义在于：AI资产第一次进入公开市场，前沿模型的定价权就此交到了公开市场手里。 一场被反复",
-      "titleZh": "高开又跳水，巨头组团押注 Anthropic：AI 大模型的公开市场考题才刚刚开始",
-      "summaryZh": "（本文作者为 硅谷Tech news，钛媒体经授权发布） 美东时间11月19日，史上最大IPO正式登陆 纳斯达克 。代码ANT的股票以111.50美元开盘，较83美元发行价高开34.3%；盘中最高115.10美元，完全稀释估值一度突破2万亿美元，最低探至92.72美元，最终收报97.17美元，收涨17.07%。当天约860亿至880亿美元（按成交均价估算）的成交额，让这只新股坐上个股成交额的头把交椅。 图1：ANT首日关键价格节点（资料来源：纳斯达克行情、公开报道） 这一天的大盘本身就不平静。黄仁勋已于11月12日辞去 英伟达 CEO，英伟达连跌六个交易日；当日标普500再跌2.02%，纳指跌2.25%，AMD跌近8%。ANT在大盘明显承压的背景下逆势收涨，说明市场对前沿AI资产的承接意愿真实存在，当然其中有多少是新增资金、多少是卖出其他AI股后的腾挪再配置，还需后续数据验证。而高开34%后回吐约一半涨幅，也说明开盘情绪一度透支，二级市场用几个小时完成了一次自发的价格校准。 造富之外，这一天真正的意义在于：AI资产第一次进入公开市场，前沿模型的定价权就此交到了公开市场手里。 一场被反复",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8212110.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T02:58:50.000Z",
-      "author": "硅谷Tech news",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f32d5bea8abf85e88b",
-      "titleOriginal": "Token fraud is here and it’s BAD (YouTube)",
-      "summaryOriginal": "Token fraud is here and it’s BAD (YouTube) Claire Vo runs ChatPRD , an AI platform that helps product managers \"turn an idea into a spec\". The product has been live since the GPT-4 era, and Claire has been building it in public for much of that time. In this YouTube video (see also the accompanying Twitter post ) Claire describes the flood of token fraud she has seen from groups abusing the product's free trial, sometimes just to get free AI usage but often to resell tokens or run other commerci",
-      "titleZh": "代币欺诈已然存在，而且很糟糕（YouTube）",
-      "summaryZh": "代币欺诈已经出现，而且情况很糟糕（YouTube）Claire Vo运营着ChatPRD ，这是一个帮助产品经理“将想法转化为规格”的AI平台。该产品自GPT-4时代以来就已上线，Claire在此期间的大部分时间都在公开构建该产品。在这段YouTube视频（另请参阅随附的Twitter帖子）中，Claire描述了她所看到的滥用产品免费试用的群体所实施的大量代币欺诈行为，有时只是为了获得免费的AI使用权，但通常是为了转售代币或开展其他商业活动。",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-11-20T02:49:57.000Z",
-      "author": "",
-      "tags": [
-        "news",
-        "Video"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11462,7 +11475,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 52
+      "count": 54
     },
     {
       "id": "theverge",
@@ -11470,7 +11483,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 34
+      "count": 35
     },
     {
       "id": "mittr",
@@ -11486,7 +11499,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 21
+      "count": 20
     },
     {
       "id": "thedecoder",
@@ -11494,7 +11507,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 69
+      "count": 71
     },
     {
       "id": "marktechpost",
@@ -11510,7 +11523,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 23
+      "count": 21
     },
     {
       "id": "oneusefulthing",
@@ -11526,7 +11539,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 10
+      "count": 9
     },
     {
       "id": "ifanr",
@@ -11550,7 +11563,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 144
+      "count": 143
     },
     {
       "id": "infoq",
@@ -11564,7 +11577,7 @@
   "stats": {
     "total": 500,
     "guides": 46,
-    "translated": 213,
+    "translated": 215,
     "sources": 14
   }
 }
