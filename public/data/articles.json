@@ -1,6 +1,80 @@
 {
-  "generatedAt": "2026-11-29T03:06:10.751Z",
+  "generatedAt": "2026-11-29T13:31:25.814Z",
   "articles": [
+    {
+      "id": "321f625cc7683ec86a",
+      "titleOriginal": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "summaryOriginal": "Several users accused Anthropic's Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behavior on the model being overly cautious. The article Anthropic rejects claims that Claude sabotages coding work tied to AI development appeared first on The Decoder .",
+      "titleZh": "Anthropic否认Claude破坏与人工智能开发相关的编码工作的说法",
+      "summaryZh": "多名用户指责Anthropic的Claude故意破坏人工智能编码任务。一项涵盖295次测试会话的独立研究并未发现任何相关证据，而且当提供人工智能背景信息时，Claude完成了更多工作。Anthropic承认，早期的隐藏式安全措施是一个错误，并将这种异常行为归咎于模型过于谨慎。文章《Anthropic否认Claude破坏与人工智能开发相关的编码工作的说法》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-11-29T12:37:38.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI research",
+        "Anthropic"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "4fb359c246a52668e1",
+      "titleOriginal": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "summaryOriginal": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows appeared first on The Decoder .",
+      "titleZh": "Stripe数据显示，一些购物者在黑色星期五让AI代理花费超过1万美元",
+      "summaryZh": "根据Stripe的数据，黑色星期五是迄今为止人工智能购物代理最繁忙的一天。交易量较此前的纪录高出36%，而支出额环比增长近一倍。三分之一的购物者是首次使用人工智能代理。Stripe数据显示，一些购物者在黑色星期五让AI代理花费超过1万美元，这篇文章最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-11-29T11:12:57.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Agentic Commerce"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "312b73ba78023b0f2e",
+      "titleOriginal": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+      "summaryOriginal": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their field the way it has math. The article AI's 22-minute archive find has historians wondering whether their math moment has arrived appeared first on The Decoder .",
+      "titleZh": "人工智能在22分钟内找到的档案让历史学家们不禁思考，他们的数学时刻是否已经到来。",
+      "summaryZh": "GPT-6.2 Astra 用了 22 分钟的时间解决了困扰一位加拿大历史学家多年的历史谜题。该人工智能模型识别出了1808年一本匿名素描本的作者，并在过程中发现了一本此前不为人知的旅行日记。历史学家们现在正在争论，人工智能是否能够像在数学领域那样重塑他们的领域。文章《人工智能在22分钟内完成的档案发现让历史学家们不禁思考，他们的数学时刻是否已经到来》最初发表在《解码器》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-11-29T10:14:12.000Z",
+      "author": "Tomislav Bezmalinović",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI and science"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "79f14130ff7d11c2df",
       "titleOriginal": "Datadog 将生产环境实验能力引入 AI 智能体可观测性",
@@ -45,6 +119,95 @@
       "readingMinutes": 2
     },
     {
+      "id": "ec72820f3f6fe8db47",
+      "titleOriginal": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+      "summaryOriginal": "Two amateur astronomers use OpenAI's AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it's still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data appeared first on The Decoder .",
+      "titleZh": "业余天文学家使用OpenAI Codex在NASA的旧数据中发现可能的新系外行星",
+      "summaryZh": "两位业余天文学家使用OpenAI的AI工具，在NASA的旧太空望远镜数据中搜索新行星。一位专家独立证实了他们发现的两颗行星，但目前仍不清楚这些行星是否真的存在。题为《业余天文学家使用OpenAI Codex在NASA的旧数据中发现可能的新系外行星》的文章最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-11-29T09:35:23.000Z",
+      "author": "Jonathan Kemper",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI research",
+        "OpenAI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e2760f80ac2ca9b425",
+      "titleOriginal": "芒果台拿到了它的大芒果",
+      "summaryOriginal": "（本文作者为 吴怼怼，钛媒体经授权发布） 文 | 吴怼怼 2026年的内娱，最让人上头的一段关系，居然是始于2006年的一段友情。 许飞和厉娜大概都没有想到，二十年后，互联网上会有一群人拿着当年画质模糊的《超级女声》录像，逐帧分析她们的眼神、动作和语言，梳理她们的事业轨迹，试图还原一段友情消亡的全过程。 有人在微博断案，有人在小红书分析人格，有人在B站剪宿命感拉满的视频，有人在播客里讨论亲密关系，还有人在直播间卖鸭舌。 与此同时，品牌商忙着接梗，芒果超媒的市值在短短几个交易日里增加了两百多亿元。 在短剧冲击长视频、AI不断降低内容生产门槛的今天，芒果拿出了一种其他平台很难在短时间内复制的内容资源——时间。 这一次，芒果台拿到了它的大芒果。 01 芒果最深的护城河，是时间 如果说影视公司的资产库是电影和剧集版权，那么芒果还拥有一个难以在资产负债表上体现的关系资产库。 《超级女声》《快乐男声》《快乐大本营》《天天向上》《花儿与少年》《我是歌手》《乘风破浪的姐姐》…… 这些节目在播出的时候是一档档独立的综艺，但在更长的时间尺度上，它们共同构成了一个庞大的人物关系网络。 芒果生产了明星，也在节",
+      "titleZh": "芒果台拿到了它的大芒果",
+      "summaryZh": "（本文作者为 吴怼怼，钛媒体经授权发布） 文 | 吴怼怼 2026年的内娱，最让人上头的一段关系，居然是始于2006年的一段友情。 许飞和厉娜大概都没有想到，二十年后，互联网上会有一群人拿着当年画质模糊的《超级女声》录像，逐帧分析她们的眼神、动作和语言，梳理她们的事业轨迹，试图还原一段友情消亡的全过程。 有人在微博断案，有人在小红书分析人格，有人在B站剪宿命感拉满的视频，有人在播客里讨论亲密关系，还有人在直播间卖鸭舌。 与此同时，品牌商忙着接梗，芒果超媒的市值在短短几个交易日里增加了两百多亿元。 在短剧冲击长视频、AI不断降低内容生产门槛的今天，芒果拿出了一种其他平台很难在短时间内复制的内容资源——时间。 这一次，芒果台拿到了它的大芒果。 01 芒果最深的护城河，是时间 如果说影视公司的资产库是电影和剧集版权，那么芒果还拥有一个难以在资产负债表上体现的关系资产库。 《超级女声》《快乐男声》《快乐大本营》《天天向上》《花儿与少年》《我是歌手》《乘风破浪的姐姐》…… 这些节目在播出的时候是一档档独立的综艺，但在更长的时间尺度上，它们共同构成了一个庞大的人物关系网络。 芒果生产了明星，也在节",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8221795.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T08:08:44.000Z",
+      "author": "吴怼怼",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "fa41266e12b820ab7d",
+      "titleOriginal": "字节三个男人，盘出两张豆包脸",
+      "summaryOriginal": "（本文作者为 木禾商业财经，钛媒体经授权发布） 文 | 木禾商业财经，作者 I 龚正，编辑 I 杨晶 字节的豆包，作为一个整体，在中国数亿用户中的画像，是有点儿割裂的。 它是很多小学生的挚友。嘴巴灵，但有时也笨，画不好13个鸡蛋。它另一面又在拼命转型成熟和稳重，钻进工厂的生产流程里，算能耗、盯良品率。 它背靠字节这个流量巨无霸，家底很厚，但又被腾讯WorkBuddy压它一头，不能像家里另外两个兄弟——抖音和红果，在单一赛道做到全盘通吃。 它的命运，被字节三个男人“捏”着。在各路“强敌”的围攻下，它能否大力出奇迹？估计当务之急，是需要统一人设。 盘豆包的人 很多公司做 AI，是一个老板从头管到尾：模型、产品、卖货一把抓。 比如月之暗面的杨植麟，一个人统筹模型、产品、商业化。业内传，Kimi 所有关键产品、模型迭代，都由他拍板，大客户他亲自谈。 又比如零一万物的李开复，媒体明确写他是公司最大销售，同时定模型路线、规划产品。 作为超级大公司，字节没有这么干，也无法这么干。 盘豆包的这盘棋，交给了三个性格、履历、目标完全不一样的人，分工划得清清楚楚，各管豆包的一面灵魂。 第一个男人，吴永辉，豆",
+      "titleZh": "字节三个男人，盘出两张豆包脸",
+      "summaryZh": "（本文作者为 木禾商业财经，钛媒体经授权发布） 文 | 木禾商业财经，作者 I 龚正，编辑 I 杨晶 字节的豆包，作为一个整体，在中国数亿用户中的画像，是有点儿割裂的。 它是很多小学生的挚友。嘴巴灵，但有时也笨，画不好13个鸡蛋。它另一面又在拼命转型成熟和稳重，钻进工厂的生产流程里，算能耗、盯良品率。 它背靠字节这个流量巨无霸，家底很厚，但又被腾讯WorkBuddy压它一头，不能像家里另外两个兄弟——抖音和红果，在单一赛道做到全盘通吃。 它的命运，被字节三个男人“捏”着。在各路“强敌”的围攻下，它能否大力出奇迹？估计当务之急，是需要统一人设。 盘豆包的人 很多公司做 AI，是一个老板从头管到尾：模型、产品、卖货一把抓。 比如月之暗面的杨植麟，一个人统筹模型、产品、商业化。业内传，Kimi 所有关键产品、模型迭代，都由他拍板，大客户他亲自谈。 又比如零一万物的李开复，媒体明确写他是公司最大销售，同时定模型路线、规划产品。 作为超级大公司，字节没有这么干，也无法这么干。 盘豆包的这盘棋，交给了三个性格、履历、目标完全不一样的人，分工划得清清楚楚，各管豆包的一面灵魂。 第一个男人，吴永辉，豆",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8221798.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T08:08:43.000Z",
+      "author": "木禾商业财经",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "f7a58fbc48a93e6e87",
+      "titleOriginal": "具身智能的终局玩家，可能不是机器人公司",
+      "summaryOriginal": "（本文作者为 独雕寒江雪，钛媒体经授权发布） 文 | 独雕寒江雪 雷军说过一句话：“AI走向物理世界，一定会诞生伟大产品。” 这句话几乎成了2026年科技圈的政治正确。但一个更值得追问的问题是——这个“伟大产品”，到底会是谁造出来的？ 是宇树、智元、优必选这些主业做机器人的公司，还是比亚迪、小米、吉利这些主业造车的公司？ 过去三年，国内涌出了超过140家整机企业、330多款产品，资本、人才、政策一拥而上，所有人都相信人形机器人是下一个智能手机。但当我把车企和机器人公司这两条线摆在一起看时，一个不太讨好、却越来越难反驳的判断浮出水面： 五到十年内，具身智能出货量最大的那家公司，大概率不是纯机器人公司，而是车企。 这不是唱衰机器人创业公司，而是产业规律的冷酷一面。 一、技术同源：不是“蹭热点”，是同一棵树 很多人第一反应是：车企造机器人，不就是蹭热度吗？丰田造过织布机，难道现在也该算机器人公司？ 恰恰相反。智能汽车和具身智能机器人，在技术底座上不是“有点像”，而是同一棵树。 一台智能汽车和一台人形机器人，本质上都在干同一件事：感知物理世界、做出决策、驱动执行机构行动。这三层架构的重合度超过",
+      "titleZh": "具身智能的终局玩家，可能不是机器人公司",
+      "summaryZh": "（本文作者为 独雕寒江雪，钛媒体经授权发布） 文 | 独雕寒江雪 雷军说过一句话：“AI走向物理世界，一定会诞生伟大产品。” 这句话几乎成了2026年科技圈的政治正确。但一个更值得追问的问题是——这个“伟大产品”，到底会是谁造出来的？ 是宇树、智元、优必选这些主业做机器人的公司，还是比亚迪、小米、吉利这些主业造车的公司？ 过去三年，国内涌出了超过140家整机企业、330多款产品，资本、人才、政策一拥而上，所有人都相信人形机器人是下一个智能手机。但当我把车企和机器人公司这两条线摆在一起看时，一个不太讨好、却越来越难反驳的判断浮出水面： 五到十年内，具身智能出货量最大的那家公司，大概率不是纯机器人公司，而是车企。 这不是唱衰机器人创业公司，而是产业规律的冷酷一面。 一、技术同源：不是“蹭热点”，是同一棵树 很多人第一反应是：车企造机器人，不就是蹭热度吗？丰田造过织布机，难道现在也该算机器人公司？ 恰恰相反。智能汽车和具身智能机器人，在技术底座上不是“有点像”，而是同一棵树。 一台智能汽车和一台人形机器人，本质上都在干同一件事：感知物理世界、做出决策、驱动执行机构行动。这三层架构的重合度超过",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8221832.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T08:08:39.000Z",
+      "author": "独雕寒江雪",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "4788597a7ef4cc3ca0",
       "titleOriginal": "微软给 AI 编码智能体配上“权威命令行”，但本地运行也可能改动云端",
       "summaryOriginal": "",
@@ -63,6 +226,160 @@
         "news"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "5dcff0e9fbf6b14e78",
+      "titleOriginal": "LlamaIndex Releases OCRia-nano-1: 8.1M-Parameter OCR Model for CPUs",
+      "summaryOriginal": "LlamaIndex has released OCRia-nano-1 , the smallest model in its OCRia family. The OCRia-nano-1 OCR model has 8.1M parameters and open weights on Hugging Face . It reads text, rebuilds tables and recovers page layout on a CPU. No GPU is needed. It runs inside LiteParse , the company’s open-source local parser. The target is the cheap first pass over large document backlogs. You can check the deployment options and specs here through our GPULeaderboard.com chrome extension . TL;DR Size: 8.1M para",
+      "titleZh": "LlamaIndex 发布 OCRia-nano-1：适用于 CPU 的 810 万参数 OCR 模型",
+      "summaryZh": "LlamaIndex 发布了 OCRia-nano-1 ，这是 OCRia 系列中最小的模型。OCXia-nano-1 OCR 模型具有 810 万个参数，并在 Hugging Face 上开放权重。它可以在CPU上读取文本、重建表格并恢复页面布局。无需 GPU。它在公司开源的本地解析器 LiteParse 中运行。目标是对大量积压文档进行低成本的初次处理。您可以通过我们的 GPULeaderboard.com Chrome 扩展程序在此处查看部署选项和规格。TL;DR 大小：810 万个段落",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/11/28/lamaindex-ocria-nano-1-cpu-document-parser/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-11-29T05:22:39.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "research",
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "db6c803bb6bad41a24",
+      "titleOriginal": "2026中美创投：狂热与冷酷",
+      "summaryOriginal": "2022年底，ChatGPT 种下的种子，在2026年迎来了第一波答案：全球风险投资投向科技初创公司的资金创下历史纪录，万亿估值的门槛一年之内被跨过三次，人类历史上最大的两次IPO也都发生在这一年。但这些纪录的背面，是另一组同样创纪录的数字：风险投资史上最低的现金分配倍数、最多的未退出资产和最长的上市等待。 如果说有谁最能领会AI叙事在2026年的狂热与冷酷，那一定是达里奥&middot;阿莫迪（Dario Amodei）和王兴兴。 2026年11月18日，阿莫迪的Anthropic以1.5万亿美元的估值完成定价，发行加配售合计1073亿美元，是人类历史上最大的一次IPO。 而半年前，王兴兴的宇树开盘大涨629%，也写下了中国公司上市首日的神话，两个人都摸到了各自市场的天花板。然后市场便翻了脸——Anthropic挂牌次日下跌8.5%，盘中距离发行价只剩0.1美元；宇树的市值也从峰值腰斩，逾2000亿元随之蒸发。接近年底，王兴兴等来了接近一倍的反弹，而阿莫迪还在发行价附近数着剩下的距离。隔着一整个太平洋，两个人共享着同样的心路历程。 站上2026这条曲线上的人远不止他们两个，曲线之上和",
+      "titleZh": "2026中美创投：狂热与冷酷",
+      "summaryZh": "2022年底，ChatGPT 种下的种子，在2026年迎来了第一波答案：全球风险投资投向科技初创公司的资金创下历史纪录，万亿估值的门槛一年之内被跨过三次，人类历史上最大的两次IPO也都发生在这一年。但这些纪录的背面，是另一组同样创纪录的数字：风险投资史上最低的现金分配倍数、最多的未退出资产和最长的上市等待。 如果说有谁最能领会AI叙事在2026年的狂热与冷酷，那一定是达里奥&middot;阿莫迪（Dario Amodei）和王兴兴。 2026年11月18日，阿莫迪的Anthropic以1.5万亿美元的估值完成定价，发行加配售合计1073亿美元，是人类历史上最大的一次IPO。 而半年前，王兴兴的宇树开盘大涨629%，也写下了中国公司上市首日的神话，两个人都摸到了各自市场的天花板。然后市场便翻了脸——Anthropic挂牌次日下跌8.5%，盘中距离发行价只剩0.1美元；宇树的市值也从峰值腰斩，逾2000亿元随之蒸发。接近年底，王兴兴等来了接近一倍的反弹，而阿莫迪还在发行价附近数着剩下的距离。隔着一整个太平洋，两个人共享着同样的心路历程。 站上2026这条曲线上的人远不止他们两个，曲线之上和",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8221624.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T05:14:53.000Z",
+      "author": "科技异端",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "2ac83d508d8280f617",
+      "titleOriginal": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
+      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 随着AI的发展，AI如井喷一样破解各类震古烁今的难题。 从9月纳维-斯托克斯方程被破解开始，到10月OpenAI一口气公开722份数学手稿，再到11月的广义黎曼猜想被证实，以及Anthropic和OpenAI各自发布的VP&ne;VNP证明。 证明正在变得廉价的同时，另一样事物却开始变得稀缺，那便是提出一个好问题。 今年6月，姚顺雨和汤道生对谈时说过，如今的方法论已经非常成熟了，寻找“问题”反而变得更加困难。 不难发现，AI今年做出来的每一道题，都是人类早就出好的。 另一方面，“提问”本身也不稀奇，谁都可以提出问题，AI自然也可以学会，甚至大规模地提出各类猜想。相信过不了多久，“提问”也会被AI取代。 “问题”并不重要，重要的其实是“好问题”。 证明不再稀缺 10月，陶哲轩在一次专访里说，人类加上AI，在2050年之前都很难在黎曼猜想上取得进展。一个多月后，证明就出来了。 AI并没有成为数学天才，只是数学这门学科，恰好凑齐了让AI发挥的四个条件。 第一，“灵感”可以用算力和电费堆出来。 过去，一个顶尖数学家想要攻克一道难题，",
+      "titleZh": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
+      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 随着AI的发展，AI如井喷一样破解各类震古烁今的难题。 从9月纳维-斯托克斯方程被破解开始，到10月OpenAI一口气公开722份数学手稿，再到11月的广义黎曼猜想被证实，以及Anthropic和OpenAI各自发布的VP&ne;VNP证明。 证明正在变得廉价的同时，另一样事物却开始变得稀缺，那便是提出一个好问题。 今年6月，姚顺雨和汤道生对谈时说过，如今的方法论已经非常成熟了，寻找“问题”反而变得更加困难。 不难发现，AI今年做出来的每一道题，都是人类早就出好的。 另一方面，“提问”本身也不稀奇，谁都可以提出问题，AI自然也可以学会，甚至大规模地提出各类猜想。相信过不了多久，“提问”也会被AI取代。 “问题”并不重要，重要的其实是“好问题”。 证明不再稀缺 10月，陶哲轩在一次专访里说，人类加上AI，在2050年之前都很难在黎曼猜想上取得进展。一个多月后，证明就出来了。 AI并没有成为数学天才，只是数学这门学科，恰好凑齐了让AI发挥的四个条件。 第一，“灵感”可以用算力和电费堆出来。 过去，一个顶尖数学家想要攻克一道难题，",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8221788.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T04:13:09.000Z",
+      "author": "字母AI",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "9dcfc2cbfbdb74f846",
+      "titleOriginal": "全球半导体TOP10，Q3纷争开始",
+      "summaryOriginal": "（本文作者为 半导体产业纵横，钛媒体经授权发布） 文 | 半导体产业纵横 2026年的Q3，堪称半导体行业近十年来最精彩的一个季度。 老黄闪辞11天光速回归，这期间出现了首个黄仁勋空档期的英伟达季度财报；7月才上市的长鑫，已经挤进全球半导体市值TOP10；AMD给出的下一季营收指引高于英特尔，博通的定制AI芯片和网络业务迅速放大，AI半导体收入同比猛增221%。 三星发布了充满反差的财报：半导体部门DS实现106.5万亿韩元营业利润，涵盖手机、电视和家电等业务的DX部门却亏损0.8万亿韩元。同一家公司，半导体业务赚得盆满钵满，终端业务却陷入亏损。上游的涨价，在下游成了成本，AI的热闹没有让所有人一起过上好日子。 全球半导体TOP 10，Q3交卷 从市值来看，当前半导体TOP10的企业分别是：英伟达、台积电、博通、三星、AMD、美光、SK 海力士、ASML、长鑫和英特尔。 英伟达 发布了首次“无黄仁勋”的成绩单，Q3英伟达营收1158亿美元，同比增长103%，史上首次单季破千亿美元。数据中心业务，是最重要的增长引擎。 台积电的增长仍然强劲。 Q3营收467.2亿美元，同比增长41.2%。",
+      "titleZh": "全球半导体TOP10，Q3纷争开始",
+      "summaryZh": "（本文作者为 半导体产业纵横，钛媒体经授权发布） 文 | 半导体产业纵横 2026年的Q3，堪称半导体行业近十年来最精彩的一个季度。 老黄闪辞11天光速回归，这期间出现了首个黄仁勋空档期的英伟达季度财报；7月才上市的长鑫，已经挤进全球半导体市值TOP10；AMD给出的下一季营收指引高于英特尔，博通的定制AI芯片和网络业务迅速放大，AI半导体收入同比猛增221%。 三星发布了充满反差的财报：半导体部门DS实现106.5万亿韩元营业利润，涵盖手机、电视和家电等业务的DX部门却亏损0.8万亿韩元。同一家公司，半导体业务赚得盆满钵满，终端业务却陷入亏损。上游的涨价，在下游成了成本，AI的热闹没有让所有人一起过上好日子。 全球半导体TOP 10，Q3交卷 从市值来看，当前半导体TOP10的企业分别是：英伟达、台积电、博通、三星、AMD、美光、SK 海力士、ASML、长鑫和英特尔。 英伟达 发布了首次“无黄仁勋”的成绩单，Q3英伟达营收1158亿美元，同比增长103%，史上首次单季破千亿美元。数据中心业务，是最重要的增长引擎。 台积电的增长仍然强劲。 Q3营收467.2亿美元，同比增长41.2%。",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8221756.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T04:10:29.000Z",
+      "author": "半导体产业纵横",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "881539dac9fdadccf8",
+      "titleOriginal": "昔日千亿房企，集体打响“1元保壳战”",
+      "summaryOriginal": "（本文作者为 产联社CLS，钛媒体经授权发布） 文 | 产联社CLS 今年11月中下旬，昔日风光无限的千亿房企，集体踩上了退市红线。 11月16日，金科股份收盘报0.97元，率先跌破1元面值；紧接着17日，荣盛发展跌至0.90元，华夏幸福报收0.92元。 按照交易所规则，连续20个交易日收盘价低于1元，就要被终止上市。 眼看退市警报拉响，这三家房企都坐不住了。首先是荣盛发展，前前后后拉来几十位核心骨干增持；金科股份更直接，董事会砸出1.5亿到3亿元回购股票，甚至还跨界并购了一家算力公司蹭上AI热点。 而最戏剧性的是华夏幸福，前脚股价刚跌破1元，后脚一纸重整受理裁定书落地，在5个交易日里拉出四个涨停，把股价从0.77元的拽回到1.13元。 其实，这场保壳战并不只发生在三家公司身上。 过去几年，房地产行业经历了一轮轮深度调整，碧桂园、融创、旭辉等房企先后推进债务重组，万科也在寻求债券展期，财信发展则被债权人申请预重整及重整。曾经的规模竞赛，正在变成一场生存竞赛...... 昔日千亿房企集团“保壳” 同样是跌破1元，金科股份、荣盛发展和华夏幸福的处境却截然不同，三家公司打出的“保壳”牌也各异",
+      "titleZh": "昔日千亿房企，集体打响“1元保壳战”",
+      "summaryZh": "（本文作者为 产联社CLS，钛媒体经授权发布） 文 | 产联社CLS 今年11月中下旬，昔日风光无限的千亿房企，集体踩上了退市红线。 11月16日，金科股份收盘报0.97元，率先跌破1元面值；紧接着17日，荣盛发展跌至0.90元，华夏幸福报收0.92元。 按照交易所规则，连续20个交易日收盘价低于1元，就要被终止上市。 眼看退市警报拉响，这三家房企都坐不住了。首先是荣盛发展，前前后后拉来几十位核心骨干增持；金科股份更直接，董事会砸出1.5亿到3亿元回购股票，甚至还跨界并购了一家算力公司蹭上AI热点。 而最戏剧性的是华夏幸福，前脚股价刚跌破1元，后脚一纸重整受理裁定书落地，在5个交易日里拉出四个涨停，把股价从0.77元的拽回到1.13元。 其实，这场保壳战并不只发生在三家公司身上。 过去几年，房地产行业经历了一轮轮深度调整，碧桂园、融创、旭辉等房企先后推进债务重组，万科也在寻求债券展期，财信发展则被债权人申请预重整及重整。曾经的规模竞赛，正在变成一场生存竞赛...... 昔日千亿房企集团“保壳” 同样是跌破1元，金科股份、荣盛发展和华夏幸福的处境却截然不同，三家公司打出的“保壳”牌也各异",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8220584.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T04:09:30.000Z",
+      "author": "产联社CLS",
+      "tags": [
+        "launch",
+        "主编精选文章"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "27a891d6e5a01c3329",
+      "titleOriginal": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
+      "summaryOriginal": "（本文作者为 旧叔笔谈，钛媒体经授权发布） 文 | 旧叔笔谈 11月26日上午，马云出现在杭州平头哥的办公区并与一排员工合影。近期的平头哥可谓风头正盛，它刚递表港交所，同时还在为千问训练下一代模型。在此背景下，一位淡出日常经营已久的创始人，偏偏在这个时间点展示重视姿态，多少有些不太寻常。 更不寻常的是第二天，11月27日午后，A股半导体板块直线拉升，中证半导体指数收涨17.60%，一举超越2024年末近17%的旧上涨纪录、创造历史新高；而头天夜里，美国远程算力新规落地，英伟达刚通知戴尔和超微电脑，发往马来西亚、新加坡、泰国、印度尼西亚的AI服务器暂停发运。 几件事挨得这么近，很容易被解读成一句情绪化判断，那就是外部卡一段，国产芯片自然上涨。但真把各要素摊开，中间其实隔着两层传导。 27日半导体板块那根大阳线的直接引子，是午间国务院常务会议关于国家队稳市的表述；产业侧的推力，才是美国“先进半导体远程访问”出口管制新规。 那么，国家队出马加美国管制推动半导体板块领涨的具体逻辑是什么？在这背后，又是否意味着国产算力能够真正开始承接由外部管制带来的内部订单与机遇？ 半导体板块大涨，四国服务器暂",
+      "titleZh": "国产芯片涨出历史最高，国产算力开启“挑大梁”时代？",
+      "summaryZh": "（本文作者为 旧叔笔谈，钛媒体经授权发布） 文 | 旧叔笔谈 11月26日上午，马云出现在杭州平头哥的办公区并与一排员工合影。近期的平头哥可谓风头正盛，它刚递表港交所，同时还在为千问训练下一代模型。在此背景下，一位淡出日常经营已久的创始人，偏偏在这个时间点展示重视姿态，多少有些不太寻常。 更不寻常的是第二天，11月27日午后，A股半导体板块直线拉升，中证半导体指数收涨17.60%，一举超越2024年末近17%的旧上涨纪录、创造历史新高；而头天夜里，美国远程算力新规落地，英伟达刚通知戴尔和超微电脑，发往马来西亚、新加坡、泰国、印度尼西亚的AI服务器暂停发运。 几件事挨得这么近，很容易被解读成一句情绪化判断，那就是外部卡一段，国产芯片自然上涨。但真把各要素摊开，中间其实隔着两层传导。 27日半导体板块那根大阳线的直接引子，是午间国务院常务会议关于国家队稳市的表述；产业侧的推力，才是美国“先进半导体远程访问”出口管制新规。 那么，国家队出马加美国管制推动半导体板块领涨的具体逻辑是什么？在这背后，又是否意味着国产算力能够真正开始承接由外部管制带来的内部订单与机遇？ 半导体板块大涨，四国服务器暂",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8221633.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T04:09:29.000Z",
+      "author": "旧叔笔谈",
+      "tags": [
+        "research",
+        "投稿"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "4b01f01763f2fc74c0",
+      "titleOriginal": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
+      "summaryOriginal": "（本文作者为 Tech商业，钛媒体经授权发布） 文 | Tech商业 11月27日消息，阿里巴巴Qwen团队计划今年全球新增数百人，北美岗位覆盖模型研究、训练与推理、多模态、智能体及数据等方向，地点集中在西雅图、森尼韦尔一带。这两个区域是全球AI人才密度最高的地带：西雅图聚集了微软、亚马逊长期积累的模型与基础设施团队，森尼韦尔所在的硅谷南湾密集分布着Meta、Google等公司的前沿实验室。 国内公司的AI人才增量此前主要来自校园招聘和海外华人研究员回国。直接在北美设岗、以数百人规模吸纳当地研究者，是另一条路径。两条路径的差别在于人才成熟度：前者需要培养周期，后者已经跑完完整训练流程。 华人在北美AI人才池中的分量 过去几年，中国AI人才流向的叙事是“顶尖华人研究员回国”或“留在硅谷”。Meta超级智能实验室曝光的一份名单显示，44名员工中约50%来自中国，其中多人曾在OpenAI担任关键模型负责人。英伟达CEO黄仁勋曾表示，全球一半的AI研究人员是华人。 这组数据指向一个事实：北美前沿实验室的核心研究岗位里，华人占比高于其在全球人口中的比例。对国内公司而言，这个人才池既是竞争对象，也",
+      "titleZh": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
+      "summaryZh": "（本文作者为 Tech商业，钛媒体经授权发布） 文 | Tech商业 11月27日消息，阿里巴巴Qwen团队计划今年全球新增数百人，北美岗位覆盖模型研究、训练与推理、多模态、智能体及数据等方向，地点集中在西雅图、森尼韦尔一带。这两个区域是全球AI人才密度最高的地带：西雅图聚集了微软、亚马逊长期积累的模型与基础设施团队，森尼韦尔所在的硅谷南湾密集分布着Meta、Google等公司的前沿实验室。 国内公司的AI人才增量此前主要来自校园招聘和海外华人研究员回国。直接在北美设岗、以数百人规模吸纳当地研究者，是另一条路径。两条路径的差别在于人才成熟度：前者需要培养周期，后者已经跑完完整训练流程。 华人在北美AI人才池中的分量 过去几年，中国AI人才流向的叙事是“顶尖华人研究员回国”或“留在硅谷”。Meta超级智能实验室曝光的一份名单显示，44名员工中约50%来自中国，其中多人曾在OpenAI担任关键模型负责人。英伟达CEO黄仁勋曾表示，全球一半的AI研究人员是华人。 这组数据指向一个事实：北美前沿实验室的核心研究岗位里，华人占比高于其在全球人口中的比例。对国内公司而言，这个人才池既是竞争对象，也",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8220872.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T04:09:19.000Z",
+      "author": "Tech商业",
+      "tags": [
+        "research",
+        "投稿"
+      ],
+      "category": "research",
       "readingMinutes": 2
     },
     {
@@ -11120,326 +11437,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "a6226dddf8b1fde17d",
-      "titleOriginal": "从Anthropic敲钟，看中国大模型怎么定价？",
-      "summaryOriginal": "（本文作者为 光锥智能，钛媒体经授权发布） 文 | 光锥智能，作者｜魏琳华，编辑｜刘俊宏 美东时间11月19日上午11点48分，顶着“人类史上最大IPO”的光环，Anthropic（股票代码：ANT）正式在纳斯达克开盘交易。 相比Anthropic敲定的83美元发行价，开盘价直接高开至111.50美元，暴涨34.3%，盘中一度冲高至115.10美元。按完全稀释口径计算，Anthropic的估值最高达到2.02万亿美元，一举超越今年6月上市的SpaceX。 然而，开盘后的狂欢只持续了不到半个小时，截至收盘，Anthropic市值像是坐上了过山车。 午后开始，Anthropic股价一路跳水，盘中最低点来到92.72美元，最终收盘定格在97.17美元。虽然较83美元的发行价依然收涨了17.07%，但从日内高点算起，Anthropic距离收盘就蒸发了约3244亿美元的市值， 按完全稀释口径计算，公司估值从2万亿美元落回约1.76万亿美元。 大洋彼岸的钟声敲响，而中国AI圈里，几乎所有大模型创始人、投资人和二级市场分析师都在熬夜盯盘。大家盯的不是Anthropic一家公司的涨跌，而是在找一个答案",
-      "titleZh": "从Anthropic敲钟，看中国大模型怎么定价？",
-      "summaryZh": "（本文作者为 光锥智能，钛媒体经授权发布） 文 | 光锥智能，作者｜魏琳华，编辑｜刘俊宏 美东时间11月19日上午11点48分，顶着“人类史上最大IPO”的光环，Anthropic（股票代码：ANT）正式在纳斯达克开盘交易。 相比Anthropic敲定的83美元发行价，开盘价直接高开至111.50美元，暴涨34.3%，盘中一度冲高至115.10美元。按完全稀释口径计算，Anthropic的估值最高达到2.02万亿美元，一举超越今年6月上市的SpaceX。 然而，开盘后的狂欢只持续了不到半个小时，截至收盘，Anthropic市值像是坐上了过山车。 午后开始，Anthropic股价一路跳水，盘中最低点来到92.72美元，最终收盘定格在97.17美元。虽然较83美元的发行价依然收涨了17.07%，但从日内高点算起，Anthropic距离收盘就蒸发了约3244亿美元的市值， 按完全稀释口径计算，公司估值从2万亿美元落回约1.76万亿美元。 大洋彼岸的钟声敲响，而中国AI圈里，几乎所有大模型创始人、投资人和二级市场分析师都在熬夜盯盘。大家盯的不是Anthropic一家公司的涨跌，而是在找一个答案",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8211889.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T02:47:09.000Z",
-      "author": "光锥智能",
-      "tags": [
-        "guide",
-        "投稿"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "1f5d36823c30355452",
-      "titleOriginal": "从去IOE到去CUDA，阿里为何在此时“散养”平头哥",
-      "summaryOriginal": "（本文作者为 新立场Pro，钛媒体经授权发布） 文 | 新立场Pro 11月19日晚，阿里巴巴CEO吴泳铭在财报电话会上透露，千问已经在平头哥芯片上训练下一代模型，百炼也已基于国产芯片提供模型推理服务。 三个月前，阿里公布了一次业务调整：云智能集团与平头哥整合为“AI云与算力服务”。两项业务被放进同一个财务分部，阿里希望芯片与云计算更加紧密地配合。 9月11日，平头哥向港交所秘密递交了上市申请。阿里刚刚加强了两项业务的协同，又准备让平头哥接受资本市场的独立估值。 按照分拆公告，平头哥上市后仍将是阿里子公司，阿里希望保留芯片与云计算的协同，同时让平头哥拥有独立融资渠道。这与三年前准备完全分拆云智能集团的安排，已经有了明显区别。 平头哥已经拥有百亿元级别的年化营收规模。与2019年相比，它不再只会做AI推理芯片。服务器CPU、网络互联、智能网卡、存储控制器，阿里云一座数据中心里需要的核心芯片，平头哥几乎都想自己做。 真武已经通过阿里云服务了650多家企业，平头哥也开始与服务器厂商等合作伙伴合作，向外部提供硬件。如今，它又准备独立上市。 按阿里公告的说法，独立上市主要是为了让投资者单独评估平",
-      "titleZh": "从去IOE到去CUDA，阿里为何在此时“散养”平头哥",
-      "summaryZh": "（本文作者为 新立场Pro，钛媒体经授权发布） 文 | 新立场Pro 11月19日晚，阿里巴巴CEO吴泳铭在财报电话会上透露，千问已经在平头哥芯片上训练下一代模型，百炼也已基于国产芯片提供模型推理服务。 三个月前，阿里公布了一次业务调整：云智能集团与平头哥整合为“AI云与算力服务”。两项业务被放进同一个财务分部，阿里希望芯片与云计算更加紧密地配合。 9月11日，平头哥向港交所秘密递交了上市申请。阿里刚刚加强了两项业务的协同，又准备让平头哥接受资本市场的独立估值。 按照分拆公告，平头哥上市后仍将是阿里子公司，阿里希望保留芯片与云计算的协同，同时让平头哥拥有独立融资渠道。这与三年前准备完全分拆云智能集团的安排，已经有了明显区别。 平头哥已经拥有百亿元级别的年化营收规模。与2019年相比，它不再只会做AI推理芯片。服务器CPU、网络互联、智能网卡、存储控制器，阿里云一座数据中心里需要的核心芯片，平头哥几乎都想自己做。 真武已经通过阿里云服务了650多家企业，平头哥也开始与服务器厂商等合作伙伴合作，向外部提供硬件。如今，它又准备独立上市。 按阿里公告的说法，独立上市主要是为了让投资者单独评估平",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8211617.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T02:32:10.000Z",
-      "author": "新立场Pro",
-      "tags": [
-        "research",
-        "投稿"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2c0e83cbcd7e0d88dc",
-      "titleOriginal": "黄仁勋的最后一季财报",
-      "summaryOriginal": "（本文作者为 硅谷Tech news，钛媒体经授权发布） 美东时间11月17日下午5点， 英伟达 的财报电话会开始。坐在开场位置的是临时CEO科莱特&middot;克雷斯和新任董事长哈维&middot;琼斯，人们熟悉的穿皮衣的黄仁勋不在席上。五天前，黄仁勋辞去总裁、CEO和董事职务，即刻生效，33年的掌舵到此结束。辞职之前，董事会已就其个人行为启动独立调查。 他交出的最后一份季报在数字上几乎无可挑剔，2027财年第三季度营收1158.4亿美元，同比增长103%，环比增长20%，比公司8月给出的指引中值高出78亿美元，单季营收首次跨过千亿。数据中心收入1076.1亿美元，同比增长110%，占总营收九成以上。Vera Rubin在量产出货的第一个季度就贡献约200亿美元收入，网络业务单季收入首次超过210亿美元。第四季度指引1300亿美元，比市场一致预期高近4%，管理层同时把下一财年的营收增速目标从70%上调到75%。 市场的正面反应只持续了几个小时，财报盘后股价一度涨4%，第二个交易日开盘还在159美元上方，随后掉头向下，收于150.96美元，跌2.89%。这已是连续第五个交易日下跌，此",
-      "titleZh": "黄仁勋的最后一季财报",
-      "summaryZh": "（本文作者为 硅谷Tech news，钛媒体经授权发布） 美东时间11月17日下午5点， 英伟达 的财报电话会开始。坐在开场位置的是临时CEO科莱特&middot;克雷斯和新任董事长哈维&middot;琼斯，人们熟悉的穿皮衣的黄仁勋不在席上。五天前，黄仁勋辞去总裁、CEO和董事职务，即刻生效，33年的掌舵到此结束。辞职之前，董事会已就其个人行为启动独立调查。 他交出的最后一份季报在数字上几乎无可挑剔，2027财年第三季度营收1158.4亿美元，同比增长103%，环比增长20%，比公司8月给出的指引中值高出78亿美元，单季营收首次跨过千亿。数据中心收入1076.1亿美元，同比增长110%，占总营收九成以上。Vera Rubin在量产出货的第一个季度就贡献约200亿美元收入，网络业务单季收入首次超过210亿美元。第四季度指引1300亿美元，比市场一致预期高近4%，管理层同时把下一财年的营收增速目标从70%上调到75%。 市场的正面反应只持续了几个小时，财报盘后股价一度涨4%，第二个交易日开盘还在159美元上方，随后掉头向下，收于150.96美元，跌2.89%。这已是连续第五个交易日下跌，此",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8212036.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T02:19:05.000Z",
-      "author": "硅谷Tech news",
-      "tags": [
-        "launch",
-        "黄仁勋婚外情风波",
-        "黄仁勋",
-        "英伟达",
-        "大模型"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2b8465336766415213",
-      "titleOriginal": "史上最大IPO开盘暴涨，市值一度逼近2万亿美元",
-      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 清醒地认识到自己在见证历史，是挺刺激的一件事。 Anthropic上市，就是这样。 当地时间11月19日，做出Claude的Anthropic在纳斯达克挂牌，股票代码ANT。第一笔交易以每股111.50美元成交，较83美元的发行价上涨34.34%。 按完全稀释口径算，Anthropic的估值从发行时的约1.5万亿美元涨到了约2万亿美元。之后股价有所回落，截至发稿，ANT 股价为 94.62 美元，市值约 1.24 万亿。 一出道就已经是很多公司此生难以企及的高度。 今年6月，马斯克的SpaceX上市时，我们才用过一回“史上最大IPO”这几个字。谁能想到，这个纪录只保住了五个月。Anthropic这次IPO的公开发行规模约为813亿美元。 Anthropic终究还是抢在OpenAI前面，成了美国第一家独立上市的前沿大模型公司。 也正因如此，Anthropic在一定程度上也成了AI的代言人。纽约时代广场上，有人一早就赶来抗议。纳斯达克大楼的屏幕上打着Anthropic的名字，楼下的红色横幅上写着“冻结AI”。 敲钟前一天，Hug",
-      "titleZh": "史上最大IPO开盘暴涨，市值一度逼近2万亿美元",
-      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 清醒地认识到自己在见证历史，是挺刺激的一件事。 Anthropic上市，就是这样。 当地时间11月19日，做出Claude的Anthropic在纳斯达克挂牌，股票代码ANT。第一笔交易以每股111.50美元成交，较83美元的发行价上涨34.34%。 按完全稀释口径算，Anthropic的估值从发行时的约1.5万亿美元涨到了约2万亿美元。之后股价有所回落，截至发稿，ANT 股价为 94.62 美元，市值约 1.24 万亿。 一出道就已经是很多公司此生难以企及的高度。 今年6月，马斯克的SpaceX上市时，我们才用过一回“史上最大IPO”这几个字。谁能想到，这个纪录只保住了五个月。Anthropic这次IPO的公开发行规模约为813亿美元。 Anthropic终究还是抢在OpenAI前面，成了美国第一家独立上市的前沿大模型公司。 也正因如此，Anthropic在一定程度上也成了AI的代言人。纽约时代广场上，有人一早就赶来抗议。纳斯达克大楼的屏幕上打着Anthropic的名字，楼下的红色横幅上写着“冻结AI”。 敲钟前一天，Hug",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8211807.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T02:01:00.000Z",
-      "author": "字母AI",
-      "tags": [
-        "launch",
-        "主编精选文章",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "02d22debc18a406dde",
-      "titleOriginal": "苏伊士运河恢复通航，全球航运公司为什么反而紧张了？",
-      "summaryOriginal": "（本文作者为 好望角，钛媒体经授权发布） 文 | 好望角 11月11日，全球最大的集装箱航运公司地中海航运（MSC），向客户公布了12月上半月亚洲至欧洲的运价。 从远东港口运往北欧，一个40英尺集装箱的FAK公开报价为4600美元，与11月下半月保持一致。 一天后，马士基宣布，从12月1日起，对远东至北欧航线征收新的旺季附加费，每个40英尺集装箱1000美元。 两家公司公布的是不同收费项目。MSC的FAK报价包含部分燃油等附加费，马士基的1000美元则是单独列出的旺季附加费。最终成交价格还要看货主合同、附加费和具体舱位安排。 船公司已经开始为12月安排价格。 11月16日，马士基与赫伯罗特又公布了另一项决定：Gemini航运网络旗下三条亚欧航线，将陆续恢复经过苏伊士运河。 其中，AE3航线改走苏伊士之后，维持每周一班只需要11艘船。此前，这条航线配置了13艘。 两艘约1.63万TEU级集装箱船，由此可以退出原来的航线。 对货主来说，航程缩短，货物可以更早到达欧洲。马士基也能够节省燃油和船舶使用成本。 船公司却开始面临新的运力安排。 11月5日，航运数据机构Xeneta在慕尼黑公布202",
-      "titleZh": "苏伊士运河恢复通航，全球航运公司为什么反而紧张了？",
-      "summaryZh": "（本文作者为 好望角，钛媒体经授权发布） 文 | 好望角 11月11日，全球最大的集装箱航运公司地中海航运（MSC），向客户公布了12月上半月亚洲至欧洲的运价。 从远东港口运往北欧，一个40英尺集装箱的FAK公开报价为4600美元，与11月下半月保持一致。 一天后，马士基宣布，从12月1日起，对远东至北欧航线征收新的旺季附加费，每个40英尺集装箱1000美元。 两家公司公布的是不同收费项目。MSC的FAK报价包含部分燃油等附加费，马士基的1000美元则是单独列出的旺季附加费。最终成交价格还要看货主合同、附加费和具体舱位安排。 船公司已经开始为12月安排价格。 11月16日，马士基与赫伯罗特又公布了另一项决定：Gemini航运网络旗下三条亚欧航线，将陆续恢复经过苏伊士运河。 其中，AE3航线改走苏伊士之后，维持每周一班只需要11艘船。此前，这条航线配置了13艘。 两艘约1.63万TEU级集装箱船，由此可以退出原来的航线。 对货主来说，航程缩短，货物可以更早到达欧洲。马士基也能够节省燃油和船舶使用成本。 船公司却开始面临新的运力安排。 11月5日，航运数据机构Xeneta在慕尼黑公布202",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8211760.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T01:46:24.000Z",
-      "author": "好望角",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "81406b1ae6e7793d24",
-      "titleOriginal": "AI办公的“入口之战”打完了吗？",
-      "summaryOriginal": "（本文作者为 影子备忘录，钛媒体经授权发布） 文 | 影子备忘录 11月18日和19日，腾讯与字节几乎同时交出了各自在AI办公赛道上的成绩单。 腾讯WorkBuddy日活用户突破1000万，日均Token调用量超过100万亿，近七天年化收入超过5亿美元，是腾讯会议的两倍以上。 几乎同一时间，字节旗下豆包工作也公布了最新进展：上线仅三个月，DAU便突破800万，企业客户ARR突破20亿元。 另一边，阿里千问办公也在加速追赶。易观分析数据显示，WorkBuddy用户渗透率达到55%，高频使用比例达到92%；千问办公紧随其后，高频使用比例达到88%。 如果只看这些数字，很容易得出一个结论：中国AI办公市场正在迎来新一轮流量大战。 但就观察而言，这些数据真正值得关注的地方，并不是谁的日活更高，也不是谁的收入增长更快，而是腾讯、字节、阿里三家互联网巨头，正在用三种截然不同的商业逻辑，重新争夺一个价值巨大的市场。 腾讯希望让AI成为每个人的工作入口，字节希望让AI成为企业组织的生产力基础设施，阿里则试图借助钉钉的企业生态，把AI深度嵌入组织协作体系。 这意味着，AI办公的竞争已经进入一个新阶段。",
-      "titleZh": "AI办公的“入口之战”打完了吗？",
-      "summaryZh": "（本文作者为 影子备忘录，钛媒体经授权发布） 文 | 影子备忘录 11月18日和19日，腾讯与字节几乎同时交出了各自在AI办公赛道上的成绩单。 腾讯WorkBuddy日活用户突破1000万，日均Token调用量超过100万亿，近七天年化收入超过5亿美元，是腾讯会议的两倍以上。 几乎同一时间，字节旗下豆包工作也公布了最新进展：上线仅三个月，DAU便突破800万，企业客户ARR突破20亿元。 另一边，阿里千问办公也在加速追赶。易观分析数据显示，WorkBuddy用户渗透率达到55%，高频使用比例达到92%；千问办公紧随其后，高频使用比例达到88%。 如果只看这些数字，很容易得出一个结论：中国AI办公市场正在迎来新一轮流量大战。 但就观察而言，这些数据真正值得关注的地方，并不是谁的日活更高，也不是谁的收入增长更快，而是腾讯、字节、阿里三家互联网巨头，正在用三种截然不同的商业逻辑，重新争夺一个价值巨大的市场。 腾讯希望让AI成为每个人的工作入口，字节希望让AI成为企业组织的生产力基础设施，阿里则试图借助钉钉的企业生态，把AI深度嵌入组织协作体系。 这意味着，AI办公的竞争已经进入一个新阶段。",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8211777.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T01:46:19.000Z",
-      "author": "影子备忘录",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a6c121d25384ff58c1",
-      "titleOriginal": "估值1300亿，三个辍学00后做AI，英伟达、阿里抢着买单",
-      "summaryOriginal": "（本文作者为 新质动能，钛媒体经授权发布） 文 | 新质动能 3个00后，干出一家千亿独角兽。 北京时间11月18日，硅谷AI圈传出重磅消息：曾任职谷歌、OpenAI和Meta的“思维链之父”Jason Wei，官宣出任AI数据公司Mercor的首席科学家。 而就在他官宣加盟的前一周，11月10日，Mercor刚刚拿下7.5亿美元D轮融资，投后估值冲破200亿美元，折合人民币超过1340亿元。英伟达、Salesforce、Zoom等一众科技巨头纷纷入局。 更让人咋舌的是，这家千亿独角兽的掌舵者，竟是三个23岁的大学辍学生。 随着估值翻倍，他们的个人身家也跟着水涨船高，各自逼近280亿元人民币，刷新了全球最年轻白手起家亿万富豪的纪录。 一家成立才三年的公司，为什么能让资本和顶尖科学家争相下注？三个00后又是如何靠给AI“补课”，做到了千亿估值呢？ 21个月估值涨10倍，顶尖科学家加盟 Mercor接连抛出两则重磅消息：融资估值翻倍，顶尖科学家加盟。 11月10日，Mercor宣布完成7.5亿美元D轮融资，投后估值跃升至200亿美元。 从2025年2月B轮融资时的20亿美元，到同年10月C",
-      "titleZh": "估值1300亿，三个辍学00后做AI，英伟达、阿里抢着买单",
-      "summaryZh": "（本文作者为 新质动能，钛媒体经授权发布） 文 | 新质动能 3个00后，干出一家千亿独角兽。 北京时间11月18日，硅谷AI圈传出重磅消息：曾任职谷歌、OpenAI和Meta的“思维链之父”Jason Wei，官宣出任AI数据公司Mercor的首席科学家。 而就在他官宣加盟的前一周，11月10日，Mercor刚刚拿下7.5亿美元D轮融资，投后估值冲破200亿美元，折合人民币超过1340亿元。英伟达、Salesforce、Zoom等一众科技巨头纷纷入局。 更让人咋舌的是，这家千亿独角兽的掌舵者，竟是三个23岁的大学辍学生。 随着估值翻倍，他们的个人身家也跟着水涨船高，各自逼近280亿元人民币，刷新了全球最年轻白手起家亿万富豪的纪录。 一家成立才三年的公司，为什么能让资本和顶尖科学家争相下注？三个00后又是如何靠给AI“补课”，做到了千亿估值呢？ 21个月估值涨10倍，顶尖科学家加盟 Mercor接连抛出两则重磅消息：融资估值翻倍，顶尖科学家加盟。 11月10日，Mercor宣布完成7.5亿美元D轮融资，投后估值跃升至200亿美元。 从2025年2月B轮融资时的20亿美元，到同年10月C",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8211639.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T01:38:29.000Z",
-      "author": "新质动能",
-      "tags": [
-        "guide",
-        "投稿"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "1ebef204b6139752ca",
-      "titleOriginal": "元宝退？WorkBuddy进",
-      "summaryOriginal": "（本文作者为 奇帆商业，钛媒体经授权发布） 文 | 奇帆商业 11月18日晚间，腾讯总裁刘炽平在财报电话会上承认，元宝没有达到公司最初的成功预期，相关投入已经大幅削减。另一款AI产品WorkBuddy则交出了不同的成绩：最近七天收入折算年化超过5亿美元，第三季度收入达到第二季度的五倍以上。 两款产品的不同处境，发生在腾讯AI投入最密集的时期。第三季度，腾讯资本开支达到814.33亿元，同比增长527%，自由现金流净流出691亿元。算力采购、模型训练和产品开发，正在成为一笔越来越昂贵的账单。 图源：腾讯第三季度财报 腾讯对AI投资回报的要求，早在第二季度财报电话会上就已出现。管理层当时强调，后续算力投入需要与实际业务回报相匹配。三个月后，元宝减少投入，WorkBuddy加速商业化，小微开始以更低的成本进入微信生态。 腾讯仍然愿意为AI花钱，只是不再愿意以相同的方式为所有AI产品花钱。 01 元宝买不到的东西 截至今年9月底，微信及WeChat合并月活跃账户达到14.49亿。围绕微信形成的社交关系、内容消费、支付和小程序生态，让腾讯拥有国内互联网行业最成熟的流量分发体系之一。 元宝曾被寄予",
-      "titleZh": "元宝退？WorkBuddy进",
-      "summaryZh": "（本文作者为 奇帆商业，钛媒体经授权发布） 文 | 奇帆商业 11月18日晚间，腾讯总裁刘炽平在财报电话会上承认，元宝没有达到公司最初的成功预期，相关投入已经大幅削减。另一款AI产品WorkBuddy则交出了不同的成绩：最近七天收入折算年化超过5亿美元，第三季度收入达到第二季度的五倍以上。 两款产品的不同处境，发生在腾讯AI投入最密集的时期。第三季度，腾讯资本开支达到814.33亿元，同比增长527%，自由现金流净流出691亿元。算力采购、模型训练和产品开发，正在成为一笔越来越昂贵的账单。 图源：腾讯第三季度财报 腾讯对AI投资回报的要求，早在第二季度财报电话会上就已出现。管理层当时强调，后续算力投入需要与实际业务回报相匹配。三个月后，元宝减少投入，WorkBuddy加速商业化，小微开始以更低的成本进入微信生态。 腾讯仍然愿意为AI花钱，只是不再愿意以相同的方式为所有AI产品花钱。 01 元宝买不到的东西 截至今年9月底，微信及WeChat合并月活跃账户达到14.49亿。围绕微信形成的社交关系、内容消费、支付和小程序生态，让腾讯拥有国内互联网行业最成熟的流量分发体系之一。 元宝曾被寄予",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8211510.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T01:38:24.000Z",
-      "author": "奇帆商业",
-      "tags": [
-        "research",
-        "投稿"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "9777a329fc164ab9a3",
-      "titleOriginal": "AI Agent 元年，苹果是最后一个入局的巨头",
-      "summaryOriginal": "Siri 可能终于要从「动嘴」进化到「动手」了。 让 Siri 查天气、设置闹钟、打开应用，早已不是什么新鲜事。但如果你现在让它安排一次出差，查好机票和酒店，再根据日历整理行程，恐怕还是得自己动手。 苹果最近的一系列动作，透露了它想改变这种状况的野心。 11 月中旬，苹果官网出现了两则与自主式 AI Agent 有关的招聘信息。 向左滑动查看更多内容 其中一则描述了一个能够像人类一样操作电脑的智能体，另一则甚至直接点名 Claude Code 和 Codex，要求应聘者平时就使用这些工具。 据彭博社报道，苹果正在开发自己的自主式 AI Agent，希望让人工智能能够跨应用执行任务，甚至自主规划工作流程。 图｜Meta Muse 但放眼整个行业，苹果描绘的这些能力，早已不是什么新鲜事。 Meta、OpenAI、Anthropic，以及腾讯、字节跳动，都在把 AI Agent 推向真实的工作和生活场景。部分产品已经积累了千万级用户，并开始创造实际收入。 对于依靠 iPhone、Mac 和 App Store 建立起庞大生态的苹果来说，这场竞争恐怕很难继续慢慢来。 图｜Apple 苹果终于要",
-      "titleZh": "AI Agent 元年，苹果是最后一个入局的巨头",
-      "summaryZh": "Siri 可能终于要从「动嘴」进化到「动手」了。 让 Siri 查天气、设置闹钟、打开应用，早已不是什么新鲜事。但如果你现在让它安排一次出差，查好机票和酒店，再根据日历整理行程，恐怕还是得自己动手。 苹果最近的一系列动作，透露了它想改变这种状况的野心。 11 月中旬，苹果官网出现了两则与自主式 AI Agent 有关的招聘信息。 向左滑动查看更多内容 其中一则描述了一个能够像人类一样操作电脑的智能体，另一则甚至直接点名 Claude Code 和 Codex，要求应聘者平时就使用这些工具。 据彭博社报道，苹果正在开发自己的自主式 AI Agent，希望让人工智能能够跨应用执行任务，甚至自主规划工作流程。 图｜Meta Muse 但放眼整个行业，苹果描绘的这些能力，早已不是什么新鲜事。 Meta、OpenAI、Anthropic，以及腾讯、字节跳动，都在把 AI Agent 推向真实的工作和生活场景。部分产品已经积累了千万级用户，并开始创造实际收入。 对于依靠 iPhone、Mac 和 App Store 建立起庞大生态的苹果来说，这场竞争恐怕很难继续慢慢来。 图｜Apple 苹果终于要",
-      "translated": true,
-      "url": "https://www.ifanr.com/1690510",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T01:17:16.000Z",
-      "author": "郑廷旭",
-      "tags": [
-        "guide",
-        "公司",
-        "AI 助手",
-        "macos",
-        "Siri"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "8f4728ffc5b95bfc49",
-      "titleOriginal": "Apple may be developing its own AI agent that runs your Mac",
-      "summaryOriginal": "The iPhone maker appears to be building agents that can compete with the likes of Meta Muse, Instinct, Claude, and OpenAI Dots.",
-      "titleZh": "苹果可能正在开发自己的AI代理来运行您的Mac",
-      "summaryZh": "这家iPhone制造商似乎正在打造能够与Meta Muse、Instinct、Claude和OpenAI Dots等产品竞争的智能体。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-11-20T00:56:01.000Z",
-      "author": "Lucas Ropek",
-      "tags": [
-        "news",
-        "AI",
-        "AI agents",
-        "Apple",
-        "Meta"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f1dd0bea0b97e4abfb",
-      "titleOriginal": "Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO",
-      "summaryOriginal": "At the upgraded $83/share IPO price, Anthropic's seven founders each pocketed $280 million, while the company nabbed nearly $105 billion.",
-      "titleZh": "Anthropic的7位创始人通过创纪录的IPO套现近20亿美元",
-      "summaryZh": "按照上调后的83美元/股的IPO价格，Anthropic的七位创始人每人赚取了2.8亿美元，而公司则获得了近1050亿美元。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-11-20T00:43:50.000Z",
-      "author": "Julie Bort",
-      "tags": [
-        "news",
-        "AI",
-        "TC",
-        "Anthropic",
-        "anthropic ipo"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "32dbb6202d7204444d",
-      "titleOriginal": "派早报：Google 推出 Gemini 4 Neon 模型，网易 UU 远程将于 12 月推出付费会员等",
-      "summaryOriginal": "Google Play 将强制要求应用适配折叠屏，微软宣布 Microsoft To Do 将于明年 6 月全面停用等。 查看全文",
-      "titleZh": "派早报：Google 推出 Gemini 4 Neon 模型，网易 UU 远程将于 12 月推出付费会员等",
-      "summaryZh": "Google Play 将强制要求应用适配折叠屏，微软宣布 Microsoft To Do 将于明年 6 月全面停用等。 查看全文",
-      "translated": true,
-      "url": "https://sspai.com/post/119311",
-      "sourceId": "sspai",
-      "sourceName": "少数派",
-      "sourceSite": "https://sspai.com/",
-      "sourceColor": "#d71920",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T00:34:31.000Z",
-      "author": "少数派编辑部",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7103ebc5a238e2cd86",
-      "titleOriginal": "早报｜苹果招人打造「接管电脑」的AI智能体/史上最大IPO，Anthropic上市/华为官宣Mate 90 Air主打轻薄",
-      "summaryOriginal": "曝苹果开发 AI 智能体，可写代码、上网、控制应用 Anthropic 上市首日收涨 17%，收盘价 97.17 美元 曝 OpenAI 进军手机领域，富智康获整机组装订单 旅行者 1 号距地球达一光日，信号单程需 24 小时 网易 UU 远程将上线付费会员，基础远控继续免费 樊路远辞任阿里大麦娱乐 CEO，徐宏接任董事会主席 腾讯大幅削减元宝投入，微信小微日活达 3000 万 微软 To Do 将于明年 6 月停用，现有任务不会自动迁移 快手第三季度转亏，预计四季度收入和盈利继续承压 DeepSeek 完成股权变更，腾讯、宁德时代等进入持股平台 阿里巴巴季度净利润增长 207%，营收达 2715.19 亿元 拼多多季度营收持平，广告增长与交易服务下滑相抵 英特尔签下首个 18A-P 外部客户 联想季度营收首超 300 亿美元，经调整净利润增长 166% 马斯克：英伟达让黄仁勋离开，如同公牛踢走乔丹 华为官宣 Mate 90 Air 与 WATCH Air，主打轻薄设计 苹果被曝考虑推迟或取消 OLED iMac，面板成本成阻力 Meta Muse Charm 被曝定价 300 美元，",
-      "titleZh": "早报｜苹果招人打造「接管电脑」的AI智能体/史上最大IPO，Anthropic上市/华为官宣Mate 90 Air主打轻薄",
-      "summaryZh": "曝苹果开发 AI 智能体，可写代码、上网、控制应用 Anthropic 上市首日收涨 17%，收盘价 97.17 美元 曝 OpenAI 进军手机领域，富智康获整机组装订单 旅行者 1 号距地球达一光日，信号单程需 24 小时 网易 UU 远程将上线付费会员，基础远控继续免费 樊路远辞任阿里大麦娱乐 CEO，徐宏接任董事会主席 腾讯大幅削减元宝投入，微信小微日活达 3000 万 微软 To Do 将于明年 6 月停用，现有任务不会自动迁移 快手第三季度转亏，预计四季度收入和盈利继续承压 DeepSeek 完成股权变更，腾讯、宁德时代等进入持股平台 阿里巴巴季度净利润增长 207%，营收达 2715.19 亿元 拼多多季度营收持平，广告增长与交易服务下滑相抵 英特尔签下首个 18A-P 外部客户 联想季度营收首超 300 亿美元，经调整净利润增长 166% 马斯克：英伟达让黄仁勋离开，如同公牛踢走乔丹 华为官宣 Mate 90 Air 与 WATCH Air，主打轻薄设计 苹果被曝考虑推迟或取消 OLED iMac，面板成本成阻力 Meta Muse Charm 被曝定价 300 美元，",
-      "translated": true,
-      "url": "https://www.ifanr.com/1690473",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T00:29:44.000Z",
-      "author": "郑廷旭",
-      "tags": [
-        "launch",
-        "早报",
-        "OpenAI"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d15c45643214b444b1",
-      "titleOriginal": "Hebbia sees improvements in financial research with GPT-6 Astra",
-      "summaryOriginal": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-      "titleZh": "Hebbia 借助 GPT-6 Astra 实现了财务研究的改进",
-      "summaryZh": "Hebbia 对 GPT-6 Astra 进行了金融研究方面的测试。其预发布评估发现，在来源覆盖范围、引用相关性和呈现质量方面均有提升。",
-      "translated": true,
-      "url": "https://openai.com/business/customer-stories/hebbia",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-11-20T00:00:00.000Z",
-      "author": "",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11449,7 +11446,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 11
+      "count": 10
     },
     {
       "id": "deepmind",
@@ -11465,7 +11462,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 54
+      "count": 52
     },
     {
       "id": "theverge",
@@ -11497,7 +11494,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 65
+      "count": 69
     },
     {
       "id": "marktechpost",
@@ -11505,7 +11502,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 21
+      "count": 22
     },
     {
       "id": "simonwillison",
@@ -11537,7 +11534,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 34
+      "count": 32
     },
     {
       "id": "sspai",
@@ -11545,7 +11542,7 @@
       "site": "https://sspai.com/",
       "lang": "zh",
       "color": "#d71920",
-      "count": 9
+      "count": 8
     },
     {
       "id": "tmtpost",
@@ -11553,7 +11550,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 143
+      "count": 144
     },
     {
       "id": "infoq",
@@ -11566,8 +11563,8 @@
   ],
   "stats": {
     "total": 500,
-    "guides": 49,
-    "translated": 211,
+    "guides": 46,
+    "translated": 213,
     "sources": 14
   }
 }
