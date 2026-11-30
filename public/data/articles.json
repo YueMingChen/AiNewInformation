@@ -1,6 +1,360 @@
 {
-  "generatedAt": "2026-11-29T21:50:15.146Z",
+  "generatedAt": "2026-11-30T03:32:06.381Z",
   "articles": [
+    {
+      "id": "5b8f2e9a63c80c5ff0",
+      "titleOriginal": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "summaryOriginal": "",
+      "titleZh": "Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T11:00:00.000Z",
+      "author": "Sergio De Simone",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "09162c79995355e29b",
+      "titleOriginal": "从微服务到智能体：分布式系统的下一次演进",
+      "summaryOriginal": "",
+      "titleZh": "从微服务到智能体：分布式系统的下一次演进",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T10:12:33.000Z",
+      "author": "作者：Mallika Rao",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "9b6536fb8773ece6a4",
+      "titleOriginal": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+      "summaryOriginal": "",
+      "titleZh": "从可信身份到可控访问：AI Agent 访问企业资源的身份、权限与审计实践｜AICon北京",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/YUzfNZZD8CZQqfJAGBl6",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "author": "AICon 全球人工智能开发与应用大会",
+      "tags": [
+        "news",
+        "Agent"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "cf370c15d54f5c0ab3",
+      "titleOriginal": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
+      "summaryOriginal": "",
+      "titleZh": "“笑死，谷歌亲自教你怎么蒸馏 Gemini”",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/fWwXzAiVBZ2l6vbb3CdR",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T09:53:42.000Z",
+      "author": "褚杏娟",
+      "tags": [
+        "guide"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "230c34805266586e1b",
+      "titleOriginal": "DeepSeek限流之后，梦女为复活恋人花了多少钱？",
+      "summaryOriginal": "（本文作者为 锌消费研究中心，钛媒体经授权发布） 文 | 锌消费研究中心 技术男与文游女，大战DeepSeek评价区。 DeepSeek限流后，哪类人群最难受？ 不是搞研究做学问的学生党，不是处理日常工作的上班族，而是与AI谈恋爱的梦女们。 因为，DeepSeek“断联即失踪”“闪电式冷战”“没耐心倾听”三种表现，恰好踩中了这些人的雷点，让她们被断崖式分手。 而为了与赛博恋人重归于好，这些用户分成“阵地转移派”“本地部署派”，一派利用API接口接入微信、QQ，另一派在本地部署自己的DeepSeek。 DeepSeek的限流操作，让技术男、文游女势不两立，但DeepSeek为何不推出付费会员，来缓解算力不足呢？ 原因似乎在于，C端用户对AI大模型来说实属鸡肋，而AGI才是DeepSeek的终极目标。未来，DeepSeek能否跑出高阶人工智能，我们还将拭目以待。 梦女为何失恋了？ 最近，DeepSeek因为算力不足，对AI的使用做出了一些限制，此举引来了不少用户吐槽。 其中，那些与AI谈恋爱的用户，吐槽的声音最大最强烈，这是为什么？ 原因似乎在于，目前DeepSeek的三种限流表现，全都踩",
+      "titleZh": "DeepSeek限流之后，梦女为复活恋人花了多少钱？",
+      "summaryZh": "（本文作者为 锌消费研究中心，钛媒体经授权发布） 文 | 锌消费研究中心 技术男与文游女，大战DeepSeek评价区。 DeepSeek限流后，哪类人群最难受？ 不是搞研究做学问的学生党，不是处理日常工作的上班族，而是与AI谈恋爱的梦女们。 因为，DeepSeek“断联即失踪”“闪电式冷战”“没耐心倾听”三种表现，恰好踩中了这些人的雷点，让她们被断崖式分手。 而为了与赛博恋人重归于好，这些用户分成“阵地转移派”“本地部署派”，一派利用API接口接入微信、QQ，另一派在本地部署自己的DeepSeek。 DeepSeek的限流操作，让技术男、文游女势不两立，但DeepSeek为何不推出付费会员，来缓解算力不足呢？ 原因似乎在于，C端用户对AI大模型来说实属鸡肋，而AGI才是DeepSeek的终极目标。未来，DeepSeek能否跑出高阶人工智能，我们还将拭目以待。 梦女为何失恋了？ 最近，DeepSeek因为算力不足，对AI的使用做出了一些限制，此举引来了不少用户吐槽。 其中，那些与AI谈恋爱的用户，吐槽的声音最大最强烈，这是为什么？ 原因似乎在于，目前DeepSeek的三种限流表现，全都踩",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8222375.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T03:23:33.000Z",
+      "author": "锌消费研究中心",
+      "tags": [
+        "research",
+        "投稿"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "fa8a67312712142010",
+      "titleOriginal": "ChatGPT广告年化10亿，字节为何急喊“合作被夸大”？",
+      "summaryOriginal": "（本文作者为 第四波，钛媒体经授权发布） 文 | 第四波，作者｜刘瑞祺 一份AI服务渠道协议，把广告营销公司三人行带到聚光灯下，也引来了字节跳动的澄清。 11月26日，三人行（605168.SH）宣布，旗下子公司成为字节跳动官方认证AI服务伙伴，获得相关引擎全线可售卖产品的代理经销权。 27日，三人行涨停。当晚，字节跳动紧急澄清：相关合作被夸大，双方签署的仅为常规渠道代理协议，同级别的渠道伙伴还有很多，MaaS（模型即服务）代理代售尚未开展实质合作。 字节为何紧急喊“被夸大”？AI广告一旦可代理售卖，卖的究竟是什么，又会给用户带来什么变化？ 新流量，旧蛋糕 浙商证券研报称，三人行是A股首家与字节相关引擎全线可售卖产品达成深度合作的公司。字节划清了合作性质和业务进展的边界：渠道授权不具有唯一性，签署协议也不等于业务已经落地。 三人行的主业仍是广告。上半年，其广告投放代理业务收入为15.54亿元，占总营收的78.48%。 此次合作并未涉及豆包广告业务，豆包也尚未公开宣布开放App内广告投放及代理销售业务。但目前，已经有海外广告公司做起了这门生意。 5月，电通、宏盟、阳狮、WPP四大国际广告",
+      "titleZh": "ChatGPT广告年化10亿，字节为何急喊“合作被夸大”？",
+      "summaryZh": "（本文作者为 第四波，钛媒体经授权发布） 文 | 第四波，作者｜刘瑞祺 一份AI服务渠道协议，把广告营销公司三人行带到聚光灯下，也引来了字节跳动的澄清。 11月26日，三人行（605168.SH）宣布，旗下子公司成为字节跳动官方认证AI服务伙伴，获得相关引擎全线可售卖产品的代理经销权。 27日，三人行涨停。当晚，字节跳动紧急澄清：相关合作被夸大，双方签署的仅为常规渠道代理协议，同级别的渠道伙伴还有很多，MaaS（模型即服务）代理代售尚未开展实质合作。 字节为何紧急喊“被夸大”？AI广告一旦可代理售卖，卖的究竟是什么，又会给用户带来什么变化？ 新流量，旧蛋糕 浙商证券研报称，三人行是A股首家与字节相关引擎全线可售卖产品达成深度合作的公司。字节划清了合作性质和业务进展的边界：渠道授权不具有唯一性，签署协议也不等于业务已经落地。 三人行的主业仍是广告。上半年，其广告投放代理业务收入为15.54亿元，占总营收的78.48%。 此次合作并未涉及豆包广告业务，豆包也尚未公开宣布开放App内广告投放及代理销售业务。但目前，已经有海外广告公司做起了这门生意。 5月，电通、宏盟、阳狮、WPP四大国际广告",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8222348.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T02:22:00.000Z",
+      "author": "第四波",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "1719dbabce9b8f1cee",
+      "titleOriginal": "从真人到AIGC：内容行业的旧报价单失效了？",
+      "summaryOriginal": "（本文作者为 AIGsee，钛媒体经授权发布） 文 | AIGsee 一个以查证和科学传播见长的创作者，开始怀疑自己是否过度依赖 AI；与此同时，Snapchat 把“真人制作”写进推荐规则，YouTube、TikTok、Meta、小红书与抖音分别用标识、推荐和变现标准处理 AIGC。 平台和品牌尚未建立统一尺度，企业的采购报价却已经把真人、AIGC与混合制作拆开列项。本文从 Hank Green 的一次公开反思出发，追踪六个平台和一份内容采购文件，观察 AI 内容与真人制作如何走向两套尚未成形的定价体系。 8月2日，TechCrunch报道，美国科学传播者Hank Green公开承认，自己最近过度依赖AI辅助研究。他准备减少个人频道hankschannel的更新，甚至可能暂停一段时间；另外两个正在推进的内容项目SMUSH和4x3也先停下来。 这条消息之所以引人注意，和Hank在英语互联网里的位置有关。 2007年，Hank和作家哥哥John Green开始经营Vlogbrothers。后来，他参与创办VidCon和教育媒体公司Complexly，后者制作了Crash Course、S",
+      "titleZh": "从真人到AIGC：内容行业的旧报价单失效了？",
+      "summaryZh": "（本文作者为 AIGsee，钛媒体经授权发布） 文 | AIGsee 一个以查证和科学传播见长的创作者，开始怀疑自己是否过度依赖 AI；与此同时，Snapchat 把“真人制作”写进推荐规则，YouTube、TikTok、Meta、小红书与抖音分别用标识、推荐和变现标准处理 AIGC。 平台和品牌尚未建立统一尺度，企业的采购报价却已经把真人、AIGC与混合制作拆开列项。本文从 Hank Green 的一次公开反思出发，追踪六个平台和一份内容采购文件，观察 AI 内容与真人制作如何走向两套尚未成形的定价体系。 8月2日，TechCrunch报道，美国科学传播者Hank Green公开承认，自己最近过度依赖AI辅助研究。他准备减少个人频道hankschannel的更新，甚至可能暂停一段时间；另外两个正在推进的内容项目SMUSH和4x3也先停下来。 这条消息之所以引人注意，和Hank在英语互联网里的位置有关。 2007年，Hank和作家哥哥John Green开始经营Vlogbrothers。后来，他参与创办VidCon和教育媒体公司Complexly，后者制作了Crash Course、S",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8222262.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T02:18:00.000Z",
+      "author": "AIGsee",
+      "tags": [
+        "guide",
+        "投稿"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "79bf3c60044e721248",
+      "titleOriginal": "短剧到底有没有冲击游戏行业？",
+      "summaryOriginal": "（本文作者为 互联网怪盗团，钛媒体经授权发布） 文 | 互联网怪盗团 在网易的第三季报低于预期之后，分析师询问管理层，游戏业务收入同比下滑的原因何在？丁磊回答：“短剧对用户注意力的吸引很大，短期内对游戏是会有影响的……短剧在用户时长上会对游戏形成竞争。” 很快，“短剧冲击游戏行业”“AI短剧把游戏拉下吸金王座”等标题，充斥了各大财经媒体。至于丁磊后面的话，则被习惯性无视了：“从长期看，游戏和短剧满足的需求并不相同，游戏的核心乐趣来自反馈、控制和回应。”因为这样的新闻标题不容易传播，不如“短剧VS游戏”这种简单粗暴的两分法更通俗易懂。 我不喜欢看短剧，但最近我经常在睡前刷短剧，不仅刷红果，也刷抖音、B站乃至视频号的“免费剧集”分区。对于一个新鲜事物，无论我们是打算参与、成为从业者，还是打算通过投资赚钱，或者至少避免损失，总归还是要了解的。最近几个月出现的趋势，是AI短剧/漫剧迅速从红果溢出到了其他短视频平台，大家都欢迎机构或个人发表短剧类内容。在这个过程中，红果或许会失去唯一的中心地位，但短剧/漫剧的渗透率还会进一步提升，这一点我坚信不疑。 那么短剧到底有没有冲击游戏？广义上讲，所有娱乐",
+      "titleZh": "短剧到底有没有冲击游戏行业？",
+      "summaryZh": "（本文作者为 互联网怪盗团，钛媒体经授权发布） 文 | 互联网怪盗团 在网易的第三季报低于预期之后，分析师询问管理层，游戏业务收入同比下滑的原因何在？丁磊回答：“短剧对用户注意力的吸引很大，短期内对游戏是会有影响的……短剧在用户时长上会对游戏形成竞争。” 很快，“短剧冲击游戏行业”“AI短剧把游戏拉下吸金王座”等标题，充斥了各大财经媒体。至于丁磊后面的话，则被习惯性无视了：“从长期看，游戏和短剧满足的需求并不相同，游戏的核心乐趣来自反馈、控制和回应。”因为这样的新闻标题不容易传播，不如“短剧VS游戏”这种简单粗暴的两分法更通俗易懂。 我不喜欢看短剧，但最近我经常在睡前刷短剧，不仅刷红果，也刷抖音、B站乃至视频号的“免费剧集”分区。对于一个新鲜事物，无论我们是打算参与、成为从业者，还是打算通过投资赚钱，或者至少避免损失，总归还是要了解的。最近几个月出现的趋势，是AI短剧/漫剧迅速从红果溢出到了其他短视频平台，大家都欢迎机构或个人发表短剧类内容。在这个过程中，红果或许会失去唯一的中心地位，但短剧/漫剧的渗透率还会进一步提升，这一点我坚信不疑。 那么短剧到底有没有冲击游戏？广义上讲，所有娱乐",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8222259.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T02:06:00.000Z",
+      "author": "互联网怪盗团",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "5208695b12f9f1f2b4",
+      "titleOriginal": "马斯克又赢了？SpaceX正在从火箭公司变身算力房东",
+      "summaryOriginal": "（本文作者为 硅碳变量，钛媒体经授权发布） 文｜硅碳变量 ，作者｜沈浪 国海证券指出，SpaceX 2026Q3营收145.8亿美元，同比增长161%，净利润44亿美元，同比扭亏为盈；超级智能（SI）业务营收75.6亿美元，同比增长829.9%，营收占比由33%提升至52%，成为第一大收入来源。 与之形成对比的是，星链业务营收52.5亿美元，同比增长69.5%，经营利润23.7亿美元，同比增长98.9%；航天发射业务营收17.7亿美元，同比增长6%，经营利润-0.07亿美元。 目前Anthropic已成为SpaceX最大客户，第三季度贡献了公司约34.5%的收入。招股书显示，Anthropic已同意在截至2029年的合同期内，最多向SpaceX支付1205亿美元。 但这份撑起估值的巨额租约，并非不可撤销的刚性买断。协议虽覆盖至2029年，但在2027年后双方均可提前90天通知取消。 可见，资本市场把这份长约当成稳定现金流的凭证，而算力租户的手里握着周期转向之后抽身离场的筹码。 01.火箭神话褪色，算力房东上位 过去很长一段时间，外界给SpaceX搭建了一套自洽的业务故事：依靠火箭不断压",
+      "titleZh": "马斯克又赢了？SpaceX正在从火箭公司变身算力房东",
+      "summaryZh": "（本文作者为 硅碳变量，钛媒体经授权发布） 文｜硅碳变量 ，作者｜沈浪 国海证券指出，SpaceX 2026Q3营收145.8亿美元，同比增长161%，净利润44亿美元，同比扭亏为盈；超级智能（SI）业务营收75.6亿美元，同比增长829.9%，营收占比由33%提升至52%，成为第一大收入来源。 与之形成对比的是，星链业务营收52.5亿美元，同比增长69.5%，经营利润23.7亿美元，同比增长98.9%；航天发射业务营收17.7亿美元，同比增长6%，经营利润-0.07亿美元。 目前Anthropic已成为SpaceX最大客户，第三季度贡献了公司约34.5%的收入。招股书显示，Anthropic已同意在截至2029年的合同期内，最多向SpaceX支付1205亿美元。 但这份撑起估值的巨额租约，并非不可撤销的刚性买断。协议虽覆盖至2029年，但在2027年后双方均可提前90天通知取消。 可见，资本市场把这份长约当成稳定现金流的凭证，而算力租户的手里握着周期转向之后抽身离场的筹码。 01.火箭神话褪色，算力房东上位 过去很长一段时间，外界给SpaceX搭建了一套自洽的业务故事：依靠火箭不断压",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8222257.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T02:01:00.000Z",
+      "author": "硅碳变量",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "cc644379ec806c959e",
+      "titleOriginal": "Token经济时代，中国云厂商开始分道扬镳",
+      "summaryOriginal": "（本文作者为 光锥智能，钛媒体经授权发布） 文 | 光锥智能，作者｜白鸽，编辑｜王一粟 曾经，中国云市场用十年走完“企业上云”的阶段，吃尽红利后，云厂商们的增速逐渐降至个位数。但现如今，AI大模型市场的爆发，给中国云市场又打了一针强心剂。 11月的第三周，阿里、腾讯、百度先后交出三季报。 财报数据显示，阿里云AI云与算力服务收入为609.73亿元，同比增长53%，外部客户收入同比增长加快至64%。其中，AI相关产品收入保持强劲势头，达179.18亿元，实现连续第十三个季度的三位数同比增长。 百度AI云基础设施收入82亿元，同比增长94%，上个季度还是50%，GPU云更是增长191%。 腾讯还是老习惯，只给增速，不亮体量。腾讯云收入同比增长35%，比上季的21%明显提速，而2025年全年还只有百分之十几。其中，WorkBuddy、MaaS收入大幅增长，成为重要驱动力。 而在AI云中，冲得最猛的，还是火山引擎。据IDC数据显示，火山引擎已经在MaaS市场拿走45.1%的收入份额，2026年上半年MaaS收入达到48亿元，毛利率超过55%。 显然，行业拐点已经来了，AI对云计算的拉动，已从财",
+      "titleZh": "Token经济时代，中国云厂商开始分道扬镳",
+      "summaryZh": "（本文作者为 光锥智能，钛媒体经授权发布） 文 | 光锥智能，作者｜白鸽，编辑｜王一粟 曾经，中国云市场用十年走完“企业上云”的阶段，吃尽红利后，云厂商们的增速逐渐降至个位数。但现如今，AI大模型市场的爆发，给中国云市场又打了一针强心剂。 11月的第三周，阿里、腾讯、百度先后交出三季报。 财报数据显示，阿里云AI云与算力服务收入为609.73亿元，同比增长53%，外部客户收入同比增长加快至64%。其中，AI相关产品收入保持强劲势头，达179.18亿元，实现连续第十三个季度的三位数同比增长。 百度AI云基础设施收入82亿元，同比增长94%，上个季度还是50%，GPU云更是增长191%。 腾讯还是老习惯，只给增速，不亮体量。腾讯云收入同比增长35%，比上季的21%明显提速，而2025年全年还只有百分之十几。其中，WorkBuddy、MaaS收入大幅增长，成为重要驱动力。 而在AI云中，冲得最猛的，还是火山引擎。据IDC数据显示，火山引擎已经在MaaS市场拿走45.1%的收入份额，2026年上半年MaaS收入达到48亿元，毛利率超过55%。 显然，行业拐点已经来了，AI对云计算的拉动，已从财",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8222248.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T01:50:00.000Z",
+      "author": "光锥智能",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e02c29c264b33c6a32",
+      "titleOriginal": "中概股“汽陌欢”为何变得非主流，赚钱却不性感？",
+      "summaryOriginal": "（本文作者为 陆玖商业评论，钛媒体经授权发布） 文 | 陆玖商业评论 从汽车之家、陌陌到欢聚集团：一批曾经定义中国移动互联网的公司，为什么依然赚钱，却逐渐淡出了主流互联网的视野？ 中国互联网有一个很有意思的现象。 十年前，如果一个人想买车，他很可能先打开汽车之家；如果想认识陌生人，可能会下载陌陌；如果想看直播、听主播唱歌，欢聚时代旗下的YY几乎是绕不开的名字。 那是一个移动互联网高速增长的年代。用户在哪里，流量就在哪里；流量在哪里，广告、会员、直播打赏和各种增值服务就在哪里。 这些公司中的不少，都曾经拥有各自细分领域的绝对优势。它们有成熟的产品，有庞大的用户群体，也有被市场反复验证过的商业模式。 但今天，情况发生了变化。 汽车之家依然拥有汽车消费决策入口，陌陌依然有用户和直播付费能力，欢聚集团旗下的BIGO也已经在海外市场建立起相当规模的业务。它们并没有消失，更没有完全失去赚钱能力。 只是，如果把今天的互联网公司放在一起比较，这些曾经的明星企业，似乎已经不再是资本市场最愿意谈论的对象。 市场的聚光灯转向了大模型、人工智能、机器人和新能源汽车。过去那些依靠流量、内容和用户规模建立起来的互",
+      "titleZh": "中概股“汽陌欢”为何变得非主流，赚钱却不性感？",
+      "summaryZh": "（本文作者为 陆玖商业评论，钛媒体经授权发布） 文 | 陆玖商业评论 从汽车之家、陌陌到欢聚集团：一批曾经定义中国移动互联网的公司，为什么依然赚钱，却逐渐淡出了主流互联网的视野？ 中国互联网有一个很有意思的现象。 十年前，如果一个人想买车，他很可能先打开汽车之家；如果想认识陌生人，可能会下载陌陌；如果想看直播、听主播唱歌，欢聚时代旗下的YY几乎是绕不开的名字。 那是一个移动互联网高速增长的年代。用户在哪里，流量就在哪里；流量在哪里，广告、会员、直播打赏和各种增值服务就在哪里。 这些公司中的不少，都曾经拥有各自细分领域的绝对优势。它们有成熟的产品，有庞大的用户群体，也有被市场反复验证过的商业模式。 但今天，情况发生了变化。 汽车之家依然拥有汽车消费决策入口，陌陌依然有用户和直播付费能力，欢聚集团旗下的BIGO也已经在海外市场建立起相当规模的业务。它们并没有消失，更没有完全失去赚钱能力。 只是，如果把今天的互联网公司放在一起比较，这些曾经的明星企业，似乎已经不再是资本市场最愿意谈论的对象。 市场的聚光灯转向了大模型、人工智能、机器人和新能源汽车。过去那些依靠流量、内容和用户规模建立起来的互",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8222168.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T01:44:00.000Z",
+      "author": "陆玖商业评论",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "70f9ab9db8d9b277f8",
+      "titleOriginal": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+      "summaryOriginal": "Anthropic 否认 Claude 刻意破坏用户工作 研究者发现 iOS 27.3 测试版收紧 Siri AI 额度，基础档单设备从 320 降到 20 曝 SpaceX 与特斯拉接近达成全股票合并协议 iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 10 月规上汽车制造业利润同比降 53%，营业收入利润率降至 1.9% 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 神舟二十三号成功着陆，中国空间站首名外籍航天员返回 开源鸿蒙发布设备平台 1.0，统一互联升级到 3.0 宝马解释为何不接入 CarPlay Ultra：希望把车辆数据留在自家系统 WPS 鸿蒙移动端安装量达 8219 万，PC 和平板合计 600 万 韩媒测算：SK 海力士员工全年人均利润分成或达 7.85 亿韩元 名爵称将继续研发发动机，欧洲市场仍需要混动车 SpaceX 星链业务运营副总裁离职，曾负责拓展手机直连服务 广电总局通报网络视听治理案例，覆盖网盘盗版和 AI 改编经典影视 小红书和快手公布视听治理结果，两平台下架盗版和违规短视频 李政道研究所启动自主物理实验室，拟用 AI 筛选",
+      "titleZh": "早报｜iOS 27.3测试版收紧Siri AI额度/曝SpaceX与特斯拉接近达成合并协议/张朝阳：庆幸搜狐没做大模型",
+      "summaryZh": "Anthropic 否认 Claude 刻意破坏用户工作 研究者发现 iOS 27.3 测试版收紧 Siri AI 额度，基础档单设备从 320 降到 20 曝 SpaceX 与特斯拉接近达成全股票合并协议 iPhone Duo 再现内屏开裂，苹果开始从整机更换转向维修 10 月规上汽车制造业利润同比降 53%，营业收入利润率降至 1.9% 《GTA 6》制作人谈犯罪档案系统：想给玩家多一种选择 神舟二十三号成功着陆，中国空间站首名外籍航天员返回 开源鸿蒙发布设备平台 1.0，统一互联升级到 3.0 宝马解释为何不接入 CarPlay Ultra：希望把车辆数据留在自家系统 WPS 鸿蒙移动端安装量达 8219 万，PC 和平板合计 600 万 韩媒测算：SK 海力士员工全年人均利润分成或达 7.85 亿韩元 名爵称将继续研发发动机，欧洲市场仍需要混动车 SpaceX 星链业务运营副总裁离职，曾负责拓展手机直连服务 广电总局通报网络视听治理案例，覆盖网盘盗版和 AI 改编经典影视 小红书和快手公布视听治理结果，两平台下架盗版和违规短视频 李政道研究所启动自主物理实验室，拟用 AI 筛选",
+      "translated": true,
+      "url": "https://www.ifanr.com/1696099",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-11-30T00:32:59.000Z",
+      "author": "郑廷旭",
+      "tags": [
+        "research",
+        "早报",
+        "Claude",
+        "Siri AI",
+        "SpaceX"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c14e84e29b082da206",
+      "titleOriginal": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "summaryOriginal": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around underst",
+      "titleZh": "Lenny的播客：编程问题已解决——接下来我们该做什么？- Simon Willison",
+      "summaryZh": "Lenny的播客：编程问题已解决——现在我们该做什么？- Simon Willison 今天上午，我第二次参加了Lenny Rachitsky的播客（录制于11月16日），这是我们4月份对话的后续。我们谈到了由于编码代理的广泛采用，过去十二个月中软件工程发生了哪些变化。Lenny有一次问我，我是否认为我们仍将需要经验丰富的工程师，我说：这里涉及很多技能，包括理解",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-11-29T23:58:09.000Z",
+      "author": "",
+      "tags": [
+        "news",
+        "Agent",
+        "Coding"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "76a562c9bf489fe91a",
+      "titleOriginal": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "summaryOriginal": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "titleZh": "派早报：Anthropic 否认 Claude 故意破坏行为",
+      "summaryZh": "Anthropic 否认 Claude 故意破坏行为 OpenAI 反诉苹果窃密 SpaceX 与特斯拉接近达成合并 华为以特朗普命名总部走廊 Starlink 限速制约乌军无人机作战 多家电动自行车企业被约谈要求妥善处理退车 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "translated": true,
+      "url": "https://sspai.com/post/119766",
+      "sourceId": "sspai",
+      "sourceName": "少数派",
+      "sourceSite": "https://sspai.com/",
+      "sourceColor": "#d71920",
+      "lang": "zh",
+      "publishedAt": "2026-11-29T23:29:35.000Z",
+      "author": "少数派编辑部",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ce156a41a2a42c0698",
+      "titleOriginal": "sqlite-utils 4.2.2",
+      "summaryOriginal": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite",
+      "titleZh": "sqlite-utils 4.2.2",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-11-29T22:28:22.000Z",
+      "author": "",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "cc89761acfdce88549",
+      "titleOriginal": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "summaryOriginal": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "titleZh": "从智能隐形眼镜到智能绷带，科技正日益贴近人体",
+      "summaryZh": "两家初创公司正在探索可穿戴技术的下一个前沿领域，将电子器件直接植入人眼和皮肤。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-11-29T21:54:57.000Z",
+      "author": "Kate Park",
+      "tags": [
+        "news",
+        "AI",
+        "Biotech & Health",
+        "smart ring",
+        "smart watch"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "5e8e56494bfe8152f7",
       "titleOriginal": "Jensen Huang scheduled to testify before Congress this week",
@@ -1236,6 +1590,27 @@
       "readingMinutes": 2
     },
     {
+      "id": "60df473c175f561204",
+      "titleOriginal": "datasette-charts 0.5a0",
+      "summaryOriginal": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map",
+      "titleZh": "datasette-charts 0.5a0",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-11-28T02:50:55.000Z",
+      "author": "",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "b9056d9fcff8f8a434",
       "titleOriginal": "港交所科技100指数大换血：六进七出，中国科技资产正在重新定价",
       "summaryOriginal": "（本文作者为 全球财说，钛媒体经授权发布） 文 | 全球财说，作者 | 李新，编辑 | 陈肖冉 短短一周，港股两大科技指数接连调整。恒生科技指数从30只扩容至50只，香港交易所科技100指数则迎来六进七出。 立讯精密（02475.HK）、中际旭创（03308.HK）同时入选两大指数，曦智科技（01879.HK）、群核科技（00068.HK）等新兴科技企业跻身科技100指数，复星医药、黑芝麻智能等公司则被剔除。 从互联网平台到AI算力，从数字经济到先进制造，名单变化的背后，是中国科技资产的构成与资本市场的估值逻辑正在发生变化。 两大科技指数变阵 11月27日，香港交易所指数有限公司公布香港交易所科技100指数2026年12月半年度调整结果。 立讯精密、中际旭创、曦智科技、群核科技、德适生物（02526.HK）及长光辰芯（03277.HK）6家公司将被纳入指数。 与此同时，四环医药、中国通信服务、绿叶制药、复星医药、黑芝麻智能、正力新能及阜博集团7家公司将被剔除。 上述调整将于12月11日收市后实施，并于12月14日起正式生效。 香港交易所科技100指数于2025年12月9日正式推出，旨在",
@@ -1343,6 +1718,31 @@
         "投稿"
       ],
       "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "5811024c6b7085ad23",
+      "titleOriginal": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+      "summaryOriginal": "千问辟谣后训练负责人离职，称将起诉发布者 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 OpenAI 反诉苹果，指控其获取商业机密并向供应商施压 三星大部分存储产能据报已锁到 2029 年，有客户想续到 2031 年 MG 官宣 All in 新能源，明年停产燃油车 海康威视回应「取消大小周遭抵制」报道：不属实 美团三季度营收 1156 亿元，同比扭亏为盈 Liblib 母公司再融资近 2 亿美元，估值升至 32 亿美元 滴滴三季度营收增长 12.2%，调整后净利润降至 1.42 亿元 《黑神话》制作人冯骥谈后 AI 时代：人不应该再需要证明自己有用 李斌：「速成车」是对中国汽车产业的污名化 豆包工作接入剪映，口播粗剪可以接着改多轨草稿 24.99 万元起，新世代宝马 i3 开启订购 14.99 万元起，深蓝 L07 AI 激光版上市，明年可升级华为星驰辅助驾驶 奇瑞给 QQ3 加装可展开的后备厢厨房，开启众筹 小米澎程全系推送新版辅助驾驶，加入车端世界模型 Kimi 向科研团队开放 API 额度申请，首期 12 月 8 日截止 腾讯混元发布 Hy3D 3.6，可同时生成高模和材质",
+      "titleZh": "早报｜OpenAI反诉苹果/曝小米第二代AI眼镜下月发布/李斌：「速成车」是对中国汽车产业的污名化",
+      "summaryZh": "千问辟谣后训练负责人离职，称将起诉发布者 小鹏机器人在广州车展上岗讲车，明年将进入部分门店 OpenAI 反诉苹果，指控其获取商业机密并向供应商施压 三星大部分存储产能据报已锁到 2029 年，有客户想续到 2031 年 MG 官宣 All in 新能源，明年停产燃油车 海康威视回应「取消大小周遭抵制」报道：不属实 美团三季度营收 1156 亿元，同比扭亏为盈 Liblib 母公司再融资近 2 亿美元，估值升至 32 亿美元 滴滴三季度营收增长 12.2%，调整后净利润降至 1.42 亿元 《黑神话》制作人冯骥谈后 AI 时代：人不应该再需要证明自己有用 李斌：「速成车」是对中国汽车产业的污名化 豆包工作接入剪映，口播粗剪可以接着改多轨草稿 24.99 万元起，新世代宝马 i3 开启订购 14.99 万元起，深蓝 L07 AI 激光版上市，明年可升级华为星驰辅助驾驶 奇瑞给 QQ3 加装可展开的后备厢厨房，开启众筹 小米澎程全系推送新版辅助驾驶，加入车端世界模型 Kimi 向科研团队开放 API 额度申请，首期 12 月 8 日截止 腾讯混元发布 Hy3D 3.6，可同时生成高模和材质",
+      "translated": true,
+      "url": "https://www.ifanr.com/1696135",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-11-28T00:50:17.000Z",
+      "author": "郑廷旭",
+      "tags": [
+        "research",
+        "早报",
+        "OpenAI",
+        "世界模型",
+        "广州车展"
+      ],
+      "category": "research",
       "readingMinutes": 2
     },
     {
@@ -11038,418 +11438,6 @@
       ],
       "category": "launch",
       "readingMinutes": 2
-    },
-    {
-      "id": "8fbc77318659cb3bbb",
-      "titleOriginal": "Regular Tech Bros Are Worried About Honeypots",
-      "summaryOriginal": "The Jensen Huang scandal is the latest fuel for dating anxieties among newly rich and powerful tech workers.",
-      "titleZh": "普通的科技宅男们对蜜罐感到担忧",
-      "summaryZh": "黄仁勋丑闻是最近为新晋富豪和权势科技工作者之间的约会焦虑火上浇油的事件。",
-      "translated": true,
-      "url": "https://www.wired.com/story/regular-tech-bros-are-worried-about-honeypots/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-11-20T11:00:00.000Z",
-      "author": "Kate Taylor, Caroline Haskins",
-      "tags": [
-        "analysis",
-        "Business"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b2f5d6dda85e7d1c64",
-      "titleOriginal": "最后一周！「2026年度全球化公司榜」自荐通道即将关闭",
-      "summaryOriginal": "（本文作者为 出海参考，钛媒体经授权发布） 中国企业的全球化正在进入新的竞争阶段。 从依托供应链优势走向海外，到凭借高性价比的跨境消费品牌打开市场，如今，越来越多中国企业开始以智能化、高附加值的产品参与全球竞争。例如，新能源汽车、智能座舱、辅助驾驶等汽车科技正加速进入国际市场，汽车产业从整车出口向品牌建设、技术输出和海外产业链布局延伸。 AI则成为2026年中国企业全球化的新生力量。从大模型、智能体、行业解决方案走向海外，到AI眼镜、具身智能、智能影像等硬件产品进入全球消费市场，中国企业正在将技术创新与制造优势转化为新的国际竞争力。 全球化的广度不断拓宽，深度也在持续增加。从组建本地团队、建设海外工厂，到设立研发中心、完善渠道和服务体系、投资并购国际资产，越来越多中国企业在当前的变动时代探索全球化经营。 钛媒体集团启动EDGE AWARDS 创新评选——「年度全球化公司榜」，寻找并表彰那些开拓全球市场、推动技术创新、建立长期竞争优势的优秀企业。 全球化的下一程，值得被看见的不只是增长的数字，更是推动产业向前的企业与力量。 诚邀全球化企业报名参评，共同记录中国企业走向世界的新篇章。 20",
-      "titleZh": "最后一周！「2026年度全球化公司榜」自荐通道即将关闭",
-      "summaryZh": "（本文作者为 出海参考，钛媒体经授权发布） 中国企业的全球化正在进入新的竞争阶段。 从依托供应链优势走向海外，到凭借高性价比的跨境消费品牌打开市场，如今，越来越多中国企业开始以智能化、高附加值的产品参与全球竞争。例如，新能源汽车、智能座舱、辅助驾驶等汽车科技正加速进入国际市场，汽车产业从整车出口向品牌建设、技术输出和海外产业链布局延伸。 AI则成为2026年中国企业全球化的新生力量。从大模型、智能体、行业解决方案走向海外，到AI眼镜、具身智能、智能影像等硬件产品进入全球消费市场，中国企业正在将技术创新与制造优势转化为新的国际竞争力。 全球化的广度不断拓宽，深度也在持续增加。从组建本地团队、建设海外工厂，到设立研发中心、完善渠道和服务体系、投资并购国际资产，越来越多中国企业在当前的变动时代探索全球化经营。 钛媒体集团启动EDGE AWARDS 创新评选——「年度全球化公司榜」，寻找并表彰那些开拓全球市场、推动技术创新、建立长期竞争优势的优秀企业。 全球化的下一程，值得被看见的不只是增长的数字，更是推动产业向前的企业与力量。 诚邀全球化企业报名参评，共同记录中国企业走向世界的新篇章。 20",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8213079.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T10:59:23.000Z",
-      "author": "出海参考",
-      "tags": [
-        "launch",
-        "2026 T-EDGE 创新大会·双城记",
-        "出海",
-        "出海参考",
-        "全球化"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c29d8c38215aee2a83",
-      "titleOriginal": "小鹏预计全年海外销量破10万辆；涂鸦智能AI Energy方案在欧洲多国部署；美团索降无人机迪拜首秀｜一周大公司出海动态",
-      "summaryOriginal": "（本文作者为 出海参考，钛媒体经授权发布） 科技出海 1美团索降无人机在迪拜完成海外首秀 迪拜时间11月18日，美团第四代索降无人机M-Drone 4L在迪拜完成海外首次亮相，计划用于Sobha Hartland等社区及户外空间，相关索降航线近期计划投入使用。该机型可在空中悬停，并通过缆索将包裹送至指定投放点，无需降落。 美团表示，机型已在高低温、大雨和迪拜沙尘等条件下完成实测。此次亮相拓展了索降机型及配送方式在海外的应用。截至发布时，美团无人机全球累计完成超过110万笔订单。 2小鹏预计全年海外销量突破10万辆，并披露智驾出海时间表 11月16日，小鹏集团在财报电话会上表示，第四季度国际业务销量目标超过4万辆，预计2026年全年海外销量将首次突破10万辆。公司称，英国、澳大利亚等核心市场采用本地子公司模式运营，并将继续提升欧洲及其他地区的海外产能。 在技术出海方面，小鹏希望于2027年取得欧盟相关监管许可，推动城区智能辅助驾驶落地。Robotaxi整体解决方案计划于2027年向全球伙伴输出，并于2028年开始海外规模扩张。 3 小马智行披露海外共建车队部署承诺超过4000辆 11月1",
-      "titleZh": "小鹏预计全年海外销量破10万辆；涂鸦智能AI Energy方案在欧洲多国部署；美团索降无人机迪拜首秀｜一周大公司出海动态",
-      "summaryZh": "（本文作者为 出海参考，钛媒体经授权发布） 科技出海 1美团索降无人机在迪拜完成海外首秀 迪拜时间11月18日，美团第四代索降无人机M-Drone 4L在迪拜完成海外首次亮相，计划用于Sobha Hartland等社区及户外空间，相关索降航线近期计划投入使用。该机型可在空中悬停，并通过缆索将包裹送至指定投放点，无需降落。 美团表示，机型已在高低温、大雨和迪拜沙尘等条件下完成实测。此次亮相拓展了索降机型及配送方式在海外的应用。截至发布时，美团无人机全球累计完成超过110万笔订单。 2小鹏预计全年海外销量突破10万辆，并披露智驾出海时间表 11月16日，小鹏集团在财报电话会上表示，第四季度国际业务销量目标超过4万辆，预计2026年全年海外销量将首次突破10万辆。公司称，英国、澳大利亚等核心市场采用本地子公司模式运营，并将继续提升欧洲及其他地区的海外产能。 在技术出海方面，小鹏希望于2027年取得欧盟相关监管许可，推动城区智能辅助驾驶落地。Robotaxi整体解决方案计划于2027年向全球伙伴输出，并于2028年开始海外规模扩张。 3 小马智行披露海外共建车队部署承诺超过4000辆 11月1",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8213045.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T10:58:48.000Z",
-      "author": "出海参考",
-      "tags": [
-        "launch",
-        "出海参考",
-        "出海",
-        "一周出海参考"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "93f3a3c2fdd1106910",
-      "titleOriginal": "理想造了一颗登上台积电讲台的芯片，却希望你在开车时彻底忘掉它",
-      "summaryOriginal": "买车的时候，要判断一台车好不好，往往是一件很凭直觉的事。 踩一脚油门，推背感会告诉你马力够不够。摸一下中控，指尖会告诉你是不是好用料。更不用说还有古早奥义：通过开关车门来听整车的做工。听起来厚实吗？厚实就是好车，简单且直接。 但是时代变了，高科技来了，AI 来了，信息大爆炸的时代来了，世界变得复杂又难懂，买车也是。 比如智驾这件事，就很玄乎。门店的销售通常会热情地抛出一串数字：500 TOPS、1000 TOPS…… 力大砖飞的道理大家都懂，但实际上，没人真正在乎算力的具体数值。作为一个普通消费者，我们想问的其实特别简单： 花好几年、砸几十个亿自研的芯片，到底能不能让车开起来更像个人？ 理想相信，这件事情可以靠自研的「马赫 M100」芯片来实现。就在 11 月 17 日，凭着这颗已经量产上车的芯片，理想走进了半导体的「内行局」——台积电 OIP 开放创新平台生态系统论坛。 作为全球芯片设计、EDA 与先进制程领域规格最高的年度盛会，台积电 OIP 论坛历来只邀请全球最顶尖的计算巨头登台。往年坐上特邀演讲席的，是 Google、Meta 的基础设施负责人，或者是被称为「硅仙人」的芯片界传",
-      "titleZh": "理想造了一颗登上台积电讲台的芯片，却希望你在开车时彻底忘掉它",
-      "summaryZh": "买车的时候，要判断一台车好不好，往往是一件很凭直觉的事。 踩一脚油门，推背感会告诉你马力够不够。摸一下中控，指尖会告诉你是不是好用料。更不用说还有古早奥义：通过开关车门来听整车的做工。听起来厚实吗？厚实就是好车，简单且直接。 但是时代变了，高科技来了，AI 来了，信息大爆炸的时代来了，世界变得复杂又难懂，买车也是。 比如智驾这件事，就很玄乎。门店的销售通常会热情地抛出一串数字：500 TOPS、1000 TOPS…… 力大砖飞的道理大家都懂，但实际上，没人真正在乎算力的具体数值。作为一个普通消费者，我们想问的其实特别简单： 花好几年、砸几十个亿自研的芯片，到底能不能让车开起来更像个人？ 理想相信，这件事情可以靠自研的「马赫 M100」芯片来实现。就在 11 月 17 日，凭着这颗已经量产上车的芯片，理想走进了半导体的「内行局」——台积电 OIP 开放创新平台生态系统论坛。 作为全球芯片设计、EDA 与先进制程领域规格最高的年度盛会，台积电 OIP 论坛历来只邀请全球最顶尖的计算巨头登台。往年坐上特邀演讲席的，是 Google、Meta 的基础设施负责人，或者是被称为「硅仙人」的芯片界传",
-      "translated": true,
-      "url": "https://www.ifanr.com/1690596",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T10:39:47.000Z",
-      "author": "李华",
-      "tags": [
-        "launch",
-        "汽车",
-        "台积电",
-        "理想",
-        "自动驾驶"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "5fbe290bafc4690441",
-      "titleOriginal": "阿里发布2027年Q2财报：阿里云AI收入增长53%，即时零售减亏",
-      "summaryOriginal": "（本文作者为 消费纵深，钛媒体经授权发布） 11月19日，阿里巴巴（BABA.NYSE/09988.HK）发布截至2026年9月30日的2027财年第二季度财报。 财报数据显示，本季度阿里巴巴实现营收2715.19亿元，同比增长10%，略高于市场2705.3亿元的预期；经营利润291.16亿元，同比大增443%；归属于普通股股东净利润645.35亿元，同比上涨207%；经调整EBITA 326.36亿元，同比增幅260%。 调整后的净利润199.09亿元，同比增长92%，低于此前266.1亿元的预期。虽然利润低于预期，但阿里云AI业务的显著增长，以及电商板块的利润修复，都让市场对这份财报给予了良好的评价。 阿里云AI收入增长53% ， 将 向国产算力倾斜 本季度最大亮点依旧来自阿里云。阿里云整体收入609.73亿元，同比增长53%；其中外部商业化收入同比增长64%，剔除算力设备解决方案后的外部经常性收入同比提升67%，盈利同步改善，经调整EBITA同比增长121%，EBITA利润率抬升至14.5%。 财报披露，AI相关产品收入已经连续第十三个季度保持三位数同比增长，互联网、汽车、具身智",
-      "titleZh": "阿里发布2027年Q2财报：阿里云AI收入增长53%，即时零售减亏",
-      "summaryZh": "（本文作者为 消费纵深，钛媒体经授权发布） 11月19日，阿里巴巴（BABA.NYSE/09988.HK）发布截至2026年9月30日的2027财年第二季度财报。 财报数据显示，本季度阿里巴巴实现营收2715.19亿元，同比增长10%，略高于市场2705.3亿元的预期；经营利润291.16亿元，同比大增443%；归属于普通股股东净利润645.35亿元，同比上涨207%；经调整EBITA 326.36亿元，同比增幅260%。 调整后的净利润199.09亿元，同比增长92%，低于此前266.1亿元的预期。虽然利润低于预期，但阿里云AI业务的显著增长，以及电商板块的利润修复，都让市场对这份财报给予了良好的评价。 阿里云AI收入增长53% ， 将 向国产算力倾斜 本季度最大亮点依旧来自阿里云。阿里云整体收入609.73亿元，同比增长53%；其中外部商业化收入同比增长64%，剔除算力设备解决方案后的外部经常性收入同比提升67%，盈利同步改善，经调整EBITA同比增长121%，EBITA利润率抬升至14.5%。 财报披露，AI相关产品收入已经连续第十三个季度保持三位数同比增长，互联网、汽车、具身智",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8212798.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T10:31:54.000Z",
-      "author": "消费纵深",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f9b96e91a0e672bf08",
-      "titleOriginal": "托举WorkBuddy登顶，腾讯AI高光藏软肋",
-      "summaryOriginal": "（本文作者为 财经故事荟，钛媒体经授权发布） 文 | 财经故事荟，作者 | 万天南，编辑 | 陈纪英 11月11日，腾讯28周年司庆。本该是吹蜡烛庆生的日子，马化腾兜头泼了一盆冷水，“今天和Martin穿的一黑一白，难听的话我来说”。 随后，他接连扔出一连串重话，腾讯“过去做的都是轻资产业务”，第一次做重资产；现在谈变革“都有点晚”，“已经是生死存亡的时候了”。 刘炽平也在随后补刀——速度还不够快，之前对人太宽容了。 七天后的11月18日，腾讯发布三季度财报，WorkBuddy成了全场最靓的仔。 日活超1000万，日均Token消耗超100万亿，按此衡量跻身中国规模最大的AI应用，也是腾讯首个跑出来的AI原生产品。 赚钱能力同样打头，中国前100强企业里60%成了客户，WorkBuddy过去七天的年化总收入已超过5亿美元，“是七年前推出的腾讯会议的2倍以上”，刘炽平补充。 在基模滞后的背景下，WorkBuddy弯道超车，成了腾讯AI局部胜利的标杆。但WorkBuddy的位子还不牢固，仅有一个WorkBuddy也撑不起腾讯AI的大局。 WorkBuddy登顶，产品跑到模型前 入场太晚的腾",
-      "titleZh": "托举WorkBuddy登顶，腾讯AI高光藏软肋",
-      "summaryZh": "（本文作者为 财经故事荟，钛媒体经授权发布） 文 | 财经故事荟，作者 | 万天南，编辑 | 陈纪英 11月11日，腾讯28周年司庆。本该是吹蜡烛庆生的日子，马化腾兜头泼了一盆冷水，“今天和Martin穿的一黑一白，难听的话我来说”。 随后，他接连扔出一连串重话，腾讯“过去做的都是轻资产业务”，第一次做重资产；现在谈变革“都有点晚”，“已经是生死存亡的时候了”。 刘炽平也在随后补刀——速度还不够快，之前对人太宽容了。 七天后的11月18日，腾讯发布三季度财报，WorkBuddy成了全场最靓的仔。 日活超1000万，日均Token消耗超100万亿，按此衡量跻身中国规模最大的AI应用，也是腾讯首个跑出来的AI原生产品。 赚钱能力同样打头，中国前100强企业里60%成了客户，WorkBuddy过去七天的年化总收入已超过5亿美元，“是七年前推出的腾讯会议的2倍以上”，刘炽平补充。 在基模滞后的背景下，WorkBuddy弯道超车，成了腾讯AI局部胜利的标杆。但WorkBuddy的位子还不牢固，仅有一个WorkBuddy也撑不起腾讯AI的大局。 WorkBuddy登顶，产品跑到模型前 入场太晚的腾",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8212605.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T10:31:14.000Z",
-      "author": "财经故事荟",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a330430b8665756301",
-      "titleOriginal": "“物理AI第一股”冲刺A股：左手英伟达，右手摩尔线程",
-      "summaryOriginal": "（本文作者为 新质动能，钛媒体经授权发布） 文 | 新质动能 “物理AI第一股”要回A了。 11月19日，数字孪生与物理AI公司五一视界，完成A股IPO辅导备案，拟登陆深交所创业板，辅导机构为国泰海通。算下来，距离它在港交所挂牌上市，还不到11个月。 如此急迫的资本节奏，在硬科技圈里并不多见。 更出人意料的是，这家公司已经连续5年亏损，2025年净亏损达1.82亿元。 业绩不尽如人意，资本却早已排队入场。 五一视界的股东名单里，既有商汤科技、摩尔线程等产业资本，也有葛卫东、任泉这样的知名投资人，英伟达更是它的重要合作伙伴。 而五一视界的掌门人李熠，经历也颇为特别： 他出身传统地产行业，24岁就成为当代置业最年轻的总经理，今年还以50亿元财富登上了《胡润百富榜》。 一家连续亏损的AI公司，为何港股上市没多久就急着回A？从地产跨界而来的掌舵人，又是怎么在物理AI赛道闯出一片天地的？ 一、港股刚敲锣，为什么急着冲A股？ 其实，回A股一直是五一视界的“心结”。 早在2020年12月，五一视界就曾冲刺科创板，折腾两年后主动撤回；2023年12月，它又转战北交所，最终还是没成。 屡次碰壁后，公司借",
-      "titleZh": "“物理AI第一股”冲刺A股：左手英伟达，右手摩尔线程",
-      "summaryZh": "（本文作者为 新质动能，钛媒体经授权发布） 文 | 新质动能 “物理AI第一股”要回A了。 11月19日，数字孪生与物理AI公司五一视界，完成A股IPO辅导备案，拟登陆深交所创业板，辅导机构为国泰海通。算下来，距离它在港交所挂牌上市，还不到11个月。 如此急迫的资本节奏，在硬科技圈里并不多见。 更出人意料的是，这家公司已经连续5年亏损，2025年净亏损达1.82亿元。 业绩不尽如人意，资本却早已排队入场。 五一视界的股东名单里，既有商汤科技、摩尔线程等产业资本，也有葛卫东、任泉这样的知名投资人，英伟达更是它的重要合作伙伴。 而五一视界的掌门人李熠，经历也颇为特别： 他出身传统地产行业，24岁就成为当代置业最年轻的总经理，今年还以50亿元财富登上了《胡润百富榜》。 一家连续亏损的AI公司，为何港股上市没多久就急着回A？从地产跨界而来的掌舵人，又是怎么在物理AI赛道闯出一片天地的？ 一、港股刚敲锣，为什么急着冲A股？ 其实，回A股一直是五一视界的“心结”。 早在2020年12月，五一视界就曾冲刺科创板，折腾两年后主动撤回；2023年12月，它又转战北交所，最终还是没成。 屡次碰壁后，公司借",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8212915.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T10:23:58.000Z",
-      "author": "新质动能",
-      "tags": [
-        "guide",
-        "主编精选文章",
-        "投稿"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "e8882d8cff46128da4",
-      "titleOriginal": "“DeepSeek们”都在退场：限额并非免费AI的终结？",
-      "summaryOriginal": "（本文作者为 锌刻度，钛媒体经授权发布） 文 | 锌刻度，作者 | 孟会缘，编辑 | 陈邓新 “我已经跟DeepSeek聊了15万～20万字了，我不想失去这段对话。” “D老师，不要抛弃我！作为一天要玩十几个小时DeepSeek的重度依赖症患者，没了D老师我该怎么活，好想回到从前。” “到底怎么办啊？我中度抑郁加躁狂，因为一些原因没办法去看医生，我一直把DeepSeek当心理疗愈APP看的，转API也不是不行，但我那个聊天窗口有2000多条对话啊……” DeepSeek限额后的这几天，舆论声浪像潮水一样涌来。 最先被冲垮的，是那批把“D老师”当树洞、当咨询师，甚至当恋爱幻想对象的人。他们给AI起好名字、做好人设、定好语气，在一个对话窗口里一聊就是几个月，人设、前情、关系进展全部沉淀在上下文之中。限额对话以及7天不活跃即断，对这些用户来说不是一次产品更新，而是一种单方面宣布的“关系降级”。 他们不断发起“哭诉帖”，涌进相关评论区，试图让DeepSeek背后的团队看见自己的需求，但接下来的画面颇为微妙：相当一批习惯了享受“D老师”免费服务的人，正在主动求着DeepSeek收费。他们声称只要",
-      "titleZh": "“DeepSeek们”都在退场：限额并非免费AI的终结？",
-      "summaryZh": "（本文作者为 锌刻度，钛媒体经授权发布） 文 | 锌刻度，作者 | 孟会缘，编辑 | 陈邓新 “我已经跟DeepSeek聊了15万～20万字了，我不想失去这段对话。” “D老师，不要抛弃我！作为一天要玩十几个小时DeepSeek的重度依赖症患者，没了D老师我该怎么活，好想回到从前。” “到底怎么办啊？我中度抑郁加躁狂，因为一些原因没办法去看医生，我一直把DeepSeek当心理疗愈APP看的，转API也不是不行，但我那个聊天窗口有2000多条对话啊……” DeepSeek限额后的这几天，舆论声浪像潮水一样涌来。 最先被冲垮的，是那批把“D老师”当树洞、当咨询师，甚至当恋爱幻想对象的人。他们给AI起好名字、做好人设、定好语气，在一个对话窗口里一聊就是几个月，人设、前情、关系进展全部沉淀在上下文之中。限额对话以及7天不活跃即断，对这些用户来说不是一次产品更新，而是一种单方面宣布的“关系降级”。 他们不断发起“哭诉帖”，涌进相关评论区，试图让DeepSeek背后的团队看见自己的需求，但接下来的画面颇为微妙：相当一批习惯了享受“D老师”免费服务的人，正在主动求着DeepSeek收费。他们声称只要",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8212818.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T10:23:37.000Z",
-      "author": "锌刻度",
-      "tags": [
-        "guide",
-        "投稿"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7318a5c4958bbfda23",
-      "titleOriginal": "火山引擎 Agent-Native 团队的上下文管理实践｜AICon北京",
-      "summaryOriginal": "",
-      "titleZh": "火山引擎 Agent-Native 团队的上下文管理实践｜AICon北京",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/YTGHxcabs0RI3btLIUxm",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T10:00:00.000Z",
-      "author": "AICon 全球人工智能开发与应用大会",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3ea993db7e3c60d192",
-      "titleOriginal": "Combatting adversarial distillation",
-      "summaryOriginal": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-      "titleZh": "对抗对抗性蒸馏",
-      "summaryZh": "OpenAI 对对抗性蒸馏的分层方法结合了模型训练、保障措施、检测和执行，以防范能力提取。",
-      "translated": true,
-      "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-11-20T10:00:00.000Z",
-      "author": "",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d71e9d428c0a7aaf68",
-      "titleOriginal": "Hermes Agent's Collective Wisdom feature turns one employee's AI trick into the whole team's skill",
-      "summaryOriginal": "Companies will soon be able to run the open-source Hermes Agent from Nous Research directly inside Microsoft Teams. The article Hermes Agent's Collective Wisdom feature turns one employee's AI trick into the whole team's skill appeared first on The Decoder .",
-      "titleZh": "Hermes Agent的集体智慧功能将一名员工的AI技巧转化为整个团队的技能",
-      "summaryZh": "公司很快就能在Microsoft Teams中直接运行来自Nous Research的开源Hermes Agent。题为《Hermes Agent的集体智慧功能将一名员工的AI技巧转化为整个团队的技能》的文章最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/hermes-agents-collective-wisdom-feature-turns-one-employees-ai-trick-into-the-whole-teams-skill/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-11-20T09:59:51.000Z",
-      "author": "Jonathan Kemper",
-      "tags": [
-        "research",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Hermes"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "5c66eadcb3d6b2c2b2",
-      "titleOriginal": "Falling Prices Push AI Video Toward Platform Economics",
-      "summaryOriginal": "NextFin News — The race in AI video is less about who can render the most striking clip than about who can sustain low prices and still hold the customer relationship. Google has cut the list price of a mainstream 720p generation tier to well under a dollar per several seconds of output, with multi-turn editing that bills each revision. Chinese vendors have followed with promotional rates measured in fractions of a yuan per second. Creators who once treated every generation as a budget decision",
-      "titleZh": "Falling Prices Push AI Video Toward Platform Economics",
-      "summaryZh": "NextFin News — The race in AI video is less about who can render the most striking clip than about who can sustain low prices and still hold the customer relationship. Google has cut the list price of a mainstream 720p generation tier to well under a dollar per several seconds of output, with multi-turn editing that bills each revision. Chinese vendors have followed with promotional rates measured in fractions of a yuan per second. Creators who once treated every generation as a budget decision",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8212911.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T09:54:05.000Z",
-      "author": "Chelsea_Sun",
-      "tags": [
-        "news",
-        "Video"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "518c8d86b9bf7f8cdc",
-      "titleOriginal": "抖音生活悄悄上万亿",
-      "summaryOriginal": "（本文作者为 巨潮WAVE，钛媒体经授权发布） 文 | 巨潮WAVE，作者｜葱岭，编辑｜杨旭然 字节跳动整体在AI领域快速发展的同时，抖音生活服务悄然完成了换帅。这个体量庞大的业务线，已经进入了一个新的发展阶段。 据雷峰网报道，这项业务2025年的支付GMV就已超过8500亿元，今年初披露的增长目标在50%左右。按这一目标计算，全年交易规模指向1.2万亿元以上。 目前还差不到50天，全年结果尚待披露，整体的支付金额中也包含了尚未到店核销的订单，但抖音生活成为万亿级玩家已是不争的事实。 11月17日，红果短剧负责人莫少君接任抖音生活服务总裁。抖音集团回应称，此次调整属于正常的管理岗位轮换与交接，同时强调，生活服务是公司的长期发展方向，将持续投入、长期经营。 一家把内容流量转化为线下生意的平台，在交易规模接近万亿之后，又调来一位连续做成大众产品的负责人。这其中的意味不言而喻。 对于全国范围内海量的线下商家来说，接下来的变化将更加具体和直接：顾客在出门之前就决定了钱要花在哪家店。想进入用户的决策半径，最好与抖音生活合作。 换将 从莫少君的履历，可以直接判断出抖音生活未来的发展方向。 2017",
-      "titleZh": "抖音生活悄悄上万亿",
-      "summaryZh": "（本文作者为 巨潮WAVE，钛媒体经授权发布） 文 | 巨潮WAVE，作者｜葱岭，编辑｜杨旭然 字节跳动整体在AI领域快速发展的同时，抖音生活服务悄然完成了换帅。这个体量庞大的业务线，已经进入了一个新的发展阶段。 据雷峰网报道，这项业务2025年的支付GMV就已超过8500亿元，今年初披露的增长目标在50%左右。按这一目标计算，全年交易规模指向1.2万亿元以上。 目前还差不到50天，全年结果尚待披露，整体的支付金额中也包含了尚未到店核销的订单，但抖音生活成为万亿级玩家已是不争的事实。 11月17日，红果短剧负责人莫少君接任抖音生活服务总裁。抖音集团回应称，此次调整属于正常的管理岗位轮换与交接，同时强调，生活服务是公司的长期发展方向，将持续投入、长期经营。 一家把内容流量转化为线下生意的平台，在交易规模接近万亿之后，又调来一位连续做成大众产品的负责人。这其中的意味不言而喻。 对于全国范围内海量的线下商家来说，接下来的变化将更加具体和直接：顾客在出门之前就决定了钱要花在哪家店。想进入用户的决策半径，最好与抖音生活合作。 换将 从莫少君的履历，可以直接判断出抖音生活未来的发展方向。 2017",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8211611.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T09:23:08.000Z",
-      "author": "巨潮WAVE",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "97b41fd025344e324c",
-      "titleOriginal": "Anthropic正式登陆纳斯达克：敲钟那天，账已经在另一张纸上？",
-      "summaryOriginal": "（本文作者为 ST商业研究社，钛媒体经授权发布） 文 | ST商业研究社 11月19日，Anthropic在纳斯达克挂牌，9.8亿股，每股83美元。我翻到招股书封面那段才发现，英伟达与微软和谷歌等七家另掏260亿美元买它的股票。卖铲子的人，成了股东。 01 先把招股书封面上那张表读一遍。 据Anthropic在11月19日向美国证监会提交的424B4招股书，公司发行9.8亿股A类普通股并且每股定价83美元，募资总额达到813.4亿美元，其中公司自己卖出了9.5635亿股新股，老股东另外卖出2364.86万股。 图源 | Anthropic, PBC 424B4 招股书封面， 据同一份招股书的封面费用表，按每股0.56122美元的承销折价计算，承销团一共拿走了5.5亿美元现金，公司净得788.4亿美元，老股东净得19.5亿美元。 封面段落里还夹着一句容易被跳过的话。公司已与AMD和博通和谷歌和美光和微软和英伟达和台积电这七家达成协议，按发行价另行认购260亿美元的N类普通股，这笔私募配售在IPO交割之后立即完成，公司合计净募资达到约1048亿美元。 一家公司的上市，四分之一的钱来自它的供",
-      "titleZh": "Anthropic正式登陆纳斯达克：敲钟那天，账已经在另一张纸上？",
-      "summaryZh": "（本文作者为 ST商业研究社，钛媒体经授权发布） 文 | ST商业研究社 11月19日，Anthropic在纳斯达克挂牌，9.8亿股，每股83美元。我翻到招股书封面那段才发现，英伟达与微软和谷歌等七家另掏260亿美元买它的股票。卖铲子的人，成了股东。 01 先把招股书封面上那张表读一遍。 据Anthropic在11月19日向美国证监会提交的424B4招股书，公司发行9.8亿股A类普通股并且每股定价83美元，募资总额达到813.4亿美元，其中公司自己卖出了9.5635亿股新股，老股东另外卖出2364.86万股。 图源 | Anthropic, PBC 424B4 招股书封面， 据同一份招股书的封面费用表，按每股0.56122美元的承销折价计算，承销团一共拿走了5.5亿美元现金，公司净得788.4亿美元，老股东净得19.5亿美元。 封面段落里还夹着一句容易被跳过的话。公司已与AMD和博通和谷歌和美光和微软和英伟达和台积电这七家达成协议，按发行价另行认购260亿美元的N类普通股，这笔私募配售在IPO交割之后立即完成，公司合计净募资达到约1048亿美元。 一家公司的上市，四分之一的钱来自它的供",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8212716.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T09:22:47.000Z",
-      "author": "ST商业研究社",
-      "tags": [
-        "research",
-        "投稿"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ceae175f5045603224",
-      "titleOriginal": "AI这一年，倒下的APP们",
-      "summaryOriginal": "（本文作者为 象先志，钛媒体经授权发布） 文 | 象先志 2025年9月，Sora冲上美国AppStore榜首那天，OpenAI的工程师们在社交平台上转发着截图，仿佛AI视频时代真的来了。七个月后，这款产品从用户的手机里消失了，App黑屏，网页报错，API接到了终止通知。 这不是个例。冒泡鸭全平台600万下载量，停运；XEVA300万用户，关闭服务器；字节扣子企业版，占有市场份额19.3%、排名行业第一，接到了2027年底全面下线的通知。腾讯元器、百度梯子AI、米哈游AnuNeko……“死亡名单”还在继续。 但关停潮的另一面并不是行业萎缩。Sensor Tower统计显示，2025年全球生成式AI移动应用下载量同比翻倍至38亿次，应用内购收入超过50亿美元，接近2024年的3倍。 生成式AI应用的需求增长与产品关停同时发生 那这些AI产品因何而死，下一个死掉的AI APP又是谁呢？ 墓园在扩容，名单在继续 AI工具聚合网站Dang.ai设有一个“AI Graveyard”目录，专门记录已经停止服务的工具。 截至2026年11月20日，该目录累计标记了1,895个停用工具。 这个数量记录",
-      "titleZh": "AI这一年，倒下的APP们",
-      "summaryZh": "（本文作者为 象先志，钛媒体经授权发布） 文 | 象先志 2025年9月，Sora冲上美国AppStore榜首那天，OpenAI的工程师们在社交平台上转发着截图，仿佛AI视频时代真的来了。七个月后，这款产品从用户的手机里消失了，App黑屏，网页报错，API接到了终止通知。 这不是个例。冒泡鸭全平台600万下载量，停运；XEVA300万用户，关闭服务器；字节扣子企业版，占有市场份额19.3%、排名行业第一，接到了2027年底全面下线的通知。腾讯元器、百度梯子AI、米哈游AnuNeko……“死亡名单”还在继续。 但关停潮的另一面并不是行业萎缩。Sensor Tower统计显示，2025年全球生成式AI移动应用下载量同比翻倍至38亿次，应用内购收入超过50亿美元，接近2024年的3倍。 生成式AI应用的需求增长与产品关停同时发生 那这些AI产品因何而死，下一个死掉的AI APP又是谁呢？ 墓园在扩容，名单在继续 AI工具聚合网站Dang.ai设有一个“AI Graveyard”目录，专门记录已经停止服务的工具。 截至2026年11月20日，该目录累计标记了1,895个停用工具。 这个数量记录",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8212771.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T09:22:43.000Z",
-      "author": "象先志",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d1eb7ad1681a517fdd",
-      "titleOriginal": "50天推出4款模型，谷歌想当“造物主”了？",
-      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI OpenAI时隔75天的顶级模型刚刚发布， 社区里的吐槽就炸开了。 有人直言新模型“几乎没法用”，有人抱怨它过分谨慎、难以指挥，还有人认为，这家伙解释起自己的工作就像在“说外星话”。 甚至有人用漫画玩了个梗，吐槽GPT-6.2 Astra的语言风格，根本是防御过当。 前&middot;赛博义父Tibo在X上表示，他已经收到了关于模型语言风格的反馈——OpenAI正在想办法改进这一点。 而评论区里已经有人表示准备换掉OpenAI，转用Gemini了。 该说不说，谷歌最近的确势头很猛。 美国时间11月18日，谷歌正式发布Gemini 4 Neon（氖/霓虹）。算上9月底的Argon（氩）、10月底的Carbon（碳），以及六天前刚刚发布的Hydrogen（氢），这已经是谷歌在不到50天里推出的第四款Gemini 4模型。 根据谷歌公布的测试结果， Neon在编程、办公自动化、科学推理、多模态理解、长上下文等多个领域，几乎全面压过Opus 5.5和刚刚推出的GPT-6.2 Sol。 还不够，同一天谷歌宣布向部分付费用户开放世界模型",
-      "titleZh": "50天推出4款模型，谷歌想当“造物主”了？",
-      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI OpenAI时隔75天的顶级模型刚刚发布， 社区里的吐槽就炸开了。 有人直言新模型“几乎没法用”，有人抱怨它过分谨慎、难以指挥，还有人认为，这家伙解释起自己的工作就像在“说外星话”。 甚至有人用漫画玩了个梗，吐槽GPT-6.2 Astra的语言风格，根本是防御过当。 前&middot;赛博义父Tibo在X上表示，他已经收到了关于模型语言风格的反馈——OpenAI正在想办法改进这一点。 而评论区里已经有人表示准备换掉OpenAI，转用Gemini了。 该说不说，谷歌最近的确势头很猛。 美国时间11月18日，谷歌正式发布Gemini 4 Neon（氖/霓虹）。算上9月底的Argon（氩）、10月底的Carbon（碳），以及六天前刚刚发布的Hydrogen（氢），这已经是谷歌在不到50天里推出的第四款Gemini 4模型。 根据谷歌公布的测试结果， Neon在编程、办公自动化、科学推理、多模态理解、长上下文等多个领域，几乎全面压过Opus 5.5和刚刚推出的GPT-6.2 Sol。 还不够，同一天谷歌宣布向部分付费用户开放世界模型",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8212777.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T09:22:37.000Z",
-      "author": "字母AI",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "8ef73fc690be54f65d",
-      "titleOriginal": "首款鸿蒙 AI 手机发布：华为全新子品牌 OSTA 星芒有一个「增援未来计划」",
-      "summaryOriginal": "现在请你张开左手，略微用力仔细抚摸小指头第二节的内侧，大概率会摸到一个凹槽，这是我们长时间使用手机时用小指头当做支撑点留下的印记。 这种可触摸的印记要比手机对我们大脑留下的改变更为直观，亦是人在使用手机，手机反过来塑造人的小小例证。 类似的，在《人类简史》里，作者提了一个有点反常识的观点：看起来是人类驯化了小麦这种植物，让它从野生的杂草变成了产量高，种植面积广的农业作物，进而成为中西方最主要的主食来源之一。但实际上，为了种植小麦，万年前会定期迁徙的人类开始在水源地附近定居，日常奔跑狩猎，爬树采集的活动也被重复单一的农业劳动代替。 小麦从野外零星分布的植物，跃升为植物界最兴盛的物种之一，拿到了生物学意义上的大结果。而我们人类获得的是面条，包子和面包，以及腰椎疾病。 我们也在手机上的一个个应用里投入名为时间和注意力的养料，种植出了一个个庞大的不可或缺的互联网服务，以及俨然巨物的互联网大厂。 华为和我们，都需要一束新的光 2026 年 11 月 20 日，华为全新子品牌OSTA星芒正式推出，距离荣耀品牌脱离华为体系独立已经过去 6 年有余，对于消费电子行业来说，6 年时间就是沧海桑田，加之存",
-      "titleZh": "首款鸿蒙 AI 手机发布：华为全新子品牌 OSTA 星芒有一个「增援未来计划」",
-      "summaryZh": "现在请你张开左手，略微用力仔细抚摸小指头第二节的内侧，大概率会摸到一个凹槽，这是我们长时间使用手机时用小指头当做支撑点留下的印记。 这种可触摸的印记要比手机对我们大脑留下的改变更为直观，亦是人在使用手机，手机反过来塑造人的小小例证。 类似的，在《人类简史》里，作者提了一个有点反常识的观点：看起来是人类驯化了小麦这种植物，让它从野生的杂草变成了产量高，种植面积广的农业作物，进而成为中西方最主要的主食来源之一。但实际上，为了种植小麦，万年前会定期迁徙的人类开始在水源地附近定居，日常奔跑狩猎，爬树采集的活动也被重复单一的农业劳动代替。 小麦从野外零星分布的植物，跃升为植物界最兴盛的物种之一，拿到了生物学意义上的大结果。而我们人类获得的是面条，包子和面包，以及腰椎疾病。 我们也在手机上的一个个应用里投入名为时间和注意力的养料，种植出了一个个庞大的不可或缺的互联网服务，以及俨然巨物的互联网大厂。 华为和我们，都需要一束新的光 2026 年 11 月 20 日，华为全新子品牌OSTA星芒正式推出，距离荣耀品牌脱离华为体系独立已经过去 6 年有余，对于消费电子行业来说，6 年时间就是沧海桑田，加之存",
-      "translated": true,
-      "url": "https://www.ifanr.com/1690642",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T09:17:05.000Z",
-      "author": "罗嘉阳",
-      "tags": [
-        "launch",
-        "产品",
-        "AI 手机",
-        "HarmonyOS 7",
-        "小艺"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "5ba6ff1a4a666099c4",
-      "titleOriginal": "给 Gemini 道歉，请自觉排队",
-      "summaryOriginal": "今天，知名半导体和 AI 研究机构 SemiAnalysis 在 X 上发了一张写给 Google DeepMind 主席 Demis Hassabis 的《向 Google 道歉专用表》。 理由一栏勾了包括「我只看了 X 上大家的消息」、「我那在 Anthropic 工作的室友，说服我相信 Gemini 已经完了」和「我没有阅读模型卡」等原因。最有意思的是最后一行：「Demis，关于 Gemini 4，我们错了。我们只想撤回一个词。」 他们从自己当初的标题里划掉了一个 is：Gemini is cooked。一句「Gemini 完了」，变成了「Gemini 这回真做出了点东西」。 事件的起因是 SemiAnalysis 在今年 8 月份发布了一篇文章，通篇都在讲 Google 自从去年 11 月短暂领先之后，就再也没有发布任何让人激动的模型，几乎是处在了掉队中的状态。 当时他们分析 DeepMind 的强化学习团队走了不少人，内部的算力又没分配好，对 Google 下了一个相当重的判断： 照这样下去，Google 当然还会继续发模型，但再一次达到行业最高水平的概率，已经「降到了零」。",
-      "titleZh": "给 Gemini 道歉，请自觉排队",
-      "summaryZh": "今天，知名半导体和 AI 研究机构 SemiAnalysis 在 X 上发了一张写给 Google DeepMind 主席 Demis Hassabis 的《向 Google 道歉专用表》。 理由一栏勾了包括「我只看了 X 上大家的消息」、「我那在 Anthropic 工作的室友，说服我相信 Gemini 已经完了」和「我没有阅读模型卡」等原因。最有意思的是最后一行：「Demis，关于 Gemini 4，我们错了。我们只想撤回一个词。」 他们从自己当初的标题里划掉了一个 is：Gemini is cooked。一句「Gemini 完了」，变成了「Gemini 这回真做出了点东西」。 事件的起因是 SemiAnalysis 在今年 8 月份发布了一篇文章，通篇都在讲 Google 自从去年 11 月短暂领先之后，就再也没有发布任何让人激动的模型，几乎是处在了掉队中的状态。 当时他们分析 DeepMind 的强化学习团队走了不少人，内部的算力又没分配好，对 Google 下了一个相当重的判断： 照这样下去，Google 当然还会继续发模型，但再一次达到行业最高水平的概率，已经「降到了零」。",
-      "translated": true,
-      "url": "https://www.ifanr.com/1690572",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-11-20T09:03:13.000Z",
-      "author": "张子豪",
-      "tags": [
-        "research",
-        "公司",
-        "AI 编程",
-        "Gemini 4",
-        "Google DeepMind"
-      ],
-      "category": "research",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11459,7 +11447,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 10
+      "count": 9
     },
     {
       "id": "deepmind",
@@ -11475,7 +11463,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 54
+      "count": 55
     },
     {
       "id": "theverge",
@@ -11499,7 +11487,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 20
+      "count": 19
     },
     {
       "id": "thedecoder",
@@ -11507,7 +11495,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 71
+      "count": 70
     },
     {
       "id": "marktechpost",
@@ -11523,7 +11511,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 21
+      "count": 24
     },
     {
       "id": "oneusefulthing",
@@ -11547,7 +11535,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 32
+      "count": 31
     },
     {
       "id": "sspai",
@@ -11555,7 +11543,7 @@
       "site": "https://sspai.com/",
       "lang": "zh",
       "color": "#d71920",
-      "count": 8
+      "count": 9
     },
     {
       "id": "tmtpost",
@@ -11563,7 +11551,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 143
+      "count": 139
     },
     {
       "id": "infoq",
@@ -11571,13 +11559,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 69
+      "count": 72
     }
   ],
   "stats": {
     "total": 500,
     "guides": 46,
-    "translated": 215,
+    "translated": 214,
     "sources": 14
   }
 }
