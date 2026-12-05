@@ -1,6 +1,435 @@
 {
-  "generatedAt": "2026-12-05T01:04:28.231Z",
+  "generatedAt": "2026-12-05T10:53:21.348Z",
   "articles": [
+    {
+      "id": "0a14c1a6a0efae7273",
+      "titleOriginal": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "summaryOriginal": "",
+      "titleZh": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T11:09:13.000Z",
+      "author": "褚杏娟",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d9457595fdadc46db5",
+      "titleOriginal": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "summaryOriginal": "",
+      "titleZh": "连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T11:00:00.000Z",
+      "author": "Ritesh Modi",
+      "tags": [
+        "guide"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7e185c587472300a92",
+      "titleOriginal": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+      "summaryOriginal": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption appeared first on The Decoder",
+      "titleZh": "OpenAI否认马丁·什克雷利（Martin Shkreli）关于存在P=BQP证明的无证据主张，该证明可能威胁到RSA和比特币加密技术",
+      "summaryZh": "马丁·什克雷利声称，OpenAI向美国情报机构报告了P=BQP的证明，这一结果可能会使加密货币市场的安全性受到质疑。OpenAI研究人员丹·罗伯茨（Dan Roberts）和马克·陈（Mark Chen）立即否认了这一说法。仅这些未经证实的谣言就可能对已经遭受重创的比特币市场和科技股施加进一步的压力。这篇文章《OpenAI否认马丁·什克雷利关于P=BQP证明可能威胁RSA和比特币加密的无证据言论》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-05T10:50:03.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI and math",
+        "Cybersecurity"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b234b3b62ecd564405",
+      "titleOriginal": "具身智能“数据”生意：百亿资本押注，商业化待解",
+      "summaryOriginal": "（本文作者为 产联社CLS，钛媒体经授权发布） 文 | 产联社，作者 | 郑青春 人形机器人整机商业化尚未跑通，为模型“喂料”的具身数据产业，已经率先迎来资本与产能的扩张潮，传统的供需格局正在重塑。 2026年，具身数据的产能持续爬坡，头部企业已积累百万小时级样本，但基础模型对真实物理交互数据的渴求远未得到满足。据中国信通院等机构测算，具身基础模型要迎来类似ChatGPT式的跃迁，至少需要千万小时级高质量真实交互数据；而当前全球可用于训练的优质真机数据，仅数十万至百万小时区间。保守口径下，高质量真实数据缺口接近99%。 资本闻风而动。今年3月，光轮智能完成10亿元融资，跻身全球首家具身数据独角兽；无问智科4月拿下逾亿元融资；觅蜂科技8月获得中国电信领投的数亿元融资。 据产联社不完全统计， 2026年1—10月，国内78家具身数据采集相关主体完成143起融资，同比增幅160%；融资总额约460.69亿元， 同比大增271.8%。其中独立数据服务商的融资主体，由上年同期9家扩容至35家，融资金额从3.23亿元升至67.07亿元，资金占比由2.6%抬升至14.6%。 融资金额及分布 供给侧参",
+      "titleZh": "具身智能“数据”生意：百亿资本押注，商业化待解",
+      "summaryZh": "（本文作者为 产联社CLS，钛媒体经授权发布） 文 | 产联社，作者 | 郑青春 人形机器人整机商业化尚未跑通，为模型“喂料”的具身数据产业，已经率先迎来资本与产能的扩张潮，传统的供需格局正在重塑。 2026年，具身数据的产能持续爬坡，头部企业已积累百万小时级样本，但基础模型对真实物理交互数据的渴求远未得到满足。据中国信通院等机构测算，具身基础模型要迎来类似ChatGPT式的跃迁，至少需要千万小时级高质量真实交互数据；而当前全球可用于训练的优质真机数据，仅数十万至百万小时区间。保守口径下，高质量真实数据缺口接近99%。 资本闻风而动。今年3月，光轮智能完成10亿元融资，跻身全球首家具身数据独角兽；无问智科4月拿下逾亿元融资；觅蜂科技8月获得中国电信领投的数亿元融资。 据产联社不完全统计， 2026年1—10月，国内78家具身数据采集相关主体完成143起融资，同比增幅160%；融资总额约460.69亿元， 同比大增271.8%。其中独立数据服务商的融资主体，由上年同期9家扩容至35家，融资金额从3.23亿元升至67.07亿元，资金占比由2.6%抬升至14.6%。 融资金额及分布 供给侧参",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8229966.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T10:39:16.000Z",
+      "author": "产联社CLS",
+      "tags": [
+        "research",
+        "投稿"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "37e4ecf7f8d88d20c0",
+      "titleOriginal": "云厂商和芯片厂商，开始互换身份",
+      "summaryOriginal": "（本文作者为 半导体产业纵横，钛媒体经授权发布） 文 | 半导体产业纵横 芯片厂商和云厂商，正在向对方的业务领域延伸。 亚马逊原本是AI芯片的大买家，如今却计划让自研Trainium芯片走出AWS，向外部客户开放。AMD不再只向云厂商提供GPU，而是把CPU、GPU、网络和软件整合进机架级计算方案。英特尔则借助微软的合作，试图让自己的先进封装技术进入云厂商自研芯片体系。博通、Marvell等企业，也在定制AI芯片的浪潮中扮演着越来越重要的角色。 过去，云厂商负责建设数据中心、采购芯片，再通过云服务把算力卖给客户；芯片厂商则负责提供GPU、CPU、网络芯片等基础硬件。如今，云厂商开始自己设计芯片，甚至考虑把芯片能力对外提供；传统芯片厂商则不断向系统、封装、定制设计等环节深入,，原本相对清晰的产业边界正在变得模糊....... 01 云厂商开始从芯片买家，变成潜在供应商 这里不得不提最近的亚马逊。 在第三季度财报电话会上，亚马逊CEO安迪&middot;贾西表示，Trainium需求持续增长，客户希望能够在AWS之外使用这款芯片，亚马逊计划在2027年末推进这一安排：它开始考虑将原本服务于",
+      "titleZh": "云厂商和芯片厂商，开始互换身份",
+      "summaryZh": "（本文作者为 半导体产业纵横，钛媒体经授权发布） 文 | 半导体产业纵横 芯片厂商和云厂商，正在向对方的业务领域延伸。 亚马逊原本是AI芯片的大买家，如今却计划让自研Trainium芯片走出AWS，向外部客户开放。AMD不再只向云厂商提供GPU，而是把CPU、GPU、网络和软件整合进机架级计算方案。英特尔则借助微软的合作，试图让自己的先进封装技术进入云厂商自研芯片体系。博通、Marvell等企业，也在定制AI芯片的浪潮中扮演着越来越重要的角色。 过去，云厂商负责建设数据中心、采购芯片，再通过云服务把算力卖给客户；芯片厂商则负责提供GPU、CPU、网络芯片等基础硬件。如今，云厂商开始自己设计芯片，甚至考虑把芯片能力对外提供；传统芯片厂商则不断向系统、封装、定制设计等环节深入,，原本相对清晰的产业边界正在变得模糊....... 01 云厂商开始从芯片买家，变成潜在供应商 这里不得不提最近的亚马逊。 在第三季度财报电话会上，亚马逊CEO安迪&middot;贾西表示，Trainium需求持续增长，客户希望能够在AWS之外使用这款芯片，亚马逊计划在2027年末推进这一安排：它开始考虑将原本服务于",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8229993.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T10:38:32.000Z",
+      "author": "半导体产业纵横",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b4b1d2c041cb85a05b",
+      "titleOriginal": "马斯克要“烧毁”1000颗卫星，星链的对手该担心什么？",
+      "summaryOriginal": "（本文作者为 反熵，钛媒体经授权发布） 文 | 反熵 当全球众多卫星互联网运营商还在为每一颗卫星的成功入轨而庆祝时，马斯克已经准备主动淘汰近千颗在轨卫星。 12月1日，SpaceX旗下星链（Starlink）宣布，由于提高了内部安全标准，计划对约1000颗卫星实施受控离轨，使其在重返大气层的过程中烧毁。这相当于目前星链在轨卫星总量的近十分之一。 就在几天前，美国联邦通信委员会（FCC）附条件批准SpaceX部署最多100万颗太空算力卫星，用于建设名为Starmind（星脑）的太空数据中心星座。 相比百万颗卫星的扩张计划，这次主动退役或许更值得星链的竞争对手警惕。 扩张体现了一个星座的规模雄心，敢于主动淘汰资产，则需要足够的工业实力。 因为他们正在追赶的，是一个具备持续自我更新能力的太空基础设施运营商。 01 卫星未老先退 一颗卫星为什么要在耗尽使用寿命之前退役？ 今年5月7日，SpaceX在回复美国证券交易委员会（SEC）的信函中透露，星链宽带卫星的预计有用寿命为5年。虽然这些卫星通常在5年之后依然具备创收能力，但SpaceX经常在其实际寿命耗尽之前实施离轨，以降低设备进一步老化对自主",
+      "titleZh": "马斯克要“烧毁”1000颗卫星，星链的对手该担心什么？",
+      "summaryZh": "（本文作者为 反熵，钛媒体经授权发布） 文 | 反熵 当全球众多卫星互联网运营商还在为每一颗卫星的成功入轨而庆祝时，马斯克已经准备主动淘汰近千颗在轨卫星。 12月1日，SpaceX旗下星链（Starlink）宣布，由于提高了内部安全标准，计划对约1000颗卫星实施受控离轨，使其在重返大气层的过程中烧毁。这相当于目前星链在轨卫星总量的近十分之一。 就在几天前，美国联邦通信委员会（FCC）附条件批准SpaceX部署最多100万颗太空算力卫星，用于建设名为Starmind（星脑）的太空数据中心星座。 相比百万颗卫星的扩张计划，这次主动退役或许更值得星链的竞争对手警惕。 扩张体现了一个星座的规模雄心，敢于主动淘汰资产，则需要足够的工业实力。 因为他们正在追赶的，是一个具备持续自我更新能力的太空基础设施运营商。 01 卫星未老先退 一颗卫星为什么要在耗尽使用寿命之前退役？ 今年5月7日，SpaceX在回复美国证券交易委员会（SEC）的信函中透露，星链宽带卫星的预计有用寿命为5年。虽然这些卫星通常在5年之后依然具备创收能力，但SpaceX经常在其实际寿命耗尽之前实施离轨，以降低设备进一步老化对自主",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8230030.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T10:38:30.000Z",
+      "author": "反熵",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "3aed1989b83f88ea22",
+      "titleOriginal": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+      "summaryOriginal": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol failed every time. The article OpenAI's latest AI models can now break into a complex simulated network without any human help appeared first on The Decoder .",
+      "titleZh": "OpenAI的最新人工智能模型现在可以在没有任何人类帮助的情况下侵入复杂的模拟网络",
+      "summaryZh": "英国人工智能安全研究所花了五个月时间，搭建了迄今为止最严苛的模拟网络。OpenAI 的 GPT-6 Astra 和 GPT-6.2 Astra 在第一次尝试时均在无人帮助的情况下攻破了该网络。GPT-6.2 Astra 在所有 12 次运行中均取得成功。它最快的一次只用了5个多小时，花费约50美元。GPT-5.6 Sol 每次都失败了。题为《OpenAI的最新人工智能模型现在无需任何人工帮助即可攻破复杂的模拟网络》的文章最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-05T10:29:04.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "news",
+        "AI research",
+        "Artificial Intelligence",
+        "AISI",
+        "GPT"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c03a5e00a5bdcef53b",
+      "titleOriginal": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+      "summaryOriginal": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety laws are needed. The article Anthropic refuses to give the UK Parliament an unredacted METR safety report appeared first on The Decoder .",
+      "titleZh": "Anthropic拒绝向英国议会提供未经编辑的METR安全报告",
+      "summaryZh": "Anthropic拒绝向英国议会提供一份未经编辑的关于人工智能加速的METR安全报告，理由是其中包含可能使竞争对手受益的商业秘密。委员会主席利亚姆·伯恩（Liam Byrne）再次要求以保密方式提供该报告，并认为这场争端证明有必要制定新的人工智能安全法律。文章《Anthropic拒绝向英国议会提供未 redacted 的METR安全报告》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-05T10:12:38.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Anthropic"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6695fad6565bab30f2",
+      "titleOriginal": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "summaryOriginal": "",
+      "titleZh": "电商广告模型的生成式演进与后训练实践｜AICon北京",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "author": "AICon 全球人工智能开发与应用大会",
+      "tags": [
+        "research"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "f059f8e4b894bd2b75",
+      "titleOriginal": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "summaryOriginal": "",
+      "titleZh": "Claude Code 新增实验性代码模式：使用 JavaScript 编排工具调用",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/HUdVL13figaTiIIyb0Nh",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T10:00:00.000Z",
+      "author": "作者：Daniel Dominguez",
+      "tags": [
+        "news",
+        "Coding"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e7b2ec436ab22fa324",
+      "titleOriginal": "AI 是水电，但修路的人不赚钱",
+      "summaryOriginal": "（本文作者为 李爱中，钛媒体经授权发布） 作者：李爱中ivan｜泇鸣 48.5% 的企业说，AI 项目回报低于预期。 企业预期回报是 10% 到 25%，实际大多不到 10%。 这是德勤中国 2026 年 9 月《决策者视角下的企业 AI 应用》里的数字。同一份报告里，把 AI 真正用进生产环节的企业比例，从 56.0% 涨到了 64.4%。 用得更多，赚得更少。模型能力史上最强，企业回报却最难算清。 Gartner 更直接：到 2027 年末，超过 40% 的代理型 AI 项目会被取消，理由是成本、商业化和风险。 把这组数字和另一组放在一起，荒谬感就出来了。 算力网新增直接投资约 4 万亿；单笔智算集采最高限价 257.88 亿；智能算力同比增长 177%。 一边是史上最大规模的基础设施投入，一边是史上最普遍的投资回报存疑。 钱花哪了？谁赚到了？ 最近，一段新华网采访在视频号上刷屏。福建福耀科技大学校长王树国说： 这段话传播得很广，因为它把一个很多人隐约感觉到、但说不清楚的变化说出来了：AI 正在从\"一个行业\"变成\"一层底座\"。 它说对了一半。 说对的是：当一样东西开始像水电一样被计",
+      "titleZh": "AI 是水电，但修路的人不赚钱",
+      "summaryZh": "（本文作者为 李爱中，钛媒体经授权发布） 作者：李爱中ivan｜泇鸣 48.5% 的企业说，AI 项目回报低于预期。 企业预期回报是 10% 到 25%，实际大多不到 10%。 这是德勤中国 2026 年 9 月《决策者视角下的企业 AI 应用》里的数字。同一份报告里，把 AI 真正用进生产环节的企业比例，从 56.0% 涨到了 64.4%。 用得更多，赚得更少。模型能力史上最强，企业回报却最难算清。 Gartner 更直接：到 2027 年末，超过 40% 的代理型 AI 项目会被取消，理由是成本、商业化和风险。 把这组数字和另一组放在一起，荒谬感就出来了。 算力网新增直接投资约 4 万亿；单笔智算集采最高限价 257.88 亿；智能算力同比增长 177%。 一边是史上最大规模的基础设施投入，一边是史上最普遍的投资回报存疑。 钱花哪了？谁赚到了？ 最近，一段新华网采访在视频号上刷屏。福建福耀科技大学校长王树国说： 这段话传播得很广，因为它把一个很多人隐约感觉到、但说不清楚的变化说出来了：AI 正在从\"一个行业\"变成\"一层底座\"。 它说对了一半。 说对的是：当一样东西开始像水电一样被计",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8229888.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T08:38:55.000Z",
+      "author": "李爱中",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "032f9a7cc5ffde6c5d",
+      "titleOriginal": "豆包开始卖AI同事：字节想让AI真正进入企业",
+      "summaryOriginal": "（本文作者为 厚雪商业，钛媒体经授权发布） 文 | 厚雪商业 过去两年，企业买AI，最常见的方式是给员工开一个账号。员工遇到问题，就打开聊天窗口，让AI写一份报告、整理一张表格，或者生成一份PPT。 但这种使用方式有一个明显的问题：AI提高了个人效率，却不一定提高了整个公司的效率。 员工用AI写完方案，还要自己发给同事；AI整理出会议纪要，任务还得人工分配；一个部门积累了大量经验，另一个部门却未必能调用。AI看起来无所不能，真正进入企业的工作流程时，却经常停留在一个辅助工具的位置。 12月3日，字节跳动旗下豆包工作正式向企业客户开放“AI同事”功能。企业可以在飞书中创建团队共用的AI智能体，让它拥有独立身份、部门和权限，经过审批后加入组织，参与日常协作并执行任务。 这不是一次简单的产品改名。此前，豆包工作已经在今年9月推出“豆包工作伙伴”，如今升级为“AI同事”，产品定位从帮助个人完成任务，进一步转向参与团队工作。 据产品介绍，AI同事可以在群聊、文档和会议中接受任务，生成和修改文档、表格、演示文稿，也可以安排日程、参加会议、处理审批。经过企业授权后，还能接入制造执行系统（MES）、客",
+      "titleZh": "豆包开始卖AI同事：字节想让AI真正进入企业",
+      "summaryZh": "（本文作者为 厚雪商业，钛媒体经授权发布） 文 | 厚雪商业 过去两年，企业买AI，最常见的方式是给员工开一个账号。员工遇到问题，就打开聊天窗口，让AI写一份报告、整理一张表格，或者生成一份PPT。 但这种使用方式有一个明显的问题：AI提高了个人效率，却不一定提高了整个公司的效率。 员工用AI写完方案，还要自己发给同事；AI整理出会议纪要，任务还得人工分配；一个部门积累了大量经验，另一个部门却未必能调用。AI看起来无所不能，真正进入企业的工作流程时，却经常停留在一个辅助工具的位置。 12月3日，字节跳动旗下豆包工作正式向企业客户开放“AI同事”功能。企业可以在飞书中创建团队共用的AI智能体，让它拥有独立身份、部门和权限，经过审批后加入组织，参与日常协作并执行任务。 这不是一次简单的产品改名。此前，豆包工作已经在今年9月推出“豆包工作伙伴”，如今升级为“AI同事”，产品定位从帮助个人完成任务，进一步转向参与团队工作。 据产品介绍，AI同事可以在群聊、文档和会议中接受任务，生成和修改文档、表格、演示文稿，也可以安排日程、参加会议、处理审批。经过企业授权后，还能接入制造执行系统（MES）、客",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8229788.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T08:16:45.000Z",
+      "author": "厚雪商业",
+      "tags": [
+        "guide"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b27f72f68e7ccd7b78",
+      "titleOriginal": "2026年AI短剧：狂欢、清场与还债",
+      "summaryOriginal": "（本文作者为 听筒Tech，钛媒体经授权发布） 文 | 听筒Tech（ID:tingtongtech）原创， 作者 | 陈 柯， 编辑 | 饶霞飞 2026年的AI短剧，在一个近乎荒诞的悖论里走完一年。 在C端，短剧成为一个绕不开的话题，“见面必聊短剧”几乎成了全民共识。整个行业在这一年风生水起。 数据佐证这一现象。据DataEye测算，2025年国内AI漫剧市场规模为168亿元，预计2026年AI剧漫剧（含漫剧与仿真人短剧）规模将达400亿元，同比增长138%。 广电总局数据显示，今年前10个月，全国上线微短剧近55万部，为2025年全年近17倍，其中超94%为AI生成。 但繁华的背后，是市场乱象。 无数人为短剧折戟。数据显示，98.7%的新剧半年内回不了本，全行业约95%制作方仍在亏损。如果以5000万播放为盈亏线，过线率仅有1.3%。 尤其是，观众对短剧的口碑也明显两极分化。这一年，在社交平台，关于“AI脸生理性厌恶”等的话题不断冲上热搜，消耗观众的耐心，观众对内容品质的需求，提到了全新的高度。 值得注意的是，在规范发展这一层，平台和监管都有所行动。 平台端在清场。10月27日红",
+      "titleZh": "2026年AI短剧：狂欢、清场与还债",
+      "summaryZh": "（本文作者为 听筒Tech，钛媒体经授权发布） 文 | 听筒Tech（ID:tingtongtech）原创， 作者 | 陈 柯， 编辑 | 饶霞飞 2026年的AI短剧，在一个近乎荒诞的悖论里走完一年。 在C端，短剧成为一个绕不开的话题，“见面必聊短剧”几乎成了全民共识。整个行业在这一年风生水起。 数据佐证这一现象。据DataEye测算，2025年国内AI漫剧市场规模为168亿元，预计2026年AI剧漫剧（含漫剧与仿真人短剧）规模将达400亿元，同比增长138%。 广电总局数据显示，今年前10个月，全国上线微短剧近55万部，为2025年全年近17倍，其中超94%为AI生成。 但繁华的背后，是市场乱象。 无数人为短剧折戟。数据显示，98.7%的新剧半年内回不了本，全行业约95%制作方仍在亏损。如果以5000万播放为盈亏线，过线率仅有1.3%。 尤其是，观众对短剧的口碑也明显两极分化。这一年，在社交平台，关于“AI脸生理性厌恶”等的话题不断冲上热搜，消耗观众的耐心，观众对内容品质的需求，提到了全新的高度。 值得注意的是，在规范发展这一层，平台和监管都有所行动。 平台端在清场。10月27日红",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8229709.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T08:16:37.000Z",
+      "author": "听筒Tech",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6b2ebd15e9d6aab4c4",
+      "titleOriginal": "大模型越强，机器人的“大脑”越不值钱",
+      "summaryOriginal": "（本文作者为 智械岛，钛媒体经授权发布） 文 | 智械岛，作者 | 孟昭野（杭州） 近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道， MiniMax新开了具身智能方向岗位，优先面试来自特定头部具身本体厂候选人，在招岗位为具身智能方向的大模型算法工程师。 月之暗面则通过内推方式接触具身智能人才，暂未在公开渠道释放需求。 此前， DeepSeek就出现在宇树科技IPO战略配售名单里，后又被曝拟领投腾讯前科学家胡瀚创立的Winverse AI。据媒体报道， DeepSeek还 接触了前逐际动力人形基础模型负责人俞涛的创业团队。 MiniMax也与智元机器人达成合作，为智元提供文本到语音的全流程AI技术支持。月之暗面在9月份被曝出接触具身人才，之前还挂出过视觉、3D和Robotics方向的Agent评测实习岗位。 在具身智能的布局上，都从投资、合作或者人才接触走向了自建团队，招聘时都优先要真机经验，岗位都集中在 “",
+      "titleZh": "大模型越强，机器人的“大脑”越不值钱",
+      "summaryZh": "（本文作者为 智械岛，钛媒体经授权发布） 文 | 智械岛，作者 | 孟昭野（杭州） 近日，大模型企业密集招聘具身智能方向人才。 DeepSeek官网正式放出具身智能方向的招聘岗位，挂出的岗位包括多模态理解研究员和Agent数据策略工程师，工作方向覆盖数据、算法、具身智能、机器人仿真和真机验证。 根据《财经》报道， MiniMax新开了具身智能方向岗位，优先面试来自特定头部具身本体厂候选人，在招岗位为具身智能方向的大模型算法工程师。 月之暗面则通过内推方式接触具身智能人才，暂未在公开渠道释放需求。 此前， DeepSeek就出现在宇树科技IPO战略配售名单里，后又被曝拟领投腾讯前科学家胡瀚创立的Winverse AI。据媒体报道， DeepSeek还 接触了前逐际动力人形基础模型负责人俞涛的创业团队。 MiniMax也与智元机器人达成合作，为智元提供文本到语音的全流程AI技术支持。月之暗面在9月份被曝出接触具身人才，之前还挂出过视觉、3D和Robotics方向的Agent评测实习岗位。 在具身智能的布局上，都从投资、合作或者人才接触走向了自建团队，招聘时都优先要真机经验，岗位都集中在 “",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8229539.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T08:01:34.000Z",
+      "author": "智械岛",
+      "tags": [
+        "research",
+        "投稿",
+        "Agent"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "eb725a415862e7423d",
+      "titleOriginal": "Quoting Lawrence Lessig",
+      "summaryOriginal": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them. So why don’t ordinary people get the same privilege? [...] Or at least if we are, as a culture, going to start sha",
+      "titleZh": "引用劳伦斯·莱西格的话",
+      "summaryZh": "关键在于，我们生活在一个这样的社会中：各种各样的大人物不断利用他人来代笔、代为发言以及为发言做准备。我们所有人都已经适应了这种现实，不去理会这样一个事实，即作品并非完全由声称撰写该作品的人所写。我们都知道，这些重要人物有其他人为他们工作。那么，为什么普通人不能享有同样的特权呢？[...] 或者至少，如果我们作为一个文化群体，要开始……",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-05T06:14:18.000Z",
+      "author": "",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "30db1fb74498ce38e0",
+      "titleOriginal": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+      "summaryOriginal": "在长达三百五十年的时间里，「Computer」在英文里指代的一直是人。 其中两百年，它是个正经职业头衔，专门称呼伏案手算天文历表、航海星图和弹道轨迹的计算员。上世纪四十年代中期，摄影师贝伦妮丝·阿博特拍下女工程师手工给 IBM 庞然大物接线的照片，到 1946 年第一台通用电子数字计算机 ENIAC 才问世。 中文当年把它意译为「电脑」，在当下看来反倒比英文原词贴切了。 2026 年 Agent 彻底爆发，电脑里的干活主力开始换成 AI 。年初「龙虾」走红后，不少人手里的机器有一大半时间都在给 AI 用。人去开会、出差，后台的 Agent 照常搜资料、写代码、改表格。 尽管今年内存涨价让电脑价格飞涨，但 Mac mini 这类主机还是成了硬通货。库克在财报电话会上都说，用户买它当 AI 主机的速度超出了预期。 以前买电脑只看自己顺不顺手，现在大家考虑更多的是，给 AI 配一台更好的电脑。 不过问题也没全解决，单买一台 48GB 内存主机动辄几万，得全天开机供着。将就跑在轻薄本上，风扇狂转、抢夺光标不说，出差路上合盖塞进背包，跑了一半的任务当场断线。 最近爱范儿发现我终于可以有新的选择，",
+      "titleZh": "每天不到一块给 AI 钱单独开个工位，终于不用和它抢鼠标了",
+      "summaryZh": "在长达三百五十年的时间里，「Computer」在英文里指代的一直是人。 其中两百年，它是个正经职业头衔，专门称呼伏案手算天文历表、航海星图和弹道轨迹的计算员。上世纪四十年代中期，摄影师贝伦妮丝·阿博特拍下女工程师手工给 IBM 庞然大物接线的照片，到 1946 年第一台通用电子数字计算机 ENIAC 才问世。 中文当年把它意译为「电脑」，在当下看来反倒比英文原词贴切了。 2026 年 Agent 彻底爆发，电脑里的干活主力开始换成 AI 。年初「龙虾」走红后，不少人手里的机器有一大半时间都在给 AI 用。人去开会、出差，后台的 Agent 照常搜资料、写代码、改表格。 尽管今年内存涨价让电脑价格飞涨，但 Mac mini 这类主机还是成了硬通货。库克在财报电话会上都说，用户买它当 AI 主机的速度超出了预期。 以前买电脑只看自己顺不顺手，现在大家考虑更多的是，给 AI 配一台更好的电脑。 不过问题也没全解决，单买一台 48GB 内存主机动辄几万，得全天开机供着。将就跑在轻薄本上，风扇狂转、抢夺光标不说，出差路上合盖塞进背包，跑了一半的任务当场断线。 最近爱范儿发现我终于可以有新的选择，",
+      "translated": true,
+      "url": "https://www.ifanr.com/1698821",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T04:00:48.000Z",
+      "author": "樊 尔",
+      "tags": [
+        "launch",
+        "软件",
+        "Muse",
+        "TeleAgent",
+        "中国电信"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "9b3b06ec472981d9c3",
+      "titleOriginal": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "summaryOriginal": "Jared Kaplan has published Anthropic’s pretraining-loss curve , from Claude 1 through three unreleased internal models. Two weeks ago we ended our coverage of OpenAI’s curve noting that the success of this pacing metric hinged on whether Anthropic would join in. Well, now it has. Full-size chart from Anthropic Unlike MAI, who used OpenAI’s test set with permission, Anthropic used its own codebase, so you cannot put the two curves on the same scale. However, they are “close enough”. Anthropic doe",
+      "titleZh": "[AI新闻] Anthropic与OpenAI和MAI一道展示其预训练曲线。",
+      "summaryZh": "Jared Kaplan发布了Anthropic的预训练损失曲线，涵盖从Claude 1到三个未发布的内部模型。两周前，我们结束了对OpenAI曲线的报道，指出这一进度指标的成功与否取决于Anthropic是否会加入。现在，Anthropic加入了。Anthropic提供的全尺寸图表。与经许可使用OpenAI测试集的MAI不同，Anthropic使用了自己的代码库，因此您无法将两条曲线放在同一尺度上。然而，它们“足够接近”。Anthropic",
+      "translated": true,
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "sourceId": "latentspace",
+      "sourceName": "Latent Space",
+      "sourceSite": "https://www.latent.space/",
+      "sourceColor": "#7357ff",
+      "lang": "en",
+      "publishedAt": "2026-12-05T02:53:58.000Z",
+      "author": "swyx .ai",
+      "tags": [
+        "analysis",
+        "ainews: weekday roundups"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "3c6b390a01abb0a102",
+      "titleOriginal": "用了 AI 之后，我变得不幸福了",
+      "summaryOriginal": "AI 越来越强了，但年轻人对自己的能力，却越来越没有信心了。 我确实怀念自己写代码的日子，但现在已经没有回头路了，历史的车轮就是这样滚滚向前的。 这句话来自一位普通的 Claude 用户。在 Anthropic 最新发布的《幸福感与 AI 使用》研究报告里，研究员给这句话打上了一个「认命感」的标签，表示不那么幸福。 图｜https://www.anthropic.com/research/wellbeing-ai-use 今年三月，Anthropic 邀请了约 2000 名 Claude 用户，用自家的 AI 访谈工具对他们进行了一场深度的问卷调查与对话，并在六个月后的 9 月，对其中 624 人进行了追踪回访。 他们试图测量 生活满意度、能力自信、自我认知和人际关系 这四个维度，来衡量 AI 是不是真的给我们带来了幸福。 结果发现，受访者对自身能力的评价出现了显著下降，其中降幅最大的是 18–24 岁的年轻人，达到了整体平均降幅的三倍。 图｜3 月到 9 月，参与者对自身能力的感受变化，其中 18 至 24 岁人群的降幅最大。 而在关于技能变化的访谈中， 25% 的年轻人提到，自从开",
+      "titleZh": "用了 AI 之后，我变得不幸福了",
+      "summaryZh": "AI 越来越强了，但年轻人对自己的能力，却越来越没有信心了。 我确实怀念自己写代码的日子，但现在已经没有回头路了，历史的车轮就是这样滚滚向前的。 这句话来自一位普通的 Claude 用户。在 Anthropic 最新发布的《幸福感与 AI 使用》研究报告里，研究员给这句话打上了一个「认命感」的标签，表示不那么幸福。 图｜https://www.anthropic.com/research/wellbeing-ai-use 今年三月，Anthropic 邀请了约 2000 名 Claude 用户，用自家的 AI 访谈工具对他们进行了一场深度的问卷调查与对话，并在六个月后的 9 月，对其中 624 人进行了追踪回访。 他们试图测量 生活满意度、能力自信、自我认知和人际关系 这四个维度，来衡量 AI 是不是真的给我们带来了幸福。 结果发现，受访者对自身能力的评价出现了显著下降，其中降幅最大的是 18–24 岁的年轻人，达到了整体平均降幅的三倍。 图｜3 月到 9 月，参与者对自身能力的感受变化，其中 18 至 24 岁人群的降幅最大。 而在关于技能变化的访谈中， 25% 的年轻人提到，自从开",
+      "translated": true,
+      "url": "https://www.ifanr.com/1698631",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T02:03:35.000Z",
+      "author": "张子豪",
+      "tags": [
+        "research",
+        "公司",
+        "Anthropic",
+        "Claude",
+        "Claude Code"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b60826091ad0e17ec9",
+      "titleOriginal": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summaryOriginal": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "titleZh": "在新的SEC备案文件中，随着对黄仁勋的调查仍在继续，Nvidia将矛头指向了自己的高管。",
+      "summaryZh": "该公司在解释季度报告为何逾期时指出，“高层基调”存在问题。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-05T01:29:08.000Z",
+      "author": "Julie Bort",
+      "tags": [
+        "news",
+        "TC",
+        "AI",
+        "nvidia",
+        "Jensen Huang"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "14dacce0761f9bd8b2",
       "titleOriginal": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
@@ -259,7 +688,7 @@
     {
       "id": "54a098889bfe9196aa",
       "titleOriginal": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "summaryOriginal": "When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happens once the labs are training against the same public tests everyone uses to judge progress. In Intelligence Index v5 , 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science",
+      "summaryOriginal": "When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@_micah_h) and George Cameron (@grmcameron) what happens once the labs are training against the same public tests everyone uses to judge progress. In Intelligence Index v5 , 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, know",
       "titleZh": "人工智能分析 v5 幕后：人工智能排行榜是如何重建的",
       "summaryZh": "我们第一次在节目中讨论Artificial Analysis时，谈到了悉尼的一个副业项目是如何成为一个排行榜的，工程师们每次发布新模型时都会查看这个排行榜。在这次的再次访谈中，我们询问了联合创始人Micah Hill-Smith (@micahhsmith)和George Cameron (@georgecameron)，当实验室使用每个人都用来判断进展的相同公开测试进行训练时，会发生什么情况。在智能指数v5中，60%的权重来自使用私有测试集或留存答案的评估。编程、科学",
       "translated": true,
@@ -350,9 +779,9 @@
       "id": "8339a48e48e5f981be",
       "titleOriginal": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
       "summaryOriginal": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are running at 15 times last year's pace. The article Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model appeared first on The Decoder .",
-      "titleZh": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "阿里巴巴的Qwen3.8-27B成为Hugging Face上最受欢迎的模型",
+      "summaryZh": "Hugging Face的秋季报告显示，在基准测试中，开源模型落后于专有模型两到五个月。该平台上最受欢迎的五个模型中，目前有三个来自中国，其中阿里巴巴的Qwen3.8-27B排名第一。9月份，编码代理创建了七分之一的新代码库，机器人数据集的上传速度是去年的15倍。文章《阿里巴巴的Qwen3.8-27B成为Hugging Face上最受欢迎的模型》最初发表在The Decoder上。",
+      "translated": true,
       "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
       "sourceId": "thedecoder",
       "sourceName": "The Decoder",
@@ -822,9 +1251,9 @@
       "id": "aa025cafc9a44e3d98",
       "titleOriginal": "AI Kids Toys Are Close to Extinction This Christmas",
       "summaryOriginal": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-      "titleZh": "AI Kids Toys Are Close to Extinction This Christmas",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "人工智能儿童玩具今年圣诞节濒临灭绝",
+      "summaryZh": "人工智能玩具制造商的节日气氛所剩无几：它们的产品已从亚马逊下架，很快将在纽约和加利福尼亚被禁售，并正在转向老年人市场。",
+      "translated": true,
       "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
       "sourceId": "wired",
       "sourceName": "WIRED AI",
@@ -869,9 +1298,9 @@
       "id": "29c0bcb090907fa38c",
       "titleOriginal": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
       "summaryOriginal": "Alibaba’s Qwen team has released Qwen4-35B-A3B , the first open-weight model in the Qwen4 family . Weights are on Hugging Face and ModelScope under Apache 2.0. Qwen4-35B-A3B is an open-weight MoE model that activates about 3B parameters per token. It reads text, images and video, with a native context of 1,048,576 tokens. TL;DR Size: 35B main parameters, 3B active per token. Hugging Face counts about 3.8B active and about 56B total with n-gram tables. Native 1M context. Runs on: 1 GPU when quant",
-      "titleZh": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "阿里巴巴发布Qwen4-35B-A3B：具有100万上下文的开放权重MoE模型",
+      "summaryZh": "阿里巴巴的Qwen团队发布了Qwen4-35B-A3B ，这是Qwen4系列中的首个开放权重模型。权重在 Hugging Face 和 ModelScope 上，采用 Apache 2.0 许可。Qwen4-35B-A3B 是一款开放权重的 MoE 模型，每个 token 激活约 30 亿个参数。它可以读取文本、图像和视频，原生上下文为 1,048,576 个 token。TL;DR 大小：350亿个主参数，每个token有30亿个激活参数。Hugging Face 统计的活跃参数约为 38 亿个，加上 n-gram 表，总参数约为 560 亿个。原生 100 万上下文。运行环境：量化时 1 个 GPU",
+      "translated": true,
       "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/",
       "sourceId": "marktechpost",
       "sourceName": "MarkTechPost",
@@ -916,9 +1345,9 @@
       "id": "7901b19618404e2b26",
       "titleOriginal": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
       "summaryOriginal": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-      "titleZh": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "人工智能生成的数学问题重重。人类正试图用人工智能来解决这个问题",
+      "summaryZh": "研究人员创建了一个名为HumanLean的系统，该系统可以对人工智能的数学解题过程进行事实核查，并确保人类能够轻松理解这些解题过程。",
+      "translated": true,
       "url": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
       "sourceId": "wired",
       "sourceName": "WIRED AI",
@@ -1120,9 +1549,9 @@
       "id": "499e7c15b6e1998e2f",
       "titleOriginal": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
       "summaryOriginal": "Google has released MedGemma 2 , which it calls its most advanced open model for health AI developers. MedGemma 2 is an open medical model family from Google, built on Gemma 4, that reads clinical text, images, and records and calls tools. It ships in 2 sizes: a 26B Mixture-of-Experts model for servers and a compact E4B model for phones and laptops. The practical shift is from medical Q&A to agentic workflows. Think FHIR record queries, guideline-based score code, and answers that cite their sou",
-      "titleZh": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "Google AI发布MedGemma 2：一款具备工具调用功能的开放式医疗AI模型",
+      "summaryZh": "Google 推出了 MedGemma 2 ，称其为面向医疗保健人工智能开发人员的最先进的开源模型。MedGemma 2 是 Google 推出的一个基于 Gemma 4 的开放式医疗模型系列，能够读取临床文本、图像和记录，并调用工具。该模型提供2种规模：面向服务器的260亿参数混合专家模型，以及面向手机和笔记本电脑的紧凑型40亿参数模型。在实践中，这一转变是从医疗问答转向代理工作流。想想FHIR记录查询、基于指南的评分代码以及引用来源的答案。",
+      "translated": true,
       "url": "https://www.marktechpost.com/2026/12/04/google-medgemma-2-open-medical-model/",
       "sourceId": "marktechpost",
       "sourceName": "MarkTechPost",
@@ -11054,432 +11483,6 @@
       ],
       "category": "research",
       "readingMinutes": 2
-    },
-    {
-      "id": "c0f2de19f05669ce83",
-      "titleOriginal": "42 state AGs are trying to stop Character.AI from selling users’ chats",
-      "summaryOriginal": "A coalition of 42 state attorneys general is trying to prevent Character.AI from selling off user data as it navigates Chapter 11 bankruptcy proceedings. In a deluge of nearly identical press releases, the various AGs accuse the company of planning to auction off \"the private chat histories of more than 21 million U.S. accounts - more than 2.1 million of them registered to minors - with no safeguards for the people whose conversations are being sold.\" In October, Character.AI filed for bankruptc",
-      "titleZh": "42个州的总检察长正试图阻止Character.AI出售用户的聊天记录",
-      "summaryZh": "42个州的总检察长组成联盟，正试图阻止Character.AI在进行第11章破产程序期间出售用户数据。在大量几乎相同的新闻稿中，多位州总检察长指控该公司计划拍卖“超过2100万个美国账户的私人聊天记录——其中超过210万个账户由未成年人注册——且对聊天记录被出售的用户没有任何保障措施”。10月，Character.AI申请破产。",
-      "translated": true,
-      "url": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-11-26T09:54:40.000Z",
-      "author": "Terrence O’Brien",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "feb347ceac9acf6c2c",
-      "titleOriginal": "ChatGPT即将到来的大更新，为何让老用户集体破防",
-      "summaryOriginal": "ChatGPT 真要变成 WorkGPT 了。 昨天，OpenAI 宣布开始向部分 ChatGPT Pro 用户推送整合后的 Chat 和 Work 体验，却引发了不少付费用户的不满，甚至有人扬言退订。 根据 OpenAI 官方文档，从今年 12 月开始，Plus、Pro 和 Business 用户的高级推理对话、Work 智能体任务以及 Codex 编程任务将共享使用额度，仅 Instant 即时聊天模式不受影响。 图｜OpenAI 官方博客， https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits 按照 OpenAI 的说法，部分重度用户可能会更快达到使用上限。会员费一分没涨，但高级推理、编程和 Agent 任务之间，已经开始争夺同一份算力资源。 Chat 和 Work 合并，网友真正关心的是 Token 单从产品设计来看，Chat 和 Work 的合并其实不难理解。 随着 AI Agent 能力不断增强，日常聊天和工作任务的边界越来越模糊。用户可能刚刚和 C",
-      "titleZh": "ChatGPT即将到来的大更新，为何让老用户集体破防",
-      "summaryZh": "ChatGPT 真要变成 WorkGPT 了。 昨天，OpenAI 宣布开始向部分 ChatGPT Pro 用户推送整合后的 Chat 和 Work 体验，却引发了不少付费用户的不满，甚至有人扬言退订。 根据 OpenAI 官方文档，从今年 12 月开始，Plus、Pro 和 Business 用户的高级推理对话、Work 智能体任务以及 Codex 编程任务将共享使用额度，仅 Instant 即时聊天模式不受影响。 图｜OpenAI 官方博客， https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits 按照 OpenAI 的说法，部分重度用户可能会更快达到使用上限。会员费一分没涨，但高级推理、编程和 Agent 任务之间，已经开始争夺同一份算力资源。 Chat 和 Work 合并，网友真正关心的是 Token 单从产品设计来看，Chat 和 Work 的合并其实不难理解。 随着 AI Agent 能力不断增强，日常聊天和工作任务的边界越来越模糊。用户可能刚刚和 C",
-      "translated": true,
-      "url": "https://www.ifanr.com/1695589",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T09:51:52.000Z",
-      "author": "山宗",
-      "tags": [
-        "launch",
-        "AIGC",
-        "AI",
-        "ChatGPT",
-        "Claude"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ec18c1554498514164",
-      "titleOriginal": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-      "summaryOriginal": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。 查看全文",
-      "titleZh": "App+1｜Agora：开源、易用、好用，给 Android 用户的 LLM 聊天工具",
-      "summaryZh": "如果你在通过 API 调用你喜欢的大模型，希望它们能像 Kimi 等商业 AI 客户端那样用着顺手，那 Agora 就是为你而来的。相信我，Agora 不会让你失望。 查看全文",
-      "translated": true,
-      "url": "https://sspai.com/post/116773",
-      "sourceId": "sspai",
-      "sourceName": "少数派",
-      "sourceSite": "https://sspai.com/",
-      "sourceColor": "#d71920",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T09:30:00.000Z",
-      "author": "爱拼安小匠",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d5ecc6c4445cdd6cf2",
-      "titleOriginal": "基金市场概况与资产配置观点（11.16—11.22）",
-      "summaryOriginal": "一、市场概况 （一）宏观市场总览 海外市场方面，11月18日10月会议纪要显示几乎所有官员认为未来数月进一步加息合适、部分提出单次可超25个基点，12月加息25个基点定价升至92.7%、50个基点7.3%。10年期美债由5.15%回落至5.046%（&minus;10.4bp），但盈亏平衡通胀&minus;8bp、实际利率仅&minus;3bp至2.88%；美元指数103.895创19个月新高。英伟达财报超预期仍六连跌，布伦特92.68、一周&minus;3.75%。 国内市场方面，10月规上工增+4.8%、社零+0.4%、1至10月固投&minus;8.1%，内需三条同时走弱；出口+28.7%、进口+34.7%，顺差1052.8亿美元，连续六个月两位数，M1回升至4.4%。PPI高点落在10月（+5.7%），CPI+0.7%、核心+0.8%双降；11月上旬生产资料50种里32种下跌。11月20日LPR连续第18个月不变（1年期3.0%、5年期以上3.5%），单日净回笼6880亿元而隔夜Shibor1.2612%，资金面转松。A股超5200只个股下跌、红利创历史新高，10年期国债1.5",
-      "titleZh": "基金市场概况与资产配置观点（11.16—11.22）",
-      "summaryZh": "一、市场概况 （一）宏观市场总览 海外市场方面，11月18日10月会议纪要显示几乎所有官员认为未来数月进一步加息合适、部分提出单次可超25个基点，12月加息25个基点定价升至92.7%、50个基点7.3%。10年期美债由5.15%回落至5.046%（&minus;10.4bp），但盈亏平衡通胀&minus;8bp、实际利率仅&minus;3bp至2.88%；美元指数103.895创19个月新高。英伟达财报超预期仍六连跌，布伦特92.68、一周&minus;3.75%。 国内市场方面，10月规上工增+4.8%、社零+0.4%、1至10月固投&minus;8.1%，内需三条同时走弱；出口+28.7%、进口+34.7%，顺差1052.8亿美元，连续六个月两位数，M1回升至4.4%。PPI高点落在10月（+5.7%），CPI+0.7%、核心+0.8%双降；11月上旬生产资料50种里32种下跌。11月20日LPR连续第18个月不变（1年期3.0%、5年期以上3.5%），单日净回笼6880亿元而隔夜Shibor1.2612%，资金面转松。A股超5200只个股下跌、红利创历史新高，10年期国债1.5",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8219229.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T09:14:18.000Z",
-      "author": "Barrons巴伦",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "cc3cb70613a71bdf2b",
-      "titleOriginal": "最需要Personal Agent的，是开始健忘的中年人",
-      "summaryOriginal": "（本文作者为 山农下山，钛媒体经授权发布） 文 | 山农下山 01 看到豆包Personal Agent“小豆”展开公测的那一刻，我马上去搞了份邀请码。 不只是出于研究AI产品的需要，中年人的日常，实在太需要一位能办事的Personal Agent了。 工作、孩子、老人，这三项带来的任务量，严重消耗了我的脑容量——关于“自我”的需求往往被排在更靠后的位置，即使在某些深夜觉醒，感慨要对自己好一点，睡一觉醒来，就又忘了。 “忘了”，中年人都熟悉这个词。 我家最近经常上演的对话是这样的：“你提醒我明天要做***事情。”“办不到。我也记不住。” 于是，在我们的日程计划表里，年度体检从春天拖到了现在、摩托车年检过期已经无法上路。去年春节要出远门，我“聪明”地把一块手表放在某件衣服里包起来藏进衣柜。自此我就再也没有见到过它。 在医学上，这是人到中年后出现的主观认知下降。如果切换成计算机的视角就是：中年脑子里跑着更多进程，内存告急，服务器更新跟不上，卡BUG就成为日常。 足够成功的中年人此时会雇佣一位个人秘书，普通的中年人只能想办法去搞个Personal Agent。 因为这是距离个人助理最近的AI",
-      "titleZh": "最需要Personal Agent的，是开始健忘的中年人",
-      "summaryZh": "（本文作者为 山农下山，钛媒体经授权发布） 文 | 山农下山 01 看到豆包Personal Agent“小豆”展开公测的那一刻，我马上去搞了份邀请码。 不只是出于研究AI产品的需要，中年人的日常，实在太需要一位能办事的Personal Agent了。 工作、孩子、老人，这三项带来的任务量，严重消耗了我的脑容量——关于“自我”的需求往往被排在更靠后的位置，即使在某些深夜觉醒，感慨要对自己好一点，睡一觉醒来，就又忘了。 “忘了”，中年人都熟悉这个词。 我家最近经常上演的对话是这样的：“你提醒我明天要做***事情。”“办不到。我也记不住。” 于是，在我们的日程计划表里，年度体检从春天拖到了现在、摩托车年检过期已经无法上路。去年春节要出远门，我“聪明”地把一块手表放在某件衣服里包起来藏进衣柜。自此我就再也没有见到过它。 在医学上，这是人到中年后出现的主观认知下降。如果切换成计算机的视角就是：中年脑子里跑着更多进程，内存告急，服务器更新跟不上，卡BUG就成为日常。 足够成功的中年人此时会雇佣一位个人秘书，普通的中年人只能想办法去搞个Personal Agent。 因为这是距离个人助理最近的AI",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8218302.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T09:05:48.000Z",
-      "author": "山农下山",
-      "tags": [
-        "research",
-        "投稿",
-        "Agent"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b67cfcb4e211dd4354",
-      "titleOriginal": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-      "summaryOriginal": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。 查看全文",
-      "titleZh": "论文作图不求人，用 ChatGPT 和 Keynote 免费搞定机理图",
-      "summaryZh": "在 AI 工具玲琅满目的今天，用各种方法「写」出一篇论文已经不算难事。但有一个环节依然很让人头疼——论文里的机理图。 查看全文",
-      "translated": true,
-      "url": "https://sspai.com/post/119563",
-      "sourceId": "sspai",
-      "sourceName": "少数派",
-      "sourceSite": "https://sspai.com/",
-      "sourceColor": "#d71920",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T07:00:00.000Z",
-      "author": "胡拉图说",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "9a5f91905dabf645c1",
-      "titleOriginal": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-      "summaryOriginal": "sqlite3_rsync: Database Remote-Copy Tool For SQLite This additional SQLite tool has been around for a while now - it was added as \"experimental\" in SQLite 3.47.0 in October 2024 and enhanced in SQLite 3.50.0 in May 2025 . It was only today that I understood one of its most attractive characteristics. Normally, if you want to grab a snapshot copy of a SQLite database, you need to use either the backup API or VACUUM INTO . In both cases you need enough disk space to create a duplicate copy of your",
-      "titleZh": "sqlite3_rsync：SQLite 数据库远程复制工具",
-      "summaryZh": "sqlite3_rsync：SQLite 数据库远程复制工具这个额外的 SQLite 工具已经存在一段时间了——它于 2024 年 10 月在 SQLite 3.47.0 中作为“实验性”功能添加，并于 2025 年 5 月在 SQLite 3.50.0 中得到增强。直到今天，我才明白它最吸引人的一个特点。通常，如果你想获取 SQLite 数据库的快照副本，则需要使用备份 API 或 VACUUM INTO。在这两种情况下，您都需要有足够的磁盘空间来创建",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-11-26T06:08:25.000Z",
-      "author": "",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7822140280bf26363e",
-      "titleOriginal": "The New York Times warns photographers not to update Photoshop over AI features",
-      "summaryOriginal": "My comment on The New York Times warns photographers not to update Photoshop over AI features — Hacker News. I had a NYT photographer take my picture at my home earlier this year (for a story about Moltbook, oddly enough). At one point I asked if they could fix things up if I had a stain on my shirt and they said absolutely not - they present photographs as they were taken, with cropping and balancing applied but no edits beyond that. He did spend a bunch of time trying to find the best possible",
-      "titleZh": "《纽约时报》警告摄影师不要更新 Photoshop 的 AI 功能",
-      "summaryZh": "我在《纽约时报》上的评论提醒摄影师不要为了AI功能而更新Photoshop——Hacker News。今年早些时候，我请了一位《纽约时报》的摄影师到我家给我拍照（很奇怪，是为了一篇关于Moltbook的文章）。有一次，我问他们如果我的衬衫上有污渍，他们能不能修一下，他们说绝对不行——他们展示的照片就是拍摄时的样子，只进行了裁剪和平衡处理，除此之外不做任何编辑。他确实花了很多时间来寻找最佳方案。",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-11-26T05:08:46.000Z",
-      "author": "",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "823c7867c41c98ab11",
-      "titleOriginal": "“得Agent开发者，得天下”，70+技术大咖共探AI技术演进与生态变革，2026奇点智能技术大会圆满收官！",
-      "summaryOriginal": "11 月 20-21 日，由 CSDN 与奇点智能研究院联合主办的「2026 奇点智能技术大会」与「2026 C++ 及系统软件技术大会」在北京万达文华酒店成功举办。 大会现场气氛热烈，两份年度研究报告重磅发布，来自产学研界的 70+技术大咖齐聚一堂，围绕大模型、AI 智能体生态、RSI、AI Infra、具身智能、AI 原生软件研发等前沿方向，分享最新研究成果与产业实践。从下一代 AI 技术的演进方向，到智能体对软件研发和开发者生态的重塑；从算力基础设施的架构升级，到 AI 在真实业务场景中的落地，丰富的议题吸引了众多开发者到场。会场内座无虚席，台下听众认真聆听、记录要点，演讲间隙和茶歇时间，不少人还围绕技术细节与嘉宾展开交流。前沿研究与产业实践在这里交汇，思想碰撞与技术探讨贯穿大会始终。 从现场讨论的热点不难发现，开发者们关心的已经不只是 AI 能做什么，更在思考如何让它真正承担复杂任务、持续积累能力，并在真实业务与工程环境中稳定运行。AI 的下一轮竞争，显然不再局限于模型能力本身，而是延伸到了支撑其落地的整个技术体系。 2026奇点智能技术大会现场 重磅发布！奇点智能研究院两大年",
-      "titleZh": "“得Agent开发者，得天下”，70+技术大咖共探AI技术演进与生态变革，2026奇点智能技术大会圆满收官！",
-      "summaryZh": "11 月 20-21 日，由 CSDN 与奇点智能研究院联合主办的「2026 奇点智能技术大会」与「2026 C++ 及系统软件技术大会」在北京万达文华酒店成功举办。 大会现场气氛热烈，两份年度研究报告重磅发布，来自产学研界的 70+技术大咖齐聚一堂，围绕大模型、AI 智能体生态、RSI、AI Infra、具身智能、AI 原生软件研发等前沿方向，分享最新研究成果与产业实践。从下一代 AI 技术的演进方向，到智能体对软件研发和开发者生态的重塑；从算力基础设施的架构升级，到 AI 在真实业务场景中的落地，丰富的议题吸引了众多开发者到场。会场内座无虚席，台下听众认真聆听、记录要点，演讲间隙和茶歇时间，不少人还围绕技术细节与嘉宾展开交流。前沿研究与产业实践在这里交汇，思想碰撞与技术探讨贯穿大会始终。 从现场讨论的热点不难发现，开发者们关心的已经不只是 AI 能做什么，更在思考如何让它真正承担复杂任务、持续积累能力，并在真实业务与工程环境中稳定运行。AI 的下一轮竞争，显然不再局限于模型能力本身，而是延伸到了支撑其落地的整个技术体系。 2026奇点智能技术大会现场 重磅发布！奇点智能研究院两大年",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8217882.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T03:55:49.000Z",
-      "author": "小钛的朋友圈",
-      "tags": [
-        "guide",
-        "Agent"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f973f65a01de8d9faa",
-      "titleOriginal": "我用AI做了一张两千年的中国历史地图",
-      "summaryOriginal": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。 查看全文",
-      "titleZh": "我用AI做了一张两千年的中国历史地图",
-      "summaryZh": "希望这张地图，能陪更多人走一遍故纸堆里的万里江山。 查看全文",
-      "translated": true,
-      "url": "https://sspai.com/post/117510",
-      "sourceId": "sspai",
-      "sourceName": "少数派",
-      "sourceSite": "https://sspai.com/",
-      "sourceColor": "#d71920",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T03:13:53.000Z",
-      "author": "DeanChen",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "edaec48bf1a84849dc",
-      "titleOriginal": "小米三季报：手机开始高端化，汽车还没走出亏损",
-      "summaryOriginal": "（本文作者为 厚雪商业，钛媒体经授权发布） 文 | 厚雪商业 11月24日，小米集团公布2026年第三季度财报。 1072.4亿元营收，同比下降5.2%；经调整净利润48.84亿元，同比下降56.8%。这是一份不太好看的成绩单。 但比利润下滑更值得关注的，是小米两条核心业务正在走向不同的方向：手机平均售价创下历史新高，高端化战略继续推进；汽车业务已经形成规模，却出现收入下滑，盈利压力依然存在。 与此同时，小米还在持续投入AI、自研芯片和机器人。第三季度研发费用达到92亿元，前三季度累计274亿元，同比增长16.5%。 手机、汽车、AI，三条业务线处于三个不同的发展阶段。手机要守住利润，汽车要证明盈利能力，AI和机器人则需要时间兑现。 雷军面临的真正考题是：小米能不能在继续投入新业务的同时，让旧业务保持足够的造血能力？ 手机卖得更贵了，小米却没有赚得更多 先看手机业务。 第三季度，小米全球智能手机出货量约3070万台，手机业务收入456亿元，平均售价达到1486元，同比增长39.8%，创下历史新高。 这意味着，小米的高端化战略正在取得进展。 过去，小米手机最鲜明的标签是性价比。通过高配置",
-      "titleZh": "小米三季报：手机开始高端化，汽车还没走出亏损",
-      "summaryZh": "（本文作者为 厚雪商业，钛媒体经授权发布） 文 | 厚雪商业 11月24日，小米集团公布2026年第三季度财报。 1072.4亿元营收，同比下降5.2%；经调整净利润48.84亿元，同比下降56.8%。这是一份不太好看的成绩单。 但比利润下滑更值得关注的，是小米两条核心业务正在走向不同的方向：手机平均售价创下历史新高，高端化战略继续推进；汽车业务已经形成规模，却出现收入下滑，盈利压力依然存在。 与此同时，小米还在持续投入AI、自研芯片和机器人。第三季度研发费用达到92亿元，前三季度累计274亿元，同比增长16.5%。 手机、汽车、AI，三条业务线处于三个不同的发展阶段。手机要守住利润，汽车要证明盈利能力，AI和机器人则需要时间兑现。 雷军面临的真正考题是：小米能不能在继续投入新业务的同时，让旧业务保持足够的造血能力？ 手机卖得更贵了，小米却没有赚得更多 先看手机业务。 第三季度，小米全球智能手机出货量约3070万台，手机业务收入456亿元，平均售价达到1486元，同比增长39.8%，创下历史新高。 这意味着，小米的高端化战略正在取得进展。 过去，小米手机最鲜明的标签是性价比。通过高配置",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8217508.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T03:02:00.000Z",
-      "author": "厚雪商业",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "6bb2bb633848959517",
-      "titleOriginal": "ByteDance's Short-Video Platform Hongguo Forces Second-Tier Platforms to Bet on AI",
-      "summaryOriginal": "TMTPOST -- With the release of China's video platform Bilibili's Q3 financial report on Tuesday, the Q3 earnings season for second-tier internet companies officially came to an end. Looking only at Bilibili’s “grand finale” earnings report, it’s easy to get the illusion that the industry is warming up: in Q3, Bilibili’s revenue grew 8% year on year, with advertising revenue surging 20% and accounting for more than 80% of the quarter’s incremental revenue. Average daily time spent per user broke",
-      "titleZh": "ByteDance's Short-Video Platform Hongguo Forces Second-Tier Platforms to Bet on AI",
-      "summaryZh": "TMTPOST -- With the release of China's video platform Bilibili's Q3 financial report on Tuesday, the Q3 earnings season for second-tier internet companies officially came to an end. Looking only at Bilibili’s “grand finale” earnings report, it’s easy to get the illusion that the industry is warming up: in Q3, Bilibili’s revenue grew 8% year on year, with advertising revenue surging 20% and accounting for more than 80% of the quarter’s incremental revenue. Average daily time spent per user broke",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8218450.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T02:31:04.000Z",
-      "author": "Chelsea_Sun",
-      "tags": [
-        "launch",
-        "Video"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "cd797daa25a19c9418",
-      "titleOriginal": "Robotaxi 即将开启无人运营、机器人脱稿演讲，小鹏科技日迎来了自己的「奇点时刻」",
-      "summaryOriginal": "时间过得很快，一转眼又到了小鹏科技日，又到了人形机器人 IRON 走上舞台的时候。 去年在同一个舞台上，IRON 靠高度拟人的猫步惊艳全场，但面对争议，小鹏最后不得不剪开皮肤，自证里面没有藏着真人。 今年，IRON 依然惊艳，但它不再需要剪开皮肤证明自己了。 2026 小鹏科技日，人形机器人 IRON 依然是全场的王炸，这一次 IRON 全程没有人工遥控，独自走上舞台完成了中英文脱稿演讲。尽管 IRON 背后的大模型在面对提问时还有「抢话」的局促感，但这也进一步证明了 IRON 的亮相并不是被编排好的节目。 尽管没有发布什么新车，但小鹏的这场科技日的信息量极为庞大，不过总结起来，核心主线只有与一条：第二代 VLA 跑通之后，小鹏的智驾能力正在向外溢出。 小鹏的「Cybercab 时刻」 小鹏在最近多次强调了自己在欧洲的「巴黎时刻」。 今年 7 月起，搭载第二代 VLA 的小鹏 NGP 先后在德国、荷兰和法国完成本地泛化测试。11 月，小鹏在巴黎门店面向公众开放城区高阶智驾试乘，成为首家在欧洲开放这一体验的中国车企，目标 2027 年上半年开启全球首批交付。 在巴黎车展上，车展官方组织了",
-      "titleZh": "Robotaxi 即将开启无人运营、机器人脱稿演讲，小鹏科技日迎来了自己的「奇点时刻」",
-      "summaryZh": "时间过得很快，一转眼又到了小鹏科技日，又到了人形机器人 IRON 走上舞台的时候。 去年在同一个舞台上，IRON 靠高度拟人的猫步惊艳全场，但面对争议，小鹏最后不得不剪开皮肤，自证里面没有藏着真人。 今年，IRON 依然惊艳，但它不再需要剪开皮肤证明自己了。 2026 小鹏科技日，人形机器人 IRON 依然是全场的王炸，这一次 IRON 全程没有人工遥控，独自走上舞台完成了中英文脱稿演讲。尽管 IRON 背后的大模型在面对提问时还有「抢话」的局促感，但这也进一步证明了 IRON 的亮相并不是被编排好的节目。 尽管没有发布什么新车，但小鹏的这场科技日的信息量极为庞大，不过总结起来，核心主线只有与一条：第二代 VLA 跑通之后，小鹏的智驾能力正在向外溢出。 小鹏的「Cybercab 时刻」 小鹏在最近多次强调了自己在欧洲的「巴黎时刻」。 今年 7 月起，搭载第二代 VLA 的小鹏 NGP 先后在德国、荷兰和法国完成本地泛化测试。11 月，小鹏在巴黎门店面向公众开放城区高阶智驾试乘，成为首家在欧洲开放这一体验的中国车企，目标 2027 年上半年开启全球首批交付。 在巴黎车展上，车展官方组织了",
-      "translated": true,
-      "url": "https://www.ifanr.com/1695212",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T02:25:24.000Z",
-      "author": "陈世琛",
-      "tags": [
-        "launch",
-        "董车会",
-        "IRON 机器人",
-        "Robotaxi",
-        "具身智能"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "687dd32cd5607a3895",
-      "titleOriginal": "从聊天助手到主动Agent，字节和腾讯再次走上对立面",
-      "summaryOriginal": "（本文作者为 影子备忘录，钛媒体经授权发布） 文 | 影子备忘录 最近，字节旗下豆包推出的个人AI助理“小豆”开启邀请制公测，意外把腾讯微信此前内测的原生AI助手“小微”推到了聚光灯下。 尽管目前有媒体把两者用来比较，但就现在的发展情况而言，两者还没有真正进入正面竞争阶段。 它们更像是国内Personal Agent（个人智能体）发展过程中，两条不同路线的代表。 一条是字节正在尝试的独立主动Agent：AI不再只是等待用户提问，而是记住用户的习惯，持续跟进任务，甚至主动调用不同应用完成事务。 另一条是腾讯正在探索的生态内嵌Agent：AI扎根微信，在既有社交关系和服务体系中提供帮助，通过调用微信原生功能和小程序解决问题。 前者希望AI成为一个独立的个人服务中枢，后者希望AI成为微信生态的新型交互入口。 看起来都是AI助手，背后的产品哲学却并不相同。 而这场分歧，恰恰值得认真讨论。 一个想走出去，一个 想 留在生态里 先看小微。 微信小微最大的特点，是它没有选择成为一个独立的AI应用，而是直接嵌入微信。 用户可以通过文字或语音与它交流，让它调整微信设置、发送消息、调用小程序，甚至完成挂号",
-      "titleZh": "从聊天助手到主动Agent，字节和腾讯再次走上对立面",
-      "summaryZh": "（本文作者为 影子备忘录，钛媒体经授权发布） 文 | 影子备忘录 最近，字节旗下豆包推出的个人AI助理“小豆”开启邀请制公测，意外把腾讯微信此前内测的原生AI助手“小微”推到了聚光灯下。 尽管目前有媒体把两者用来比较，但就现在的发展情况而言，两者还没有真正进入正面竞争阶段。 它们更像是国内Personal Agent（个人智能体）发展过程中，两条不同路线的代表。 一条是字节正在尝试的独立主动Agent：AI不再只是等待用户提问，而是记住用户的习惯，持续跟进任务，甚至主动调用不同应用完成事务。 另一条是腾讯正在探索的生态内嵌Agent：AI扎根微信，在既有社交关系和服务体系中提供帮助，通过调用微信原生功能和小程序解决问题。 前者希望AI成为一个独立的个人服务中枢，后者希望AI成为微信生态的新型交互入口。 看起来都是AI助手，背后的产品哲学却并不相同。 而这场分歧，恰恰值得认真讨论。 一个想走出去，一个 想 留在生态里 先看小微。 微信小微最大的特点，是它没有选择成为一个独立的AI应用，而是直接嵌入微信。 用户可以通过文字或语音与它交流，让它调整微信设置、发送消息、调用小程序，甚至完成挂号",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8217934.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T01:59:00.000Z",
-      "author": "影子备忘录",
-      "tags": [
-        "launch",
-        "投稿",
-        "Agent"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "99e3ca665bfb96f745",
-      "titleOriginal": "豆包也要上餐桌",
-      "summaryOriginal": "（本文作者为 最话FunTalk，钛媒体经授权发布） 文 | 最话FunTalk，作者 | 魏霞 近日，抖音生活服务发生人事变动，据36氪报道，浦燕子不再担任抖音生活服务总裁，转任公司顾问，后续参与公益相关工作，相关职务由红果短剧负责人莫少君接任。 莫少君是90后，加入字节后陆续负责番茄畅听和红果短剧业务，这二者可以说是字节体系内最早吃到AI红利的板块。 而AI，绝对是今年字节最闪耀的明星。红果和豆包已成为新的流量明星产品，月活双双破4亿，在短剧和AI领域都拿下断层第一，众所周知，短剧的成绩，也受AI加成颇多。 所以，当其他大厂还在探索AI变现路径时，字节其实已经实现了AI带来的真实商业业绩。 目前来看，伴随着少壮派管理者莫少君的就任，抖音生服业务同样也开始向AI要业绩。 除早先开始的酒旅业务试水外，豆包已于日前上线“找店”功能，用地图可视化方式展示符合用户需求的店铺。 不止如此，《最话FunTalk》发现，豆包其实还悄悄出现抖音点餐码中，成为线下餐饮门店的AI服务员。 本地生活服务的战争，再次打回餐桌。 01 李兴是一家抖音本地生活服务商的负责人，他们公司的主要业务是推广抖音点餐二维",
-      "titleZh": "豆包也要上餐桌",
-      "summaryZh": "（本文作者为 最话FunTalk，钛媒体经授权发布） 文 | 最话FunTalk，作者 | 魏霞 近日，抖音生活服务发生人事变动，据36氪报道，浦燕子不再担任抖音生活服务总裁，转任公司顾问，后续参与公益相关工作，相关职务由红果短剧负责人莫少君接任。 莫少君是90后，加入字节后陆续负责番茄畅听和红果短剧业务，这二者可以说是字节体系内最早吃到AI红利的板块。 而AI，绝对是今年字节最闪耀的明星。红果和豆包已成为新的流量明星产品，月活双双破4亿，在短剧和AI领域都拿下断层第一，众所周知，短剧的成绩，也受AI加成颇多。 所以，当其他大厂还在探索AI变现路径时，字节其实已经实现了AI带来的真实商业业绩。 目前来看，伴随着少壮派管理者莫少君的就任，抖音生服业务同样也开始向AI要业绩。 除早先开始的酒旅业务试水外，豆包已于日前上线“找店”功能，用地图可视化方式展示符合用户需求的店铺。 不止如此，《最话FunTalk》发现，豆包其实还悄悄出现抖音点餐码中，成为线下餐饮门店的AI服务员。 本地生活服务的战争，再次打回餐桌。 01 李兴是一家抖音本地生活服务商的负责人，他们公司的主要业务是推广抖音点餐二维",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8217897.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T01:45:00.000Z",
-      "author": "最话FunTalk",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "beec713be0e80a693c",
-      "titleOriginal": "单卡3小时干翻128张卡7天：伯克利CoRL最佳论文把机器人训练成本砍掉1000倍",
-      "summaryOriginal": "伯克利给 机器人 圈扔了个“王炸”。本月中旬，CoRL 2026（机器人学习大会）在奥斯汀揭晓最佳论文奖，获奖工作来自UC Berkeley机器人天团（据Berkeley AI Research官方公告与CoRL官网）：Pieter Abbeel、Koushil Sreenath等团队联手，一作Qiayuan Liao。 CoRL是机器人学习领域的旗舰会议，最佳论文奖每年仅极少数论文能问鼎。这项工作由Roberto Horowitz、Pieter Abbeel、Koushil Sreenath三个实验室联合作战：Abbeel是强化学习与机器人交叉领域的元老级人物，他与Sreenath同为论文共同顾问；Sreenath作为共同作者的团队此前就产出过发表于Science Robotics的BeyondMimic，一作同样是Qiayuan Liao。是典型的Berkeley式“集团军”打法。 这项名为 SuperMimic 的研究干了一件听起来不太可能的事： 用 一块GPU训练3小时 ，打败了在 128块GPU上跑7天 的当前最强（SOTA）人形机器人全身控制器， GPU时直接砍掉1000倍",
-      "titleZh": "单卡3小时干翻128张卡7天：伯克利CoRL最佳论文把机器人训练成本砍掉1000倍",
-      "summaryZh": "伯克利给 机器人 圈扔了个“王炸”。本月中旬，CoRL 2026（机器人学习大会）在奥斯汀揭晓最佳论文奖，获奖工作来自UC Berkeley机器人天团（据Berkeley AI Research官方公告与CoRL官网）：Pieter Abbeel、Koushil Sreenath等团队联手，一作Qiayuan Liao。 CoRL是机器人学习领域的旗舰会议，最佳论文奖每年仅极少数论文能问鼎。这项工作由Roberto Horowitz、Pieter Abbeel、Koushil Sreenath三个实验室联合作战：Abbeel是强化学习与机器人交叉领域的元老级人物，他与Sreenath同为论文共同顾问；Sreenath作为共同作者的团队此前就产出过发表于Science Robotics的BeyondMimic，一作同样是Qiayuan Liao。是典型的Berkeley式“集团军”打法。 这项名为 SuperMimic 的研究干了一件听起来不太可能的事： 用 一块GPU训练3小时 ，打败了在 128块GPU上跑7天 的当前最强（SOTA）人形机器人全身控制器， GPU时直接砍掉1000倍",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8218079.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T01:43:00.000Z",
-      "author": "硅谷Tech news",
-      "tags": [
-        "research",
-        "主编精选文章",
-        "AGI",
-        "大模型"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "8956a8fbbeb70b07d9",
-      "titleOriginal": "A社曝光了一份AI整顿职场魔幻实录，请甩给你那位沉迷AI提效的老板",
-      "summaryOriginal": "凌晨 3 点，一位运营经理因为担心自己的职业前景而醒来。她向 Claude 提出了一个问题：「我该怎么让自己脱颖而出，好让 AI 没法把我干的活全包了？」 另一家公司里，一位高管发现员工不愿意告诉自己 AI 帮他们省下了多少时间，因为他们想拿每周省下来的 10 个小时去遛狗。 这两个故事都来自 Anthropic 最近发布的一份研究报告，他们对 58 家美国企业的员工和管理者进行了 66 次深度访谈，看看 AI 到底给职场带来了什么变化。 图｜https://www.anthropic.com/research/working-with-ai 从百年制造企业、律师事务所到 AI 原生创业公司，研究人员发现，随着 AI 越来越能干，员工和老板之间也出现了一个新的矛盾： AI 省下来的时间，到底该归谁，又应该如何与 AI 共事？ 职场的「新乱象」 在一些鼓吹 Tokenmaxxing 的公司里，AI 反倒给员工增加了负担。 报告记录了一种被称为「Claude 手榴弹」的职场现象，少数 AI 重度用户在获得效率暴增后，经常是随手就把长达 7 页、由 AI 生成的冗长指令丢给 IT 团队，又或",
-      "titleZh": "A社曝光了一份AI整顿职场魔幻实录，请甩给你那位沉迷AI提效的老板",
-      "summaryZh": "凌晨 3 点，一位运营经理因为担心自己的职业前景而醒来。她向 Claude 提出了一个问题：「我该怎么让自己脱颖而出，好让 AI 没法把我干的活全包了？」 另一家公司里，一位高管发现员工不愿意告诉自己 AI 帮他们省下了多少时间，因为他们想拿每周省下来的 10 个小时去遛狗。 这两个故事都来自 Anthropic 最近发布的一份研究报告，他们对 58 家美国企业的员工和管理者进行了 66 次深度访谈，看看 AI 到底给职场带来了什么变化。 图｜https://www.anthropic.com/research/working-with-ai 从百年制造企业、律师事务所到 AI 原生创业公司，研究人员发现，随着 AI 越来越能干，员工和老板之间也出现了一个新的矛盾： AI 省下来的时间，到底该归谁，又应该如何与 AI 共事？ 职场的「新乱象」 在一些鼓吹 Tokenmaxxing 的公司里，AI 反倒给员工增加了负担。 报告记录了一种被称为「Claude 手榴弹」的职场现象，少数 AI 重度用户在获得效率暴增后，经常是随手就把长达 7 页、由 AI 生成的冗长指令丢给 IT 团队，又或",
-      "translated": true,
-      "url": "https://www.ifanr.com/1691748",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T01:28:30.000Z",
-      "author": "张子豪",
-      "tags": [
-        "guide",
-        "公司",
-        "ai提效",
-        "ai职场调查",
-        "Anthropic"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "46b6b85a46fbdd425c",
-      "titleOriginal": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
-      "summaryOriginal": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。 查看全文",
-      "titleZh": "派早报：蔚来举办 2026 创新科技日、Tidal 将拒绝 AI 音乐等",
-      "summaryZh": "阿里千问 Go 开放免费代打电话服务、Sand.ai 发布视频生成模型 MAGI-2 等。 查看全文",
-      "translated": true,
-      "url": "https://sspai.com/post/119560",
-      "sourceId": "sspai",
-      "sourceName": "少数派",
-      "sourceSite": "https://sspai.com/",
-      "sourceColor": "#d71920",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T00:08:07.000Z",
-      "author": "少数派编辑部",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "16a77a6b6cbf7435b1",
-      "titleOriginal": "早报｜手机厂商集体下调明年出货目标，曝小米降幅达25%/小鹏悠游开启主驾无人载客/宕机后，微软进入「红色警报」",
-      "summaryOriginal": "存储涨价挤压手机厂商出货目标，曝小米明年拟下调 25% Counterpoint：2027 年全球智能手机出货量预计再降 6%，2028 年反弹 6% 半个多世纪的矩阵乘法难题，OpenAI 称答案是 2.25 小鹏 Robotaxi 在广州开启主驾无安全员载客体验 神舟二十四号与空间站完成对接，中国首次搭载外籍航天员飞行 理想汽车 2026 年 Q3 营收 288.34 亿元，经营与自由现金流转正 金山软件 Q3 办公收入增 16%、游戏降 25%，经调整归母净利润 3.01 亿元 亚马逊今年资本开支预计约 2200 亿美元，AWS 积压订单达 5780 亿美元 大型 Outlook 宕机后微软内部发布「Code Red」，定下 1 小时解决故障目标 AI 芯片带动基板扩产，FC-BGA 制造设备交期拉长至 30 个月 众擎 CEO 赵同阳：人形机器人量产后要过「三道关」 Genspark 推出 VoicePad 语音键盘 26.99 万元起，宝马首款国产新世代车型 iX3 上市并开始交付 腾讯公布混元 Hy4 flash 本地实测，64 GB 内存的 Mac mini 也能跑 Sa",
-      "titleZh": "早报｜手机厂商集体下调明年出货目标，曝小米降幅达25%/小鹏悠游开启主驾无人载客/宕机后，微软进入「红色警报」",
-      "summaryZh": "存储涨价挤压手机厂商出货目标，曝小米明年拟下调 25% Counterpoint：2027 年全球智能手机出货量预计再降 6%，2028 年反弹 6% 半个多世纪的矩阵乘法难题，OpenAI 称答案是 2.25 小鹏 Robotaxi 在广州开启主驾无安全员载客体验 神舟二十四号与空间站完成对接，中国首次搭载外籍航天员飞行 理想汽车 2026 年 Q3 营收 288.34 亿元，经营与自由现金流转正 金山软件 Q3 办公收入增 16%、游戏降 25%，经调整归母净利润 3.01 亿元 亚马逊今年资本开支预计约 2200 亿美元，AWS 积压订单达 5780 亿美元 大型 Outlook 宕机后微软内部发布「Code Red」，定下 1 小时解决故障目标 AI 芯片带动基板扩产，FC-BGA 制造设备交期拉长至 30 个月 众擎 CEO 赵同阳：人形机器人量产后要过「三道关」 Genspark 推出 VoicePad 语音键盘 26.99 万元起，宝马首款国产新世代车型 iX3 上市并开始交付 腾讯公布混元 Hy4 flash 本地实测，64 GB 内存的 Mac mini 也能跑 Sa",
-      "translated": true,
-      "url": "https://www.ifanr.com/1695128",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T00:02:57.000Z",
-      "author": "郑廷旭",
-      "tags": [
-        "launch",
-        "早报",
-        "宝马 iX3",
-        "小米",
-        "小鹏汽车"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11505,7 +11508,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 61
+      "count": 62
     },
     {
       "id": "theverge",
@@ -11513,7 +11516,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 36
+      "count": 35
     },
     {
       "id": "mittr",
@@ -11537,7 +11540,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 66
+      "count": 69
     },
     {
       "id": "marktechpost",
@@ -11553,7 +11556,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 25
+      "count": 24
     },
     {
       "id": "oneusefulthing",
@@ -11569,7 +11572,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 14
+      "count": 15
     },
     {
       "id": "ifanr",
@@ -11577,7 +11580,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 36
+      "count": 34
     },
     {
       "id": "sspai",
@@ -11585,7 +11588,7 @@
       "site": "https://sspai.com/",
       "lang": "zh",
       "color": "#d71920",
-      "count": 9
+      "count": 5
     },
     {
       "id": "tmtpost",
@@ -11593,7 +11596,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 110
+      "count": 109
     },
     {
       "id": "infoq",
@@ -11601,13 +11604,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 71
+      "count": 75
     }
   ],
   "stats": {
     "total": 500,
     "guides": 44,
-    "translated": 133,
+    "translated": 141,
     "sources": 15
   }
 }
