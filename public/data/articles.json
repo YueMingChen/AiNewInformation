@@ -1,6 +1,283 @@
 {
-  "generatedAt": "2026-12-04T17:06:34.427Z",
+  "generatedAt": "2026-12-05T01:04:28.231Z",
   "articles": [
+    {
+      "id": "14dacce0761f9bd8b2",
+      "titleOriginal": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "summaryOriginal": "特斯拉 FSD 正式入华，套件售价 6.4 万元 OpenAI 上市前拟优先做营收，ChatGPT 付费用户已超过 1 亿 Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 马斯克预计特斯拉人形机器人 2027 年四季度前后量产 五月天沉浸式演出上线咪咕视频 Vision 工信部规范云服务和算力计费，账单须列明用量及费用构成 一汽-大众确认大众 CC 停产 腾讯叫停员工 AI 额度试点，取消外部模型的比例上限 YouTube 将全 AI 歌曲移出订阅分成，歌手可要求移除声音仿冒 欧洲航天局拟启动自主载人航天的可行性研究 李想：具身智能要形成规模化经济价值，至少还需五年 阿里开源 Qwen4-35B-A3B，量化版可在单张显卡运行 群核科技升级 Aholo3D，模型补洞、拆件和分色可在同一工作台完成 阿里巴巴向科研人员开放「百慕大」，可复查模型推理过程 面壁智能开源 MiniCPM5-15B-A2.5B，提供手机和电脑量化版本 Google 搜索的 AI 模式加入 Gemini 4 Neon，付费用户可手动切换 腾讯混元公",
+      "titleZh": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
+      "summaryZh": "特斯拉 FSD 正式入华，套件售价 6.4 万元 OpenAI 上市前拟优先做营收，ChatGPT 付费用户已超过 1 亿 Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 马斯克预计特斯拉人形机器人 2027 年四季度前后量产 五月天沉浸式演出上线咪咕视频 Vision 工信部规范云服务和算力计费，账单须列明用量及费用构成 一汽-大众确认大众 CC 停产 腾讯叫停员工 AI 额度试点，取消外部模型的比例上限 YouTube 将全 AI 歌曲移出订阅分成，歌手可要求移除声音仿冒 欧洲航天局拟启动自主载人航天的可行性研究 李想：具身智能要形成规模化经济价值，至少还需五年 阿里开源 Qwen4-35B-A3B，量化版可在单张显卡运行 群核科技升级 Aholo3D，模型补洞、拆件和分色可在同一工作台完成 阿里巴巴向科研人员开放「百慕大」，可复查模型推理过程 面壁智能开源 MiniCPM5-15B-A2.5B，提供手机和电脑量化版本 Google 搜索的 AI 模式加入 Gemini 4 Neon，付费用户可手动切换 腾讯混元公",
+      "translated": true,
+      "url": "https://www.ifanr.com/1698837",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T00:28:37.000Z",
+      "author": "郑廷旭",
+      "tags": [
+        "research",
+        "早报",
+        "Anthropic",
+        "Apple Vision Pro",
+        "旅行青蛙"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "dde2fffd59d46fa32a",
+      "titleOriginal": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summaryOriginal": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "titleZh": "据报道，OpenAI的年化收入徘徊在500亿美元左右",
+      "summaryZh": "据报道，本季度的收入停滞不前，但该公司表示，其两款全新Frontier车型也存在计费问题，广告收入可能会有所改善。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-05T00:14:47.000Z",
+      "author": "Julie Bort",
+      "tags": [
+        "news",
+        "TC",
+        "AI",
+        "OpenAI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "94ed6855d64a8d10fd",
+      "titleOriginal": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "summaryOriginal": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-li",
+      "titleZh": "Talk Python：你好，Python 3.15，现在我们可以使用3.11了",
+      "summaryZh": "Talk Python：你好，Python 3.15，现在我们可以使用3.11了。我是Talk Python播客最新一期的嘉宾，与Michael Kennedy一起。我们聊了很多不同的主题——Datasette Lite和Datasette Agent ，我写的一篇关于为什么Python 3.15意味着我可以开始使用Python 3.11的文章，以及许多其他有趣的旁逸话题。最后，我还为PSF年度筹款活动和PyCon US 2027征集提案（截止日期为12月19日）做了宣传。标签：python、datasette、datasette-li",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-04T23:54:46.000Z",
+      "author": "",
+      "tags": [
+        "news",
+        "Agent"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "3d3fa7c7b04e08667f",
+      "titleOriginal": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "summaryOriginal": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags:",
+      "titleZh": "使用 Datasette Lite 的 WebAssembly 中的 Datasette（Datasette 圣诞倒数第 4 天）",
+      "summaryZh": "使用 Datasette Lite 的 WebAssembly 版 Datasette（Datasette 圣诞倒数第 4 天）位于 lite.datasette.io 的 Datasette Lite 得益于 WebAssembly 和 Pyodide，能够在浏览器中完全运行服务器端 Datasette Python Web 应用程序。以下视频介绍了它能做什么，以及为什么它有用。还包含来自2019年松鼠普查的数据！以下是 Datasette Lite 地图上的那些松鼠。请参阅 Datasette Lite 文档，全面了解该工具支持的各种选项。标签：",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-04T23:34:10.000Z",
+      "author": "",
+      "tags": [
+        "news",
+        "Video"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "0e8759300aa8b9e3e2",
+      "titleOriginal": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summaryOriginal": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "titleZh": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望获得芯片",
+      "summaryZh": "您想要芯片吗？台积电将再向其位于亚利桑那州的新芯片厂投入1000亿美元。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-04T22:07:35.000Z",
+      "author": "Kirsten Korosec",
+      "tags": [
+        "news",
+        "AI",
+        "Enterprise",
+        "Hardware"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a37aed59ac67f88c6f",
+      "titleOriginal": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summaryOriginal": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "titleZh": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
+      "summaryZh": "OpenAI在其实验室中邀请独立评估员参与的试点项目已经招致了投诉。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-04T21:02:42.000Z",
+      "author": "Tim Fernholz",
+      "tags": [
+        "research",
+        "AI"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "dd93532d58c7c6c8bf",
+      "titleOriginal": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "summaryOriginal": "Open video on YouTube ↗ Ode with Anthropic thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion behind that bet. In this episode, we talk with Eddie Siegel, Ode’s CTO and cofounder, and Hugh Wimberly, a staff software engineer there, about what happens to the services business with cheap code and intelligence. Eddie and CEO Chris Taylor spent two and a half years quietly building Fractional A",
+      "titleZh": "深入了解Ode与Anthropic的15亿美元人工智能服务赌注 | Eddie Siegel和Hugh Wimberly",
+      "summaryZh": "在YouTube上打开视频↗ Ode与Anthropic认为，您现在就可以打造一家万亿美元规模的服务型企业。Anthropic、黑石集团和Hellman & Friedman是为这一赌注投入15亿美元的投资者之一。在本期节目中，我们与Ode的首席技术官兼联合创始人Eddie Siegel以及该公司的软件工程师Hugh Wimberly聊了聊，探讨了廉价代码和智能技术对服务业务的影响。Eddie和首席执行官Chris Taylor花了两年半的时间默默地打造Fractional A",
+      "translated": true,
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "sourceId": "latentspace",
+      "sourceName": "Latent Space",
+      "sourceSite": "https://www.latent.space/",
+      "sourceColor": "#7357ff",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:48:56.000Z",
+      "author": "Basil Chatha",
+      "tags": [
+        "analysis",
+        "Video",
+        "Coding"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6a964fdf8df0b8913a",
+      "titleOriginal": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
+      "summaryOriginal": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters plan to put even more into risky future projects. The article World's wealthiest investors are putting AI at the center of their riskiest future bets appeared first on The Decoder .",
+      "titleZh": "全球最富有的投资者正在将人工智能置于其最具风险性未来投注的核心",
+      "summaryZh": "瑞银《亿万富豪雄心报告》显示，全球亿万富豪的财富增长了近25%，达到创纪录的19.7万亿美元。440位所谓的“登月”亿万富豪正将近40%的资本投入人工智能。他们的财富增长速度是所有亿万富豪的两倍，近四分之三的人计划将更多资金投入风险较高的未来项目。文章《全球最富有的投资者正在将人工智能置于其最具风险的未来投注的中心》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-04T19:11:44.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Finance"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b8ef15878878f62af0",
+      "titleOriginal": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summaryOriginal": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "titleZh": "Jensen Huang 的证词使 Nvidia 的麻烦变得更加严重",
+      "summaryZh": "黄仁勋前往国会山是为了平息一起芯片走私事件，但结果却适得其反。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:52:15.000Z",
+      "author": "Russell Brandom",
+      "tags": [
+        "news",
+        "AI",
+        "nvidia",
+        "Jensen Huang"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "14801dcea69b8d951d",
+      "titleOriginal": "November sponsors-only newsletter",
+      "summaryOriginal": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead o",
+      "titleZh": "11月赞助商专享通讯",
+      "summaryZh": "我刚刚发送了11月份的赞助商专享月度通讯。如果您是赞助人（或现在开始赞助），您可以在此处访问。本月内容：AIE代码峰会上的LLM拐点LLM对Lenny播客的影响我使用Claude Fable 5.2的一个月编码代理的外部沙盒Claude帮助解决了黎曼猜想11月发布的模型您现在可以在这里查看我的10月通讯，预览您将获得的内容。每月支付10美元，即可提前一个月了解最新内容。",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:48:52.000Z",
+      "author": "",
+      "tags": [
+        "launch",
+        "Agent",
+        "Coding"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "4e02ed2490cfa889c3",
+      "titleOriginal": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "summaryOriginal": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should do whate",
+      "titleZh": "特朗普对黄仁勋的态度反复无常——还是他另有打算？",
+      "summaryZh": "9月，唐纳德·特朗普总统在白宫外举行的人工智能简报会上与英伟达首席执行官黄仁勋握手。|图片来源：Getty Images 唐纳德·特朗普总统目前仍支持正深陷困境的英伟达首席执行官黄仁勋。周五上午，在黄仁勋在参议院银行委员会接受了两天的严厉质询后，特朗普对记者表示，他从听证会上离开时认为“绝对不存在任何犯罪行为”。就在前一天，特朗普对《纽约时报》表示，“共和党人应该做……",
+      "translated": true,
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:45:03.000Z",
+      "author": "Gaby Del Valle",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "54a098889bfe9196aa",
+      "titleOriginal": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+      "summaryOriginal": "When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@micahhsmith) and George Cameron (@georgecameron) what happens once the labs are training against the same public tests everyone uses to judge progress. In Intelligence Index v5 , 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science",
+      "titleZh": "人工智能分析 v5 幕后：人工智能排行榜是如何重建的",
+      "summaryZh": "我们第一次在节目中讨论Artificial Analysis时，谈到了悉尼的一个副业项目是如何成为一个排行榜的，工程师们每次发布新模型时都会查看这个排行榜。在这次的再次访谈中，我们询问了联合创始人Micah Hill-Smith (@micahhsmith)和George Cameron (@georgecameron)，当实验室使用每个人都用来判断进展的相同公开测试进行训练时，会发生什么情况。在智能指数v5中，60%的权重来自使用私有测试集或留存答案的评估。编程、科学",
+      "translated": true,
+      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+      "sourceId": "latentspace",
+      "sourceName": "Latent Space",
+      "sourceSite": "https://www.latent.space/",
+      "sourceColor": "#7357ff",
+      "lang": "en",
+      "publishedAt": "2026-12-04T18:24:42.000Z",
+      "author": "Latent.Space",
+      "tags": [
+        "research",
+        "Coding"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
     {
       "id": "24af324527e4e764d4",
       "titleOriginal": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
@@ -23,6 +300,31 @@
       "readingMinutes": 2
     },
     {
+      "id": "807580af0300d686eb",
+      "titleOriginal": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+      "summaryOriginal": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. The article Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015 appeared first on The Decoder .",
+      "titleZh": "Black Forest Labs推出FLUX 3.1 Image，100万像素的编辑只需3秒，起价0.015美元",
+      "summaryZh": "Black Forest Labs表示，FLUX 3.1 Image可以在3秒内生成或编辑100万像素的图像，并在15秒内处理高达1600万像素的图像。该模型的两种模式的起步价格为每张100万像素的图像1.5美分。广告主可以使用遮罩进行有针对性的编辑，并使人物在不同图像中保持一致的外观。文章《Black Forest Labs推出FLUX 3.1 Image，3秒即可完成100万像素图像编辑，起价0.015美元》最初发表于The Decoder。",
+      "translated": true,
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-04T17:56:52.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "launch",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Black Forest Labs"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "4f610228d59d354140",
       "titleOriginal": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
       "summaryOriginal": "",
@@ -42,6 +344,31 @@
         "Agent"
       ],
       "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "8339a48e48e5f981be",
+      "titleOriginal": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+      "summaryOriginal": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are running at 15 times last year's pace. The article Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model appeared first on The Decoder .",
+      "titleZh": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-04T17:12:56.000Z",
+      "author": "Jonathan Kemper",
+      "tags": [
+        "research",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Hugging Face",
+        "Open Weight"
+      ],
+      "category": "research",
       "readingMinutes": 2
     },
     {
@@ -187,7 +514,7 @@
     {
       "id": "3acae8b22898041ed5",
       "titleOriginal": "DoorDash systems were hacked using ‘automated AI tools’",
-      "summaryOriginal": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash , hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contacted. \"The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,\" Doo",
+      "summaryOriginal": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash , hackers accessed its systems using \"automated AI tools,\" and users who have had their information exposed have been directly contacted. \"The user data impacted varied, but the vast majority was contact information such as names, email addresses, phone numbers, and delivery addresses or drop-off locations,\" D",
       "titleZh": "DoorDash系统遭“自动化人工智能工具”黑客攻击",
       "summaryZh": "DoorDash披露了一起数据泄露事件，该公司在11月遭受网络攻击后，其用户的地址和联系信息被泄露。根据DoorDash发布的通知，黑客使用自动化人工智能工具访问了其系统，并且已直接联系了信息被泄露的用户。“受影响的用户数据各不相同，但绝大多数是联系信息，如姓名、电子邮件地址、电话号码以及送货地址或送达地点。”DoorDash表示。",
       "translated": true,
@@ -266,10 +593,10 @@
       "author": "Aditya Mehta",
       "tags": [
         "news",
-        "TC",
         "AI",
+        "ai safety",
         "OpenAI",
-        "ai safety"
+        "Agent"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -1076,9 +1403,34 @@
       "author": "Tim Fernholz",
       "tags": [
         "news",
-        "AI"
+        "AI",
+        "Jensen Huang",
+        "nvidia"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6c7d117aaa8ba0fcb7",
+      "titleOriginal": "Sierra completes 3 months of work in 2 days with Codex",
+      "summaryOriginal": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "titleZh": "Sierra completes 3 months of work in 2 days with Codex",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceSite": "https://openai.com/news",
+      "sourceColor": "#10a37f",
+      "lang": "en",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "author": "",
+      "tags": [
+        "launch",
+        "Startup",
+        "Coding"
+      ],
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -11128,348 +11480,6 @@
       ],
       "category": "launch",
       "readingMinutes": 2
-    },
-    {
-      "id": "2c33c3cedb6545ecd2",
-      "titleOriginal": "Quoting Scott Aaronson",
-      "summaryOriginal": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that we’d previously only glimpsed through fog. Picture van Leeuwenhoek first training a microscope on pondwater, or Galileo first training his telescope on the stars. That might give you some idea of how our resolution into the complexity-theoretic universe, and the whole universe of mathematical truth beyond it, has now improved. — Scott Aarons",
-      "titleZh": "引用斯科特·阿伦森的话",
-      "summaryZh": "现在显而易见的是，我们得到的将不是对这个或那个复杂性问题的临时解决方案，而是一个全新的数学真理大陆，一个我们此前只能透过迷雾一瞥的大陆。想象一下列文虎克首次用显微镜观察池塘水，或者伽利略首次用望远镜观察星空。这或许能让您大致了解，我们对复杂性理论宇宙以及其背后的整个数学真理宇宙的认识如今有了多大的提升。——斯科特·阿伦斯",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-11-25T23:26:32.000Z",
-      "author": "",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "707319c903aa5aba2f",
-      "titleOriginal": "S&P considers Nvidia credit downgrade over governance and ‘key man’ risks",
-      "summaryOriginal": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-      "titleZh": "标普考虑因治理和“关键人物”风险而下调英伟达的信用评级",
-      "summaryZh": "该信用评级机构可能会将英伟达的信用评级下调至AA-，即第四高评级。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-11-25T22:44:32.000Z",
-      "author": "Marina Temkin",
-      "tags": [
-        "news",
-        "AI",
-        "credit rating",
-        "In Brief",
-        "nvidia"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "bb9905a025a95ec6a1",
-      "titleOriginal": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
-      "summaryOriginal": "AI can make software cheap enough to produce by the thousand and still give you more time to make one thing feel right. At AI Engineer CODE, Thariq Shihipar shows how those two futures can coexist. In his fighting game, he edits the size of a rock in the /human folder and immediately tries the throw. He also built a Mac Dock that switched modes, used it, and realized he cared more about noticing when he got distracted. We get into what Thariq changed his mind about with coding agents, how a deci",
-      "titleZh": "革命与文艺复兴——Thariq Shihipar，OpenAI",
-      "summaryZh": "人工智能可以使软件的成本低到足以成千上万地生产，同时还能让您有更多时间来让某件事感觉恰到好处。在AI Engineer CODE，Thariq Shihipar展示了这两种未来如何能够共存。在他的格斗游戏中，他编辑了/human文件夹中一块石头的大小，然后立即尝试投掷。他还制作了一个可以切换模式的Mac Dock，在使用过程中，他意识到自己更关心的是注意到自己何时分心。我们将深入探讨Thariq在编码代理方面改变了哪些想法，以及一个决定如何……",
-      "translated": true,
-      "url": "https://latent.space/p/the_revolution_vs_the_renaissance_thariq_shihipar_openai/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-11-25T22:28:01.000Z",
-      "author": "Latent.Space",
-      "tags": [
-        "analysis",
-        "Agent",
-        "Coding"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "e9eadcd028c200d98a",
-      "titleOriginal": "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
-      "summaryOriginal": "AINews by Latent Space Scott Aaronson was still trying to digest two proofs of VP ≠ VNP at dinner. Before dessert, an OpenAI paper claimed that the square matrix multiplication exponent ω is exactly 9/4 . During dessert, another paper claimed matching upper and lower bounds for the finite Fourier transform . The lower bound is the biggest news. In October, OpenAI found an upper bound for ω down to at most 9/4 . If the new lower bound holds, it pins the square matrix multiplication exponent at 9/",
-      "titleZh": "[AINews] 数学证明的速度比我们阅读的速度更快",
-      "summaryZh": "AINews by Latent Space Scott Aaronson 在晚餐时仍在努力消化 VP ≠ VNP 的两个证明。在享用甜点之前，一篇 OpenAI 的论文声称，方阵乘法指数 ω 正好是 9/4 。在享用甜品时，另一篇论文声称找到了有限傅里叶变换的匹配上界和下界。下界是最大的新闻。10 月，OpenAI 找到了 ω 的上界，最多为 9/4。找到下界 = 上界，只剩下一个可能的值，这令人震惊。",
-      "translated": true,
-      "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-11-25T22:23:41.000Z",
-      "author": "swyx .ai",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ceecf9e348f1c1f1b2",
-      "titleOriginal": "Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future",
-      "summaryOriginal": "Last year, Google filed a patent for a system called My Channel that's designed to create feeds filled with personalized, AI-generated videos and advertisements based on information the company knows about its users. The patent has been rejected, but unfortunately, Google might appeal or resubmit an amended version, and we could see this monstrosity come to market. First spotted by Patentlyze , the patent - which was filed last May and published last week - describes how My Channel would use a p",
-      "titleZh": "谷歌的定制化人工智能视频推送专利描绘了娱乐业黯淡的未来",
-      "summaryZh": "去年，谷歌申请了一项名为“My Channel”的系统专利，该系统旨在根据该公司所掌握的用户信息，创建充斥着个性化、由人工智能生成的视频和广告的信息流。该专利已被驳回，但遗憾的是，谷歌可能会提起上诉或重新提交修订版，我们可能会看到这个怪物面世。该专利于去年5月提交，上周发布，最初由Patentlyze发现，其中描述了My Channel将如何使用……",
-      "translated": true,
-      "url": "https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-11-25T21:51:26.000Z",
-      "author": "Charles Pulliam-Moore",
-      "tags": [
-        "news",
-        "Video"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "bf32abdcd127b19616",
-      "titleOriginal": "US chip-access curbs and anti-distillation measures are reportedly already slowing Chinese AI labs",
-      "summaryOriginal": "Chip restrictions, anti-distillation measures, and shrinking access to Nvidia hardware abroad are putting growing pressure on Deepseek, Moonshot AI, and Alibaba, according to a report. Deepseek researchers internally estimate they're already up to nine months behind US models, and the gap is widening. The article US chip-access curbs and anti-distillation measures are reportedly already slowing Chinese AI labs appeared first on The Decoder .",
-      "titleZh": "据报道，美国的芯片准入限制和反分流措施已经开始影响中国人工智能实验室的发展。",
-      "summaryZh": "据报道，芯片限制、反蒸馏措施以及在海外获得Nvidia硬件的机会日益减少，正给Deepseek、Moonshot AI和阿里巴巴带来越来越大的压力。Deepseek研究人员内部估计，他们已经落后于美国模型长达九个月之久，而且差距还在不断拉大。文章《据报道，美国的芯片获取限制和反蒸馏措施已经开始拖慢中国人工智能实验室的步伐》最初发表在《The Decoder》上。",
-      "translated": true,
-      "url": "https://the-decoder.com/us-chip-access-curbs-and-anti-distillation-measures-are-reportedly-already-slowing-chinese-ai-labs/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-11-25T20:51:02.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "news",
-        "AI and society",
-        "Artificial Intelligence",
-        "Short News",
-        "AI and China"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "9136aa5e82c27d20b6",
-      "titleOriginal": "Anthropic CEO Dario Amodei says letting AI govern society would be \"a bad idea\"",
-      "summaryOriginal": "Anthropic CEO Dario Amodei is pushing back on an Axios report saying some employees believe humanity will hand power to superintelligent systems. Amodei says \"turning over governance to AI is a bad idea.\" The article Anthropic CEO Dario Amodei says letting AI govern society would be \"a bad idea\" appeared first on The Decoder .",
-      "titleZh": "Anthropic首席执行官Dario Amodei表示，让人工智能来治理社会将是一个“糟糕的主意",
-      "summaryZh": "Anthropic首席执行官Dario Amodei对Axios的一篇报道提出反驳，该报道称一些员工认为人类将把权力交给超智能系统。Amodei表示，“将治理权交给人工智能是个坏主意。” 题为《Anthropic首席执行官Dario Amodei表示，让人工智能来治理社会将是一个“糟糕的主意”》的文章最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/anthropic-ceo-dario-amodei-says-letting-ai-govern-society-would-be-a-bad-idea/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-11-25T20:15:50.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "news",
-        "AI and society",
-        "Artificial Intelligence",
-        "Anthropic",
-        "Dario Amodei"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "dc85126b0ac71765a1",
-      "titleOriginal": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "summaryOriginal": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "titleZh": "OpenAI表示，随着ChatGPT将聊天和工作功能合并，重度用户可能更快达到使用上限。",
-      "summaryZh": "OpenAI 将在整个 ChatGPT 中引入一个统一的使用量仪表，因为它将聊天和工作体验结合在一起。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-11-25T20:03:27.000Z",
-      "author": "Jagmeet Singh",
-      "tags": [
-        "news",
-        "AI",
-        "OpenAI",
-        "ChatGPT",
-        "openai chatgpt"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "fb5a7d58c9a946b018",
-      "titleOriginal": "Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it",
-      "summaryOriginal": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-      "titleZh": "Jensen Huang违反了Nvidia的行为准则，他的员工可能不会忘记这一点",
-      "summaryZh": "大多数行为准则都反映了企业文化。就英伟达而言，这可能会产生后果。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-11-25T19:54:57.000Z",
-      "author": "Russell Brandom",
-      "tags": [
-        "news",
-        "AI",
-        "corporate culture",
-        "Jensen Huang",
-        "nvidia"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "00d3c793baf99b8faf",
-      "titleOriginal": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "summaryOriginal": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increasingly automate their own research and model development.",
-      "titleZh": "Anthropic的Dario Amodei称，将人类控制权拱手让给人工智能的指控“荒谬至极",
-      "summaryZh": "尽管领先的人工智能公司正日益将自己的研究和模型开发自动化，但Anthropic首席执行官Dario Amodei仍对竞争对手指责他倾向于将人类的自主权拱手让给人工智能的说法予以反驳。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-11-25T19:44:24.000Z",
-      "author": "Rebecca Bellan",
-      "tags": [
-        "research",
-        "AI",
-        "Anthropic",
-        "dario amodei",
-        "OpenAI"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "e8b2e19caddaecbd60",
-      "titleOriginal": "AMD 联合中科慧灵完成人形机器人端侧 AI 验证，探索“大小脑”双处理器架构",
-      "summaryOriginal": "",
-      "titleZh": "AMD 联合中科慧灵完成人形机器人端侧 AI 验证，探索“大小脑”双处理器架构",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/stLpgV1kNHuvr21qRH9x",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-25T19:11:08.000Z",
-      "author": "李冬梅",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ef1c96508118c36c6b",
-      "titleOriginal": "比黑客入侵更难防的，是 AI 正在执行的“合法操作”：企业安全防线，可能守错了地方",
-      "summaryOriginal": "",
-      "titleZh": "比黑客入侵更难防的，是 AI 正在执行的“合法操作”：企业安全防线，可能守错了地方",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/LwwdlrNGE3tbxPO1wIcT",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-25T18:52:47.000Z",
-      "author": "Akamai",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "0620586aceac34107f",
-      "titleOriginal": "“我比黄仁勋更早看到英伟达的未来”！AI 教父回击黄仁勋，直言大规模失业是 AI 巨头赚钱的副作用",
-      "summaryOriginal": "",
-      "titleZh": "“我比黄仁勋更早看到英伟达的未来”！AI 教父回击黄仁勋，直言大规模失业是 AI 巨头赚钱的副作用",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/6i2DoIJiaTcKyR0UyurQ",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-25T18:45:29.000Z",
-      "author": "李冬梅",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a305c56338874bb0be",
-      "titleOriginal": "阿福学会“望闻问切”背后，真实医疗需求正在重塑百灵大模型",
-      "summaryOriginal": "",
-      "titleZh": "阿福学会“望闻问切”背后，真实医疗需求正在重塑百灵大模型",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/V7VOeFvEPLrHAN2EFmUa",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-25T18:22:30.000Z",
-      "author": "林绮蓓",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b66e8b4937e73793e2",
-      "titleOriginal": "Pi创始人曝现代开发奇观：系统崩了，一屋子工程师都在问Claude怎么修",
-      "summaryOriginal": "",
-      "titleZh": "Pi创始人曝现代开发奇观：系统崩了，一屋子工程师都在问Claude怎么修",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/ExbJjrItIlc9KLfQ2UeT",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-25T18:22:07.000Z",
-      "author": "林绮蓓",
-      "tags": [
-        "guide"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11479,7 +11489,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 15
+      "count": 16
     },
     {
       "id": "deepmind",
@@ -11527,7 +11537,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 65
+      "count": 66
     },
     {
       "id": "marktechpost",
@@ -11543,7 +11553,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 23
+      "count": 25
     },
     {
       "id": "oneusefulthing",
@@ -11567,7 +11577,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 35
+      "count": 36
     },
     {
       "id": "sspai",
@@ -11591,13 +11601,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 76
+      "count": 71
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 45,
-    "translated": 131,
+    "guides": 44,
+    "translated": 133,
     "sources": 15
   }
 }
