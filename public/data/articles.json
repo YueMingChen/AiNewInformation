@@ -1,6 +1,366 @@
 {
-  "generatedAt": "2026-12-05T10:53:21.348Z",
+  "generatedAt": "2026-12-05T20:41:01.805Z",
   "articles": [
+    {
+      "id": "03ab832ce1952ba76b",
+      "titleOriginal": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "summaryOriginal": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "titleZh": "OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁",
+      "summaryZh": "OpenAI和Anthropic发布了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-05T20:22:40.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "research",
+        "AI",
+        "Government & Policy",
+        "Security",
+        "Anthropic"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ae817665979bff5008",
+      "titleOriginal": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "summaryOriginal": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What's new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which algorithms are affected remains secret. The article OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade appeared first on The Decoder",
+      "titleZh": "OpenAI 和 Anthropic 确认，未发布的人工智能模型发现了互联网加密的弱点，促使计划在 2027 年年中进行升级。",
+      "summaryZh": "OpenAI和Anthropic在一份联合声明中首次正式确认，他们的未发布模型在互联网加密的某些部分发现了漏洞。新的内容是一个具体的截止日期：两家公司都计划在2027年中期之前将各自的系统过渡到NIST的后量子标准。哪些算法受到影响仍属机密。文章《OpenAI和Anthropic确认未发布的人工智能模型发现了互联网加密的漏洞，促使在2027年中期进行升级》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-05T20:04:56.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Anthropic"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e4b510f53247c525e4",
+      "titleOriginal": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+      "summaryOriginal": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. The article The \"Bitter Lesson\" lesson now applies to the software that runs AI agents appeared first on The Decoder .",
+      "titleZh": "苦涩的教训”现在适用于运行人工智能代理的软件",
+      "summaryZh": "Freehand 为语言模型提供一个 Bash shell，并让它们管理自己的内存。在对OpenAI、Anthropic和Google的顶级模型进行的测试中，它在所有11项比较中都胜过了开发人员自己的测试框架，且每项任务的平均成本约为后者的一半。在固定指令下，较小的模型得分更高。文章《“苦涩教训”的教训现在适用于运行人工智能代理的软件》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-05T20:00:14.000Z",
+      "author": "Jonathan Kemper",
+      "tags": [
+        "news",
+        "AI research",
+        "Artificial Intelligence",
+        "Agents",
+        "AI agents"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "aa094c6772274c7757",
+      "titleOriginal": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "summaryOriginal": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standa",
+      "titleZh": "OpenAI和Anthropic在互联网加密技术中发现了“弱点",
+      "summaryZh": "OpenAI和Anthropic发布联合声明，表示他们各自发现了互联网安全所依赖的加密技术中的漏洞。这些缺陷根植于我们当前加密系统的数学原理之中。这两家公司表示，他们立即向美国政府披露了这些漏洞，并承认自己是美国国家安全局（NSA）12月2日公告中提及的“前沿SI公司”。该公告建议加快向后量子密码学标准过渡。",
+      "translated": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-05T19:49:32.000Z",
+      "author": "Terrence O’Brien",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ad0bab3d154fde9c8e",
+      "titleOriginal": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "summaryOriginal": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "titleZh": "YouTube表示，将从订阅收入中剔除“完全由人工智能生成”的曲目",
+      "summaryZh": "YouTube没有删除或完全取消AI生成音乐的变现功能。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-05T18:51:03.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Media & Entertainment",
+        "YouTube"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "eae8be8904435bddcc",
+      "titleOriginal": "Quoting Joint statement from OpenAI and Anthropic",
+      "summaryOriginal": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...] We strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math princ",
+      "titleZh": "引用 OpenAI 和 Anthropic 的联合声明",
+      "summaryZh": "近几个月来，OpenAI和Anthropic的研究人员在测试未发布模型时，分别发现了一些用于保护互联网的加密技术的弱点。这些弱点存在于底层数学中，并且一直都存在。这些发现不会影响美国国家标准与技术研究院（NIST）的后量子标准，也不会对公众构成直接威胁。[...]我们坚决支持政府的呼吁，即加快向后量子密码学的过渡——新标准依赖于不同的数学原理。",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-05T18:13:53.000Z",
+      "author": "",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "8925283b2a21f1ae70",
+      "titleOriginal": "Jensen Huang does not recall",
+      "summaryOriginal": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "titleZh": "Jensen Huang 不记得了",
+      "summaryZh": "英伟达首席执行官黄仁勋在国会闭门作证期间138次表示“我不记得”，122次表示“我不知道”。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-05T16:45:11.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "145723ac7cadd2897f",
+      "titleOriginal": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "summaryOriginal": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models appeared first on The Decoder .",
+      "titleZh": "在Anthropic和OpenAI锁定其模型后，中国人工智能开发者将目标锁定在谷歌的Gemini 4上进行蒸馏",
+      "summaryZh": "据《The Information》报道，在OpenAI和Anthropic对其最新模型加强了安全防护措施后，中国人工智能开发者越来越多地将目标锁定在谷歌的新Gemini 4 Carbon和Gemini 4 Neon模型上，以进行蒸馏。题为《Anthropic和OpenAI锁定其模型后，中国人工智能开发者将目标转向谷歌的Gemini 4进行蒸馏》的文章最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-05T16:07:52.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI and China",
+        "AI in China"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a7d20a214cef16d705",
+      "titleOriginal": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+      "summaryOriginal": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own AI-driven vulnerability hunting in response. The article Doordash confirms hackers used AI tools to breach customer data across four countries appeared first on The Decoder .",
+      "titleZh": "Doordash确认黑客使用人工智能工具侵入了四个国家的客户数据",
+      "summaryZh": "DoorDash披露了一起数据泄露事件，黑客使用人工智能工具访问了美国、加拿大、澳大利亚和新西兰的用户数据。该公司表示，姓名、电子邮件地址和送货地址被泄露，但支付数据未受影响。为此，DoorDash计划扩大其自身基于人工智能的漏洞扫描工作。文章《Doordash确认黑客使用人工智能工具侵入四个国家的客户数据》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-05T15:36:48.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and safety"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7be27e7fec9aa57628",
+      "titleOriginal": "Sakana AI Introduces HilbNets, a Unified Geometric Deep Learning Framework",
+      "summaryOriginal": "Sakana AI has released HilbNets , a NeurIPS 2026 Spotlight paper . It is joint research work with the University of Pennsylvania, Northeastern, Harvard and Brown. HilbNets is a geometric deep learning framework in which every point in space can carry an entire function. Graph convolutional, sheaf, gauge-equivariant and spatio-temporal graph networks all become special cases. Code is open source under the MIT license. TL;DR Size: A framework, not 1 model. Tested HilbNets range from 5,756 to 190,2",
+      "titleZh": "Sakana AI推出统一几何深度学习框架HilbNets",
+      "summaryZh": "Sakana AI 发布了 HilbNets ，这是一篇 NeurIPS 2026 聚焦论文。这是与宾夕法尼亚大学、东北大学、哈佛大学和布朗大学的联合研究成果。HilbNets是一个几何深度学习框架，其中空间中的每个点都可以承载一个完整的函数。图卷积、层束、规范等变和时空图网络都成为特殊情况。代码根据MIT许可证开源。TL;DR 大小：一个框架，而不是一个模型。经测试的 HilbNets 范围从 5,756 到 190,2",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/12/05/sakana-ai-hilbnets-geometric-deep-learning-framework/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-05T15:18:20.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "research",
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Paper Summary",
+        "AI Shorts"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "84099a80f39a3bf65c",
+      "titleOriginal": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "summaryOriginal": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world. Oliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video wo",
+      "titleZh": "Odyssey首席执行官Oliver Cameron教您如何训练机器人",
+      "summaryZh": "今天，我们有一期有趣的《解码器》节目——这是我们在AWS re:Invent大会上与Oliver Cameron一起进行的现场录制。他是Odyssey的首席执行官，这是一家人工智能公司，致力于构建所谓的“世界模型”，这些模型可以控制现实世界中的机器人和其他机械设备。Oliver花了数年时间从事自动驾驶汽车的工作，您会听到他说，他认为业界在处理自动驾驶汽车方面完全走错了方向——用于自动驾驶的系统非常狭隘。而世界模型则是在海量视频上进行训练的。",
+      "translated": true,
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-05T15:00:00.000Z",
+      "author": "Nilay Patel",
+      "tags": [
+        "guide",
+        "Video"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "dc6fc45dbf919afddb",
+      "titleOriginal": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "summaryOriginal": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists' singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy subscriptions for the artists, not for AI. The article YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists appeared first on The Decoder .",
+      "titleZh": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-05T14:01:59.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI and society",
+        "Artificial Intelligence",
+        "Short News"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b16d7c2880ac905108",
+      "titleOriginal": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "summaryOriginal": "As OpenAI and Anthropic debate shared limits on increasingly powerful AI models, Anthropic has followed OpenAI in publishing its internal pretraining loss curve. It cautions that the metric alone can’t capture overall progress. The article Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast appeared first on The Decoder .",
+      "titleZh": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-05T13:32:45.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Cybersecurity"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "5df24de283e6f57a74",
+      "titleOriginal": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "summaryOriginal": "Chinese AI company Minimax released M4, a new AI model for text and images that matches Kimi K3.1 Pro in benchmarks at less than half the cost, and it runs on Huawei chips. The article Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half appeared first on The Decoder .",
+      "titleZh": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/minimax-m4-ties-kimi-k3-1-pro-as-the-top-open-chinese-ai-model-while-cutting-task-costs-by-more-than-half/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-05T13:10:04.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Huawei",
+        "MiniMax"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ee1fd140c698d9537f",
+      "titleOriginal": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "summaryOriginal": "Thanks to a week of confusing statements, misleading speculation, and unhelpful silence from major voices in tech, you’d be forgiven for freaking out about rumors that encryption is broken (it’s not).",
+      "titleZh": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+      "sourceId": "wired",
+      "sourceName": "WIRED AI",
+      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
+      "sourceColor": "#111111",
+      "lang": "en",
+      "publishedAt": "2026-12-05T13:00:00.000Z",
+      "author": "Lily Hay Newman",
+      "tags": [
+        "analysis",
+        "Security",
+        "Security / Privacy"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
     {
       "id": "0a14c1a6a0efae7273",
       "titleOriginal": "再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意",
@@ -44,6 +404,27 @@
       "readingMinutes": 2
     },
     {
+      "id": "24a07b6636c4b7c5d8",
+      "titleOriginal": "50万人一夜爆仓！比特币跌破4.3万美元",
+      "summaryOriginal": "（本文作者为 来咖智库，钛媒体经授权发布） 文 | 来咖智库 24小时里爆掉了50万账户。 12月5日早间，币价连续击穿5万和4.5万美元两个整数关口，最低摸到 42614.99美元 ，创2024年2月以来新低。近24小时内，全球近 50万人爆仓，金额36.98亿美元 ，其中多单占比超过 85% 。年内累计跌幅 48.6% ，距离2025年10月12.6万美元的历史高点，回撤约六成。 如果只把这轮下跌当成一次技术性破位，就错过了它最值得写的部分。这轮抛售的起点，是一份声明：美国官方和八家科技公司都在说，现有密码体系暂时没有危险。 AI，可能会砸掉比特币的盾牌了。 一、两天跌掉两成 12月3日，比特币从日内高点60178美元一路跌到50994美元，单日跌约15%，创下FTX崩盘以来最大单日跌幅。12月4日一度下探至5万美元附近。12月5日清晨，跌势加速，跌破4.3万美元。 其他主流币种同步重挫，以太坊、SOL、XRP跌幅普遍超过10%。全球加密资产总市值跌破 2万亿美元 ，为2024年9月以来首次。 爆仓人数在逐级放大：12月3日约27万，12月4日30万，12月5日接近50万。这是一场",
+      "titleZh": "50万人一夜爆仓！比特币跌破4.3万美元",
+      "summaryZh": "（本文作者为 来咖智库，钛媒体经授权发布） 文 | 来咖智库 24小时里爆掉了50万账户。 12月5日早间，币价连续击穿5万和4.5万美元两个整数关口，最低摸到 42614.99美元 ，创2024年2月以来新低。近24小时内，全球近 50万人爆仓，金额36.98亿美元 ，其中多单占比超过 85% 。年内累计跌幅 48.6% ，距离2025年10月12.6万美元的历史高点，回撤约六成。 如果只把这轮下跌当成一次技术性破位，就错过了它最值得写的部分。这轮抛售的起点，是一份声明：美国官方和八家科技公司都在说，现有密码体系暂时没有危险。 AI，可能会砸掉比特币的盾牌了。 一、两天跌掉两成 12月3日，比特币从日内高点60178美元一路跌到50994美元，单日跌约15%，创下FTX崩盘以来最大单日跌幅。12月4日一度下探至5万美元附近。12月5日清晨，跌势加速，跌破4.3万美元。 其他主流币种同步重挫，以太坊、SOL、XRP跌幅普遍超过10%。全球加密资产总市值跌破 2万亿美元 ，为2024年9月以来首次。 爆仓人数在逐级放大：12月3日约27万，12月4日30万，12月5日接近50万。这是一场",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8230137.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T10:55:48.000Z",
+      "author": "来咖智库",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "7e185c587472300a92",
       "titleOriginal": "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
       "summaryOriginal": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an already battered Bitcoin market and tech stocks. The article OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption appeared first on The Decoder",
@@ -66,6 +447,27 @@
         "Cybersecurity"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a7d6ab4d9ff75f2d8e",
+      "titleOriginal": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
+      "summaryOriginal": "（本文作者为 growth_hacker，钛媒体经授权发布） 文 | growth _hacker 2020 年 12 月中旬，硅谷华人的朋友圈被 Google Pay 刷了屏。 规则本来很普通：邀请一个朋友，两人各拿 21 美元，每人最多邀 10 个。这种玩法在美国不新鲜，可一进微信群就变了味。有人开始接龙，有人给返点，返点从 3 美元涨到 5 美元，又涨到 7 美元。据当时中美两边的报道，没过几天 Google 就改了规则：邀请上限从 10 人降到 3 人，被邀请的人得先付一笔 10 美元以上的款，奖励才算数。12 月 21 日，奖励本身也砍了，邀请人只剩 1 到 10 美元，被邀请人 1 到 5 美元。 市值上万亿美元的公司，被微信群薅到连夜改规则，这事挺好笑。我更在意的是 Google 的第一反应：它没有撤掉奖励，而是在发钱前加了一道坎，你得真的付一次钱。过去十几年，美国金融科技在拉新上，差不多就是沿着这道坎一路走过来的。 国内这几年也在走这条路，走得更急，学费也更贵。2026 年春节，几家 AI 应用一共砸了几十亿红包。QuestMobile 的数据显示，千问日活在活动期间从",
+      "titleZh": "从硅谷到春晚：拉新补贴，到底有多少钱白花了",
+      "summaryZh": "（本文作者为 growth_hacker，钛媒体经授权发布） 文 | growth _hacker 2020 年 12 月中旬，硅谷华人的朋友圈被 Google Pay 刷了屏。 规则本来很普通：邀请一个朋友，两人各拿 21 美元，每人最多邀 10 个。这种玩法在美国不新鲜，可一进微信群就变了味。有人开始接龙，有人给返点，返点从 3 美元涨到 5 美元，又涨到 7 美元。据当时中美两边的报道，没过几天 Google 就改了规则：邀请上限从 10 人降到 3 人，被邀请的人得先付一笔 10 美元以上的款，奖励才算数。12 月 21 日，奖励本身也砍了，邀请人只剩 1 到 10 美元，被邀请人 1 到 5 美元。 市值上万亿美元的公司，被微信群薅到连夜改规则，这事挺好笑。我更在意的是 Google 的第一反应：它没有撤掉奖励，而是在发钱前加了一道坎，你得真的付一次钱。过去十几年，美国金融科技在拉新上，差不多就是沿着这道坎一路走过来的。 国内这几年也在走这条路，走得更急，学费也更贵。2026 年春节，几家 AI 应用一共砸了几十亿红包。QuestMobile 的数据显示，千问日活在活动期间从",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8230048.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-05T10:44:38.000Z",
+      "author": "growth_hacker",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -227,6 +629,28 @@
       "readingMinutes": 2
     },
     {
+      "id": "819f28e69b8a52d5d5",
+      "titleOriginal": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summaryOriginal": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "titleZh": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceSite": "https://openai.com/news",
+      "sourceColor": "#10a37f",
+      "lang": "en",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "author": "",
+      "tags": [
+        "launch",
+        "Security"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "e7b2ec436ab22fa324",
       "titleOriginal": "AI 是水电，但修路的人不赚钱",
       "summaryOriginal": "（本文作者为 李爱中，钛媒体经授权发布） 作者：李爱中ivan｜泇鸣 48.5% 的企业说，AI 项目回报低于预期。 企业预期回报是 10% 到 25%，实际大多不到 10%。 这是德勤中国 2026 年 9 月《决策者视角下的企业 AI 应用》里的数字。同一份报告里，把 AI 真正用进生产环节的企业比例，从 56.0% 涨到了 64.4%。 用得更多，赚得更少。模型能力史上最强，企业回报却最难算清。 Gartner 更直接：到 2027 年末，超过 40% 的代理型 AI 项目会被取消，理由是成本、商业化和风险。 把这组数字和另一组放在一起，荒谬感就出来了。 算力网新增直接投资约 4 万亿；单笔智算集采最高限价 257.88 亿；智能算力同比增长 177%。 一边是史上最大规模的基础设施投入，一边是史上最普遍的投资回报存疑。 钱花哪了？谁赚到了？ 最近，一段新华网采访在视频号上刷屏。福建福耀科技大学校长王树国说： 这段话传播得很广，因为它把一个很多人隐约感觉到、但说不清楚的变化说出来了：AI 正在从\"一个行业\"变成\"一层底座\"。 它说对了一半。 说对的是：当一样东西开始像水电一样被计",
@@ -284,7 +708,8 @@
       "publishedAt": "2026-12-05T08:16:37.000Z",
       "author": "听筒Tech",
       "tags": [
-        "launch"
+        "launch",
+        "主编精选文章"
       ],
       "category": "launch",
       "readingMinutes": 2
@@ -504,7 +929,7 @@
     {
       "id": "3d3fa7c7b04e08667f",
       "titleOriginal": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "summaryOriginal": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags:",
+      "summaryOriginal": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: yo",
       "titleZh": "使用 Datasette Lite 的 WebAssembly 中的 Datasette（Datasette 圣诞倒数第 4 天）",
       "summaryZh": "使用 Datasette Lite 的 WebAssembly 版 Datasette（Datasette 圣诞倒数第 4 天）位于 lite.datasette.io 的 Datasette Lite 得益于 WebAssembly 和 Pyodide，能够在浏览器中完全运行服务器端 Datasette Python Web 应用程序。以下视频介绍了它能做什么，以及为什么它有用。还包含来自2019年松鼠普查的数据！以下是 Datasette Lite 地图上的那些松鼠。请参阅 Datasette Lite 文档，全面了解该工具支持的各种选项。标签：",
       "translated": true,
@@ -4726,7 +5151,7 @@
     {
       "id": "97eeb16efc6f3bb58a",
       "titleOriginal": "Joint statement on transition to post-quantum cryptography",
-      "summaryOriginal": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "summaryOriginal": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
       "titleZh": "Joint statement on transition to post-quantum cryptography",
       "summaryZh": "",
       "translated": false,
@@ -5091,7 +5516,7 @@
     {
       "id": "950eee3f42c89b6c9a",
       "titleOriginal": "Large CSV imports in Datasette (Datasette Advent Day 1)",
-      "summaryOriginal": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV imports. Y",
+      "summaryOriginal": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Datasette or the wider Datasette plugin ecosystem. Today's video covers a feature that I just landed in Datasette 1.0a46 a few hours ago: large CSV impo",
       "titleZh": "在 Datasette 中导入大型 CSV 文件（Datasette 圣诞倒数第 1 天）",
       "summaryZh": "Datasette中的大型CSV导入（Datasette圣诞倒数日历第1天）我的开源项目Datasette今年新增了很多功能，但我还没有很好地对它们进行说明。我决定在今年12月通过“圣诞倒数日历”的形式来解决这个问题：从现在起直到圣诞节，我每天都会发布一段简短的视频，演示Datasette的新功能或更广泛的Datasette插件生态系统。今天的内容涉及我几小时前刚刚在Datasette 1.0a46中实现的一项功能：导入大型CSV文件。",
       "translated": true,
@@ -11079,410 +11504,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "316e60a88e0f2ae8cb",
-      "titleOriginal": "Quoting Jack Despain Zhou",
-      "summaryOriginal": "Among the many already existing effects of AI has been a great de-individualization. I open a YouTube video, and I hear Claude. I sit in a conference presentation, and I hear Claude. I open my email inbox, and I find pitches and articles from ostensibly serious people with ostensibly serious credentials attached to ostensibly serious institutions who want to publish things attached to their reputations and mine, and I see Claude . — Jack Despain Zhou , Spitting in the Face of Glaude Tags: ai-mis",
-      "titleZh": "引用Jack Despain Zhou的话",
-      "summaryZh": "在人工智能已经产生的众多影响中，去个性化是一个显著的现象。我打开一个YouTube视频，听到了Claude的声音。我坐在会议演讲现场，听到了Claude的声音。我打开电子邮件收件箱，看到来自看似严肃的人的推销和文章，他们拥有看似严肃的资质，隶属于看似严肃的机构，希望发布与他们和我的声誉相关的内容，而我看到了Claude。— Jack Despain Zhou，《向Glaude的脸上吐唾沫》标签：ai-mis",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-11-26T15:09:31.000Z",
-      "author": "",
-      "tags": [
-        "news",
-        "Video"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "1dab2b9c5d2d883a6d",
-      "titleOriginal": "Snowflake CoCo 再进化：让数据开发进入 Agent 自主执行时代 ｜ 技术趋势",
-      "summaryOriginal": "",
-      "titleZh": "Snowflake CoCo 再进化：让数据开发进入 Agent 自主执行时代 ｜ 技术趋势",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/vfmBDlfQRRfHq4Jyi5b6",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T14:56:46.000Z",
-      "author": "Siddharth Dwivedi",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a237aa037f4c61fc9c",
-      "titleOriginal": "Uber 推出安全 AI 框架：对 AI 智能体进行全生命周期治理",
-      "summaryOriginal": "",
-      "titleZh": "Uber 推出安全 AI 框架：对 AI 智能体进行全生命周期治理",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/xA3g2i0VtTZIOVePMedY",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T14:00:00.000Z",
-      "author": "Sergio De Simone",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a6eb08723d8f30da45",
-      "titleOriginal": "FCC clears SpaceX to deploy up to 1 million Starmind satellites for orbital AI data centers by 2040",
-      "summaryOriginal": "The FCC has authorized SpaceX to deploy up to 1 million Starmind satellites to process AI data as orbital data centers. SpaceX is targeting its first launches in 2027, and the full constellation is set to be operating by 2040. Google and Blue Origin are also working on AI infrastructure in space, but Boston Consulting Group estimates costs will stay well above ground-based data centers for now. The article FCC clears SpaceX to deploy up to 1 million Starmind satellites for orbital AI data center",
-      "titleZh": "FCC批准SpaceX到2040年为轨道人工智能数据中心部署多达100万颗Starmind卫星",
-      "summaryZh": "美国联邦通信委员会（FCC）已授权SpaceX部署多达100万颗Starmind卫星，作为轨道数据中心来处理人工智能数据。SpaceX 计划于 2027 年进行首次发射，整个卫星星座预计将于 2040 年投入运营。谷歌和蓝色起源也在着手建设太空中的人工智能基础设施，但波士顿咨询集团预计，目前其成本仍将远高于地面数据中心。文章《FCC批准SpaceX部署多达100万颗Starmind卫星，用于轨道人工智能数据中心》",
-      "translated": true,
-      "url": "https://the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-11-26T13:41:07.000Z",
-      "author": "Maximilian Schreiner",
-      "tags": [
-        "launch",
-        "AI in practice",
-        "Artificial Intelligence",
-        "SpaceX"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "82af433e488beaef0d",
-      "titleOriginal": "Siri AI 开发者预览版让 iOS、iPadOS 和 macOS 应用能够与 Siri 集成",
-      "summaryOriginal": "",
-      "titleZh": "Siri AI 开发者预览版让 iOS、iPadOS 和 macOS 应用能够与 Siri 集成",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/j1aQzS6OrB9aDlChCwiQ",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T12:00:00.000Z",
-      "author": "Sergio De Simone",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c0937367abc62795d6",
-      "titleOriginal": "Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks",
-      "summaryOriginal": "Microsoft has published the technical architecture of ARTEX, an AI framework in wide use since July 2026 that runs cyberattacks with specialized agents and almost no human involvement. State-backed groups from China and North Korea, along with criminal organizations, are already using the system. Microsoft recommends deception techniques like honeypots and faked success signals as defenses, but how long those will hold up against agents that learn and adapt remains an open question. The article",
-      "titleZh": "微软详细介绍了受国家支持的黑客如何使用ARTEX AI框架来自动化网络攻击",
-      "summaryZh": "微软发布了ARTEX的技术架构，这是一个自2026年7月以来广泛使用的人工智能框架，它通过专用代理执行网络攻击，几乎不需要人工干预。来自中国和朝鲜的政府支持组织以及犯罪组织已经在<unused55> 微软建议使用蜜罐和虚假成功信号等欺骗技术作为防御手段，但这些手段能抵挡能够学习和适应的智能体多久，仍是一个未知的问题。文章",
-      "translated": true,
-      "url": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-11-26T11:30:06.000Z",
-      "author": "Maximilian Schreiner",
-      "tags": [
-        "news",
-        "AI and society",
-        "Artificial Intelligence",
-        "Cybersecurity",
-        "Microsoft"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "9f315223d1b89b4a14",
-      "titleOriginal": "AI写代码，谁来交付？",
-      "summaryOriginal": "",
-      "titleZh": "AI写代码，谁来交付？",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/video/zrq9NZI5eJVetI8kA5kW",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T11:28:47.000Z",
-      "author": "AICon 全球人工智能开发与应用大会",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "215dd8d36364725df6",
-      "titleOriginal": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls",
-      "summaryOriginal": "Nvidia has told partners such as Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand, and Indonesia. Following new US export controls targeting Chinese cloud access, dealers are already seeking buyers for thousands of B300 chips, while one cloud executive describes \"chaos\", Loans and major deals are now on the line for Southeast Asia's data centers. The article Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls",
-      "titleZh": "美国收紧出口管制后，Nvidia 暂停向马来西亚、新加坡、泰国和印度尼西亚出货服务器",
-      "summaryZh": "英伟达已要求戴尔和超微等合作伙伴停止向马来西亚、新加坡、泰国和印度尼西亚发运服务器。继美国针对中国云访问实施新的出口管制之后，经销商已经在为数千颗B300芯片寻找买家，而一位云高管则将此形容为“一片混乱”。东南亚数据中心的贷款和重大交易目前正处于岌岌可危的境地。文章《美国收紧出口管制后，英伟达停止向马来西亚、新加坡、泰国和印度尼西亚发运服务器》",
-      "translated": true,
-      "url": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-11-26T11:21:16.000Z",
-      "author": "Maximilian Schreiner",
-      "tags": [
-        "news",
-        "AI and society",
-        "Artificial Intelligence",
-        "China",
-        "Nvidia"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "4b035674670e75b244",
-      "titleOriginal": "前苹果空间智能首席科学家权龙再创业，成立 Envision AI 研发空间物理基础模型",
-      "summaryOriginal": "",
-      "titleZh": "前苹果空间智能首席科学家权龙再创业，成立 Envision AI 研发空间物理基础模型",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/3rQ4aRqts2zywSBmeJvb",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T11:00:08.000Z",
-      "author": "蔡芳芳",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "40603fc3c1ac810991",
-      "titleOriginal": "Meta Refused to Share Muse for Testing, UK Financial Watchdog Complains",
-      "summaryOriginal": "The FCA warned against “another force of attack” from agents after the company declined a request to work on joint testing ahead of rolling out its personal agent in the UK on Tuesday.",
-      "titleZh": "Meta拒绝分享Muse用于测试，英国金融监管机构提出投诉",
-      "summaryZh": "在周二该公司拒绝了在英国推出个人代理之前进行联合测试的请求后，FCA警告称，代理商可能会“再次发起攻击”。",
-      "translated": true,
-      "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-11-26T10:51:27.000Z",
-      "author": "Isabella Ward",
-      "tags": [
-        "analysis",
-        "Business",
-        "Agent"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "1bd3fdce2bbc676492",
-      "titleOriginal": "阿莫迪自明本志：我本无意让AI掌权",
-      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 建安十五年，曹操雄踞北方，天下人多疑其有篡汉之心。曹操索性从自己年轻时的志向讲起，历数半生功业，剖白心迹，言及世人对自己的揣测，更是难掩愤懑：“妄相忖度，每用耿耿。” 这便是后来颇为著名的《让县自明本志令》。 1816年后，远在硅谷的阿莫迪，也写了一篇“自明本志”的长文。 美国时间11月25日，媒体Axios援引多名知情人士的消息称，Anthropic内部部分员工已经形成了一种共识：当超级智能远胜于人类时，人类理应向AI让渡部分决策权。Axios还翻出了阿莫迪过往的一系列言论，将这种思想倾向与这位创始人的世界观联系在了一起。 阿莫迪在X上用长文直斥这种解读的荒谬。他重申自己一贯以来的主张，列举Anthropic为AI安全所作的努力，末了还不忘批评一番那些高举“人类自主权”大旗的同行。 不过，Axios爆料的是Anthropic内部的思想倾向，阿莫迪却花了大量笔墨，证明自己的一片赤心。 最大的问题，他是一点儿都没回应。 “孤本无此志” 风暴其实已经酝酿了一段时间。 11月以来，硅谷的几位AI公司高管不约而同地谈起了人类的自主权",
-      "titleZh": "阿莫迪自明本志：我本无意让AI掌权",
-      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 建安十五年，曹操雄踞北方，天下人多疑其有篡汉之心。曹操索性从自己年轻时的志向讲起，历数半生功业，剖白心迹，言及世人对自己的揣测，更是难掩愤懑：“妄相忖度，每用耿耿。” 这便是后来颇为著名的《让县自明本志令》。 1816年后，远在硅谷的阿莫迪，也写了一篇“自明本志”的长文。 美国时间11月25日，媒体Axios援引多名知情人士的消息称，Anthropic内部部分员工已经形成了一种共识：当超级智能远胜于人类时，人类理应向AI让渡部分决策权。Axios还翻出了阿莫迪过往的一系列言论，将这种思想倾向与这位创始人的世界观联系在了一起。 阿莫迪在X上用长文直斥这种解读的荒谬。他重申自己一贯以来的主张，列举Anthropic为AI安全所作的努力，末了还不忘批评一番那些高举“人类自主权”大旗的同行。 不过，Axios爆料的是Anthropic内部的思想倾向，阿莫迪却花了大量笔墨，证明自己的一片赤心。 最大的问题，他是一点儿都没回应。 “孤本无此志” 风暴其实已经酝酿了一段时间。 11月以来，硅谷的几位AI公司高管不约而同地谈起了人类的自主权",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8219202.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T10:39:05.000Z",
-      "author": "字母AI",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3a2ff4c9d9d1e99b3a",
-      "titleOriginal": "阿里加速转向国产算力的核心逻辑，被严重误读了",
-      "summaryOriginal": "（本文作者为 时间线Timelines，钛媒体经授权发布） 文 | 时间线Timelines 在对 AI 的持续加码中，阿里巴巴面向国产算力的全面转型步伐，也正在加快速度。 2026 年 11 月 19 日，在阿里巴巴发布了截至 2026 年 9 月 30 日的 2027 财年第二季度财报之后，阿里巴巴管理层在财报电话会议中宣布，由阿里巴巴自主研发的国产芯片驱动的基础设施，正在成为阿里巴巴全栈 AI 能力的基础。 在这一结论背后，阿里给出的一个细节证据是：阿里的通义千问（ Qwen ）已经在平头哥（ T-Head ）的国产芯片上训练其下一代模型，而百炼（ Model Studio ）也已在国产芯片上提供模型推理服务。 阿里全面转向国产算力，原因是复杂的。 一方面，在当前的地缘环境下，算力层面的自主可控是 AI 长远发展的根基，这也是阿里早已布局国产算力的底层逻辑；另一方面，阿里方面也强调，自研芯片与模型之间的深度整合将持续降低单位算力成本，并帮助其在 AI 应用开发中获得更高效率。 当然，从更大的视角来看，这一转型步伐，也是为一个更加宏大的阿里云财务目标提供强有力的战略支点：那就是 2",
-      "titleZh": "阿里加速转向国产算力的核心逻辑，被严重误读了",
-      "summaryZh": "（本文作者为 时间线Timelines，钛媒体经授权发布） 文 | 时间线Timelines 在对 AI 的持续加码中，阿里巴巴面向国产算力的全面转型步伐，也正在加快速度。 2026 年 11 月 19 日，在阿里巴巴发布了截至 2026 年 9 月 30 日的 2027 财年第二季度财报之后，阿里巴巴管理层在财报电话会议中宣布，由阿里巴巴自主研发的国产芯片驱动的基础设施，正在成为阿里巴巴全栈 AI 能力的基础。 在这一结论背后，阿里给出的一个细节证据是：阿里的通义千问（ Qwen ）已经在平头哥（ T-Head ）的国产芯片上训练其下一代模型，而百炼（ Model Studio ）也已在国产芯片上提供模型推理服务。 阿里全面转向国产算力，原因是复杂的。 一方面，在当前的地缘环境下，算力层面的自主可控是 AI 长远发展的根基，这也是阿里早已布局国产算力的底层逻辑；另一方面，阿里方面也强调，自研芯片与模型之间的深度整合将持续降低单位算力成本，并帮助其在 AI 应用开发中获得更高效率。 当然，从更大的视角来看，这一转型步伐，也是为一个更加宏大的阿里云财务目标提供强有力的战略支点：那就是 2",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8218607.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T10:38:49.000Z",
-      "author": "时间线Timelines",
-      "tags": [
-        "research",
-        "投稿"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "e0016ef3dc5d3363d7",
-      "titleOriginal": "Anthropic上市：从Uber的预算看Claude怎么赚钱",
-      "summaryOriginal": "（本文作者为 AIGsee，钛媒体经授权发布） 文 | AIGsee Anthropic 在纳斯达克上市。今年前三季度，它近八成收入来自按使用量计费的业务。 Uber 曾鼓励工程师多用 Claude Code，几个月后，公司为 2026 年准备的 AI 预算已经用完。此后，Uber 为编程工具设定费用上限，也调整了模型调用方式。 本期从 Uber 的预算写起，看看 Claude 如何为 Anthropic 带来收入、模型和算力需要怎样的投入，以及中国模型进入企业工具链后，客户怎样重新选择。 11 月 19 日，Claude 的开发商 Anthropic 在纳斯达克上市。按照每股 83 美元的发行价计算，这次公开发售的股票价值约 813 亿美元，创下全球 IPO 纪录。股票当天以 111.50 美元开盘，收于 97.17 美元，比发行价上涨约 17%。 今年早些时候，网约车公司 Uber 的工程师内部有一张排行榜，列出用 AI 工具最多的人。去年底，公司向工程师推广了 Anthropic 的编程工具 Claude Code，用的人很快多了起来。 几个月后，Uber 技术负责人 Prave",
-      "titleZh": "Anthropic上市：从Uber的预算看Claude怎么赚钱",
-      "summaryZh": "（本文作者为 AIGsee，钛媒体经授权发布） 文 | AIGsee Anthropic 在纳斯达克上市。今年前三季度，它近八成收入来自按使用量计费的业务。 Uber 曾鼓励工程师多用 Claude Code，几个月后，公司为 2026 年准备的 AI 预算已经用完。此后，Uber 为编程工具设定费用上限，也调整了模型调用方式。 本期从 Uber 的预算写起，看看 Claude 如何为 Anthropic 带来收入、模型和算力需要怎样的投入，以及中国模型进入企业工具链后，客户怎样重新选择。 11 月 19 日，Claude 的开发商 Anthropic 在纳斯达克上市。按照每股 83 美元的发行价计算，这次公开发售的股票价值约 813 亿美元，创下全球 IPO 纪录。股票当天以 111.50 美元开盘，收于 97.17 美元，比发行价上涨约 17%。 今年早些时候，网约车公司 Uber 的工程师内部有一张排行榜，列出用 AI 工具最多的人。去年底，公司向工程师推广了 Anthropic 的编程工具 Claude Code，用的人很快多了起来。 几个月后，Uber 技术负责人 Prave",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8218636.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T10:34:24.000Z",
-      "author": "AIGsee",
-      "tags": [
-        "guide",
-        "投稿",
-        "Coding"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "fe2cb88ee073add728",
-      "titleOriginal": "小米的利润，被AI拖累了？",
-      "summaryOriginal": "（本文作者为 定焦One，钛媒体经授权发布） 文 | 定焦One，作者 | 金玙璠，编辑 | 魏佳 三个季度了，小米的利润仍在同比下滑。 11月24日，小米公布了2026年第三季度财报：单季收入1072亿元，同比下滑5.2%；经调整净利润48.8亿元，同比下滑56.8%。这已经是利润连续第三个季度下滑超过四成。 但钱没有少花，单季研发投入92亿元，资本开支36亿元，其中23亿砸向了汽车和AI；前三季度研发274亿，比去年同期多16.5%。小米CFO林世伟在电话会上确认，年初定下的160亿元年度AI投入，按原计划推进。 过去一年，小米股价坐上了过山车。2025年6月YU7上市次日到达61港元的高点，今年5月底最低跌到21港元，之后虽然有所反弹，但财报发布当天市值6818亿港元，只有高点时的四成多。11月25日，财报发布次日，小米股价高开1.4%，报26.86港元。 一位关注小米的投资人总结，市场担心的核心问题是：手机成本飙升，汽车业务还在“多卖多亏”，AI的商业化则刚刚起步，后两条线都需要持续的高强度投入。 对于明年，小米集团总裁卢伟冰在电话会上表示，内存成本仍会在高位，明年ASP比今年",
-      "titleZh": "小米的利润，被AI拖累了？",
-      "summaryZh": "（本文作者为 定焦One，钛媒体经授权发布） 文 | 定焦One，作者 | 金玙璠，编辑 | 魏佳 三个季度了，小米的利润仍在同比下滑。 11月24日，小米公布了2026年第三季度财报：单季收入1072亿元，同比下滑5.2%；经调整净利润48.8亿元，同比下滑56.8%。这已经是利润连续第三个季度下滑超过四成。 但钱没有少花，单季研发投入92亿元，资本开支36亿元，其中23亿砸向了汽车和AI；前三季度研发274亿，比去年同期多16.5%。小米CFO林世伟在电话会上确认，年初定下的160亿元年度AI投入，按原计划推进。 过去一年，小米股价坐上了过山车。2025年6月YU7上市次日到达61港元的高点，今年5月底最低跌到21港元，之后虽然有所反弹，但财报发布当天市值6818亿港元，只有高点时的四成多。11月25日，财报发布次日，小米股价高开1.4%，报26.86港元。 一位关注小米的投资人总结，市场担心的核心问题是：手机成本飙升，汽车业务还在“多卖多亏”，AI的商业化则刚刚起步，后两条线都需要持续的高强度投入。 对于明年，小米集团总裁卢伟冰在电话会上表示，内存成本仍会在高位，明年ASP比今年",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8219233.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T10:34:20.000Z",
-      "author": "定焦One",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c2506360b02a611eb3",
-      "titleOriginal": "从语音基座到语音应用：讯飞语音大模型能力全解",
-      "summaryOriginal": "",
-      "titleZh": "从语音基座到语音应用：讯飞语音大模型能力全解",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/minibook/h1BlHGoTKyeLgs0KmAhe",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T10:29:57.000Z",
-      "author": "科大讯飞",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "36c2e4a2b19c38f3e8",
-      "titleOriginal": "2026 年，国产模型还能追上 Opus 5.5 吗",
-      "summaryOriginal": "按照我们过去对消费电子产品的理解，新一代芯片发布后，旧款芯片应该越来越便宜。 但在 AI 算力市场，英伟达四年前发布的 H100，租赁价格却在不断上涨。 在近期公开的 Runtime 2026 大会演讲中，知名半导体研究机构 SemiAnalysis 的创始人 Dylan Patel 分享了一组数据。 去年 10 月，H100 的租赁价格一度低至每小时 1.7 美元。如今，一年期租赁合同的成交价格中位数已经达到了每小时 2.8 美元，比此前的低点高出超过 60%。 与此同时，Patel 预计，OpenAI 和 Anthropic 两家公司在 2027 年将新增约 12 GW 的算力基础设施容量，而全球当年的新增规模预计约为 40 GW。 光是这两家公司，就可能占到全球新增容量的 30%。Patel 直言，「对市场上的大多数参与者而言，现在的问题已经不是能不能买得起算力，而是根本买不到。」 为什么 AI 芯片越来越强，算力却越来越不够用了？ 训练一个大模型，到底有多烧钱 我们每天都在用 AI 写文章、生成图片、编写代码，但可能很少想过，训练出这样一个大模型，究竟需要多少算力。 以公开了详",
-      "titleZh": "2026 年，国产模型还能追上 Opus 5.5 吗",
-      "summaryZh": "按照我们过去对消费电子产品的理解，新一代芯片发布后，旧款芯片应该越来越便宜。 但在 AI 算力市场，英伟达四年前发布的 H100，租赁价格却在不断上涨。 在近期公开的 Runtime 2026 大会演讲中，知名半导体研究机构 SemiAnalysis 的创始人 Dylan Patel 分享了一组数据。 去年 10 月，H100 的租赁价格一度低至每小时 1.7 美元。如今，一年期租赁合同的成交价格中位数已经达到了每小时 2.8 美元，比此前的低点高出超过 60%。 与此同时，Patel 预计，OpenAI 和 Anthropic 两家公司在 2027 年将新增约 12 GW 的算力基础设施容量，而全球当年的新增规模预计约为 40 GW。 光是这两家公司，就可能占到全球新增容量的 30%。Patel 直言，「对市场上的大多数参与者而言，现在的问题已经不是能不能买得起算力，而是根本买不到。」 为什么 AI 芯片越来越强，算力却越来越不够用了？ 训练一个大模型，到底有多烧钱 我们每天都在用 AI 写文章、生成图片、编写代码，但可能很少想过，训练出这样一个大模型，究竟需要多少算力。 以公开了详",
-      "translated": true,
-      "url": "https://www.ifanr.com/1695555",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T10:02:35.000Z",
-      "author": "张子豪",
-      "tags": [
-        "research",
-        "公司",
-        "Anthropic",
-        "claude opus 5.5",
-        "deepseek-v3"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "6828508ca1bbc32435",
-      "titleOriginal": "清华大学教授李宁已确认出席 AICon北京，分享生成式人工智能驱动的组织变革与组织管理",
-      "summaryOriginal": "",
-      "titleZh": "清华大学教授李宁已确认出席 AICon北京，分享生成式人工智能驱动的组织变革与组织管理",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/xzQgJEw18ECxHGA7FFBx",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T10:00:00.000Z",
-      "author": "AICon 全球人工智能开发与应用大会",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "dc4cd0bae9567e84e9",
-      "titleOriginal": "一家100人的AI公司，凭什么被英伟达、Anthropic、亚马逊抬到75亿？",
-      "summaryOriginal": "作者 | 硅谷Tech news，编辑 | 林深 亚马逊 本周初宣布购买Decart优化栈（DOS）背后的专有技术，并把三位联合创始人和他们的研究与工程团队带到亚马逊。亚马逊没有公布价格，传出的交易金额是75亿美元。 交易本身并不复杂，亚马逊买的是技术和团队。但它的前情则曲折得多。 两个多月前，Anthropic也想买Decart。据报道，双方以约60亿美元进入深度谈判，Anthropic完成了大部分尽职调查，连协议草案都交换过了。但到9月初，它突然退出。 更早出价的是 英伟达 ，它是第一个认真出价的买家，给出的估值甚至更高，本身也是Decart的投资方。Anthropic退出后，Decart想和英伟达重启谈判，却没有结果。 两家买家先后退场，亚马逊却比Anthropic多出了15亿美元，比Decart 5月融资时近40亿美元的整体估值，也高出将近九成。而就在两年前的种子轮，这家公司的估值还只有1亿美元出头。何况，亚马逊买走的还只是其中的技术和团队，并不包括整家公司。 视频是门面，芯片优化才是生意 外界对Decart的认知，大多来自它的视频产品。 它的旗舰产品Lucy能在直播进行时实时",
-      "titleZh": "一家100人的AI公司，凭什么被英伟达、Anthropic、亚马逊抬到75亿？",
-      "summaryZh": "作者 | 硅谷Tech news，编辑 | 林深 亚马逊 本周初宣布购买Decart优化栈（DOS）背后的专有技术，并把三位联合创始人和他们的研究与工程团队带到亚马逊。亚马逊没有公布价格，传出的交易金额是75亿美元。 交易本身并不复杂，亚马逊买的是技术和团队。但它的前情则曲折得多。 两个多月前，Anthropic也想买Decart。据报道，双方以约60亿美元进入深度谈判，Anthropic完成了大部分尽职调查，连协议草案都交换过了。但到9月初，它突然退出。 更早出价的是 英伟达 ，它是第一个认真出价的买家，给出的估值甚至更高，本身也是Decart的投资方。Anthropic退出后，Decart想和英伟达重启谈判，却没有结果。 两家买家先后退场，亚马逊却比Anthropic多出了15亿美元，比Decart 5月融资时近40亿美元的整体估值，也高出将近九成。而就在两年前的种子轮，这家公司的估值还只有1亿美元出头。何况，亚马逊买走的还只是其中的技术和团队，并不包括整家公司。 视频是门面，芯片优化才是生意 外界对Decart的认知，大多来自它的视频产品。 它的旗舰产品Lucy能在直播进行时实时",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8218433.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-26T09:56:00.000Z",
-      "author": "硅谷Tech news",
-      "tags": [
-        "research",
-        "AGI",
-        "亚马逊"
-      ],
-      "category": "research",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11492,7 +11513,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 16
+      "count": 17
     },
     {
       "id": "deepmind",
@@ -11508,7 +11529,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 62
+      "count": 65
     },
     {
       "id": "theverge",
@@ -11516,7 +11537,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 35
+      "count": 37
     },
     {
       "id": "mittr",
@@ -11540,7 +11561,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 69
+      "count": 73
     },
     {
       "id": "marktechpost",
@@ -11548,7 +11569,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 23
+      "count": 24
     },
     {
       "id": "simonwillison",
@@ -11580,7 +11601,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 34
+      "count": 33
     },
     {
       "id": "sspai",
@@ -11596,7 +11617,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 109
+      "count": 106
     },
     {
       "id": "infoq",
@@ -11604,13 +11625,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 75
+      "count": 68
     }
   ],
   "stats": {
     "total": 500,
     "guides": 44,
-    "translated": 141,
+    "translated": 147,
     "sources": 15
   }
 }
