@@ -1,6 +1,242 @@
 {
-  "generatedAt": "2026-12-06T13:40:39.303Z",
+  "generatedAt": "2026-12-06T21:57:30.688Z",
   "articles": [
+    {
+      "id": "91035c03164fc2d052",
+      "titleOriginal": "The Case for AI Systems Engineering",
+      "summaryOriginal": "Essay form of my keynote for AI Engineer Sydney at NeurIPS 2026 . It’s been 3.5 years since the Rise of the AI Engineer , and, one million AI Engineers later , I confess that I’ve become a bit disillusioned with typical AI Engineering discourse: Software engineering is solved ! Or it’s not ! Try my skill! It’ll change your life! Here’s our new personal agent! It’s done with taste! Introducing our {NEW_MODEL}! The numbers went up! A lot of social-media-driven hyperbole seeking adoption and valida",
+      "titleZh": "人工智能系统工程的理由",
+      "summaryZh": "我在NeurIPS 2026上为悉尼AI工程师所作主旨演讲的论文形式。自《人工智能工程师的崛起》一文发表以来，已经过去了3年半的时间，如今已有100万名人工智能工程师，我坦白说，我对典型的人工智能工程论述感到有些失望：软件工程已经解决了！或者还没有解决！试试我的技能！它将改变您的生活！这是我们的新个人代理！它做得很有品味！隆重推出我们的{NEW_MODEL}！数字增加了！很多社交媒体驱动的夸张言论都在寻求认可和验证",
+      "translated": true,
+      "url": "https://latent.space/p/aisys/",
+      "sourceId": "latentspace",
+      "sourceName": "Latent Space",
+      "sourceSite": "https://www.latent.space/",
+      "sourceColor": "#7357ff",
+      "lang": "en",
+      "publishedAt": "2026-12-06T21:52:58.000Z",
+      "author": "swyx .ai",
+      "tags": [
+        "analysis",
+        "Agent"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "f336363ab7e2cf44ce",
+      "titleOriginal": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "summaryOriginal": "Anything is recommending that its app-building customers migrate to rival Replit.",
+      "titleZh": "Vibe-coding初创公司Anything在估值达到1亿美元一年后关闭了其AI应用生成器",
+      "summaryZh": "Anything建议其应用开发客户迁移至竞争对手Replit。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-06T21:42:49.000Z",
+      "author": "Jagmeet Singh",
+      "tags": [
+        "news",
+        "AI",
+        "Startups",
+        "vibe coding",
+        "Coding"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e9a5d0e989d3121e30",
+      "titleOriginal": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "summaryOriginal": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data. Read more about the plugin in the datasette-apps README . Tags: datasette , datasette-apps",
+      "titleZh": "Datasette 应用 - 根据您在 Datasette 中的数据构建自定义 HTML+JS 应用（Datasette 圣诞倒数第 6 天）",
+      "summaryZh": "Datasette应用 - 根据您在Datasette中的数据构建自定义HTML+JS应用（Datasette圣诞倒数第6天） Datasette应用是驻留在Datasette中的HTML+JavaScript应用，运行在沙盒中，允许它们以受控方式访问并对关联的数据库执行查询。在本视频演示中，我使用 Datasette 应用来构建一个针对 iNaturalist 鹈鹕目击数据的自定义仪表板应用。请参阅datasette-apps自述文件，进一步了解该插件。标签：datasette、datasette-apps",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-06T21:40:29.000Z",
+      "author": "",
+      "tags": [
+        "news",
+        "Video"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "1280a6591c246337e2",
+      "titleOriginal": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "summaryOriginal": "This was probably inevitable.",
+      "titleZh": "《周六夜现场》讽刺黄仁勋参议院听证会的“两党联手痛打",
+      "summaryZh": "这可能是不可避免的。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-06T21:03:40.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Government & Policy",
+        "Media & Entertainment",
+        "nvidia"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ab3860f6a0d5d8197e",
+      "titleOriginal": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "summaryOriginal": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "titleZh": "总检察长Todd Blanche认为Nvidia没有犯下任何罪行",
+      "summaryZh": "美国司法部长在多个周日新闻节目中出面为英伟达辩护。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-06T20:29:22.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "de9e873ad9967df9bc",
+      "titleOriginal": "Apple could build an App Store for AI agents",
+      "summaryOriginal": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. This would let Apple update its model for the AI age without fully abandoning the App Store model that has",
+      "titleZh": "苹果公司可以为人工智能代理构建一个App Store",
+      "summaryZh": "我们知道，苹果正在争分夺秒地将Siri打造成一个具备完全自主性的AI聊天机器人，并正努力将其与第三方服务集成。此前有传言称，这些第三方扩展可能会在App Store中拥有自己的专区。但彭博社的马克·古尔曼最新报道指出，该公司可能会更进一步，基本上是将一款应用与其自己的AI代理捆绑在一起，Siri可以与之关联。这将使苹果能够为人工智能时代更新其模式，而无需完全放弃App Store模式，该模式已经……",
+      "translated": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-06T19:11:59.000Z",
+      "author": "Terrence O’Brien",
+      "tags": [
+        "news",
+        "Agent"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6fadb8b00331fea178",
+      "titleOriginal": "Why you shouldn't blindly trust AI predictions from Silicon Valley",
+      "summaryOriginal": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn't talk to patients. His offhand remark went around the world. It's a good example of why you shouldn't take every prediction from Silicon Valley's AI circles at face value. The article Why you shouldn't blindly trust AI predictions from Silicon Valley appeared first on The Decoder .",
+      "titleZh": "为什么不应盲目相信来自硅谷的人工智能预测",
+      "summaryZh": "杰弗里·辛顿（Geoffrey Hinton）在2016年提出了一项广为流传的预测，即人工智能将取代放射科医生。这一预测的依据是一位前博士生，他大部分时间都在看扫描图像，而没有与患者交谈。他的这句随口之言传遍了全世界。这是一个很好的例子，说明了为什么不应该照单全收硅谷人工智能圈的每一项预测。文章《为什么不应盲目相信来自硅谷的人工智能预测》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-06T17:34:57.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI and society",
+        "Artificial Intelligence",
+        "AI and jobs",
+        "Jobs"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e6b718ed38596bedba",
+      "titleOriginal": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summaryOriginal": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "titleZh": "Pangram首席执行官表示，我们不应“假装”其AI检测器“万无一失",
+      "summaryZh": "就连 Pangram 的首席执行官 Max Spero 也认为，将该初创公司的 AI 检测工具视为“万无一失”是错误的。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-06T16:32:36.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Media & Entertainment",
+        "Startups"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "59c6f2f7c7dfd34502",
+      "titleOriginal": "YouTube is demonetizing AI music",
+      "summaryOriginal": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, but now it will cover singing voices too. In a blog post announcing the move , Universal Music Group's Chief Digital Office",
+      "titleZh": "YouTube正在取消AI音乐的变现功能",
+      "summaryZh": "YouTube正在其所有平台上取消对AI生成音乐的变现。在此之前，包括Tidal和Deezer在内的其他流媒体平台已采取措施，将大多数完全由人工智能生成的音乐从其版权金池中移除。YouTube还将推出一款新的肖像检测工具，用于标记窃取艺术家声音的AI模仿者。YouTube此前已具备视频肖像检测功能，但现在还将涵盖演唱声音。在宣布此举的博客文章中，环球音乐集团的首席数字官",
+      "translated": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-06T16:21:15.000Z",
+      "author": "Terrence O’Brien",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "bb7cb332e61c1678f1",
+      "titleOriginal": "Less news coverage pushed Claude users to seek more voting guidance",
+      "summaryOriginal": "About 10 percent of US conversations on Claude.ai touched on politics on Election Day, the highest share Anthropic had seen during a US election. The less news coverage a race or ballot measure received, the more often people asked Claude for help deciding how to vote. The article Less news coverage pushed Claude users to seek more voting guidance appeared first on The Decoder .",
+      "titleZh": "新闻报道减少促使 Claude 用户寻求更多投票指导",
+      "summaryZh": "在选举日当天，Claude.ai 上约有 10% 的美国人对话涉及政治话题，这是 Anthropic 在美国大选期间见过的最高比例。某场竞选或某项投票提案的新闻报道越少，人们就越常向Claude寻求帮助，以决定如何投票。这篇文章《新闻报道越少，Claude 用户就越倾向于寻求更多的投票指导》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-06T14:01:43.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "guide",
+        "AI and society",
+        "Artificial Intelligence",
+        "AI and policy",
+        "Anthropic"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
     {
       "id": "5eaa5e64e0ad0d6adf",
       "titleOriginal": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
@@ -53,9 +289,9 @@
     {
       "id": "700ba84bfaa80bd208",
       "titleOriginal": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
-      "summaryOriginal": "“这个模型大概率是现在国内最好的模型。但坦白说，在我们内部，它可能只做到了50分。” 在12月6日举办的MiniMax伙伴日上，MiniMax创始人闫俊杰详细阐释了M4模型背后的技术经验及工程优化。 就在几天前，MiniMax M4公布，据官方博客介绍，M4是一个开放权重的原生多模态MoE模型，总参数量达到2.74万亿，单Token激活660亿参数，支持百万上下文。 令外界值得关注的，不仅是此次M4性能相比M3有了非常强的性能提升，还有一点是M4在国产算力上的成果，包括与华为昇腾950DT和阿里平头哥真武M890的适配。技术报告指出，在单用户输出速度为100 TPS的条件下，部署在华为昇腾950DT上的M4，推理吞吐达到英伟达GB300部署Kimi K3.1方案的3倍。而950DT的高带宽内存（High Bandwidth Memory，HBM）容量仅为GB300的50%，FP4峰值算力规格约为后者的13%。这是一组颇具冲击力的数据。 这也是M4在工程层面做出的重要改变。闫俊杰强调，效率是推动智能前沿的前提，M4在架构和硬件使用方式上做了根本改变，核心是减少对HBM的依赖、把计算进一步",
+      "summaryOriginal": "（本文作者为 TechHorizon，钛媒体经授权发布） “这个模型大概率是现在国内最好的模型。但坦白说，在我们内部，它可能只做到了50分。” 在12月6日举办的MiniMax伙伴日上，MiniMax创始人闫俊杰详细阐释了M4模型背后的技术经验及工程优化。 就在几天前，MiniMax M4公布，据官方博客介绍，M4是一个开放权重的原生多模态MoE模型，总参数量达到2.74万亿，单Token激活660亿参数，支持百万上下文。 令外界值得关注的，不仅是此次M4性能相比M3有了非常强的性能提升，还有一点是M4在国产算力上的成果，包括与华为昇腾950DT和阿里平头哥真武M890的适配。技术报告指出，在单用户输出速度为100 TPS的条件下，部署在华为昇腾950DT上的M4，推理吞吐达到英伟达GB300部署Kimi K3.1方案的3倍。而950DT的高带宽内存（High Bandwidth Memory，HBM）容量仅为GB300的50%，FP4峰值算力规格约为后者的13%。这是一组颇具冲击力的数据。 这也是M4在工程层面做出的重要改变。闫俊杰强调，效率是推动智能前沿的前提，M4在架构和硬件使用",
       "titleZh": "MiniMax的加减法，CEO闫俊杰首谈M4背后技术经验及工程优化",
-      "summaryZh": "“这个模型大概率是现在国内最好的模型。但坦白说，在我们内部，它可能只做到了50分。” 在12月6日举办的MiniMax伙伴日上，MiniMax创始人闫俊杰详细阐释了M4模型背后的技术经验及工程优化。 就在几天前，MiniMax M4公布，据官方博客介绍，M4是一个开放权重的原生多模态MoE模型，总参数量达到2.74万亿，单Token激活660亿参数，支持百万上下文。 令外界值得关注的，不仅是此次M4性能相比M3有了非常强的性能提升，还有一点是M4在国产算力上的成果，包括与华为昇腾950DT和阿里平头哥真武M890的适配。技术报告指出，在单用户输出速度为100 TPS的条件下，部署在华为昇腾950DT上的M4，推理吞吐达到英伟达GB300部署Kimi K3.1方案的3倍。而950DT的高带宽内存（High Bandwidth Memory，HBM）容量仅为GB300的50%，FP4峰值算力规格约为后者的13%。这是一组颇具冲击力的数据。 这也是M4在工程层面做出的重要改变。闫俊杰强调，效率是推动智能前沿的前提，M4在架构和硬件使用方式上做了根本改变，核心是减少对HBM的依赖、把计算进一步",
+      "summaryZh": "（本文作者为 TechHorizon，钛媒体经授权发布） “这个模型大概率是现在国内最好的模型。但坦白说，在我们内部，它可能只做到了50分。” 在12月6日举办的MiniMax伙伴日上，MiniMax创始人闫俊杰详细阐释了M4模型背后的技术经验及工程优化。 就在几天前，MiniMax M4公布，据官方博客介绍，M4是一个开放权重的原生多模态MoE模型，总参数量达到2.74万亿，单Token激活660亿参数，支持百万上下文。 令外界值得关注的，不仅是此次M4性能相比M3有了非常强的性能提升，还有一点是M4在国产算力上的成果，包括与华为昇腾950DT和阿里平头哥真武M890的适配。技术报告指出，在单用户输出速度为100 TPS的条件下，部署在华为昇腾950DT上的M4，推理吞吐达到英伟达GB300部署Kimi K3.1方案的3倍。而950DT的高带宽内存（High Bandwidth Memory，HBM）容量仅为GB300的50%，FP4峰值算力规格约为后者的13%。这是一组颇具冲击力的数据。 这也是M4在工程层面做出的重要改变。闫俊杰强调，效率是推动智能前沿的前提，M4在架构和硬件使用",
       "translated": true,
       "url": "https://www.tmtpost.com/8230850.html",
       "sourceId": "tmtpost",
@@ -145,9 +381,9 @@
     {
       "id": "8f8d270bb77ded6fbb",
       "titleOriginal": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
-      "summaryOriginal": "摘要 本文以济安金信自主编制、涵盖三级（45个一级、144个二级、369个三级，实证有效样本45/144/366）的A股行业分类体系为框架，以2026年10月30日收盘价为数据时点、截至2026年三季度滚动净利润（TTM）为盈利口径，将\"层级偏离度\"作为核心分析维度——即单个行业的市盈率相对其上层基准（一级相对全市场、二级相对所属一级、三级相对所属二级）的偏离程度。全文仅采用含亏损口径计算\"行业中位数PE（整体法）\"，并在排序时剔除含亏中位PE为负的行业及其父级亏损导致基准失真的子行业，仅对中位PE为正的行业做偏离度排名与分析，三个层级的估值分布呈现如下。 第一，一级行业中估值高地由非金属矿采选业（行业中位数PE整体法43.83倍、偏离+113.38%）领衔，但因其仅8只成分股、统计意义有限；真正有产业含义的高地是电子元件及电子专用材料制造业（543只成分股、偏离+73.05%，国产替代与AI算力双主线）、铁路船舶航空航天（军工订单确定性）等\"硬科技+军工\"溢价带。第二，低估集中在金融、建筑等盈利干净或预期悲观的行业，金融业（10.35倍、偏离&minus;49.63%）共121只成分",
+      "summaryOriginal": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 摘要 本文以济安金信自主编制、涵盖三级（45个一级、144个二级、369个三级，实证有效样本45/144/366）的A股行业分类体系为框架，以2026年10月30日收盘价为数据时点、截至2026年三季度滚动净利润（TTM）为盈利口径，将\"层级偏离度\"作为核心分析维度——即单个行业的市盈率相对其上层基准（一级相对全市场、二级相对所属一级、三级相对所属二级）的偏离程度。全文仅采用含亏损口径计算\"行业中位数PE（整体法）\"，并在排序时剔除含亏中位PE为负的行业及其父级亏损导致基准失真的子行业，仅对中位PE为正的行业做偏离度排名与分析，三个层级的估值分布呈现如下。 第一，一级行业中估值高地由非金属矿采选业（行业中位数PE整体法43.83倍、偏离+113.38%）领衔，但因其仅8只成分股、统计意义有限；真正有产业含义的高地是电子元件及电子专用材料制造业（543只成分股、偏离+73.05%，国产替代与AI算力双主线）、铁路船舶航空航天（军工订单确定性）等\"硬科技+军工\"溢价带。第二，低估集中在金融、建筑等盈利干净或预期悲观的行业，金融业（10.",
       "titleZh": "从行业分类与层级偏离度视角，看A股行业市盈率梯队",
-      "summaryZh": "摘要 本文以济安金信自主编制、涵盖三级（45个一级、144个二级、369个三级，实证有效样本45/144/366）的A股行业分类体系为框架，以2026年10月30日收盘价为数据时点、截至2026年三季度滚动净利润（TTM）为盈利口径，将\"层级偏离度\"作为核心分析维度——即单个行业的市盈率相对其上层基准（一级相对全市场、二级相对所属一级、三级相对所属二级）的偏离程度。全文仅采用含亏损口径计算\"行业中位数PE（整体法）\"，并在排序时剔除含亏中位PE为负的行业及其父级亏损导致基准失真的子行业，仅对中位PE为正的行业做偏离度排名与分析，三个层级的估值分布呈现如下。 第一，一级行业中估值高地由非金属矿采选业（行业中位数PE整体法43.83倍、偏离+113.38%）领衔，但因其仅8只成分股、统计意义有限；真正有产业含义的高地是电子元件及电子专用材料制造业（543只成分股、偏离+73.05%，国产替代与AI算力双主线）、铁路船舶航空航天（军工订单确定性）等\"硬科技+军工\"溢价带。第二，低估集中在金融、建筑等盈利干净或预期悲观的行业，金融业（10.35倍、偏离&minus;49.63%）共121只成分",
+      "summaryZh": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 摘要 本文以济安金信自主编制、涵盖三级（45个一级、144个二级、369个三级，实证有效样本45/144/366）的A股行业分类体系为框架，以2026年10月30日收盘价为数据时点、截至2026年三季度滚动净利润（TTM）为盈利口径，将\"层级偏离度\"作为核心分析维度——即单个行业的市盈率相对其上层基准（一级相对全市场、二级相对所属一级、三级相对所属二级）的偏离程度。全文仅采用含亏损口径计算\"行业中位数PE（整体法）\"，并在排序时剔除含亏中位PE为负的行业及其父级亏损导致基准失真的子行业，仅对中位PE为正的行业做偏离度排名与分析，三个层级的估值分布呈现如下。 第一，一级行业中估值高地由非金属矿采选业（行业中位数PE整体法43.83倍、偏离+113.38%）领衔，但因其仅8只成分股、统计意义有限；真正有产业含义的高地是电子元件及电子专用材料制造业（543只成分股、偏离+73.05%，国产替代与AI算力双主线）、铁路船舶航空航天（军工订单确定性）等\"硬科技+军工\"溢价带。第二，低估集中在金融、建筑等盈利干净或预期悲观的行业，金融业（10.",
       "translated": true,
       "url": "https://www.tmtpost.com/8230831.html",
       "sourceId": "tmtpost",
@@ -480,6 +716,28 @@
       "readingMinutes": 2
     },
     {
+      "id": "8a4c2c3e6052506eb0",
+      "titleOriginal": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "summaryOriginal": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year , we talked with the alphaXiv team about finding good papers and making it easier to try the work behind them. For NeurIPS in Sydney this year, we caught up with Rehaan Ahmad, Daniel Kim, and Lino Le Van to ask what they’d actually go back and read from 2026. The team started with readership on alphaXiv, then asked researchers what the numbers had missed. For the conference program,",
+      "titleZh": "NeurIPS 2026预览：alphaXiv 2026年百大论文",
+      "summaryZh": "我们正在阅读的内容来自递归智能体、自我蒸馏和更快推理的一年。去年在NeurIPS上，我们与alphaXiv团队讨论了如何找到优秀的论文，并使人们更容易尝试论文背后的工作。在今年悉尼举行的NeurIPS会议上，我们与Rehaan Ahmad、Daniel Kim和Lino Le Van进行了交流，询问他们实际上会回过头来阅读哪些2026年的论文。该团队首先从alphaXiv的读者群入手，然后询问研究人员数字中遗漏了哪些内容。对于会议议程，",
+      "translated": true,
+      "url": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+      "sourceId": "latentspace",
+      "sourceName": "Latent Space",
+      "sourceSite": "https://www.latent.space/",
+      "sourceColor": "#7357ff",
+      "lang": "en",
+      "publishedAt": "2026-12-06T05:37:01.000Z",
+      "author": "Latent.Space",
+      "tags": [
+        "analysis",
+        "Agent"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
       "id": "5c3852cc5b60ea1e2a",
       "titleOriginal": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
       "summaryOriginal": "Amazon has released Chronos-3 , the third generation of its open time series foundation model family. Chronos-3 is a zero-shot forecasting model from Amazon that reads plain-text notes about future events. A written note about an Easter holiday can now shift an electricity demand forecast. Developers no longer need to hand-build a covariate for every event their history never saw. The weights ship under Apache 2.0 in 5 sizes, from 25M to 1.5B parameters. TL;DR Size: 5 models: Tiny 25M, Mini 46M,",
@@ -574,8 +832,8 @@
     },
     {
       "id": "3472e9852ecd16f254",
-      "titleOriginal": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "summaryOriginal": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with Gi",
+      "titleOriginal": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "summaryOriginal": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to a chart to explain a gap in the visualized data. I recorded the video using the agent.datasette.io preview instance, which you can sign in to with Gi",
       "titleZh": "Datasette Agent - 用于分析 SQLite 中数据的 AI 助手（Datasette 倒数第 4 天）",
       "summaryZh": "Datasette Agent - 用于分析 SQLite 中数据的 AI 助手（Datasette 圣诞倒数第 4 天）一段视频，介绍 Datasette Agent ，这是 Datasette 的 AI 助手，可以帮助分析和探索 SQLite 数据库中存储的数据。此演示还展示了 Datasette Agent 与 Datasette Charts 的集成，包括要求代理在图表中添加注释，以解释可视化数据中的缺口。我使用 agent.datasette.io 预览实例录制了这段视频，您可以使用 GitHub 登录该实例。",
       "translated": true,
@@ -3826,9 +4084,9 @@
       "id": "67e1399c1f67df600c",
       "titleOriginal": "Rethinking governance for AI at scale",
       "summaryOriginal": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint stage. DOWNLOAD THE REPORT This is an apt metaphor for how companies need to be thinking about AI governance right now: The most",
-      "titleZh": "Rethinking governance for AI at scale",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "大规模重新思考人工智能治理",
+      "summaryZh": "优秀设计的黄金法则在于：最巧妙的解决方案几乎是隐形的。设计精良的交通系统能让乘客顺利抵达目的地，而无需让他们去解读晦涩难懂的指示牌。精心设计的机器将操作控件显示在用户直觉上希望找到的位置。这种顺畅无阻的体验始于蓝图阶段。下载报告 这恰如其分地比喻了企业当下需要如何思考人工智能治理：最",
+      "translated": true,
       "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
       "sourceId": "mittr",
       "sourceName": "MIT Technology Review",
@@ -11242,259 +11500,6 @@
       ],
       "category": "research",
       "readingMinutes": 2
-    },
-    {
-      "id": "403e27f973423291c2",
-      "titleOriginal": "瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
-      "summaryOriginal": "",
-      "titleZh": "瞄准“走偏”与“健忘”两道难题：蚂蚁灵波发布两大模型，补齐机器人空间导航能力",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/zRubhYcrBMTrOvzjlPQN",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-27T16:15:06.000Z",
-      "author": "李冬梅",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7591243f5ec9ec44c6",
-      "titleOriginal": "Hackers breached the US Air Force's flagship Cloud One platform, report says",
-      "summaryOriginal": "Hackers breached the US Air Force's flagship cloud platform. The article Hackers breached the US Air Force's flagship Cloud One platform, report says appeared first on The Decoder .",
-      "titleZh": "据报道，黑客入侵了美国空军的旗舰云平台Cloud One",
-      "summaryZh": "黑客入侵了美国空军的旗舰云平台。文章《据报道，黑客入侵了美国空军的旗舰云平台Cloud One》最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-11-27T16:06:43.000Z",
-      "author": "Maximilian Schreiner",
-      "tags": [
-        "news",
-        "AI and society",
-        "Artificial Intelligence",
-        "Short News",
-        "Cybersecurity"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "07fea5b0e769fdd78f",
-      "titleOriginal": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
-      "summaryOriginal": "OpenAI's data agent in ChatGPT Work still isn't accurate enough. Under the codename \"Athena,\" the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI in direct competition with Snowflake and Databricks. The article OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork appeared first on The Decoder .",
-      "titleZh": "OpenAI 正在构建“Athena”数据平台，以减少 AI 代理的猜测",
-      "summaryZh": "OpenAI 在 ChatGPT Work 中的数据代理仍然不够准确。该公司正在构建一个代号为“Athena”的语义层，为代理提供业务指标的标准化定义。该工具还可能使OpenAI与Snowflake和Databricks形成直接竞争。文章《OpenAI正在构建“Athena”数据平台，以减少AI代理的猜测》最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-11-27T16:05:23.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "OpenAI"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2aeb5c7ea9b3194ee2",
-      "titleOriginal": "Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents?",
-      "summaryOriginal": "More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so much that an early unofficial multiplayer mode is already running. Rockstar's delayed PC business model is coming under pressure. The article Rockstar's AI dilemma: Can GTA 6's staggered release model survive coding agents? appeared first on The Decoder .",
-      "titleZh": "Rockstar 的 AI 困境：GTA 6 的分批发布模式能否经受住编码代理的考验？",
-      "summaryZh": "在《GTA 6》以37.9亿美元的创纪录收入登陆主机平台仅数日后，已有40多个项目正在通过逆向工程将泄露的Xbox版《GTA 6》移植到PC平台。Claude Code等AI编码代理大大加快了这一进程，以至于一个早期的非官方多人模式已经上线运行。Rockstar延迟PC发布的商业模式正面临压力。文章《Rockstar 的 AI 困境：GTA 6 的分批发布模式能否经受住编码代理的冲击？》最初发表于《The Decoder》。",
-      "translated": true,
-      "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-11-27T15:37:47.000Z",
-      "author": "Maximilian Schreiner",
-      "tags": [
-        "launch",
-        "AI and society",
-        "Artificial Intelligence",
-        "AI and coding",
-        "Rockstar"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "149bfec438047719ae",
-      "titleOriginal": "给 AI 编码智能体装上知识库，反而更费 Token？JioHotstar 测完六种方案，文件搜索依然能打",
-      "summaryOriginal": "",
-      "titleZh": "给 AI 编码智能体装上知识库，反而更费 Token？JioHotstar 测完六种方案，文件搜索依然能打",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/Ql4GGMIEqA3bI2W2lh7h",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-27T15:00:00.000Z",
-      "author": "作者：Leela Kumili",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "880d4f99a3d488c6eb",
-      "titleOriginal": "SAP plans to cut at least 10,000 jobs as it pivots to AI",
-      "summaryOriginal": "SAP is preparing to eliminate at least 10,000 positions as part of a sweeping AI restructuring, Bloomberg reports, citing people familiar with the matter. The article SAP plans to cut at least 10,000 jobs as it pivots to AI appeared first on The Decoder .",
-      "titleZh": "SAP计划裁员至少1万人，以转向人工智能",
-      "summaryZh": "彭博社援引知情人士的话报道称，SAP正准备裁撤至少1万个职位，作为大规模人工智能重组的一部分。题为《SAP计划裁员至少10000人，以转向人工智能》的文章最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-11-27T14:57:25.000Z",
-      "author": "Maximilian Schreiner",
-      "tags": [
-        "news",
-        "AI and society",
-        "Artificial Intelligence",
-        "Short News",
-        "SAP"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "24644713102c0e3997",
-      "titleOriginal": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "summaryOriginal": "Widgets, your way. | Photo: Allison Johnson / The Verge Aside from dealing with my calendar , there's one thing I want AI to do: tell me if I'm about to miss the bus. What I need is a widget. It needs to tell me real-time arrivals for the bus stop near my house. Tapping around on my phone screen to open the right app and select my stop will slow me down enough to miss a bus. I need glanceable information, and I hoped that Android's vibe-coded widget feature could help me out here. It hasn't, to",
-      "titleZh": "Android的DIY小部件带来了一些氛围编码的乐趣",
-      "summaryZh": "小工具，随心所欲。|摄影：Allison Johnson / The Verge除了处理我的日历外，我还有一件事情希望人工智能能做到：告诉我是否即将错过公交车。我需要的是一个小工具。它需要告诉我我家附近公交车站的实时到站信息。在手机屏幕上到处点来点去，打开正确的应用并选择我的车站，会让我耽误不少时间，以至于错过公交车。我需要一目了然的信息，我希望Android的Vibe风格小部件功能能在这方面帮到我。它没有做到，",
-      "translated": true,
-      "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-11-27T14:00:00.000Z",
-      "author": "Allison Johnson",
-      "tags": [
-        "news",
-        "Coding"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7839fe35fdeb6a94e2",
-      "titleOriginal": "DoorDash利用AI智能体将生鲜杂货复购延迟从16秒降至2秒",
-      "summaryOriginal": "",
-      "titleZh": "DoorDash利用AI智能体将生鲜杂货复购延迟从16秒降至2秒",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/2uDBVKjk3kJXRb6CqQfu",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-11-27T13:00:00.000Z",
-      "author": "作者：Leela Kumili",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "9ea861ef23297b74b5",
-      "titleOriginal": "启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展",
-      "summaryOriginal": "启源车主们明年的智驾体验可能会迎来一次大提升。 在今天上午的 2026 广州车展媒体日上，长安汽车正式发布自研高阶辅助驾驶系统天枢领航 Ultra 2.0，而这项功能将在明年 1 月开始推送。 不过在讲新功能之前，长安先晒出了一份长安启源 Q06 的用车数据。 启源 Q06 于今年 9 月 23 日上市，是天枢领航的首发搭载车型。截至 11 月 15 日，98.4% 的启源 Q06 车主选择了天枢领航，其中 Ultra 用户的辅助驾驶活跃率达到 91.7%，辅助驾驶里程渗透率超过 33%，累计使用里程突破 575 万公里。 这也意味着高阶辅助驾驶不再是少数先锋用户的尝鲜玩具，或者是少数高端或新势力品牌的专属卖点，普通家用车买家不仅愿意买单，还真的在日常通勤里高频使用。 用户选择了辅助驾驶 98.4% 的选择率与 91.7% 的活跃率证明，大众市场对高阶辅助驾驶同样大有需求，这也解释了为什么首发不到两个月，长安就急着把新技术继续往启源 Q06 等已搭载车型上推。 硬件底座在一早就留好了余量。启源 Q06 首发搭载天枢领航时，便全系标配 256 线激光雷达，并配备 560TOPS 算力芯片",
-      "titleZh": "启源 Q06 迎来大升级！长安发布天枢领航 Ultra 2.0，明年 1 月推车位到车位｜广州车展",
-      "summaryZh": "启源车主们明年的智驾体验可能会迎来一次大提升。 在今天上午的 2026 广州车展媒体日上，长安汽车正式发布自研高阶辅助驾驶系统天枢领航 Ultra 2.0，而这项功能将在明年 1 月开始推送。 不过在讲新功能之前，长安先晒出了一份长安启源 Q06 的用车数据。 启源 Q06 于今年 9 月 23 日上市，是天枢领航的首发搭载车型。截至 11 月 15 日，98.4% 的启源 Q06 车主选择了天枢领航，其中 Ultra 用户的辅助驾驶活跃率达到 91.7%，辅助驾驶里程渗透率超过 33%，累计使用里程突破 575 万公里。 这也意味着高阶辅助驾驶不再是少数先锋用户的尝鲜玩具，或者是少数高端或新势力品牌的专属卖点，普通家用车买家不仅愿意买单，还真的在日常通勤里高频使用。 用户选择了辅助驾驶 98.4% 的选择率与 91.7% 的活跃率证明，大众市场对高阶辅助驾驶同样大有需求，这也解释了为什么首发不到两个月，长安就急着把新技术继续往启源 Q06 等已搭载车型上推。 硬件底座在一早就留好了余量。启源 Q06 首发搭载天枢领航时，便全系标配 256 线激光雷达，并配备 560TOPS 算力芯片",
-      "translated": true,
-      "url": "https://www.ifanr.com/1695936",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-11-27T12:16:32.000Z",
-      "author": "陈世琛",
-      "tags": [
-        "launch",
-        "董车会",
-        "启源 Q06",
-        "天枢领航",
-        "天枢领航 Ultra 2.0"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "27ec884c6b06927125",
-      "titleOriginal": "股价五个月跌去七成后抛10亿定增，泰晶科技的AI晶振叙事与资本算盘",
-      "summaryOriginal": "11月26日晚间， 泰晶科技 （603738.SH）披露2026年度向特定对象发行A股股票预案，拟向不超过35名特定投资者募资不超过10.11亿元，投向高精度石英频率元器件扩产、BAW振荡器研发产业化等五大项目。 在这纸公告发布前，泰晶科技刚刚经历了一轮惊心动魄的股价过山车。今年7月，借着AI算力爆发带动光模块上游需求的市场预期，泰晶科技股价一路冲高至69.35元的盘中历史高点；短短五个月后，其股价已跌至21.43元，较高点区间最大跌幅超70%。 更值得玩味的是，实控人喻信东在股价高位区间抛出减持计划，如今公司却在股价大幅回落阶段启动再融资，一减一增之间，市场对其资本运作的争议已然浮现。 10 亿募资押注产能与技术 从募资投向来看，泰晶科技本次定增的核心脉络十分清晰：加码高端产品产能，突破中低端晶振的周期桎梏，向AI、车规、射频等高端市场纵深布局。 预案显示，本次募资最大的一笔投向为高精度石英频率元器件扩产项目，拟投入3.83亿元，分别在湖北随州与越南北宁同步落地。 该项目瞄准的是当下增长最明确的两个细分市场：一是高速光模块所需的高频低抖动差分晶振，适配800G/1.6T甚至3.2T光",
-      "titleZh": "股价五个月跌去七成后抛10亿定增，泰晶科技的AI晶振叙事与资本算盘",
-      "summaryZh": "11月26日晚间， 泰晶科技 （603738.SH）披露2026年度向特定对象发行A股股票预案，拟向不超过35名特定投资者募资不超过10.11亿元，投向高精度石英频率元器件扩产、BAW振荡器研发产业化等五大项目。 在这纸公告发布前，泰晶科技刚刚经历了一轮惊心动魄的股价过山车。今年7月，借着AI算力爆发带动光模块上游需求的市场预期，泰晶科技股价一路冲高至69.35元的盘中历史高点；短短五个月后，其股价已跌至21.43元，较高点区间最大跌幅超70%。 更值得玩味的是，实控人喻信东在股价高位区间抛出减持计划，如今公司却在股价大幅回落阶段启动再融资，一减一增之间，市场对其资本运作的争议已然浮现。 10 亿募资押注产能与技术 从募资投向来看，泰晶科技本次定增的核心脉络十分清晰：加码高端产品产能，突破中低端晶振的周期桎梏，向AI、车规、射频等高端市场纵深布局。 预案显示，本次募资最大的一笔投向为高精度石英频率元器件扩产项目，拟投入3.83亿元，分别在湖北随州与越南北宁同步落地。 该项目瞄准的是当下增长最明确的两个细分市场：一是高速光模块所需的高频低抖动差分晶振，适配800G/1.6T甚至3.2T光",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8220782.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-27T11:18:53.000Z",
-      "author": "尘市洞见",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "fc19bee0985301b533",
-      "titleOriginal": "星链的对手终于来了？",
-      "summaryOriginal": "（本文作者为 反熵，钛媒体经授权发布） 文 | 反熵 世界上已经有了一张覆盖全球大部分地区的卫星互联网，为什么还要花费巨资，再建几张？ 11月24日，欧洲最大的卫星工厂在比利时正式启用，设计年产能约500颗。次日，美国联邦通信委员会（FCC）附条件批准SpaceX部署至多100万颗太空算力卫星。11月26日，中国三部门公布《新一代通信网建设实施方案》，提出到2030年，低轨卫星互联网系统基本建成，空间网络形成全球服务能力。 当马斯克开始筹划如何将算力搬上太空，中国和欧洲也在加速建设自己的空间通信网络。 截至今年10月初，星链已经拥有超过1.1万颗在轨卫星。对于后来者而言，更难追赶的是这些卫星背后的工业体系和商业网络。 不过，通信产业的历史从来不完全服从商业效率。即使一家企业能够以极具竞争力的价格向全球提供通信服务，也很难说服其他国家将自己的通信命脉交到它手中。 这或许是星链留给竞争对手最大的机会。 01 马斯克的先手棋 亚马逊可能是最能体会星链有多难追赶的科技巨头。 今年9月，亚马逊完成第1000颗Leo卫星的制造。截至11月24日，成功部署的卫星仅有430多颗。就在几天前，美国联合发",
-      "titleZh": "星链的对手终于来了？",
-      "summaryZh": "（本文作者为 反熵，钛媒体经授权发布） 文 | 反熵 世界上已经有了一张覆盖全球大部分地区的卫星互联网，为什么还要花费巨资，再建几张？ 11月24日，欧洲最大的卫星工厂在比利时正式启用，设计年产能约500颗。次日，美国联邦通信委员会（FCC）附条件批准SpaceX部署至多100万颗太空算力卫星。11月26日，中国三部门公布《新一代通信网建设实施方案》，提出到2030年，低轨卫星互联网系统基本建成，空间网络形成全球服务能力。 当马斯克开始筹划如何将算力搬上太空，中国和欧洲也在加速建设自己的空间通信网络。 截至今年10月初，星链已经拥有超过1.1万颗在轨卫星。对于后来者而言，更难追赶的是这些卫星背后的工业体系和商业网络。 不过，通信产业的历史从来不完全服从商业效率。即使一家企业能够以极具竞争力的价格向全球提供通信服务，也很难说服其他国家将自己的通信命脉交到它手中。 这或许是星链留给竞争对手最大的机会。 01 马斯克的先手棋 亚马逊可能是最能体会星链有多难追赶的科技巨头。 今年9月，亚马逊完成第1000颗Leo卫星的制造。截至11月24日，成功部署的卫星仅有430多颗。就在几天前，美国联合发",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8220603.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-11-27T10:43:17.000Z",
-      "author": "反熵",
-      "tags": [
-        "guide",
-        "投稿"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11520,7 +11525,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 63
+      "count": 67
     },
     {
       "id": "theverge",
@@ -11528,7 +11533,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 38
+      "count": 39
     },
     {
       "id": "mittr",
@@ -11552,7 +11557,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 75
+      "count": 73
     },
     {
       "id": "marktechpost",
@@ -11568,7 +11573,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 25
+      "count": 26
     },
     {
       "id": "oneusefulthing",
@@ -11584,7 +11589,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 15
+      "count": 17
     },
     {
       "id": "ifanr",
@@ -11592,7 +11597,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 31
+      "count": 30
     },
     {
       "id": "sspai",
@@ -11608,7 +11613,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 108
+      "count": 106
     },
     {
       "id": "infoq",
@@ -11616,13 +11621,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 68
+      "count": 65
     }
   ],
   "stats": {
     "total": 500,
     "guides": 42,
-    "translated": 163,
+    "translated": 170,
     "sources": 15
   }
 }
