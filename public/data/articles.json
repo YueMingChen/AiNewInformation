@@ -1,6 +1,249 @@
 {
-  "generatedAt": "2026-12-13T06:30:21.275Z",
+  "generatedAt": "2026-12-13T23:54:42.343Z",
   "articles": [
+    {
+      "id": "ae819e39d3f5f3a21e",
+      "titleOriginal": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "summaryOriginal": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI mega-slop Matthew Berman shared his result for the prompt \"Make the most AI-slop video you possibly can\". I couldn't resist trying that exact prompt myself. I ran it using the ChatGPT iO",
+      "titleZh": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现出色",
+      "summaryZh": "它正式上线才大约48小时，但OpenAI全新GPT-6.3 Astra最令人印象深刻的能力之一——其在2D和3D动画及建模方面的天赋——已经迅速显现出来。我将分享一些我自己的实验，并深入探讨它是如何取得这些成果的。2D动画AI巨佬Matthew Berman分享了他对“制作尽可能最AI味的视频”这一提示的结果。我忍不住也想亲自尝试一下这个提示。我使用ChatGPT iO运行了这个提示。",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-13T22:16:51.000Z",
+      "author": "",
+      "tags": [
+        "launch",
+        "Prompt",
+        "Video"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "8f5741f38e6205223a",
+      "titleOriginal": "In 2027, Apple could launch smart glasses and so many iPhones",
+      "summaryOriginal": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "titleZh": "2027年，苹果可能会推出智能眼镜和多款iPhone",
+      "summaryZh": "苹果将以一系列新产品来庆祝iPhone问世20周年。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-13T21:51:05.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "launch",
+        "AI",
+        "Gadgets",
+        "Hardware",
+        "Apple"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "602f3ea3b04b68033d",
+      "titleOriginal": "Claude users’ biggest request is AI safety",
+      "summaryOriginal": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "titleZh": "Claude用户最迫切的需求是人工智能安全性",
+      "summaryZh": "Anthropic 向 490,074 名 Claude 和 Claude Code 用户询问了人工智能如何影响他们的生活，以及他们对公司的期望。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Anthropic",
+        "Coding"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "11419c66db897ed03a",
+      "titleOriginal": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+      "summaryOriginal": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 brought up AI dependence unprompted. Of those, 62 percent said they'd already noticed that they or others relied too heavily on AI. For many, the biggest worry is losing the ability to think for themselves. The article People worry they'll forget how to think for themselves, Anthropic survey finds appeared first on The Decoder .",
+      "titleZh": "Anthropic的调查发现，人们担心自己会忘记如何独立思考",
+      "summaryZh": "Anthropic 对 180 个国家/地区的近 50 万名 Claude 用户进行了调查。约有21.5万人主动提到了对人工智能的依赖。其中，62%的人表示，他们已经注意到自己或其他人对人工智能的依赖过于严重。对许多人来说，最大的担忧是失去独立思考的能力。这篇文章《Anthropic 调查发现，人们担心自己会忘记如何独立思考》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-13T19:15:52.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "guide",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ffe58033dcf0ade973",
+      "titleOriginal": "Aleph Alpha Releases Bienenelfe-Mini: 11.9B MoE, 0.65B Active Params",
+      "summaryOriginal": "Aleph Alpha has released Bienenelfe-Mini , a small English-German mixture-of-experts (MoE) model with open weights. It has 11.9B total parameters but activates only 0.65B per token. The license is Apache 2.0. You can check the deployment options and specs here through our GPULeaderboard.com chrome extension . TL;DR Size: 11.9B total, 0.65B active; 262,144-token native context (about 1M by extrapolation) Runs on: 1 GPU. FP8 weights about 12.2 GB (H100, B200); BF16 about 23.8 GB (1 A100); GGUF Q4_",
+      "titleZh": "Aleph Alpha发布Bienenelfe-Mini：119亿MoE，6.5亿个活动参数",
+      "summaryZh": "Aleph Alpha发布了Bienenelfe-Mini ，这是一款小型英德双语混合专家（MoE）模型，具有开放权重。它共有 119 亿个参数，但每个 token 仅激活 6.5 亿个参数。许可证为Apache 2.0。您可以通过我们的 GPULeaderboard.com Chrome 扩展程序在此处查看部署选项和规格。TL;DR 大小：总计 119 亿，激活 6.5 亿；262,144 个 token 的原生上下文（通过外推约为 100 万）运行于：1 个 GPU。FP8 权重约 12.2 GB（H100、B200）；BF16 约 23.8 GB（1 个 A100）；GGUF Q4_",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/12/13/aleph-alpha-bienenelfe-mini-moe-model/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-13T16:54:20.000Z",
+      "author": "Michal Sutter",
+      "tags": [
+        "research",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "392619e752cb566f29",
+      "titleOriginal": "There’s more to the AI viking slop that’s circulating the internet",
+      "summaryOriginal": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "titleZh": "在互联网上流传的AI维京人滑雪视频还有更多内容",
+      "summaryZh": "这些视频呼应了极右翼政治运动中常见的维京主题意象。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-13T16:00:00.000Z",
+      "author": "Amanda Silberling",
+      "tags": [
+        "news",
+        "AI",
+        "Social"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "50a2914aad2fe9d708",
+      "titleOriginal": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "summaryOriginal": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can't game them. The code is available on GitHub. The article Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch appeared first on The Decoder .",
+      "titleZh": "Nvidia的Nanolize使用AI代理从头开始重建臃肿的代码库",
+      "summaryZh": "Nvidia Research 推出了 Nanolize，这是一种使用 AI 代理来重建开源项目的方法，平均可减少 45% 至 59% 的代码，同时保留全部功能。防火墙将编写代码的代理与设计测试的代理隔离开来，这样人工智能就无法欺骗它们。该代码可在GitHub上找到。文章《Nvidia的Nanolize使用AI代理从头开始重建臃肿的代码库》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-13T15:08:42.000Z",
+      "author": "Jonathan Kemper",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "AI and coding",
+        "Coding"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "4d64bf9561c2cf8dee",
+      "titleOriginal": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "summaryOriginal": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "titleZh": "研究人员发现，像俄罗斯方块这样的视频游戏可以阻止人工智能网络攻击",
+      "summaryZh": "研究人员发现了一种不寻常的工具，该工具可以帮助应对由人工智能驱动的网络攻击日益加剧的威胁。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-13T15:00:00.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "Security",
+        "AI",
+        "Video"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "17d5598f529192d1c3",
+      "titleOriginal": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "summaryOriginal": "In a test by historian Mark Humphries, OpenAI's GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in archives. The article GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes appeared first on The Decoder .",
+      "titleZh": "GPT-6.3 Astra 在 20 分钟内学会了操作微缩胶片扫描仪",
+      "summaryZh": "在历史学家Mark Humphries的测试中，OpenAI的GPT-6.3 Astra使用“计算机使用”功能学会了自行操作微缩胶片扫描仪，包括调整焦距和缩放以及命名文件。该系统每页需要3.7秒，每卷成本约50美分。AI代理开始在档案库中从事实际操作工作。文章《GPT-6.3 Astra在20分钟内学会了操作微缩胶片扫描机器人》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-13T14:35:39.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "guide",
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI research",
+        "Astra"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "82f116f0579b9e91ce",
+      "titleOriginal": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+      "summaryOriginal": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems could speed up that progress by improving their own learning algorithms. The article Messy, open-ended tasks might not be the permanent wall for AI that critics expect appeared first on The Decoder .",
+      "titleZh": "混乱、开放式的任务可能并不是批评者所期望的AI的永久障碍。",
+      "summaryZh": "即使在哲学推理和法律分析等难以评估的任务上，人工智能也在迅速进步。Benjamin Todd在一篇内容广泛的分析文章中指出，成果只是来得晚一些。METR的数据显示，人工智能能够处理的任务时长每两到五个月就会翻一番，Todd认为，人工智能系统可以通过改进自身的学习算法来加快这一进展。这篇文章《杂乱无章、开放式任务可能并非批评人士所认为的AI永久性障碍》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-13T13:22:12.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "news",
+        "AI research",
+        "Artificial Intelligence",
+        "Research"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "2bb5489355cdf36a9b",
       "titleOriginal": "用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京",
@@ -18,6 +261,78 @@
       "author": "AICon 全球人工智能开发与应用大会",
       "tags": [
         "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "cece2a20a76440a7b5",
+      "titleOriginal": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+      "summaryOriginal": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.",
+      "titleZh": "我试用了谷歌的Nano Banana 3——人工智能的编辑时代正式到来",
+      "summaryZh": "谷歌最新的图像模型让您可以像外科手术一样精准地调整光线、分离图层和编辑文本，从而比以往任何时候都更容易将合成的修改伪装成真实图像。",
+      "translated": true,
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "sourceId": "wired",
+      "sourceName": "WIRED AI",
+      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
+      "sourceColor": "#111111",
+      "lang": "en",
+      "publishedAt": "2026-12-13T11:30:00.000Z",
+      "author": "Reece Rogers",
+      "tags": [
+        "analysis",
+        "Gear",
+        "Gear / Gear News and Events",
+        "Image"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "760013eda01a6d4cd7",
+      "titleOriginal": "How LLMs Are Trained: A Step-by-Step Guide From Raw Web Text to Reasoning Models",
+      "summaryOriginal": "Every modern LLM is built in 2 phases: pretraining on trillions of tokens, then post-training to make it useful. Meta’s Llama 3 405B consumed 15.6T text tokens and 3.8×10²⁵ FLOPs on up to 16,384 H100 GPUs. That base model was still not a chatbot. Supervised fine-tuning, preference optimization and, more recently, reinforcement learning turned it into one. This guide walks through each stage in order. Key Takeaways Pretraining is next-token prediction over 10T+ cleaned web, code and math tokens.",
+      "titleZh": "如何训练大语言模型 (LLM)：从原始网页文本到推理模型的逐步指南",
+      "summaryZh": "每个现代 LLM 的构建都分为 2 个阶段：先使用数万亿个 token 进行预训练，然后进行后训练，使其具备实用性。Meta 的 Llama 3 405B 在多达 16,384 个 H100 GPU 上消耗了 15.6 万亿个文本 token 和 3.8×10²⁵ FLOP。该基础模型仍然不是聊天机器人。监督式微调、偏好优化以及最近的强化学习将其转变为聊天机器人。本指南将按顺序介绍每个阶段。关键要点预训练是对超过 10 万亿个经过清理的网页、代码和数学标记进行的下一个标记预测。",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/12/13/how-llms-are-trained/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-13T11:27:32.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "guide",
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d608eb4dd03290d337",
+      "titleOriginal": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+      "summaryOriginal": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like \"a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.\" MIT mathematician Andrew Sutherland reports that the proposed proofs passed Lean tests. The article Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by",
+      "titleZh": "数学教授称OpenAI的新扩展黎曼猜想证明是“超人级人工智能变出来的迷幻梦境",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-13T11:22:52.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI research",
+        "Artificial Intelligence"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -41,6 +356,56 @@
         "news"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "fb9c112c4b00c880b8",
+      "titleOriginal": "How decades of human management research could guide the design of AI agent teams",
+      "summaryOriginal": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three times as much to run as a four-agent team. The article How decades of human management research could guide the design of AI agent teams appeared first on The Decoder .",
+      "titleZh": "How decades of human management research could guide the design of AI agent teams",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-13T10:41:16.000Z",
+      "author": "Tomislav Bezmalinović",
+      "tags": [
+        "guide",
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI agents",
+        "AI research"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "0cbb7db22e603cbd8c",
+      "titleOriginal": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+      "summaryOriginal": "Google DeepMind has released AlphaFold Kinome , a model built on AlphaFold 3 . AlphaFold Kinome predicts which kinase adds a phosphate tag to a given protein site. It ranks every candidate serine/threonine kinase for that site, with a calibrated confidence score. The research team released 154,683,151 predictions across 6 species in the AlphaFold Database . For computational biologists, this turns a costly wet-lab search into a ranked shortlist. TL;DR Size: Frozen AlphaFold 3 trunk plus LoRA ada",
+      "titleZh": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-13T10:25:40.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "research",
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications"
+      ],
+      "category": "research",
       "readingMinutes": 2
     },
     {
@@ -83,6 +448,140 @@
         "launch"
       ],
       "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "551040c5a5a8f8dd1b",
+      "titleOriginal": "20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了",
+      "summaryOriginal": "（本文作者为 AI商业奇观，钛媒体经授权发布） 文 | AI商业奇观 这个周末，科技圈被同一个模型刷了屏。 猎豹移动董事长傅盛发了个实测：20 分钟，让 GPT-6.3 Astra 自己调用多个智能体并行干活，做出一个网页版的\"王者荣耀\"。他上个月用 Claude Fable 5.2 干同样的活，花了一整晚，前后还改了好几轮。 另一边，游戏科学创始人，制作出黑神话悟空的冯骥看完实测，用\"惨绝人寰\"四个字概括自己的感受。他放出一段叫《差一点》的短片——这部片子由 GPT-6.3 Astra 在 Ultra 档位耗时 53 分钟生成，全程没调用任何外部文生视频接口，是它自己写代码操控 Blender、生成程序化三维动画、再合成原创音乐，一次性出来，没做二次修改。 官方说它是最强旗舰，第一批用户直接把它扔进了真活里。那么问题来了：官方讲的那些\"最牛的地方\"，和真跑出来的结果，到底对不对得上？ 这篇文章不做别的，就干一件事：对账。 具体对三本账。第一本是官方账——它自己说最牛的地方到底是什么，背后的技术原理是什么；第二本是用户账——第一批拿到模型的人，真把它用在活上，跑出来什么结果；第三本是价",
+      "titleZh": "20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了",
+      "summaryZh": "（本文作者为 AI商业奇观，钛媒体经授权发布） 文 | AI商业奇观 这个周末，科技圈被同一个模型刷了屏。 猎豹移动董事长傅盛发了个实测：20 分钟，让 GPT-6.3 Astra 自己调用多个智能体并行干活，做出一个网页版的\"王者荣耀\"。他上个月用 Claude Fable 5.2 干同样的活，花了一整晚，前后还改了好几轮。 另一边，游戏科学创始人，制作出黑神话悟空的冯骥看完实测，用\"惨绝人寰\"四个字概括自己的感受。他放出一段叫《差一点》的短片——这部片子由 GPT-6.3 Astra 在 Ultra 档位耗时 53 分钟生成，全程没调用任何外部文生视频接口，是它自己写代码操控 Blender、生成程序化三维动画、再合成原创音乐，一次性出来，没做二次修改。 官方说它是最强旗舰，第一批用户直接把它扔进了真活里。那么问题来了：官方讲的那些\"最牛的地方\"，和真跑出来的结果，到底对不对得上？ 这篇文章不做别的，就干一件事：对账。 具体对三本账。第一本是官方账——它自己说最牛的地方到底是什么，背后的技术原理是什么；第二本是用户账——第一批拿到模型的人，真把它用在活上，跑出来什么结果；第三本是价",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8238721.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T09:56:52.000Z",
+      "author": "AI商业奇观",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e3b87ee6c23db519e9",
+      "titleOriginal": "净利涨 105%，英伟达却撕了普华永道的意见",
+      "summaryOriginal": "（本文作者为 半呆君，钛媒体经授权发布） 文 | 半呆君 看了眼净利涨105%就放心了？转头发现公司把普华永道签字的内控意见推翻了——想不到吧，这我也没想到。 一、先看秒表 美国东部时间 12 月 9 日下午 4 点 39 分 34 秒，SEC 的邮寄系统收到一份文件关于英伟达的薪酬公告 8-K。一分五十五秒之后，4 点 41 分 29 秒，又收到一份，这才是那份迟到的季报 10-Q。 距离当天的最后期限 5 点 30 分，还剩 48 分 31 秒。 这场景再熟悉不过了。线上考试，交卷前几分钟才点击鼠标，那个进度条一圈一圈转，紧张的手心冒汗——哪怕差几秒，都会判零分。 可这一回，迟交的代价不是扣分。按规则，再晚一步，英伟达就用不了 S-3 注册文件，什么意思呢？就是英伟达想新发股、发新债发债的绿色通达被关闭了。一家市值三万亿美元的公司，卡在一份季报的提交按钮上，卡到只剩 48 分钟。 这本身就说明，出问题的不是数字。 二、漂亮数字背后的故事 截至 10 月 25 日，英伟达营收 1158.44 亿美元，同比涨 103%；净利润 652.87 亿美元，涨 105%；单数据中心一块，单季",
+      "titleZh": "净利涨 105%，英伟达却撕了普华永道的意见",
+      "summaryZh": "（本文作者为 半呆君，钛媒体经授权发布） 文 | 半呆君 看了眼净利涨105%就放心了？转头发现公司把普华永道签字的内控意见推翻了——想不到吧，这我也没想到。 一、先看秒表 美国东部时间 12 月 9 日下午 4 点 39 分 34 秒，SEC 的邮寄系统收到一份文件关于英伟达的薪酬公告 8-K。一分五十五秒之后，4 点 41 分 29 秒，又收到一份，这才是那份迟到的季报 10-Q。 距离当天的最后期限 5 点 30 分，还剩 48 分 31 秒。 这场景再熟悉不过了。线上考试，交卷前几分钟才点击鼠标，那个进度条一圈一圈转，紧张的手心冒汗——哪怕差几秒，都会判零分。 可这一回，迟交的代价不是扣分。按规则，再晚一步，英伟达就用不了 S-3 注册文件，什么意思呢？就是英伟达想新发股、发新债发债的绿色通达被关闭了。一家市值三万亿美元的公司，卡在一份季报的提交按钮上，卡到只剩 48 分钟。 这本身就说明，出问题的不是数字。 二、漂亮数字背后的故事 截至 10 月 25 日，英伟达营收 1158.44 亿美元，同比涨 103%；净利润 652.87 亿美元，涨 105%；单数据中心一块，单季",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8238639.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T08:30:07.000Z",
+      "author": "半呆君",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b59a2011485bcd17d3",
+      "titleOriginal": "Meta不再执着造一个“万物原点”？",
+      "summaryOriginal": "（本文作者为 硅碳变量，钛媒体经授权发布） 文｜硅碳变量 作者｜温宁 近日，Meta首席技术官安德鲁&middot;博斯沃思（Andrew Bosworth）表示，Muse的出现让公司此前开发但未推出的产品重新具备吸引力。 很长一段时间里，科技巨头的硬件叙事都指向同一个终点，就是打造一台能够统领生态的核心终端。 而Meta正试图换一种玩法，以Muse智能体为轴心，不再把全部筹码押在一款不容失败的单品上，转而搭建一套能够各自成败的设备矩阵。 硬件不再是生态的起点，只是AI得以栖身的交互载体。 01.Meta不再押注单一硬件入口？ 在彭博社4日凌晨发布的播客采访中，被问到要不要做一台类似手机的设备时，Meta CTO 安德鲁&middot;博斯沃思的回答克制而微妙：“我会考虑。” 博斯沃思向彭博社记者马克&middot;古尔曼解释说：“Muse是整个生态的核心，用户应该以自己觉得方便的方式与Muse互动。未来不会再局限于一种设备，因为每个人都不一样，需求也各不相同。” 几乎同一时间，售价299美元的Muse Charm在美国开售，据官网介绍，Meta将其定位为首款专为Muse打造的设备。它",
+      "titleZh": "Meta不再执着造一个“万物原点”？",
+      "summaryZh": "（本文作者为 硅碳变量，钛媒体经授权发布） 文｜硅碳变量 作者｜温宁 近日，Meta首席技术官安德鲁&middot;博斯沃思（Andrew Bosworth）表示，Muse的出现让公司此前开发但未推出的产品重新具备吸引力。 很长一段时间里，科技巨头的硬件叙事都指向同一个终点，就是打造一台能够统领生态的核心终端。 而Meta正试图换一种玩法，以Muse智能体为轴心，不再把全部筹码押在一款不容失败的单品上，转而搭建一套能够各自成败的设备矩阵。 硬件不再是生态的起点，只是AI得以栖身的交互载体。 01.Meta不再押注单一硬件入口？ 在彭博社4日凌晨发布的播客采访中，被问到要不要做一台类似手机的设备时，Meta CTO 安德鲁&middot;博斯沃思的回答克制而微妙：“我会考虑。” 博斯沃思向彭博社记者马克&middot;古尔曼解释说：“Muse是整个生态的核心，用户应该以自己觉得方便的方式与Muse互动。未来不会再局限于一种设备，因为每个人都不一样，需求也各不相同。” 几乎同一时间，售价299美元的Muse Charm在美国开售，据官网介绍，Meta将其定位为首款专为Muse打造的设备。它",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8238644.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T08:30:05.000Z",
+      "author": "硅碳变量",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d443515657e19a928a",
+      "titleOriginal": "澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛",
+      "summaryOriginal": "作者 | AGI-Signal，编辑 | 智客ZhiKer 自动驾驶行业的考题已经从技术转向商业化，过去比传感器方案、模型算力和演示，现在比的是无人驾驶 能不能赚钱，能不能被监管接纳，能不能复制到第100座城市 。 把这道考题放到澳门，路网是第一道限制，全城窄马路、密路网，路窄、路口密、单行道多，车辆密度在全球城市中位居前列，加上右舵车靠左行驶，与内地的规则相反，同一套感知和决策模型要重新适配。 澳门进行自动驾驶尝试并不晚，澳门大学2020年就启用澳门首台自动驾驶巴士测试平台，在校内收集行驶数据。但真正让无人车驶上公共道路的是河对岸的横琴，粤澳深度合作区已分阶段开放测试与示范路段，目前有4条载人示范线路，2026年3月14日“琴澳医线”小巴开始运营，10月又添天沐琴台接驳专线。 在这一背景下，新石器执行总裁赵优、元戎启行副总裁兼技术合伙人刘轩、Glydways亚太区总裁尼克&middot;吉布森近日在《财富》科技创想国际峰会上，坐到了同一张桌子上。《财富》人工智能编辑Jeremy Kahn担任主持，三个人代表三条几乎不相交的路线：新石器做 无人配送车 ，公司称已在全球部署超3.2万辆L",
+      "titleZh": "澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛",
+      "summaryZh": "作者 | AGI-Signal，编辑 | 智客ZhiKer 自动驾驶行业的考题已经从技术转向商业化，过去比传感器方案、模型算力和演示，现在比的是无人驾驶 能不能赚钱，能不能被监管接纳，能不能复制到第100座城市 。 把这道考题放到澳门，路网是第一道限制，全城窄马路、密路网，路窄、路口密、单行道多，车辆密度在全球城市中位居前列，加上右舵车靠左行驶，与内地的规则相反，同一套感知和决策模型要重新适配。 澳门进行自动驾驶尝试并不晚，澳门大学2020年就启用澳门首台自动驾驶巴士测试平台，在校内收集行驶数据。但真正让无人车驶上公共道路的是河对岸的横琴，粤澳深度合作区已分阶段开放测试与示范路段，目前有4条载人示范线路，2026年3月14日“琴澳医线”小巴开始运营，10月又添天沐琴台接驳专线。 在这一背景下，新石器执行总裁赵优、元戎启行副总裁兼技术合伙人刘轩、Glydways亚太区总裁尼克&middot;吉布森近日在《财富》科技创想国际峰会上，坐到了同一张桌子上。《财富》人工智能编辑Jeremy Kahn担任主持，三个人代表三条几乎不相交的路线：新石器做 无人配送车 ，公司称已在全球部署超3.2万辆L",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8237015.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T08:17:07.000Z",
+      "author": "AGI-Signal",
+      "tags": [
+        "launch",
+        "自动驾驶",
+        "无人驾驶"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "789ddcb5fbbe16a096",
+      "titleOriginal": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode",
+      "summaryOriginal": "（本文作者为 第四波，钛媒体经授权发布） 文 | 第四波，研究员｜冯皓钦 时隔不到一个月，OpenAI又放出了新一代旗舰模型GPT-6.3 Astra。 我们之前测试GPT-6.2 Astra时，发现在复杂软件工程、数据分析以及3D世界构建方面，它的表现给我们留下了很深的印象。但在代码视频的审美、叙事以及最终交付的完成度上，和Claude Fable 5.2还是存在一定差距。 这次，相比看烦了的跑分提升，我们重点关注GPT-6.3 Astra这两项能力的进化，原生音视频理解，和全新的Persistent Mode（持续推理模式），有多夸张？单次任务最长可设置24小时的执行时间。 它们分别对应了现阶段Coding Agent的两个核心问题，没有眼，很难检验自己创造的东西，没耐力，很难围绕一个复杂目标持续工作、反复迭代。 所以我们结合自己的实际测试及海外一些优秀开发者评测案例，来拆解一下这次Astra的能力进化。 01 Open Eyes，Coding Agent终于能看懂自己的作品了 我们直接看项目成果。 我们用GPT-6.3 Astra开发了一款体素物理沙盒游戏，主要考验模型在复杂三维",
+      "titleZh": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode",
+      "summaryZh": "（本文作者为 第四波，钛媒体经授权发布） 文 | 第四波，研究员｜冯皓钦 时隔不到一个月，OpenAI又放出了新一代旗舰模型GPT-6.3 Astra。 我们之前测试GPT-6.2 Astra时，发现在复杂软件工程、数据分析以及3D世界构建方面，它的表现给我们留下了很深的印象。但在代码视频的审美、叙事以及最终交付的完成度上，和Claude Fable 5.2还是存在一定差距。 这次，相比看烦了的跑分提升，我们重点关注GPT-6.3 Astra这两项能力的进化，原生音视频理解，和全新的Persistent Mode（持续推理模式），有多夸张？单次任务最长可设置24小时的执行时间。 它们分别对应了现阶段Coding Agent的两个核心问题，没有眼，很难检验自己创造的东西，没耐力，很难围绕一个复杂目标持续工作、反复迭代。 所以我们结合自己的实际测试及海外一些优秀开发者评测案例，来拆解一下这次Astra的能力进化。 01 Open Eyes，Coding Agent终于能看懂自己的作品了 我们直接看项目成果。 我们用GPT-6.3 Astra开发了一款体素物理沙盒游戏，主要考验模型在复杂三维",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8238444.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T07:47:23.000Z",
+      "author": "第四波",
+      "tags": [
+        "research",
+        "主编精选文章",
+        "投稿",
+        "Agent",
+        "Coding"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ff581f28a57316e49c",
+      "titleOriginal": "存算一体，全球芯片厂商的路线分野",
+      "summaryOriginal": "（本文作者为 半导体产业纵横，钛媒体经授权发布） 文 | 半导体产业纵横 面对芯片的“存储墙”和“功耗墙”，黄仁勋曾说，GPU有70%的时间在等待数据。当计算单元大部分时间都在闲置待命，存储芯片就不能只停留在做一个被动仓库的角色。 改变正在发生。近日业内传出消息，SK海力士正在推进下一代HBM芯片的设计研究，计划在基底芯片（Base Die）中集成部分计算功能。这项调整让HBM在提供高带宽传输的同时，具备了分担部分基础运算的能力，从而协助GPU更专注地处理复杂任务。 这种设计选择的根本动因，在于传统冯&middot;诺依曼架构下计算与存储分离带来的结构性瓶颈。随着AI算力不断提升，数据在两者之间频繁搬运所产生的能耗和延迟，已经很难靠单纯提升存储带宽来抵消。存算一体也因此成为业界绕不开的探索方向。 为了应对数据搬运的瓶颈，全球芯片厂商正在沿不同的融合深度展开探索。截至目前，这些方案大致可以归结为三条路线。SK海力士的这项研究，是这一系列融合探索中的一个最新注脚。 01 路线一：计算单元向存储器靠近 将计算单元部署在存储器附近，通过缩短计算芯片和存储芯片之间的物理距离，从而达到减少数据传输",
+      "titleZh": "存算一体，全球芯片厂商的路线分野",
+      "summaryZh": "（本文作者为 半导体产业纵横，钛媒体经授权发布） 文 | 半导体产业纵横 面对芯片的“存储墙”和“功耗墙”，黄仁勋曾说，GPU有70%的时间在等待数据。当计算单元大部分时间都在闲置待命，存储芯片就不能只停留在做一个被动仓库的角色。 改变正在发生。近日业内传出消息，SK海力士正在推进下一代HBM芯片的设计研究，计划在基底芯片（Base Die）中集成部分计算功能。这项调整让HBM在提供高带宽传输的同时，具备了分担部分基础运算的能力，从而协助GPU更专注地处理复杂任务。 这种设计选择的根本动因，在于传统冯&middot;诺依曼架构下计算与存储分离带来的结构性瓶颈。随着AI算力不断提升，数据在两者之间频繁搬运所产生的能耗和延迟，已经很难靠单纯提升存储带宽来抵消。存算一体也因此成为业界绕不开的探索方向。 为了应对数据搬运的瓶颈，全球芯片厂商正在沿不同的融合深度展开探索。截至目前，这些方案大致可以归结为三条路线。SK海力士的这项研究，是这一系列融合探索中的一个最新注脚。 01 路线一：计算单元向存储器靠近 将计算单元部署在存储器附近，通过缩短计算芯片和存储芯片之间的物理距离，从而达到减少数据传输",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8238585.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-13T06:31:20.000Z",
+      "author": "半导体产业纵横",
+      "tags": [
+        "research"
+      ],
+      "category": "research",
       "readingMinutes": 2
     },
     {
@@ -10976,498 +11475,6 @@
       ],
       "category": "launch",
       "readingMinutes": 2
-    },
-    {
-      "id": "9b3b06ec472981d9c3",
-      "titleOriginal": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-      "summaryOriginal": "Jared Kaplan has published Anthropic’s pretraining-loss curve , from Claude 1 through three unreleased internal models. Two weeks ago we ended our coverage of OpenAI’s curve noting that the success of this pacing metric hinged on whether Anthropic would join in. Well, now it has. Full-size chart from Anthropic Unlike MAI, who used OpenAI’s test set with permission, Anthropic used its own codebase, so you cannot put the two curves on the same scale. However, they are “close enough”. Anthropic doe",
-      "titleZh": "[AI新闻] Anthropic与OpenAI和MAI一道展示其预训练曲线。",
-      "summaryZh": "Jared Kaplan发布了Anthropic的预训练损失曲线，涵盖从Claude 1到三个未发布的内部模型。两周前，我们结束了对OpenAI曲线的报道，指出这一进度指标的成功与否取决于Anthropic是否会加入。现在，Anthropic加入了。Anthropic提供的全尺寸图表。与经许可使用OpenAI测试集的MAI不同，Anthropic使用了自己的代码库，因此您无法将两条曲线放在同一尺度上。然而，它们“足够接近”。Anthropic",
-      "translated": true,
-      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-12-05T02:53:58.000Z",
-      "author": "swyx .ai",
-      "tags": [
-        "analysis",
-        "ainews: weekday roundups"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3c6b390a01abb0a102",
-      "titleOriginal": "用了 AI 之后，我变得不幸福了",
-      "summaryOriginal": "AI 越来越强了，但年轻人对自己的能力，却越来越没有信心了。 我确实怀念自己写代码的日子，但现在已经没有回头路了，历史的车轮就是这样滚滚向前的。 这句话来自一位普通的 Claude 用户。在 Anthropic 最新发布的《幸福感与 AI 使用》研究报告里，研究员给这句话打上了一个「认命感」的标签，表示不那么幸福。 图｜https://www.anthropic.com/research/wellbeing-ai-use 今年三月，Anthropic 邀请了约 2000 名 Claude 用户，用自家的 AI 访谈工具对他们进行了一场深度的问卷调查与对话，并在六个月后的 9 月，对其中 624 人进行了追踪回访。 他们试图测量 生活满意度、能力自信、自我认知和人际关系 这四个维度，来衡量 AI 是不是真的给我们带来了幸福。 结果发现，受访者对自身能力的评价出现了显著下降，其中降幅最大的是 18–24 岁的年轻人，达到了整体平均降幅的三倍。 图｜3 月到 9 月，参与者对自身能力的感受变化，其中 18 至 24 岁人群的降幅最大。 而在关于技能变化的访谈中， 25% 的年轻人提到，自从开",
-      "titleZh": "用了 AI 之后，我变得不幸福了",
-      "summaryZh": "AI 越来越强了，但年轻人对自己的能力，却越来越没有信心了。 我确实怀念自己写代码的日子，但现在已经没有回头路了，历史的车轮就是这样滚滚向前的。 这句话来自一位普通的 Claude 用户。在 Anthropic 最新发布的《幸福感与 AI 使用》研究报告里，研究员给这句话打上了一个「认命感」的标签，表示不那么幸福。 图｜https://www.anthropic.com/research/wellbeing-ai-use 今年三月，Anthropic 邀请了约 2000 名 Claude 用户，用自家的 AI 访谈工具对他们进行了一场深度的问卷调查与对话，并在六个月后的 9 月，对其中 624 人进行了追踪回访。 他们试图测量 生活满意度、能力自信、自我认知和人际关系 这四个维度，来衡量 AI 是不是真的给我们带来了幸福。 结果发现，受访者对自身能力的评价出现了显著下降，其中降幅最大的是 18–24 岁的年轻人，达到了整体平均降幅的三倍。 图｜3 月到 9 月，参与者对自身能力的感受变化，其中 18 至 24 岁人群的降幅最大。 而在关于技能变化的访谈中， 25% 的年轻人提到，自从开",
-      "translated": true,
-      "url": "https://www.ifanr.com/1698631",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-05T02:03:35.000Z",
-      "author": "张子豪",
-      "tags": [
-        "research",
-        "公司",
-        "Anthropic",
-        "Claude",
-        "Claude Code"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b60826091ad0e17ec9",
-      "titleOriginal": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "summaryOriginal": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-      "titleZh": "在新的SEC备案文件中，随着对黄仁勋的调查仍在继续，Nvidia将矛头指向了自己的高管。",
-      "summaryZh": "该公司在解释季度报告为何逾期时指出，“高层基调”存在问题。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-05T01:29:08.000Z",
-      "author": "Julie Bort",
-      "tags": [
-        "news",
-        "TC",
-        "AI",
-        "nvidia",
-        "Jensen Huang"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "14dacce0761f9bd8b2",
-      "titleOriginal": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-      "summaryOriginal": "特斯拉 FSD 正式入华，套件售价 6.4 万元 OpenAI 上市前拟优先做营收，ChatGPT 付费用户已超过 1 亿 Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 马斯克预计特斯拉人形机器人 2027 年四季度前后量产 五月天沉浸式演出上线咪咕视频 Vision 工信部规范云服务和算力计费，账单须列明用量及费用构成 一汽-大众确认大众 CC 停产 腾讯叫停员工 AI 额度试点，取消外部模型的比例上限 YouTube 将全 AI 歌曲移出订阅分成，歌手可要求移除声音仿冒 欧洲航天局拟启动自主载人航天的可行性研究 李想：具身智能要形成规模化经济价值，至少还需五年 阿里开源 Qwen4-35B-A3B，量化版可在单张显卡运行 群核科技升级 Aholo3D，模型补洞、拆件和分色可在同一工作台完成 阿里巴巴向科研人员开放「百慕大」，可复查模型推理过程 面壁智能开源 MiniCPM5-15B-A2.5B，提供手机和电脑量化版本 Google 搜索的 AI 模式加入 Gemini 4 Neon，付费用户可手动切换 腾讯混元公",
-      "titleZh": "早报｜马斯克：人形机器人明年底量产/五月天演唱会登陆Vision Pro/《旅行青蛙》撤回停运安排",
-      "summaryZh": "特斯拉 FSD 正式入华，套件售价 6.4 万元 OpenAI 上市前拟优先做营收，ChatGPT 付费用户已超过 1 亿 Anthropic 将通过快速纳入机制进入纳斯达克 100 指数 《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录 马斯克预计特斯拉人形机器人 2027 年四季度前后量产 五月天沉浸式演出上线咪咕视频 Vision 工信部规范云服务和算力计费，账单须列明用量及费用构成 一汽-大众确认大众 CC 停产 腾讯叫停员工 AI 额度试点，取消外部模型的比例上限 YouTube 将全 AI 歌曲移出订阅分成，歌手可要求移除声音仿冒 欧洲航天局拟启动自主载人航天的可行性研究 李想：具身智能要形成规模化经济价值，至少还需五年 阿里开源 Qwen4-35B-A3B，量化版可在单张显卡运行 群核科技升级 Aholo3D，模型补洞、拆件和分色可在同一工作台完成 阿里巴巴向科研人员开放「百慕大」，可复查模型推理过程 面壁智能开源 MiniCPM5-15B-A2.5B，提供手机和电脑量化版本 Google 搜索的 AI 模式加入 Gemini 4 Neon，付费用户可手动切换 腾讯混元公",
-      "translated": true,
-      "url": "https://www.ifanr.com/1698837",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-05T00:28:37.000Z",
-      "author": "郑廷旭",
-      "tags": [
-        "research",
-        "早报",
-        "Anthropic",
-        "Apple Vision Pro",
-        "旅行青蛙"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "dde2fffd59d46fa32a",
-      "titleOriginal": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "summaryOriginal": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "titleZh": "据报道，OpenAI的年化收入徘徊在500亿美元左右",
-      "summaryZh": "据报道，本季度的收入停滞不前，但该公司表示，其两款全新Frontier车型也存在计费问题，广告收入可能会有所改善。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-05T00:14:47.000Z",
-      "author": "Julie Bort",
-      "tags": [
-        "news",
-        "TC",
-        "AI",
-        "OpenAI"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "94ed6855d64a8d10fd",
-      "titleOriginal": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "summaryOriginal": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well. Tags: python , datasette , datasette-li",
-      "titleZh": "Talk Python：你好，Python 3.15，现在我们可以使用3.11了",
-      "summaryZh": "Talk Python：你好，Python 3.15，现在我们可以使用3.11了。我是Talk Python播客最新一期的嘉宾，与Michael Kennedy一起。我们聊了很多不同的主题——Datasette Lite和Datasette Agent ，我写的一篇关于为什么Python 3.15意味着我可以开始使用Python 3.11的文章，以及许多其他有趣的旁逸话题。最后，我还为PSF年度筹款活动和PyCon US 2027征集提案（截止日期为12月19日）做了宣传。标签：python、datasette、datasette-li",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-04T23:54:46.000Z",
-      "author": "",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3d3fa7c7b04e08667f",
-      "titleOriginal": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "summaryOriginal": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those squirrels on a map in Datasette Lite . See the Datasette Lite documentation for full coverage of the different options supported by the tool. Tags: yo",
-      "titleZh": "使用 Datasette Lite 的 WebAssembly 中的 Datasette（Datasette 圣诞倒数第 4 天）",
-      "summaryZh": "使用 Datasette Lite 的 WebAssembly 版 Datasette（Datasette 圣诞倒数第 4 天）位于 lite.datasette.io 的 Datasette Lite 得益于 WebAssembly 和 Pyodide，能够在浏览器中完全运行服务器端 Datasette Python Web 应用程序。以下视频介绍了它能做什么，以及为什么它有用。还包含来自2019年松鼠普查的数据！以下是 Datasette Lite 地图上的那些松鼠。请参阅 Datasette Lite 文档，全面了解该工具支持的各种选项。标签：",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-04T23:34:10.000Z",
-      "author": "",
-      "tags": [
-        "news",
-        "Video"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "0e8759300aa8b9e3e2",
-      "titleOriginal": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "summaryOriginal": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "titleZh": "台积电为亚利桑那州工厂追加1000亿美元投资，因为大家都渴望获得芯片",
-      "summaryZh": "您想要芯片吗？台积电将再向其位于亚利桑那州的新芯片厂投入1000亿美元。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-04T22:07:35.000Z",
-      "author": "Kirsten Korosec",
-      "tags": [
-        "news",
-        "AI",
-        "Enterprise",
-        "Hardware"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a37aed59ac67f88c6f",
-      "titleOriginal": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summaryOriginal": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "titleZh": "Apollo Research高管表示，OpenAI正在限制其独立评估员",
-      "summaryZh": "OpenAI在其实验室中邀请独立评估员参与的试点项目已经招致了投诉。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-04T21:02:42.000Z",
-      "author": "Tim Fernholz",
-      "tags": [
-        "research",
-        "AI"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "dd93532d58c7c6c8bf",
-      "titleOriginal": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-      "summaryOriginal": "Open video on YouTube ↗ Ode with Anthropic thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion behind that bet. In this episode, we talk with Eddie Siegel, Ode’s CTO and cofounder, and Hugh Wimberly, a staff software engineer there, about what happens to the services business with cheap code and intelligence. Eddie and CEO Chris Taylor spent two and a half years quietly building Fractional A",
-      "titleZh": "深入了解Ode与Anthropic的15亿美元人工智能服务赌注 | Eddie Siegel和Hugh Wimberly",
-      "summaryZh": "在YouTube上打开视频↗ Ode与Anthropic认为，您现在就可以打造一家万亿美元规模的服务型企业。Anthropic、黑石集团和Hellman & Friedman是为这一赌注投入15亿美元的投资者之一。在本期节目中，我们与Ode的首席技术官兼联合创始人Eddie Siegel以及该公司的软件工程师Hugh Wimberly聊了聊，探讨了廉价代码和智能技术对服务业务的影响。Eddie和首席执行官Chris Taylor花了两年半的时间默默地打造Fractional A",
-      "translated": true,
-      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-12-04T19:48:56.000Z",
-      "author": "Basil Chatha",
-      "tags": [
-        "analysis",
-        "Video",
-        "Coding"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "6a964fdf8df0b8913a",
-      "titleOriginal": "World's wealthiest investors are putting AI at the center of their riskiest future bets",
-      "summaryOriginal": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called \"moonshot\" billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nearly three-quarters plan to put even more into risky future projects. The article World's wealthiest investors are putting AI at the center of their riskiest future bets appeared first on The Decoder .",
-      "titleZh": "全球最富有的投资者正在将人工智能置于其最具风险性未来投注的核心",
-      "summaryZh": "瑞银《亿万富豪雄心报告》显示，全球亿万富豪的财富增长了近25%，达到创纪录的19.7万亿美元。440位所谓的“登月”亿万富豪正将近40%的资本投入人工智能。他们的财富增长速度是所有亿万富豪的两倍，近四分之三的人计划将更多资金投入风险较高的未来项目。文章《全球最富有的投资者正在将人工智能置于其最具风险的未来投注的中心》最初发表在《The Decoder》上。",
-      "translated": true,
-      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-04T19:11:44.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Finance"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b8ef15878878f62af0",
-      "titleOriginal": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "summaryOriginal": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "titleZh": "Jensen Huang 的证词使 Nvidia 的麻烦变得更加严重",
-      "summaryZh": "黄仁勋前往国会山是为了平息一起芯片走私事件，但结果却适得其反。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-04T18:52:15.000Z",
-      "author": "Russell Brandom",
-      "tags": [
-        "news",
-        "AI",
-        "nvidia",
-        "Jensen Huang"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "14801dcea69b8d951d",
-      "titleOriginal": "November sponsors-only newsletter",
-      "summaryOriginal": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hypothesis Model releases in November My October newsletter can now be seen here , as a preview of what you'll get. Pay $10/month to stay a month ahead o",
-      "titleZh": "11月赞助商专享通讯",
-      "summaryZh": "我刚刚发送了11月份的赞助商专享月度通讯。如果您是赞助人（或现在开始赞助），您可以在此处访问。本月内容：AIE代码峰会上的LLM拐点LLM对Lenny播客的影响我使用Claude Fable 5.2的一个月编码代理的外部沙盒Claude帮助解决了黎曼猜想11月发布的模型您现在可以在这里查看我的10月通讯，预览您将获得的内容。每月支付10美元，即可提前一个月了解最新内容。",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Dec/4/november/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-04T18:48:52.000Z",
-      "author": "",
-      "tags": [
-        "launch",
-        "Agent",
-        "Coding"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "4e02ed2490cfa889c3",
-      "titleOriginal": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "summaryOriginal": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should do whate",
-      "titleZh": "特朗普对黄仁勋的态度反复无常——还是他另有打算？",
-      "summaryZh": "9月，唐纳德·特朗普总统在白宫外举行的人工智能简报会上与英伟达首席执行官黄仁勋握手。|图片来源：Getty Images 唐纳德·特朗普总统目前仍支持正深陷困境的英伟达首席执行官黄仁勋。周五上午，在黄仁勋在参议院银行委员会接受了两天的严厉质询后，特朗普对记者表示，他从听证会上离开时认为“绝对不存在任何犯罪行为”。就在前一天，特朗普对《纽约时报》表示，“共和党人应该做……",
-      "translated": true,
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-04T18:45:03.000Z",
-      "author": "Gaby Del Valle",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "54a098889bfe9196aa",
-      "titleOriginal": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-      "summaryOriginal": "When we first had Artificial Analysis on , we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Micah Hill-Smith (@_micah_h) and George Cameron (@grmcameron) what happens once the labs are training against the same public tests everyone uses to judge progress. In Intelligence Index v5 , 60% of the weight comes from evaluations with private test sets or held-out answers. Coding, science, know",
-      "titleZh": "人工智能分析 v5 幕后：人工智能排行榜是如何重建的",
-      "summaryZh": "我们第一次在节目中讨论Artificial Analysis时，谈到了悉尼的一个副业项目是如何成为一个排行榜的，工程师们每次发布新模型时都会查看这个排行榜。在这次的再次访谈中，我们询问了联合创始人Micah Hill-Smith (@micahhsmith)和George Cameron (@georgecameron)，当实验室使用每个人都用来判断进展的相同公开测试进行训练时，会发生什么情况。在智能指数v5中，60%的权重来自使用私有测试集或留存答案的评估。编程、科学",
-      "translated": true,
-      "url": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-12-04T18:24:42.000Z",
-      "author": "Latent.Space",
-      "tags": [
-        "research",
-        "Coding"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "24af324527e4e764d4",
-      "titleOriginal": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-      "summaryOriginal": "",
-      "titleZh": "OpenAI和Anthropic底层架构接近Kimi，后训练全靠30人熬夜打补丁｜前核心研究员万字揭秘",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/lohZSy8mWjkDdF4NXeUr",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-04T18:11:03.000Z",
-      "author": "飞野",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "807580af0300d686eb",
-      "titleOriginal": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-      "summaryOriginal": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. The article Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015 appeared first on The Decoder .",
-      "titleZh": "Black Forest Labs推出FLUX 3.1 Image，100万像素的编辑只需3秒，起价0.015美元",
-      "summaryZh": "Black Forest Labs表示，FLUX 3.1 Image可以在3秒内生成或编辑100万像素的图像，并在15秒内处理高达1600万像素的图像。该模型的两种模式的起步价格为每张100万像素的图像1.5美分。广告主可以使用遮罩进行有针对性的编辑，并使人物在不同图像中保持一致的外观。文章《Black Forest Labs推出FLUX 3.1 Image，3秒即可完成100万像素图像编辑，起价0.015美元》最初发表于The Decoder。",
-      "translated": true,
-      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-04T17:56:52.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "launch",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Black Forest Labs"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "4f610228d59d354140",
-      "titleOriginal": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-      "summaryOriginal": "",
-      "titleZh": "数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-04T17:21:24.000Z",
-      "author": "高梦霞",
-      "tags": [
-        "guide",
-        "Agent"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "8339a48e48e5f981be",
-      "titleOriginal": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-      "summaryOriginal": "Hugging Face's fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform's five most-liked models now come from China, with Alibaba's Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics dataset uploads are running at 15 times last year's pace. The article Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model appeared first on The Decoder .",
-      "titleZh": "阿里巴巴的Qwen3.8-27B成为Hugging Face上最受欢迎的模型",
-      "summaryZh": "Hugging Face的秋季报告显示，在基准测试中，开源模型落后于专有模型两到五个月。该平台上最受欢迎的五个模型中，目前有三个来自中国，其中阿里巴巴的Qwen3.8-27B排名第一。9月份，编码代理创建了七分之一的新代码库，机器人数据集的上传速度是去年的15倍。文章《阿里巴巴的Qwen3.8-27B成为Hugging Face上最受欢迎的模型》最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-04T17:12:56.000Z",
-      "author": "Jonathan Kemper",
-      "tags": [
-        "research",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Hugging Face",
-        "Open Weight"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f4cb6af35dc82b69cd",
-      "titleOriginal": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-      "summaryOriginal": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in added annual output from 2030 to 2035. The article EU and eight major corporations launch chip and industrial AI push to catch up with the US and China appeared first on The Decoder .",
-      "titleZh": "欧盟和八大公司发起芯片和工业人工智能攻势，以赶超美国和中国",
-      "summaryZh": "在巴黎科技创作者峰会上，欧盟与包括 ASML、SAP、西门子和 Mistral 在内的八家公司共同宣布了八个芯片和工业人工智能项目。其中一家由行业出资的芯片制造商预计将在2028年推出首批设计。资金情况尚未披露，但参与者预计，从2030年至2035年，每年将增加高达1500亿欧元的产出。题为《欧盟和八家大型企业发起芯片和工业人工智能攻势，以期赶超美国和中国》的文章最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-04T17:01:32.000Z",
-      "author": "Manuel Uth",
-      "tags": [
-        "launch",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "AI in Europe"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "353862f8c8bc348265",
-      "titleOriginal": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model",
-      "summaryOriginal": "Mistral AI has released Mistral Crash Dynamics , also called Crashtral. Crashtral is a crash simulation foundation model that predicts how a full vehicle deforms in a frontal impact. It is Mistral’s first physics foundation model and the newest member of its Forged family, next to Timestral and Clipstral. The research team shows that one model trained on many vehicles can beat per-vehicle specialists. For CAE teams, the practical point is data: fine-tuning needs far fewer expensive solver runs t",
-      "titleZh": "Mistral AI发布Crashtral，一款15亿参数的碰撞模拟基础模型",
-      "summaryZh": "Mistral AI 发布了 Mistral Crash Dynamics ，也称为 Crashtral。Crashtral 是一款碰撞模拟基础模型，可预测整车在正面碰撞中的变形情况。这是Mistral的第一个物理学基础模型，也是其Forged系列的最新成员，与Timestral和Clipstral并列。研究团队表明，一个在多款车型上训练的模型可以胜过针对单款车型的专业模型。对于CAE团队来说，关键的实用之处在于数据：微调所需的昂贵求解器运行次数大大减少。",
-      "translated": true,
-      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
-      "sourceId": "marktechpost",
-      "sourceName": "MarkTechPost",
-      "sourceSite": "https://www.marktechpost.com/",
-      "sourceColor": "#9a6b00",
-      "lang": "en",
-      "publishedAt": "2026-12-04T16:37:31.000Z",
-      "author": "Asif Razzaq",
-      "tags": [
-        "research",
-        "Agentic AI",
-        "AI Infrastructure",
-        "AI Paper Summary",
-        "AI Shorts"
-      ],
-      "category": "research",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11493,7 +11500,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 72
+      "count": 71
     },
     {
       "id": "theverge",
@@ -11501,7 +11508,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 36
+      "count": 35
     },
     {
       "id": "mittr",
@@ -11517,7 +11524,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 17
+      "count": 18
     },
     {
       "id": "thedecoder",
@@ -11525,7 +11532,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 63
+      "count": 65
     },
     {
       "id": "marktechpost",
@@ -11533,7 +11540,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 14
+      "count": 16
     },
     {
       "id": "simonwillison",
@@ -11541,7 +11548,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 32
+      "count": 30
     },
     {
       "id": "oneusefulthing",
@@ -11557,7 +11564,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 16
+      "count": 13
     },
     {
       "id": "ifanr",
@@ -11565,7 +11572,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 33
+      "count": 31
     },
     {
       "id": "sspai",
@@ -11581,7 +11588,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 115
+      "count": 121
     },
     {
       "id": "infoq",
@@ -11589,13 +11596,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 74
+      "count": 72
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 42,
-    "translated": 179,
+    "guides": 45,
+    "translated": 175,
     "sources": 14
   }
 }
