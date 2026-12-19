@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-12-19T14:18:48.412Z",
+  "generatedAt": "2026-12-19T19:54:05.417Z",
   "articles": [
+    {
+      "id": "f06dbd23f18916e14d",
+      "titleOriginal": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+      "summaryOriginal": "Amazon Ergo has 1.1T parameters, yet each token touches only 55B of them. That gap comes from mixture of experts (MoE). It is the design behind most large open-weight models of 2026. Examples include Ergo, MiniMax M4, Mistral 5 and Qwen4. Mixture of experts is a design where a router sends each token to a few specialist sub-networks. The rest of the network stays idle for that token. This guide explains how that works, step by step. It covers routers, shared experts, load balancing, memory, serv",
+      "titleZh": "专家混合”详解：为什么 1.1 万亿参数的模型仅使用 550 亿个参数",
+      "summaryZh": "Amazon Ergo 拥有 1.1 万亿个参数，但每个 token 只会用到其中的 550 亿个。这一差距源于混合专家 (MoE)。这是2026年大多数大型开放权重模型背后的设计。示例包括Ergo、MiniMax M4、Mistral 5和Qwen4。混合专家是一种设计，其中路由器将每个token发送到几个专门的子网络。对于该token，网络的其余部分保持空闲状态。本指南将分步说明其工作原理。内容涵盖路由器、共享专家、负载均衡、内存、服务",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/12/19/mixture-of-experts-explained/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-19T19:11:05.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "guide",
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "4417cffe31076c8f17",
+      "titleOriginal": "OpenAI's AI agents took on more research decisions while humans lost track",
+      "summaryOriginal": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important decisions correctly. The article OpenAI's AI agents took on more research decisions while humans lost track appeared first on The Decoder .",
+      "titleZh": "OpenAI 的人工智能代理做出了更多研究决策，而人类则失去了掌控",
+      "summaryZh": "OpenAI 的人工智能系统 Codex 在 11 月份做出的研究设计决策是 4 月份的 16 倍。它仅披露了不到一半的重大决策。在涉及94名研究人员的测试中，参与者仅正确回答了51%他们尝试回答的有关最重要决策的问题。文章《OpenAI的人工智能代理做出了更多的研究决策，而人类却失去了掌控》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-19T18:46:58.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "Short News",
+        "Codex"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "3a6f364700794d739f",
+      "titleOriginal": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+      "summaryOriginal": "Inworld AI has released Realtime STT-1.5 , a streaming speech-to-text model built for voice agents. Inworld Realtime STT-1.5 is a speech-to-text model that pairs updated recognition with SAVA, Inworld’s open-source turn detector. Inworld reports 34% fewer word errors on conversational English than STT-1. It transcribes 30 languages and costs $0.10 per audio hour on every plan. TL;DR Size: The bundled SAVA turn detector has 25.5M parameters. Runs on: Inworld’s cloud API via WebSocket streaming or",
+      "titleZh": "Inworld AI发布Realtime STT-1.5：58毫秒语音转文本，每小时0.10美元",
+      "summaryZh": "Inworld AI 推出了 Realtime STT-1.5 ，这是一款专为语音代理构建的流式语音转文本模型。Inworld Realtime STT-1.5是一款语音转文本模型，将更新后的识别功能与Inworld的开源轮流发言检测器SAVA相结合。Inworld报告称，与STT-1相比，在口语英语中，单词错误率降低了34%。它可以转录 30 种语言，在每个套餐中，每小时音频的费用为 0.10 美元。TL;DR 大小：捆绑的 SAVA 转弯检测器有 2550 万个参数。运行环境：通过 WebSocket 流式传输或",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-19T18:34:00.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "research",
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
     {
       "id": "3ba959aa413015260a",
       "titleOriginal": "医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势",
@@ -44,12 +119,59 @@
       "readingMinutes": 2
     },
     {
+      "id": "62ac0a4ffafce5f9cc",
+      "titleOriginal": "The year AI got better, and the backlash got worse",
+      "summaryOriginal": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face",
+      "titleZh": "人工智能进步的一年，反弹加剧的一年",
+      "summaryZh": "今天，The Verge高级人工智能记者Hayden Field将再次与我们一起进行年终人工智能回顾，我们将深入探讨大家对人工智能的疑问，以及我们如何报道人工智能。我们有很多内容要谈。这一年，人工智能从聊天机器人发展到智能体，模型的能力有了令人震惊的提升，而公众对这一切的愤怒情绪也更加高涨：数据中心、资金以及在白宫排队等候的科技公司首席执行官。Anthropic从一家默默无闻的企业公司摇身一变成为上市公司，英伟达的黄仁勋从",
+      "translated": true,
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "author": "Nilay Patel",
+      "tags": [
+        "news",
+        "Agent"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b7ec5f09b0d671c272",
+      "titleOriginal": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "summaryOriginal": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are locked out at launch. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
+      "titleZh": "OpenAI推出Skydive，让ChatGPT通过实时视频控制计算机",
+      "summaryZh": "借助Skydive，OpenAI将为ChatGPT的macOS和Windows应用程序带来更快的计算机控制。现在，人工智能不再处理单个屏幕截图，而是处理屏幕的实时视频流。然而，欧洲的Pro版用户在发布时被排除在外。文章《OpenAI推出Skydive，让ChatGPT通过实时视频控制计算机》最初发表于The Decoder。",
+      "translated": true,
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-19T14:30:32.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "launch",
+        "AI in practice",
+        "Artificial Intelligence",
+        "ChatGPT",
+        "OpenAI"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "a08493666aee1b82ca",
       "titleOriginal": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
       "summaryOriginal": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level appeared first on The Decoder .",
-      "titleZh": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "Anthropic 打造了 Rattle，这是一种受 Rust 启发的语言，能够将代码正式验证到机器级别",
+      "summaryZh": "Anthropic发布了Rattle，这是一种受Rust启发的编程语言，旨在对代码的正确性进行形式化验证，直至机器代码层面。该研究项目瞄准的未来是，AI模型将编写大部分代码，并且其安全性需要得到证明。Rattle明确不适用于生产环境。文章《Anthropic打造了Rattle，这是一种受Rust启发的编程语言，可将代码正式验证至机器代码级别》最初发表在《The Decoder》上。",
+      "translated": true,
       "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
       "sourceId": "thedecoder",
       "sourceName": "The Decoder",
@@ -72,9 +194,9 @@
       "id": "e6d959b1ae835dece1",
       "titleOriginal": "Of course AI can’t make GTA VI",
       "summaryOriginal": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in the US , is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativit",
-      "titleZh": "Of course AI can’t make GTA VI",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "当然，人工智能无法制作《GTA VI》",
+      "summaryZh": "今年最大、最具影响力的文化作品之所以引人注目，很大程度上是因为它是由人类创作的。《侠盗猎车手6》是美国有史以来发布规模最大的电子游戏，它是一项巨大的技术成就，但也充满了精心设计的细节，让人感觉仿佛有一位人类设计师预料到了你的每一个动作，并创造了一个小小的时刻来奖励你的探索和尝试。这彰显了人类智慧和创造力的力量。",
+      "translated": true,
       "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
       "sourceId": "theverge",
       "sourceName": "The Verge AI",
@@ -116,9 +238,9 @@
       "id": "628588c4c4ef8887f7",
       "titleOriginal": "Our favorite Installer things of 2026",
       "summaryOriginal": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage .) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers , watching Gary Gulman's excellent new stand-up special , becoming surprisingly emotional at an XKCD comic , turning my Xteink reader into an MP3 player with Crossfade , listening to ProPub",
-      "titleZh": "Our favorite Installer things of 2026",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "我们最喜爱的 2026 年安装程序功能",
+      "summaryZh": "大家好！欢迎来到第156期Installer，这里为您介绍世界上最棒、最符合The Verge风格的东西。（如果您是新来的，欢迎您，请保暖，您还可以在Installer主页上阅读所有旧版。）本周，我一直在阅读有关Mira Murati、人工智能计算机和专业水上抛石者的文章，观看了Gary Gulman精彩的全新单口喜剧特别节目，被一部XKCD漫画弄得出乎意料地情绪激动，用Crossfade将我的Xteink阅读器变成了MP3播放器，听了ProPub",
+      "translated": true,
       "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
       "sourceId": "theverge",
       "sourceName": "The Verge AI",
@@ -137,9 +259,9 @@
       "id": "45e0d3d1be6cfedd1c",
       "titleOriginal": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
       "summaryOriginal": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-      "titleZh": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "名流并不是边境管制数据泄露中最糟糕的部分",
+      "summaryZh": "自《连线》杂志揭露旅行数据泄露的普遍情况以来，多个国家已着手调查这些漏洞。但受影响的个人尚未被告知可能存在的隐私风险。",
+      "translated": true,
       "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
       "sourceId": "wired",
       "sourceName": "WIRED AI",
@@ -159,9 +281,9 @@
       "id": "d4909f13ef0cbbe30b",
       "titleOriginal": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
       "summaryOriginal": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, but fees and penalties made little difference, possibly because agents have no financial stake of their own. The article Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-      "titleZh": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "研究表明，多智能体人工智能系统容易受到官僚主义和羊群心态的影响",
+      "summaryZh": "人工智能体群体可能会陷入常见的人类协调问题，包括过度使用共享资源、让官僚主义失控以及随大流。在Anthropic，数千个Claude代理在一天内耗尽了共享GitHub API配额的31%。明确的规则有所帮助，但费用和处罚收效甚微，这可能是因为代理没有自己的经济利益。文章《研究表明，多智能体人工智能系统容易陷入官僚主义和羊群心态》",
+      "translated": true,
       "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
       "sourceId": "thedecoder",
       "sourceName": "The Decoder",
@@ -8469,31 +8591,6 @@
       "readingMinutes": 2
     },
     {
-      "id": "b7ec5f09b0d671c272",
-      "titleOriginal": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "summaryOriginal": "OpenAI's new \"Skydive\" adds much faster computer use to the ChatGPT app for macOS. Instead of analyzing one screenshot at a time, the AI watches a live feed of the screen. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
-      "titleZh": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-14T20:08:32.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "launch",
-        "AI in practice",
-        "Artificial Intelligence",
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
       "id": "596894ac2d3e333ef0",
       "titleOriginal": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "summaryOriginal": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
@@ -11443,103 +11540,6 @@
       ],
       "category": "launch",
       "readingMinutes": 2
-    },
-    {
-      "id": "d455134b350e856b26",
-      "titleOriginal": "[AINews] TRACE Act tracks Open Weights Downloads",
-      "summaryOriginal": "Yesterday we linked the first reports that Congress wants to know who’s downloading open weights. We went looking for the government ID requirement in the TRACE Act introduced Wednesday . It’s on page 2, under uploader . An individual uploading a covered model would have to show government ID. To download it, you’d give the platform your name, country, affiliation, verified email and phone number, plus payment information if applicable. Pulling the weights from the command line counts . The most",
-      "titleZh": "[AINews] TRACE 法案追踪开放权重下载",
-      "summaryZh": "昨天，我们提供了首批报道的链接，这些报道称国会希望了解谁在下载开放权重。我们去查阅了周三出台的《TRACE法案》中有关政府签发身份证件的要求。它在第2页，位于“上传者”之下。上传受监管模型的个人必须出示政府签发的身份证件。要下载模型，您需要向平台提供您的姓名、国家/地区、所属机构、已验证的电子邮件和电话号码，以及适用的支付信息。从命令行拉取权重也算在内。最",
-      "translated": true,
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-12-12T01:57:00.000Z",
-      "author": "swyx .ai",
-      "tags": [
-        "analysis",
-        "ainews: weekday roundups"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2ae6dfdc4178d5288f",
-      "titleOriginal": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
-      "summaryOriginal": "OpenAI 发布 GPT-6.3 Astra，可直接理解视频和原始音频 《GTA 6》获 TGA 年度游戏，《影之刃零》拿下最佳动作游戏 OpenAI 在上海设立全资子公司，经营范围包括供应链管理和电子产品销售 iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用 曝 DeepSeek 寻求约 2500 亿美元 IPO 估值，拟在明年 2 月初前递交文件 MiniMax 向受信任的研究人员和机构开放内部模型 MIM 拼多多控股任命李炯为财务副总裁，12 月 31 日生效 Google 工程师因 AI 安全担忧离职，称公司违背武器开发承诺 加州签署 AI 行政令，要求拟定紧急停机指引 高途披露数据泄露，可能涉及手机号和课程订单 长安汽车与宁德时代签署换电合作备忘录，将联合开发换电车型 Anthropic CEO：黄仁勋、扎克伯格等科技高管低估了 AI 的复杂性 Google 推出 Gemini Transcribe 1，最长可转写 8 小时录音 任天堂公布《黄昏血族》限定版 Switch 2，明年 3 月与游戏同日发售 智己 LS9 2.0 开启预售，全系标配线控底盘和三颗激光雷",
-      "titleZh": "早报｜GPT-6.3 Astra发布，额度翻三倍/《影之刃零》获TGA最佳动作游戏/OpenAI在上海设子公司",
-      "summaryZh": "OpenAI 发布 GPT-6.3 Astra，可直接理解视频和原始音频 《GTA 6》获 TGA 年度游戏，《影之刃零》拿下最佳动作游戏 OpenAI 在上海设立全资子公司，经营范围包括供应链管理和电子产品销售 iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用 曝 DeepSeek 寻求约 2500 亿美元 IPO 估值，拟在明年 2 月初前递交文件 MiniMax 向受信任的研究人员和机构开放内部模型 MIM 拼多多控股任命李炯为财务副总裁，12 月 31 日生效 Google 工程师因 AI 安全担忧离职，称公司违背武器开发承诺 加州签署 AI 行政令，要求拟定紧急停机指引 高途披露数据泄露，可能涉及手机号和课程订单 长安汽车与宁德时代签署换电合作备忘录，将联合开发换电车型 Anthropic CEO：黄仁勋、扎克伯格等科技高管低估了 AI 的复杂性 Google 推出 Gemini Transcribe 1，最长可转写 8 小时录音 任天堂公布《黄昏血族》限定版 Switch 2，明年 3 月与游戏同日发售 智己 LS9 2.0 开启预售，全系标配线控底盘和三颗激光雷",
-      "translated": true,
-      "url": "https://www.ifanr.com/1700690",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T01:00:13.000Z",
-      "author": "郑廷旭",
-      "tags": [
-        "research",
-        "早报",
-        "ai 安全",
-        "iPhone",
-        "OpenAI"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f145a51b85540e34af",
-      "titleOriginal": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
-      "summaryOriginal": "Thinking Machines Lab has released Inkling 2 Mini Base , the pretrained checkpoint behind its Inkling 2 Mini model. Inkling 2 Mini Base is a 26.4B-parameter looped Mixture-of-Experts model with open weights under Apache 2.0. It is available on Hugging Face and on Tinker for sampling and LoRA fine-tuning. You can check the deployment options and specs here through our GPULeaderboard.com chrome extension . TL;DR Size: 26.4B total parameters. 3.4B active per loop pass, 5.4B per token across 3 passe",
-      "titleZh": "Thinking Machines发布Inkling 2 Mini Base，一款264亿参数的开放式基础模型",
-      "summaryZh": "Thinking Machines Lab发布了Inkling 2 Mini Base ，这是其Inkling 2 Mini模型背后的预训练检查点。Inkling 2 Mini Base 是一款具有 264 亿个参数的循环混合专家模型，采用 Apache 2.0 许可的开放权重。该模型在 Hugging Face 和 Tinker 上提供，可用于采样和 LoRA 微调。您可以通过我们的GPULeaderboard.com Chrome扩展程序在此处查看部署选项和规格。TL;DR 大小：总参数量为264亿。每次循环通过34亿个激活参数，3次通过共54亿个激活参数/token",
-      "translated": true,
-      "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
-      "sourceId": "marktechpost",
-      "sourceName": "MarkTechPost",
-      "sourceSite": "https://www.marktechpost.com/",
-      "sourceColor": "#9a6b00",
-      "lang": "en",
-      "publishedAt": "2026-12-12T00:56:45.000Z",
-      "author": "Asif Razzaq",
-      "tags": [
-        "research",
-        "Agentic AI",
-        "AI Infrastructure",
-        "AI Shorts",
-        "Applications"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "cc07113791c63917cc",
-      "titleOriginal": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "summaryOriginal": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-      "titleZh": "Zoox联合创始人的最新项目是一款可变形的配送机器人",
-      "summaryZh": "由Tim Kentley-Klay共同创立的公司Hyprlabs表示，它致力于一种为顾客免除派送费的商业模式。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-12T00:11:21.000Z",
-      "author": "Lucas Ropek",
-      "tags": [
-        "news",
-        "AI",
-        "delivery robots",
-        "DoorDash",
-        "robots"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11565,7 +11565,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 59
+      "count": 58
     },
     {
       "id": "theverge",
@@ -11573,7 +11573,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 38
+      "count": 39
     },
     {
       "id": "mittr",
@@ -11597,7 +11597,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 71
+      "count": 72
     },
     {
       "id": "marktechpost",
@@ -11605,7 +11605,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 25
+      "count": 26
     },
     {
       "id": "simonwillison",
@@ -11629,7 +11629,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 13
+      "count": 12
     },
     {
       "id": "ifanr",
@@ -11637,7 +11637,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 42
+      "count": 41
     },
     {
       "id": "sspai",
@@ -11666,8 +11666,8 @@
   ],
   "stats": {
     "total": 500,
-    "guides": 50,
-    "translated": 198,
+    "guides": 51,
+    "translated": 205,
     "sources": 14
   }
 }
