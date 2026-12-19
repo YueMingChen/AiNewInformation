@@ -1,10 +1,146 @@
 {
-  "generatedAt": "2026-12-18T22:09:46.214Z",
+  "generatedAt": "2026-12-19T01:25:20.851Z",
   "articles": [
+    {
+      "id": "079cb13ecd36ff40cb",
+      "titleOriginal": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+      "summaryOriginal": "看完前两天关于 Gemini 的爆料，我总算有点明白，为什么最近半年 Gemini 的崛起速度如此惊人。 据《金融时报》报道，伴随着谷歌联合创始人谢尔盖·布林深度介入 AI 研发和算力分配，推动更多资源向 Gemini 倾斜。部分长期科研项目因此受到影响，Jeff Dean、Noam Shazeer 等多位资深 AI 研究人员也在争议中相继离职。 尽管谷歌内部经历着一场充满争议的变革，但外界感受到的，则是 Gemini 越来越快的迭代速度。 距离上一款模型发布仅仅过去两天，就在刚刚，Google DeepMind 又正式发布了 Gemini Helium，一款主打速度、效率和高频任务执行的 AI 模型，也是 Gemini 4 Hydrogen 的继任者。 更快、也便宜 Gemini Helium 支持 100 万 token 的上下文窗口，能够处理文本、图像、视频和音频输入，提供 minimal、low、medium、high 和 xhigh 五档思考等级，默认采用 high。 API 定价与上一代 Hydrogen 保持一致，每百万输入 token 为 1.5 美元，每百万输出 to",
+      "titleZh": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+      "summaryZh": "看完前两天关于 Gemini 的爆料，我总算有点明白，为什么最近半年 Gemini 的崛起速度如此惊人。 据《金融时报》报道，伴随着谷歌联合创始人谢尔盖·布林深度介入 AI 研发和算力分配，推动更多资源向 Gemini 倾斜。部分长期科研项目因此受到影响，Jeff Dean、Noam Shazeer 等多位资深 AI 研究人员也在争议中相继离职。 尽管谷歌内部经历着一场充满争议的变革，但外界感受到的，则是 Gemini 越来越快的迭代速度。 距离上一款模型发布仅仅过去两天，就在刚刚，Google DeepMind 又正式发布了 Gemini Helium，一款主打速度、效率和高频任务执行的 AI 模型，也是 Gemini 4 Hydrogen 的继任者。 更快、也便宜 Gemini Helium 支持 100 万 token 的上下文窗口，能够处理文本、图像、视频和音频输入，提供 minimal、low、medium、high 和 xhigh 五档思考等级，默认采用 high。 API 定价与上一代 Hydrogen 保持一致，每百万输入 token 为 1.5 美元，每百万输出 to",
+      "translated": true,
+      "url": "https://www.ifanr.com/1702691",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-19T00:50:02.000Z",
+      "author": "山宗",
+      "tags": [
+        "research",
+        "AIGC",
+        "AI"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "1b630d35da7d87a2cb",
+      "titleOriginal": "Edge AI Daily 早报（12月19日）",
+      "summaryOriginal": "硅谷前沿： 一、Anthropic涨13%，AI热潮考验IPO估值 1.12月18日Anthropic（ANT）股价上涨12.78%收于155.07美元创历史新高，较83美元IPO发行价涨86.8%，市值突破2万亿美元，已六连涨并将于下周一纳入纳斯达克100指数；文章强调这属公开市场对前沿AI公司的快速估值重估，而非基本面已兑现。 2.核心逻辑：模型公司成本结构不同于传统软件，训练、推理与算力账单随调用量同步上升，收入增长未必转化为利润；关键考验是付费使用量、客户留存与定价能否使收入增速跑赢算力成本曲线，即单位经济性改善。 3.估值争议本质是“AI未来价值有多少被今天的价格提前透支”；IPO后需验证收入是否持续增长、利润率是否改善、经营现金流能否覆盖资本支出、融资与算力安排是否可承受四项指标，股价创新高不等于基本面已被证明。 二、谷歌Helium把模型竞争推向工作流 1.发布与定位：2026年12月19日，谷歌面向全球推送Gemini Helium大模型，取代一个多月前发布的Hydrogen，主打高并发工作流与并行子代理能力，支持100万Token上下文，适用于复杂编程、办公自动化及长",
+      "titleZh": "Edge AI Daily 早报（12月19日）",
+      "summaryZh": "硅谷前沿： 一、Anthropic涨13%，AI热潮考验IPO估值 1.12月18日Anthropic（ANT）股价上涨12.78%收于155.07美元创历史新高，较83美元IPO发行价涨86.8%，市值突破2万亿美元，已六连涨并将于下周一纳入纳斯达克100指数；文章强调这属公开市场对前沿AI公司的快速估值重估，而非基本面已兑现。 2.核心逻辑：模型公司成本结构不同于传统软件，训练、推理与算力账单随调用量同步上升，收入增长未必转化为利润；关键考验是付费使用量、客户留存与定价能否使收入增速跑赢算力成本曲线，即单位经济性改善。 3.估值争议本质是“AI未来价值有多少被今天的价格提前透支”；IPO后需验证收入是否持续增长、利润率是否改善、经营现金流能否覆盖资本支出、融资与算力安排是否可承受四项指标，股价创新高不等于基本面已被证明。 二、谷歌Helium把模型竞争推向工作流 1.发布与定位：2026年12月19日，谷歌面向全球推送Gemini Helium大模型，取代一个多月前发布的Hydrogen，主打高并发工作流与并行子代理能力，支持100万Token上下文，适用于复杂编程、办公自动化及长",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246327.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-19T00:46:11.000Z",
+      "author": "Edge AI Daily",
+      "tags": [
+        "guide",
+        "AGI",
+        "大模型"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "2cdcfbd5f187b6d6ec",
+      "titleOriginal": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summaryOriginal": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "titleZh": "a16z明星人物Martin Casado谈论我们为什么不应该害怕人工智能安全灾难",
+      "summaryZh": "Andreessen Horowitz的明星人工智能投资者Martin Casado表示，在所有让他对人工智能感到担忧的事情中（他有一份清单），网络安全并不让他感到害怕。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-18T23:43:27.000Z",
+      "author": "Julie Bort",
+      "tags": [
+        "news",
+        "AI",
+        "Security",
+        "TC",
+        "Venture"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "2fe628f83eba969fa6",
+      "titleOriginal": "ChatGPT’s Skydive voice control is now on Windows",
+      "summaryOriginal": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today . The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at $100 per month) and Business Premium users, but until January 2nd, subscribers to the ChatGPT Plus ($20 per month) and Business Standard plans can try Skyd",
+      "titleZh": "ChatGPT 的 Skydive 语音控制现已登陆 Windows",
+      "summaryZh": "OpenAI 本周早些时候刚刚推出了适用于 macOS 电脑的 Skydive 语音控制模式，但 OpenAI 今天宣布，该模式现已在适用于 Windows 的 ChatGPT 桌面版应用上推出。该公司还将向更实惠的ChatGPT套餐开放Skydive访问权限，至少是暂时开放；该功能最初面向Pro套餐（起价为每月100美元）和Business Premium用户推出，但截至1月2日，ChatGPT Plus（每月20美元）和Business Standard套餐的订阅用户也可以试用Skydive。",
+      "translated": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-18T23:04:08.000Z",
+      "author": "Jay Peters",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d2f963af8d6bf8f74d",
+      "titleOriginal": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summaryOriginal": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported as required by antitrust law, according to Bloomberg , and that failing to do so could result in legal action against them. That could apply to arrangement",
+      "titleZh": "美国联邦贸易委员会（FTC）和司法部（DOJ）表示，反向收购需要经过反垄断审查",
+      "summaryZh": "一家公司从另一家公司收购人才和技术，这样的交易已成为科技巨头吞并初创企业的常见做法，在人工智能时代尤其如此。据彭博社报道，美国联邦贸易委员会（FTC）和司法部（DOJ）现已发布关于这些“反向收购”的政策声明，指出仍需按照反垄断法的要求报告此类交易，否则可能面临法律诉讼。这可能适用于",
+      "translated": true,
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-18T22:37:33.000Z",
+      "author": "Jay Peters",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "0c9d9d2aa4c8f6c783",
+      "titleOriginal": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summaryOriginal": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "titleZh": "EFF呼吁谷歌允许所有人关闭搜索中的人工智能功能，并推出了一个移除人工智能的扩展程序",
+      "summaryZh": "该数字权利组织还推出了一个免费的浏览器扩展程序，用于删除谷歌和必应中由人工智能生成的摘要。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-18T22:19:44.000Z",
+      "author": "Sarah Perez",
+      "tags": [
+        "launch",
+        "AI",
+        "Google"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
     {
       "id": "5ed14987e24ae19ef4",
       "titleOriginal": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "summaryOriginal": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form t kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette",
+      "summaryOriginal": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasett",
       "titleZh": "搜索开放数据门户网站并将数据导入 Datasette（Datasette 圣诞倒数第 18 天）",
       "summaryZh": "搜索开放数据门户网站并将数据导入 Datasette（Datasette Advent 第 18 天）今天推出了 Datasette Advent 的两个新插件：datasette-import-from-url 提供了一个用户界面，用于粘贴指向 CSV、TSV 和 JSON 数据的 URL，以便将这些数据导入表格；datasette-open-data-search 搜索 Socrata 政府开放数据门户网站，查找指向数据的 URL，然后预先填充 import-from-url 表单，以启动这些导入操作。您可以在浏览器的 Datasette Lite 中直接试用它们。标签：开放数据、YouTube、Datasette",
       "translated": true,
@@ -45,6 +181,50 @@
         "dario amodei"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7331f45a06e52fc760",
+      "titleOriginal": "datasette-import-from-url 0.1a1",
+      "summaryOriginal": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "titleZh": "datasette-import-from-url 0.1a1",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-18T19:58:31.000Z",
+      "author": "",
+      "tags": [
+        "launch",
+        "Video"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "24330fc6bbb876449f",
+      "titleOriginal": "datasette-open-data-search 0.1a0",
+      "summaryOriginal": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
+      "titleZh": "datasette-open-data-search 0.1a0",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-18T19:54:46.000Z",
+      "author": "",
+      "tags": [
+        "launch",
+        "Video"
+      ],
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -145,6 +325,27 @@
       "readingMinutes": 2
     },
     {
+      "id": "7654c1a5d078a4f354",
+      "titleOriginal": "ijson-pyodide 3.6.0.post1",
+      "summaryOriginal": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wh",
+      "titleZh": "ijson-pyodide 3.6.0.post1",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-18T17:30:39.000Z",
+      "author": "",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "2eef5e54d0f9770dd0",
       "titleOriginal": "OpenAI adds live video chat to ChatGPT",
       "summaryOriginal": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
@@ -190,6 +391,27 @@
         "Business / Tech Culture"
       ],
       "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "df503fdbfb19a8dbad",
+      "titleOriginal": "datasette-unsafe-root-for-all 0.1a0",
+      "summaryOriginal": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
+      "titleZh": "datasette-unsafe-root-for-all 0.1a0",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-18T15:33:37.000Z",
+      "author": "",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -944,9 +1166,9 @@
       "id": "3aeade938fbaf241e0",
       "titleOriginal": "Introducing GPT-Live-1.2 with full-duplex video",
       "summaryOriginal": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "titleZh": "Introducing GPT-Live-1.2 with full-duplex video",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "隆重推出支持全双工视频的 GPT-Live-1.2",
+      "summaryZh": "GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来全双工视频功能。它可以“看到”您分享的内容，同时实时聆听并回应您。",
+      "translated": true,
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "sourceId": "openai",
       "sourceName": "OpenAI",
@@ -967,9 +1189,9 @@
       "id": "d7e1ba763c15f50e2e",
       "titleOriginal": "How we built Intelligent UI in ChatGPT",
       "summaryOriginal": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "titleZh": "How we built Intelligent UI in ChatGPT",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "我们是如何在 ChatGPT 中构建智能 UI 的",
+      "summaryZh": "了解OpenAI如何使用新的响应格式、服务端编译器、客户端运行时和平台原生渲染器在ChatGPT中构建智能UI。",
+      "translated": true,
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "sourceId": "openai",
       "sourceName": "OpenAI",
@@ -1355,9 +1577,9 @@
       "id": "73dd2a7b8870ab5889",
       "titleOriginal": "Market beyond your means",
       "summaryOriginal": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "titleZh": "Market beyond your means",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "超出您承受能力的营销",
+      "summaryZh": "使用 ChatGPT for Marketing，通过全新的营销插件，将客户调研转化为营销活动简介、符合品牌调性的电子邮件、广告和视频。",
+      "translated": true,
       "url": "https://openai.com/index/market-beyond-your-means",
       "sourceId": "openai",
       "sourceName": "OpenAI",
@@ -1371,6 +1593,71 @@
         "Product"
       ],
       "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "82e2ef08ecd121b590",
+      "titleOriginal": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "summaryOriginal": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "titleZh": "一家小型财富管理公司如何让ChatGPT、Codex和Dots发挥作用",
+      "summaryZh": "Abundance Wealth Counselors 利用人工智能来自动化文书工作、构建定制工具，并在问题演变为难题之前将其发现。",
+      "translated": true,
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceSite": "https://openai.com/news",
+      "sourceColor": "#10a37f",
+      "lang": "en",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "author": "",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d0c14dbf5a76a8492e",
+      "titleOriginal": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "summaryOriginal": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "titleZh": "Qodo的审核代码速度提升1.5倍，代币使用量减少50%",
+      "summaryZh": "与 GPT-5.5 相比，GPT-5.6 加快了审核速度并减少了代币使用量，而 GPT-6 将用户采取行动的漏洞发现比例提高了 20%。",
+      "translated": true,
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceSite": "https://openai.com/news",
+      "sourceColor": "#10a37f",
+      "lang": "en",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "author": "",
+      "tags": [
+        "launch",
+        "Startup",
+        "Coding"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d89c0cd582d77935a1",
+      "titleOriginal": "From better models to faster inference with Etched",
+      "summaryOriginal": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "titleZh": "从更好的模型到更快的推理，尽在 Etched",
+      "summaryZh": "OpenAI 模型在 Etched 芯片上加速了推理。在 28 小时内，他们构建并优化了一个 Kimi-K3 内核，达到了其预计性能上限的 97%。",
+      "translated": true,
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceSite": "https://openai.com/news",
+      "sourceColor": "#10a37f",
+      "lang": "en",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "author": "",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -1912,7 +2199,7 @@
     {
       "id": "c2548b031d4fa2009e",
       "titleOriginal": "Claude will now let you trigger tasks and write emails by voice",
-      "summaryOriginal": "Claude can also now live translate a conversation with another person",
+      "summaryOriginal": "Claude can also now live translate a conversation with another person.",
       "titleZh": "Claude 现在将允许您通过语音触发任务和撰写电子邮件",
       "summaryZh": "Claude 现在还可以实时翻译与他人的对话",
       "translated": true,
@@ -1928,8 +2215,8 @@
         "news",
         "AI",
         "Apps",
-        "voice AI",
-        "Anthropic"
+        "Anthropic",
+        "Claude"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -1951,7 +2238,10 @@
       "author": "Tim Fernholz",
       "tags": [
         "news",
-        "AI"
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -2910,9 +3200,9 @@
       "id": "8627ee7b54d8f9ee61",
       "titleOriginal": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
       "summaryOriginal": "Google is continuing its hot streak following Neon and Nano Banana 3 — although Live 1, Duplex 1 , Transcribe 1 , and Lyria 4 all launched recently today’s launch outclasses them all in popular reception, commercial potential and critical importance. Some context: Last year, Google shocked the startup world by buying Wiz , a 5 year old cloud security startup, for $32b. Given all the cyberstress going on this year, that now looks extremely prescient. In April we covered Claude Mythos Preview and",
-      "titleZh": "[AINews] Gemini Titanium: frontier blue/red team cybersecurity",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "[AINews] Gemini Titanium：前沿蓝队/红队网络安全",
+      "summaryZh": "继Neon和Nano Banana 3之后，Google继续保持其火热势头——尽管Live 1、Duplex 1、Transcribe 1和Lyria 4都于近期发布，但今天的发布在公众反响、商业潜力和关键重要性方面都胜过它们。一些背景信息：去年，Google 以 320 亿美元收购了成立 5 年的云安全初创公司 Wiz ，震惊了初创企业界。鉴于今年网络安全压力重重，这一举措现在看来极具前瞻性。4 月份，我们报道了 Claude Mythos 预览版和",
+      "translated": true,
       "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/",
       "sourceId": "latentspace",
       "sourceName": "Latent Space",
@@ -3443,9 +3733,9 @@
       "id": "3bf7f4bcfffbb28843",
       "titleOriginal": "PerfectTed is making AI everyone’s advantage",
       "summaryOriginal": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "titleZh": "PerfectTed is making AI everyone’s advantage",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "PerfectTed 正在让每个人都能从人工智能中受益",
+      "summaryZh": "了解PerfectTed如何使用ChatGPT、Codex和OpenAI API来激发创造力、实现工作流程自动化，并赋能其团队将抹茶品牌扩展至全球。",
+      "translated": true,
       "url": "https://openai.com/business/customer-stories/perfectted",
       "sourceId": "openai",
       "sourceName": "OpenAI",
@@ -3865,9 +4155,9 @@
       "id": "eb653478c1a485fb3b",
       "titleOriginal": "California Brown Pelican",
       "summaryOriginal": "California Brown Pelican, in Pillar Point Harbor, CA, US It's bad news that we still have these glorious pelicans on our local beaches at this time of year. Ocean conditions mean food is scarce, and these birds should have returned to the south end of their range for breeding season. International Bird Rescue wrote about this in A Tough Winter for Brown Pelicans Amid an Already Difficult Year for Seabirds . They have a large number of pelican patients right now, and would appreciate your financi",
-      "titleZh": "California Brown Pelican",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "加州褐鹈鹕",
+      "summaryZh": "加州褐鹈鹕，美国加州皮拉尔角港。在一年中的这个时候，我们当地的海滩上仍然有这些美丽的鹈鹕，这可不是什么好消息。海洋状况意味着食物匮乏，这些鸟类本应在繁殖季节返回其栖息地的南端。国际鸟类救援组织在《对海鸟来说本已艰难的一年，对褐鹈鹕来说又是一个严酷的冬天》一文中对此进行了阐述。他们现在收治了大量鹈鹕“病人”，非常感谢您的捐款。",
+      "translated": true,
       "url": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
       "sourceId": "simonwillison",
       "sourceName": "Simon Willison",
@@ -4192,9 +4482,9 @@
       "id": "c2431685fe9b92cf4f",
       "titleOriginal": "Bots have taken over the internet. The data confirms it",
       "summaryOriginal": "Bots now outnumber humans online — For the first time, bots account for roughly three in five web requests, according to Cloudflare's annual internet review. Increasingly, those bots aren't just search crawlers — AI training scrapers have almost overtaken them. The real world still pulls people away from screens — A solar eclipse cut internet traffic by nearly half in Iceland, while a US midterm election nearly doubled news site visits overnight. The physical world, it turns out, can still compe",
-      "titleZh": "Bots have taken over the internet. The data confirms it",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "机器人已经占领了互联网。数据证实了这一点",
+      "summaryZh": "如今，在线机器人数量已超过人类——根据 Cloudflare 的年度互联网报告，机器人首次占到网络请求的大约五分之三。这些机器人不再仅仅是搜索引擎爬虫，AI 训练爬虫几乎已经超过了它们。现实世界仍然吸引人们离开屏幕——日食使冰岛的互联网流量减少了近一半，而美国中期选举则使新闻网站的访问量在一夜之间几乎翻了一番。事实证明，现实世界仍然具有吸引力。",
+      "translated": true,
       "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "sourceId": "mittr",
       "sourceName": "MIT Technology Review",
@@ -4263,9 +4553,9 @@
       "id": "e5d3209b734851b502",
       "titleOriginal": "Modernizing enterprise infrastructure for AI",
       "summaryOriginal": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping enterprise infrastructure and operations in 2026; they’ve also projected that half of critical enterprise applications will live outside cen",
-      "titleZh": "Modernizing enterprise infrastructure for AI",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "为人工智能现代化改造企业基础设施",
+      "summaryZh": "15年来，“云优先”一直是企业IT的主流做法。人们的假设是，除非有令人信服的例外情况，否则新工作负载都应放在云端。但如今，IT 领导者正在重新评估这一策略，许多人希望将关键的业务关键型系统保留在更近的地方。Gartner 将混合计算列为 2026 年重塑企业基础设施和运营的首要趋势；他们还预测，一半的关键企业应用程序将位于中心之外。",
+      "translated": true,
       "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
       "sourceId": "mittr",
       "sourceName": "MIT Technology Review",
@@ -11250,298 +11540,6 @@
       ],
       "category": "research",
       "readingMinutes": 2
-    },
-    {
-      "id": "4c374687e06ec2f655",
-      "titleOriginal": "AI陪伴硬件出海：如何跨越“三天新鲜感”？｜ 2026 T-EDGE",
-      "summaryOriginal": "从让人眼前一亮的演示，到让用户愿意长期使用的产品，AI陪伴硬件需要回答的，远不止“能聊什么”。 硬件赋予AI可触摸的形态，也把供应链、量产交付和持续服务成本带进了商业模式中。对出海团队而言，不同市场的交互习惯、隐私诉求和付费方式，又让产品定义与商业化选择变得更加复杂。用户为什么购买、购买后为什么留下，以及持续交互产生的成本由谁承担，这是值得业内反复讨论的问题。 在钛媒体2026 T-EDGE创新大会上，零一创投董事总经理陶洋峰与镭萌科技联合创始人项臻（泽西）、角色时代联合创始人鲁奇文，围绕“AI硬件全球化的冷启动与热赛道”展开对话。从弱化语音、强调主动多模态交互的情绪陪伴机器人bibo，到以塔罗、解梦等场景切入的OraOrb，两支团队选择了不同的产品入口，也面临着共同的考验：如何把用户最初的新鲜感，转化为长期的陪伴关系。 项臻认为，情绪陪伴产品的关键在于与用户共同成长，并以低打扰的交互融入日常生活。 商业化也需要兼顾硬件、软件、AI服务与周边产品，根据不同市场的付费习惯灵活组合，而非依赖单一收入来源。 鲁奇文更看重垂直场景中的情绪需求与付费意愿。他认为，持续交互形成的上下文和长期记忆，",
-      "titleZh": "AI陪伴硬件出海：如何跨越“三天新鲜感”？｜ 2026 T-EDGE",
-      "summaryZh": "从让人眼前一亮的演示，到让用户愿意长期使用的产品，AI陪伴硬件需要回答的，远不止“能聊什么”。 硬件赋予AI可触摸的形态，也把供应链、量产交付和持续服务成本带进了商业模式中。对出海团队而言，不同市场的交互习惯、隐私诉求和付费方式，又让产品定义与商业化选择变得更加复杂。用户为什么购买、购买后为什么留下，以及持续交互产生的成本由谁承担，这是值得业内反复讨论的问题。 在钛媒体2026 T-EDGE创新大会上，零一创投董事总经理陶洋峰与镭萌科技联合创始人项臻（泽西）、角色时代联合创始人鲁奇文，围绕“AI硬件全球化的冷启动与热赛道”展开对话。从弱化语音、强调主动多模态交互的情绪陪伴机器人bibo，到以塔罗、解梦等场景切入的OraOrb，两支团队选择了不同的产品入口，也面临着共同的考验：如何把用户最初的新鲜感，转化为长期的陪伴关系。 项臻认为，情绪陪伴产品的关键在于与用户共同成长，并以低打扰的交互融入日常生活。 商业化也需要兼顾硬件、软件、AI服务与周边产品，根据不同市场的付费习惯灵活组合，而非依赖单一收入来源。 鲁奇文更看重垂直场景中的情绪需求与付费意愿。他认为，持续交互形成的上下文和长期记忆，",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8237373.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T10:17:05.000Z",
-      "author": "出海参考",
-      "tags": [
-        "guide",
-        "出海参考",
-        "2026 T-EDGE 创新大会·双城记"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "abc61b5e22dcee3cb5",
-      "titleOriginal": "机器人赛道，突然挤满了大模型公司",
-      "summaryOriginal": "（本文作者为 让互联网飞一会儿，钛媒体经授权发布） 文 | 让互联网飞一会儿 12月初的这一周多，中国大模型公司对具身的投入开始纷纷浮出水面。多家媒体先后报道了DeepSeek、Kimi、阶跃星辰、MiniMax招聘具身人才的消息。 实际上，模型公司做具身并不是一件新鲜事。大洋彼岸，OpenAI两度成立机器人团队，但又两次解散。 2026年11月，OpenAI宣布解散成立6个月的独立机器人团队，但OpenAI强调机器人仍是公司的长期重点，正在把机器人研发与通用模型能力的提升更加紧密地结合起来，尝试减少语言、视觉、行动模型之间的独立开发边界。 圈个重点，把机器人研发与通用模型能力更紧密结合起来。 这就不得不说到，OpenAI今年9月发布的GPT6-Astra。它一度令不少具身公司感到一身冷汗，浅显地讲，GPT6-Astra是通用模型首次展现出Scaling向物理动作迁移的可能性。 就在同时， Kimi已经在从具身公司 寻找潜在人选。但Kimi可能并不是沿着GPT6Astra的方向走，而是探索更多可能性。 但一个毋庸置疑的趋势是，GPT6Astra加速了国内基模公司在具身方向的投入。 De",
-      "titleZh": "机器人赛道，突然挤满了大模型公司",
-      "summaryZh": "（本文作者为 让互联网飞一会儿，钛媒体经授权发布） 文 | 让互联网飞一会儿 12月初的这一周多，中国大模型公司对具身的投入开始纷纷浮出水面。多家媒体先后报道了DeepSeek、Kimi、阶跃星辰、MiniMax招聘具身人才的消息。 实际上，模型公司做具身并不是一件新鲜事。大洋彼岸，OpenAI两度成立机器人团队，但又两次解散。 2026年11月，OpenAI宣布解散成立6个月的独立机器人团队，但OpenAI强调机器人仍是公司的长期重点，正在把机器人研发与通用模型能力的提升更加紧密地结合起来，尝试减少语言、视觉、行动模型之间的独立开发边界。 圈个重点，把机器人研发与通用模型能力更紧密结合起来。 这就不得不说到，OpenAI今年9月发布的GPT6-Astra。它一度令不少具身公司感到一身冷汗，浅显地讲，GPT6-Astra是通用模型首次展现出Scaling向物理动作迁移的可能性。 就在同时， Kimi已经在从具身公司 寻找潜在人选。但Kimi可能并不是沿着GPT6Astra的方向走，而是探索更多可能性。 但一个毋庸置疑的趋势是，GPT6Astra加速了国内基模公司在具身方向的投入。 De",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8237183.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T10:03:12.000Z",
-      "author": "让互联网飞一会儿",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "31703cc09a861119b0",
-      "titleOriginal": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
-      "summaryOriginal": "12 月的珠海，连空气里都带着航空煤油和海风混合的躁动。 对军迷和科技爱好者来说，珠海航展是两年一度的狂欢。但如果老板突然在周五下午丢来一句：「下周带公司 50 号人去航展团建，周末给我一个落地方案。」 打工人的血压，恐怕比歼-20 的爬升得还要高。 逛过珠海航展的人都知道，这是一场体力和脑力的双重考验。 展区大得像没有尽头，上千家展商、3000 多件展品散落在十几个展馆和室外坪，飞行表演时刻表精确到分钟，餐饮、接驳车、安检动线更是错综复杂，同时还得照顾老板和同事不同需求，光靠人肉扒官网、拼表格，一个周末都未必够用。 不过这届珠海航展，无论是游客还是带着工作任务来参展，都能更轻松一些了。今年 WPS 首次以「中国航展独家 AI 办公合作伙伴」的身份亮相 ，把 AI 办公能力搬到了航展一线。 既然金山办公都把 AI 搬进了航展，我们也想借这个机会，看看它到底能不能接住打工人的地狱级需求？ 50 人珠海航展「团建」一条龙自救 我新建了一个「珠海航展 50 人团建」项目，把航展日程、展馆平面图、展品资料，以及老板那些「既要、又要、还要」的需求，一股脑丢了进去。 先从最让人头大的团建方案开始，",
-      "titleZh": "老板的需求比战斗机还难追，珠海航展 AI 干活，我看飞机",
-      "summaryZh": "12 月的珠海，连空气里都带着航空煤油和海风混合的躁动。 对军迷和科技爱好者来说，珠海航展是两年一度的狂欢。但如果老板突然在周五下午丢来一句：「下周带公司 50 号人去航展团建，周末给我一个落地方案。」 打工人的血压，恐怕比歼-20 的爬升得还要高。 逛过珠海航展的人都知道，这是一场体力和脑力的双重考验。 展区大得像没有尽头，上千家展商、3000 多件展品散落在十几个展馆和室外坪，飞行表演时刻表精确到分钟，餐饮、接驳车、安检动线更是错综复杂，同时还得照顾老板和同事不同需求，光靠人肉扒官网、拼表格，一个周末都未必够用。 不过这届珠海航展，无论是游客还是带着工作任务来参展，都能更轻松一些了。今年 WPS 首次以「中国航展独家 AI 办公合作伙伴」的身份亮相 ，把 AI 办公能力搬到了航展一线。 既然金山办公都把 AI 搬进了航展，我们也想借这个机会，看看它到底能不能接住打工人的地狱级需求？ 50 人珠海航展「团建」一条龙自救 我新建了一个「珠海航展 50 人团建」项目，把航展日程、展馆平面图、展品资料，以及老板那些「既要、又要、还要」的需求，一股脑丢了进去。 先从最让人头大的团建方案开始，",
-      "translated": true,
-      "url": "https://www.ifanr.com/1700537",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T10:00:14.000Z",
-      "author": "李超凡",
-      "tags": [
-        "news",
-        "软件",
-        "wps",
-        "WPS Comate",
-        "WPS 灵犀"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "8c1bc42d627306563f",
-      "titleOriginal": "AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
-      "summaryOriginal": "",
-      "titleZh": "AI Friendly 架构：大规模微服务的可读性实践｜AICon北京",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/DDXqFAMWS2BhDqhbMax7",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "author": "AICon 全球人工智能开发与应用大会",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "4abe04f52be7856bbd",
-      "titleOriginal": "GPU只租不卖，黄仁勋爆改向Neocloud供货模式",
-      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI Neocloud要变天了。一些云厂商以后连英伟达最新芯片的所有权都拿不到了。 黄仁勋在提交给众议院情报委员会的书面证词中表示，英伟达计划改变向区域云厂商供应新一代Vera Rubin的方式。云厂商仍可运营整套设备、向客户出租算力，但直到机器退役，产权都归英伟达。英伟达还会定期上门检查，并要求云厂商披露最终用户。 一家云厂商主要服务本国企业，卖的是云存储、备份等常规服务，它算区域云厂商。如果它的主业是向客户出租 GPU，供客户训练或运行 AI 模型，那它同时也是一家 Neocloud。有知情人士表示，Nebius 这样的 Neocloud 很可能在适用范围内。 一周前，黄仁勋还在参议院解释，英伟达想用软件追踪芯片是很难的，因为有些客户不愿配合。国会接连追问之下，他这次给出的方案直接改了交易条件。 这意味着，区域云厂商想拿到最新芯片，就得接受核验，也得接受只租不买。对云厂商而言，这固然减轻了筹钱买卡的压力，却也意味着融资的时候手里缺了可供抵押的GPU。 这项变化来得挺不是时候。听证会前一天，英伟达投资的 Nscale 表示，由于",
-      "titleZh": "GPU只租不卖，黄仁勋爆改向Neocloud供货模式",
-      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI Neocloud要变天了。一些云厂商以后连英伟达最新芯片的所有权都拿不到了。 黄仁勋在提交给众议院情报委员会的书面证词中表示，英伟达计划改变向区域云厂商供应新一代Vera Rubin的方式。云厂商仍可运营整套设备、向客户出租算力，但直到机器退役，产权都归英伟达。英伟达还会定期上门检查，并要求云厂商披露最终用户。 一家云厂商主要服务本国企业，卖的是云存储、备份等常规服务，它算区域云厂商。如果它的主业是向客户出租 GPU，供客户训练或运行 AI 模型，那它同时也是一家 Neocloud。有知情人士表示，Nebius 这样的 Neocloud 很可能在适用范围内。 一周前，黄仁勋还在参议院解释，英伟达想用软件追踪芯片是很难的，因为有些客户不愿配合。国会接连追问之下，他这次给出的方案直接改了交易条件。 这意味着，区域云厂商想拿到最新芯片，就得接受核验，也得接受只租不买。对云厂商而言，这固然减轻了筹钱买卡的压力，却也意味着融资的时候手里缺了可供抵押的GPU。 这项变化来得挺不是时候。听证会前一天，英伟达投资的 Nscale 表示，由于",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8237260.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T09:54:41.000Z",
-      "author": "字母AI",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d74bbed80be1ba95ad",
-      "titleOriginal": "实测Nano Banana 3：生图模型开始交“源文件”，设计师要爽翻了？",
-      "summaryOriginal": "（本文作者为 光锥智能，钛媒体经授权发布） 文｜光锥智能，作者 | Gulu ，编｜刘俊宏 改一个字，重画一张图，这是设计师每天都要从甲方那里听到的“噩耗”。 过去两年AI生图模型帮设计师完成了大量前期生图工作，但最后一步始终还得人来修改。这些痛点，不是因为AI生图模型总是画不好，恰恰相反，它画得越来越好。 但它只会画画，不会听话：你说改这儿，它顺手把那儿也“优化”了；你只想换个颜色，它给你换了个世界。 2026 年年末，风向终于变了。厂商们集体反应过来：生图模型的下半场，拼的不是画技，是“听不听话”。 12 月 9 日凌晨，谷歌发布 Nano Banana 3，模型能力直指设计师需求——图层拆分、真透明底、指哪改哪、8K 直出。官方跑分一片飘红，第三方榜单冲进前二，免费用户当天就能用上。 但跑分终究是别人出的题。 我们决定自己出题，看看 Nano Banana 3 的图层拆分，是不是真的能解决之前生图模型难以走通的“最后一步路”。 Nano Banana 3进步了多少 先看谷歌自己交的答卷。 这次的Nano Banana 3，基模还是那个Gemini 3.6 Flash。 图层拆分，",
-      "titleZh": "实测Nano Banana 3：生图模型开始交“源文件”，设计师要爽翻了？",
-      "summaryZh": "（本文作者为 光锥智能，钛媒体经授权发布） 文｜光锥智能，作者 | Gulu ，编｜刘俊宏 改一个字，重画一张图，这是设计师每天都要从甲方那里听到的“噩耗”。 过去两年AI生图模型帮设计师完成了大量前期生图工作，但最后一步始终还得人来修改。这些痛点，不是因为AI生图模型总是画不好，恰恰相反，它画得越来越好。 但它只会画画，不会听话：你说改这儿，它顺手把那儿也“优化”了；你只想换个颜色，它给你换了个世界。 2026 年年末，风向终于变了。厂商们集体反应过来：生图模型的下半场，拼的不是画技，是“听不听话”。 12 月 9 日凌晨，谷歌发布 Nano Banana 3，模型能力直指设计师需求——图层拆分、真透明底、指哪改哪、8K 直出。官方跑分一片飘红，第三方榜单冲进前二，免费用户当天就能用上。 但跑分终究是别人出的题。 我们决定自己出题，看看 Nano Banana 3 的图层拆分，是不是真的能解决之前生图模型难以走通的“最后一步路”。 Nano Banana 3进步了多少 先看谷歌自己交的答卷。 这次的Nano Banana 3，基模还是那个Gemini 3.6 Flash。 图层拆分，",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8237235.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T09:48:24.000Z",
-      "author": "光锥智能",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c5732a93a8de8dd090",
-      "titleOriginal": "After outcry, Chamberlain decides it doesn’t own your data",
-      "summaryOriginal": "On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data , including training AI, in new MyQ Terms of Service effective January 6th for Chamberlain and Liftmaster openers and cameras. But it appears the company has thought better of that. It edited the document today to remove a lot - but not all - of the worrying language. The January 6th Terms of Service now clearly state that Chamberlain Group (CG) does",
-      "titleZh": "After outcry, Chamberlain decides it doesn’t own your data",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-11T09:07:13.000Z",
-      "author": "Sean Hollister",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f1baf605e7d43aa2ff",
-      "titleOriginal": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
-      "summaryOriginal": "世界上读书最多的，将不再是人类。 《纽约客》曾刊登过一张名为《美丽新世界》（Brave New World）的封面，漫画家 Edward Sorel 画下了讽刺的一幕，人们忙着刷手机，AI 却在埋头阅读人类写下的书籍。 图｜ https://www.newyorker.com/culture/cover-story/edward-sorels-brave-new-world 现实中，AI 企业甚至已经为机器读书建立起一套工业化流水线，数百万本书被批量购买、拆除装订、扫描，成为 AI 学习知识的原料。 昨天深夜，Claude 之父 Dario Amodei 当选《时代》周刊 2026 年度人物，然而，因最新公开的诉讼文件，他也再次卷入「窃书」争议。 图｜杂志封面 而就在两天前，柯达宣布恢复生产一种在档案级保存条件下预期寿命长达 500 年的缩微胶片（Microfilm）。 一度被数字化浪潮逼入破产境地的柯达，如今又做起了模拟存储的生意。耐人寻味的是，在 AI 已经能够阅读数百万本书的今天，为什么还有人需要把文字重新写回胶片？ 当人类写过的书，成了 AI 的原材料 诉讼文件显示，Amode",
-      "titleZh": "Claude 之父卷入「窃书」丑闻，柯达却想给人类文明留份「底稿」",
-      "summaryZh": "世界上读书最多的，将不再是人类。 《纽约客》曾刊登过一张名为《美丽新世界》（Brave New World）的封面，漫画家 Edward Sorel 画下了讽刺的一幕，人们忙着刷手机，AI 却在埋头阅读人类写下的书籍。 图｜ https://www.newyorker.com/culture/cover-story/edward-sorels-brave-new-world 现实中，AI 企业甚至已经为机器读书建立起一套工业化流水线，数百万本书被批量购买、拆除装订、扫描，成为 AI 学习知识的原料。 昨天深夜，Claude 之父 Dario Amodei 当选《时代》周刊 2026 年度人物，然而，因最新公开的诉讼文件，他也再次卷入「窃书」争议。 图｜杂志封面 而就在两天前，柯达宣布恢复生产一种在档案级保存条件下预期寿命长达 500 年的缩微胶片（Microfilm）。 一度被数字化浪潮逼入破产境地的柯达，如今又做起了模拟存储的生意。耐人寻味的是，在 AI 已经能够阅读数百万本书的今天，为什么还有人需要把文字重新写回胶片？ 当人类写过的书，成了 AI 的原材料 诉讼文件显示，Amode",
-      "translated": true,
-      "url": "https://www.ifanr.com/1700605",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T08:56:09.000Z",
-      "author": "山宗",
-      "tags": [
-        "news",
-        "AIGC",
-        "AI",
-        "Claude"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "6e30fdad958ff3217f",
-      "titleOriginal": "Unpatched critical vulnerabilities in orjson",
-      "summaryOriginal": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options. You should also check that none of the software or libraries you use depend on orjson . According to",
-      "titleZh": "Unpatched critical vulnerabilities in orjson",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-11T08:30:19.000Z",
-      "author": "",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "63f70c8cec8df99877",
-      "titleOriginal": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "summaryOriginal": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "titleZh": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-11T07:41:20.000Z",
-      "author": "Ivan Mehta",
-      "tags": [
-        "news",
-        "AI",
-        "instinct",
-        "muse",
-        "WhatsApp"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "0737ad3ac30430126e",
-      "titleOriginal": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
-      "summaryOriginal": "刚刚，一年一度的 TGA（The Game Awards）游戏颁奖典礼在美国洛杉矶落幕。 让玩家等了十三年的《GTA VI》成为今年的最大赢家，一举拿下包括年度最佳游戏、最佳游戏指导、最佳叙事在内的八项大奖。 国产游戏也迎来了自己的高光时刻，《影之刃零》和《燕云十六声》分别拿下最佳动作游戏和最佳移动游戏。 除了颁奖，今年的 TGA 也带来了不少重磅新作。《巫师 4》公布了全新预告，沉寂十多年的《生化奇兵》系列一口气官宣了两款新游戏，《双人成行》迎来了续作，《逆转裁判》系列之父巧舟也将亲自操刀系列新作。 而在这个属于游戏创作者的舞台上，还有一个被反复提及的话题：AI。 《GTA VI》狂揽八项大奖，国产武侠拿下两冠 年度最佳游戏：《GTA VI》 图｜《GTA VI》主视觉｜Rockstar Games 从《GTA V》到《GTA VI》，玩家等了整整十三年。 今年，《GTA VI》击败《影之刃零》《生化危机：安魂曲》《塞尔达传说：时之笛》重制版、《控制：共振》和《007：初露锋芒》，拿下了 TGA 最具分量的年度最佳游戏奖。 这也是 Rockstar 首次在 TGA 上获得年度最佳游戏",
-      "titleZh": "TGA 2026 汇总：《逆转裁判》十年归来，GTA 6 领跑诸神之战",
-      "summaryZh": "刚刚，一年一度的 TGA（The Game Awards）游戏颁奖典礼在美国洛杉矶落幕。 让玩家等了十三年的《GTA VI》成为今年的最大赢家，一举拿下包括年度最佳游戏、最佳游戏指导、最佳叙事在内的八项大奖。 国产游戏也迎来了自己的高光时刻，《影之刃零》和《燕云十六声》分别拿下最佳动作游戏和最佳移动游戏。 除了颁奖，今年的 TGA 也带来了不少重磅新作。《巫师 4》公布了全新预告，沉寂十多年的《生化奇兵》系列一口气官宣了两款新游戏，《双人成行》迎来了续作，《逆转裁判》系列之父巧舟也将亲自操刀系列新作。 而在这个属于游戏创作者的舞台上，还有一个被反复提及的话题：AI。 《GTA VI》狂揽八项大奖，国产武侠拿下两冠 年度最佳游戏：《GTA VI》 图｜《GTA VI》主视觉｜Rockstar Games 从《GTA V》到《GTA VI》，玩家等了整整十三年。 今年，《GTA VI》击败《影之刃零》《生化危机：安魂曲》《塞尔达传说：时之笛》重制版、《控制：共振》和《007：初露锋芒》，拿下了 TGA 最具分量的年度最佳游戏奖。 这也是 Rockstar 首次在 TGA 上获得年度最佳游戏",
-      "translated": true,
-      "url": "https://www.ifanr.com/1700415",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:17:44.000Z",
-      "author": "郑廷旭",
-      "tags": [
-        "news",
-        "公司",
-        "游戏",
-        "gta 6",
-        "The Game Awards"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "db6ecca4d4dd9e3698",
-      "titleOriginal": "「年度全球化公司」榜单正式揭晓 | 2026 EDGE AWARDS",
-      "summaryOriginal": "2026年，中国企业全球化进入争夺全球产业话语权的新阶段。 以新能源汽车、消费电子、高端制造为代表的中国全球化品牌，正在从全球市场的产品供应者走向技术创新者、品类定义者和产业生态建设者。技术领先、高附加值产品与自主品牌成为中国企业参与全球竞争的新优势，中国品牌也在不断突破全球高端市场的竞争壁垒。 AI成为2026年中国企业全球化的新生力量。从大模型进入国际主流技术生态，到智能体、AI应用在海外实现规模化商业变现，再到具身智能、AI硬件走进全球消费者的生活和企业的生产场景，中国企业正在全球AI产业竞争中建立自己的技术优势与商业价值。 与此同时，中国企业的全球化经营进一步走向纵深。海外建厂、本地研发、国际并购、本土渠道及服务体系建设，成为越来越多企业的战略布局。在这一进程中，跨境电商、物流、资本及数字化服务企业也在不断完善全球服务网络，与中国品牌携手开拓国际市场。 多年来，钛媒体EDGE AWARDS创新评选持续关注并记录中国企业的全球化进程，发掘那些以技术创新、品牌建设和长期经营能力推动全球产业发展的先锋力量。 2026 EDGE AWARDS全球创新评选之「年度全球化公司榜」正式揭晓，",
-      "titleZh": "「年度全球化公司」榜单正式揭晓 | 2026 EDGE AWARDS",
-      "summaryZh": "2026年，中国企业全球化进入争夺全球产业话语权的新阶段。 以新能源汽车、消费电子、高端制造为代表的中国全球化品牌，正在从全球市场的产品供应者走向技术创新者、品类定义者和产业生态建设者。技术领先、高附加值产品与自主品牌成为中国企业参与全球竞争的新优势，中国品牌也在不断突破全球高端市场的竞争壁垒。 AI成为2026年中国企业全球化的新生力量。从大模型进入国际主流技术生态，到智能体、AI应用在海外实现规模化商业变现，再到具身智能、AI硬件走进全球消费者的生活和企业的生产场景，中国企业正在全球AI产业竞争中建立自己的技术优势与商业价值。 与此同时，中国企业的全球化经营进一步走向纵深。海外建厂、本地研发、国际并购、本土渠道及服务体系建设，成为越来越多企业的战略布局。在这一进程中，跨境电商、物流、资本及数字化服务企业也在不断完善全球服务网络，与中国品牌携手开拓国际市场。 多年来，钛媒体EDGE AWARDS创新评选持续关注并记录中国企业的全球化进程，发掘那些以技术创新、品牌建设和长期经营能力推动全球产业发展的先锋力量。 2026 EDGE AWARDS全球创新评选之「年度全球化公司榜」正式揭晓，",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8234484.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:09:16.000Z",
-      "author": "出海参考",
-      "tags": [
-        "news",
-        "2026 T-EDGE 创新大会·双城记",
-        "出海"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "0bc4a4a47f2d0c9715",
-      "titleOriginal": "260天市值缩水3500亿，MiniMax败给了自己的毛利率？",
-      "summaryOriginal": "（本文作者为 解码Decode，钛媒体经授权发布） 文 | 解码Decode MiniMax在2026年走出一条近乎荒诞的股价曲线的同时，也只用了九个月时间，把给股价抬轿子的故事换了一茬。 3月18日，MiniMax股价盘中冲到1330港元，市值站上4100亿港元，一度超过百度。支撑这个数字的是一个清晰的C端故事： Talkie在海外积累数亿用户，星野在国内做AI陪伴，一家中国AI公司用虚拟恋人敲开了全球消费市场的大门。 八个月后，同一只股票盘中最低触及86.8港元，较3月高点跌去约93.5%，市值缩水到约300亿港元。 触发这轮雪崩的不是模型能力的突然崩塌，而是一连串几乎同时落下的信号。 7月9日约1.457亿股限售股解禁、占总股本46.44%，单日大跌17.98%；11月苹果以包含色情内容为由将Talkie从全球App Store移除；同月，4.7%的毛利率继续发酵。 但12月的M4让市场重新相信它的模型能力，股价随之上扬，截至12月10日重回186港元、市值约657亿港元。 C端的退场说辞也早有准备，恰好对上东吴证券和国金证券在MiniMax上市前后研报里的结论： 消费者端数据反",
-      "titleZh": "260天市值缩水3500亿，MiniMax败给了自己的毛利率？",
-      "summaryZh": "（本文作者为 解码Decode，钛媒体经授权发布） 文 | 解码Decode MiniMax在2026年走出一条近乎荒诞的股价曲线的同时，也只用了九个月时间，把给股价抬轿子的故事换了一茬。 3月18日，MiniMax股价盘中冲到1330港元，市值站上4100亿港元，一度超过百度。支撑这个数字的是一个清晰的C端故事： Talkie在海外积累数亿用户，星野在国内做AI陪伴，一家中国AI公司用虚拟恋人敲开了全球消费市场的大门。 八个月后，同一只股票盘中最低触及86.8港元，较3月高点跌去约93.5%，市值缩水到约300亿港元。 触发这轮雪崩的不是模型能力的突然崩塌，而是一连串几乎同时落下的信号。 7月9日约1.457亿股限售股解禁、占总股本46.44%，单日大跌17.98%；11月苹果以包含色情内容为由将Talkie从全球App Store移除；同月，4.7%的毛利率继续发酵。 但12月的M4让市场重新相信它的模型能力，股价随之上扬，截至12月10日重回186港元、市值约657亿港元。 C端的退场说辞也早有准备，恰好对上东吴证券和国金证券在MiniMax上市前后研报里的结论： 消费者端数据反",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8236907.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T05:07:23.000Z",
-      "author": "解码Decode",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11551,7 +11549,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 20
+      "count": 23
     },
     {
       "id": "deepmind",
@@ -11567,7 +11565,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 62
+      "count": 63
     },
     {
       "id": "theverge",
@@ -11575,7 +11573,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 40
+      "count": 41
     },
     {
       "id": "mittr",
@@ -11615,7 +11613,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 28
+      "count": 31
     },
     {
       "id": "oneusefulthing",
@@ -11639,7 +11637,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 44
+      "count": 42
     },
     {
       "id": "sspai",
@@ -11655,7 +11653,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 90
+      "count": 85
     },
     {
       "id": "infoq",
@@ -11663,13 +11661,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 68
+      "count": 67
     }
   ],
   "stats": {
     "total": 500,
     "guides": 49,
-    "translated": 182,
+    "translated": 197,
     "sources": 14
   }
 }
