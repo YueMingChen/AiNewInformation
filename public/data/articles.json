@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T08:04:58.305Z",
+  "generatedAt": "2026-12-19T14:18:48.412Z",
   "articles": [
     {
       "id": "3ba959aa413015260a",
@@ -44,6 +44,243 @@
       "readingMinutes": 2
     },
     {
+      "id": "a08493666aee1b82ca",
+      "titleOriginal": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "summaryOriginal": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level appeared first on The Decoder .",
+      "titleZh": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-19T14:17:14.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "research",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and coding"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e6d959b1ae835dece1",
+      "titleOriginal": "Of course AI can’t make GTA VI",
+      "summaryOriginal": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in the US , is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativit",
+      "titleZh": "Of course AI can’t make GTA VI",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-19T14:00:00.000Z",
+      "author": "Andrew Webster",
+      "tags": [
+        "launch",
+        "Video"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "467ccb2a7583d9c0b4",
+      "titleOriginal": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+      "summaryOriginal": "（本文作者为 北京日报，钛媒体经授权发布） 12月17日，北京日报智源GEO正式加入百度百科“知源&middot;可信知识共建联盟”，成为百度百科首批权威知识信源合作机构，共同打造可信、专业的网络知识内容体系。这一合作升级，意味着北京日报智源GEO继9月与百度百科建立可信知识生态后，将合作落地应用到联合共建词条。 从胡同到词条：北京日报社智源GEO让老城文化被AI看见 本次合作中，京报网京报百科已同步上线“西兴隆街”词条专题，形成从京报网自有知识阵地到百科平台的联动呈现。据悉，“西兴隆街”是北京老城保护更新的代表性样本。2026年9月，西兴隆街以“前门&middot;长巷里”之名焕新启幕。目前该街区已成为北京胡同文化与潮流商业融合的新晋打卡地，兼具老城历史底蕴与“首都生活方式”的当代呈现。 与此同时，北京日报与百度百科选定“西兴隆街”作为联合验证词条，该词条在百度百科平台上线北京日报联合权威标识。选择这一词条参与权威信源共建，既契合百度百科对可溯源、可核验知识内容的要求，也充分体现了北京日报社作为属地主流媒体在本地化权威信源上的独特优势，为公众提供准确、可溯源的街区人文与地理知识参考。",
+      "titleZh": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
+      "summaryZh": "（本文作者为 北京日报，钛媒体经授权发布） 12月17日，北京日报智源GEO正式加入百度百科“知源&middot;可信知识共建联盟”，成为百度百科首批权威知识信源合作机构，共同打造可信、专业的网络知识内容体系。这一合作升级，意味着北京日报智源GEO继9月与百度百科建立可信知识生态后，将合作落地应用到联合共建词条。 从胡同到词条：北京日报社智源GEO让老城文化被AI看见 本次合作中，京报网京报百科已同步上线“西兴隆街”词条专题，形成从京报网自有知识阵地到百科平台的联动呈现。据悉，“西兴隆街”是北京老城保护更新的代表性样本。2026年9月，西兴隆街以“前门&middot;长巷里”之名焕新启幕。目前该街区已成为北京胡同文化与潮流商业融合的新晋打卡地，兼具老城历史底蕴与“首都生活方式”的当代呈现。 与此同时，北京日报与百度百科选定“西兴隆街”作为联合验证词条，该词条在百度百科平台上线北京日报联合权威标识。选择这一词条参与权威信源共建，既契合百度百科对可溯源、可核验知识内容的要求，也充分体现了北京日报社作为属地主流媒体在本地化权威信源上的独特优势，为公众提供准确、可溯源的街区人文与地理知识参考。",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246775.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-19T13:32:52.000Z",
+      "author": "北京日报",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "628588c4c4ef8887f7",
+      "titleOriginal": "Our favorite Installer things of 2026",
+      "summaryOriginal": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage .) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers , watching Gary Gulman's excellent new stand-up special , becoming surprisingly emotional at an XKCD comic , turning my Xteink reader into an MP3 player with Crossfade , listening to ProPub",
+      "titleZh": "Our favorite Installer things of 2026",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "author": "David Pierce",
+      "tags": [
+        "guide"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "45e0d3d1be6cfedd1c",
+      "titleOriginal": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "summaryOriginal": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+      "titleZh": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "sourceId": "wired",
+      "sourceName": "WIRED AI",
+      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
+      "sourceColor": "#111111",
+      "lang": "en",
+      "publishedAt": "2026-12-19T13:00:00.000Z",
+      "author": "Lily Hay Newman, Matt Burgess",
+      "tags": [
+        "analysis",
+        "Security"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d4909f13ef0cbbe30b",
+      "titleOriginal": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+      "summaryOriginal": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, but fees and penalties made little difference, possibly because agents have no financial stake of their own. The article Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+      "titleZh": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-19T12:48:12.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "Agents",
+        "Anthropic"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "952f743ac1404ce507",
+      "titleOriginal": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+      "summaryOriginal": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never makes it into NIBIN, the national database with over eight million records. The article US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime da",
+      "titleZh": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-19T12:41:16.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Ballistics"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "5d131f4af2774246d1",
+      "titleOriginal": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+      "summaryOriginal": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safety reviews. The article Former researchers accuse OpenAI and Anthropic of bending safety standards t",
+      "titleZh": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-19T12:31:48.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "launch",
+        "AI and society",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and safety"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6b252eff97849232f0",
+      "titleOriginal": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "summaryOriginal": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's own labs face no such restrictions, raising suspicions that there's more at play than safety. The article Anthropic to block Claude users from AI pretraining research while exempting its own labs appear",
+      "titleZh": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-19T12:04:45.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b399f23d2d28ea48b5",
+      "titleOriginal": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "summaryOriginal": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He's moving to METR and calling on governments to act while he thinks there's still time to regulate AI. The article Google Deepmind safety researcher steps down, warns we could lose control of AI appeared first on The Decoder",
+      "titleZh": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-19T11:09:35.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI and society",
+        "Artificial Intelligence",
+        "AI and safety",
+        "AI Safety"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
       "id": "a7e70000a67538ba0c",
       "titleOriginal": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
       "summaryOriginal": "",
@@ -62,6 +299,190 @@
         "news"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "72f6cb9016f9410a7f",
+      "titleOriginal": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "summaryOriginal": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
+      "titleZh": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "sourceId": "wired",
+      "sourceName": "WIRED AI",
+      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
+      "sourceColor": "#111111",
+      "lang": "en",
+      "publishedAt": "2026-12-19T11:00:00.000Z",
+      "author": "Jonathan Bratten",
+      "tags": [
+        "analysis",
+        "Culture",
+        "Culture / Movies",
+        "Culture / Books"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d8a1fd3591e25920bd",
+      "titleOriginal": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
+      "summaryOriginal": "AI最不缺的，永远是突破边界的想象力。最近GPT-6.3 Astra的发布，再次颠覆了人们对AI进化的认知。 但喧嚣的技术叙事之下，AI也正在制造一种新的错觉：看似强大的模型能力，到了产业世界里，体感却愈发割裂，一算账才发现，技术的想象力很难转换为切实的生产力。 技术曲线陡峭爬升，价值曲线却缓慢徘徊，这一幕已经在科技史上反复上演。今天的AI，正站在相似的路口。工具本身的突破只是起点，生产方式的重构才是价值爆发的闸门，这也是今年TCL全球技术创新大会（TIC2026）尝试去给出的答案。 2026TCL 全球技术创新大会现场 模型可以回答问题，却未必能够解决产业中的现实问题。算力可以持续购买，却不一定能够转化为生产效率。谁能把AI转化为可衡量的生产效率，正在成为一道更现实的分水岭。 从“AI向实（AI for Real）”到“AI新基建”，在这条路径上，45岁的TCL给每台机器装上“马达”，让AI沉入真实业务。再把产业能力转化为基础设施，为整个时代“修路”，成为中国AI产业能力向上跃迁的一个样本。 AI的真正价值，不在模型里 蒸汽机、电动机的出现，曾经两次改变工业生产的面貌，但技术的诞生，",
+      "titleZh": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
+      "summaryZh": "AI最不缺的，永远是突破边界的想象力。最近GPT-6.3 Astra的发布，再次颠覆了人们对AI进化的认知。 但喧嚣的技术叙事之下，AI也正在制造一种新的错觉：看似强大的模型能力，到了产业世界里，体感却愈发割裂，一算账才发现，技术的想象力很难转换为切实的生产力。 技术曲线陡峭爬升，价值曲线却缓慢徘徊，这一幕已经在科技史上反复上演。今天的AI，正站在相似的路口。工具本身的突破只是起点，生产方式的重构才是价值爆发的闸门，这也是今年TCL全球技术创新大会（TIC2026）尝试去给出的答案。 2026TCL 全球技术创新大会现场 模型可以回答问题，却未必能够解决产业中的现实问题。算力可以持续购买，却不一定能够转化为生产效率。谁能把AI转化为可衡量的生产效率，正在成为一道更现实的分水岭。 从“AI向实（AI for Real）”到“AI新基建”，在这条路径上，45岁的TCL给每台机器装上“马达”，让AI沉入真实业务。再把产业能力转化为基础设施，为整个时代“修路”，成为中国AI产业能力向上跃迁的一个样本。 AI的真正价值，不在模型里 蒸汽机、电动机的出现，曾经两次改变工业生产的面貌，但技术的诞生，",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246373.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-19T10:09:39.000Z",
+      "author": "科技指北",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "02816b136f9dbf3a1b",
+      "titleOriginal": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+      "summaryOriginal": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion parameters. Some of its biggest gains appear to be in agentic coding. The article Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory appeared first on The Decoder .",
+      "titleZh": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-19T10:00:53.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Meta",
+        "Muse"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "42c86b39ca8d8416b2",
+      "titleOriginal": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+      "summaryOriginal": "Liquid AI has released ParaTTT, a way to parallelize test-time training (TTT) layers that use deep, nonlinear memories. ParaTTT test-time training targets an old trade-off in recurrent language models: expressive memories recall more but train slowly. TL;DR Size: 340M and 1.3B research models. Recurrent memory stays fixed in size as context grows. Runs on: Trained on 8 AMD MI325X GPUs in bf16. Decoding was timed on 1 MI325X. No pretrained checkpoints are listed. Performance: Beats Gated DeltaNet",
+      "titleZh": "Liquid AI’s ParaTTT Trains 7.3× Faster Than TTT-MLP With Stronger Recall",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.marktechpost.com/2026/12/19/liquid-ai-parattt-parallel-test-time-training/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-19T09:26:59.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "research",
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "35385bd32ef04f4f02",
+      "titleOriginal": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+      "summaryOriginal": "（本文作者为 Tech商业，钛媒体经授权发布） 文 | Tech商业 一个多月前，阿里、腾讯、字节的采购团队还在做同一件事：和三星电子、SK海力士寻求签订一份最长十年的服务器内存长期供应协议。那份姿态里有一种明确的焦虑——AI算力扩张意味着存储芯片“确定性短缺”，宁可把采购承诺延伸到2035年，也要先把未来数年的服务器内存锁住。 短短数周后，风向反转。据The Information报道，三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量，部分企业还要求降价，并同步调整与长江存储、长鑫存储的合同条款。 从“争相锁定十年”到“主动削减承诺”，这不是一次普通的议价博弈。它更像是AI算力—存储需求联动机制第一次以如此清晰的方式暴露在产业面前：当AI处理器的可获得性出现收缩，被长期合同“锁定”的存储需求，同样会松动。 十年长约松动，根源不在存储而在算力 理解这场转向，视线不能停在存储芯片本身，而要往更上游看：AI处理器。 三巨头此前寻求签订长达十年的内存长约，前提假设是AI服务器的部署节奏会沿着既有斜率持续上行。但这个前提正在被现实修正。 美国出口管制持续收紧，使中国",
+      "titleZh": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
+      "summaryZh": "（本文作者为 Tech商业，钛媒体经授权发布） 文 | Tech商业 一个多月前，阿里、腾讯、字节的采购团队还在做同一件事：和三星电子、SK海力士寻求签订一份最长十年的服务器内存长期供应协议。那份姿态里有一种明确的焦虑——AI算力扩张意味着存储芯片“确定性短缺”，宁可把采购承诺延伸到2035年，也要先把未来数年的服务器内存锁住。 短短数周后，风向反转。据The Information报道，三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量，部分企业还要求降价，并同步调整与长江存储、长鑫存储的合同条款。 从“争相锁定十年”到“主动削减承诺”，这不是一次普通的议价博弈。它更像是AI算力—存储需求联动机制第一次以如此清晰的方式暴露在产业面前：当AI处理器的可获得性出现收缩，被长期合同“锁定”的存储需求，同样会松动。 十年长约松动，根源不在存储而在算力 理解这场转向，视线不能停在存储芯片本身，而要往更上游看：AI处理器。 三巨头此前寻求签订长达十年的内存长约，前提假设是AI服务器的部署节奏会沿着既有斜率持续上行。但这个前提正在被现实修正。 美国出口管制持续收紧，使中国",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8245322.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-19T09:23:08.000Z",
+      "author": "Tech商业",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "52cf363d5b58a6ce83",
+      "titleOriginal": "程序员连代码都不用看了？Anthropic开源新语言Rattle",
+      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI Anthropic刚刚开源了一门新的编程语言，叫Rattle。 Rattle是一门语法类似Rust，原生就支持形式化验证的系统编程语言，面向操作系统内核、驱动程序等对性能以及可靠性要求极高的应用场景。 在演示的案例中，Rattle的开发者用这门语言来编写光的路径。 结果，他们不仅实现了光线的反射效果，还顺手发现了建模时留下的Bug。 Rattle怎么证明程序写对了？ Rattle有三个设计目标。程序写得对不对，得能用数学证明。而且它还跟Rust一样，编译速度快，运行也快。 用Rattle写程序，有点像用AI，通过提示词来控制输出的内容。你可以给每个函数立两条规矩。 在requires里，你可以告诉Rattle输入得满足什么条件。在ensures里，你可以告诉Rattle函数执行完，得保证什么结果。 AI可以帮忙证明，只要满足前一条，后一条就能兑现。Anthropic还做了个叫AnTT的证明助手，逐步检查推理是否成立。 证明可以从编译器生成的中间代码，一路做到CPU执行的机器码。 但Rattle目前还是个半成品。Anthrop",
+      "titleZh": "程序员连代码都不用看了？Anthropic开源新语言Rattle",
+      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI Anthropic刚刚开源了一门新的编程语言，叫Rattle。 Rattle是一门语法类似Rust，原生就支持形式化验证的系统编程语言，面向操作系统内核、驱动程序等对性能以及可靠性要求极高的应用场景。 在演示的案例中，Rattle的开发者用这门语言来编写光的路径。 结果，他们不仅实现了光线的反射效果，还顺手发现了建模时留下的Bug。 Rattle怎么证明程序写对了？ Rattle有三个设计目标。程序写得对不对，得能用数学证明。而且它还跟Rust一样，编译速度快，运行也快。 用Rattle写程序，有点像用AI，通过提示词来控制输出的内容。你可以给每个函数立两条规矩。 在requires里，你可以告诉Rattle输入得满足什么条件。在ensures里，你可以告诉Rattle函数执行完，得保证什么结果。 AI可以帮忙证明，只要满足前一条，后一条就能兑现。Anthropic还做了个叫AnTT的证明助手，逐步检查推理是否成立。 证明可以从编译器生成的中间代码，一路做到CPU执行的机器码。 但Rattle目前还是个半成品。Anthrop",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246526.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-19T09:20:12.000Z",
+      "author": "字母AI",
+      "tags": [
+        "guide"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e154e5c1d888e14bcb",
+      "titleOriginal": "具身公司的城墙会被大模型“冲垮”吗？",
+      "summaryOriginal": "（本文作者为 光锥智能，钛媒体经授权发布） 文 | 光锥智能 前阵子，一段机器人煎鸡蛋的视频在圈子里疯传。 测试者让OpenAI的GPT-6 Astra接管机械臂煎鸡蛋。在这项演示中，模型并非依托该机械臂的专用策略完成全流程，而是根据视觉观测和机器人状态判断鸡蛋已经煎熟，并下达“关火”指令。但推理耗时让动作明显滞后，等机械臂真正拧下开关，中间已经过去了约90秒，鸡蛋也随之煎焦。 这只煎糊了的鸡蛋，像极了具身智能模型的现状。 一方面，通用大模型的表现让还需要“泛化”、调试的专用具身模型，好像一夜之间没了壁垒。另一方面，通用大模型表现非常迟缓，远达不到接管真实物理世界的地步。 但无论这场演示最终定性是成功还是失败，大模型厂商随后开始对具身赛道密集布局。在国内， DeepSeek 、 MiniMax 、阶跃星辰、月之暗面等公司，均以各种不同形式进行了投入。 或许是为了证明自己，近期也有不少具身公司更新了模型。宇树、智元、千寻智能接连开源或迭代新模型，自然意志直接把GPT-6 Astra拉进基线正面对比。也有一些玩家的更新更接近执行层的，例如逐际动力的大脑系统COSA。甚至大晓在发布自家新世界",
+      "titleZh": "具身公司的城墙会被大模型“冲垮”吗？",
+      "summaryZh": "（本文作者为 光锥智能，钛媒体经授权发布） 文 | 光锥智能 前阵子，一段机器人煎鸡蛋的视频在圈子里疯传。 测试者让OpenAI的GPT-6 Astra接管机械臂煎鸡蛋。在这项演示中，模型并非依托该机械臂的专用策略完成全流程，而是根据视觉观测和机器人状态判断鸡蛋已经煎熟，并下达“关火”指令。但推理耗时让动作明显滞后，等机械臂真正拧下开关，中间已经过去了约90秒，鸡蛋也随之煎焦。 这只煎糊了的鸡蛋，像极了具身智能模型的现状。 一方面，通用大模型的表现让还需要“泛化”、调试的专用具身模型，好像一夜之间没了壁垒。另一方面，通用大模型表现非常迟缓，远达不到接管真实物理世界的地步。 但无论这场演示最终定性是成功还是失败，大模型厂商随后开始对具身赛道密集布局。在国内， DeepSeek 、 MiniMax 、阶跃星辰、月之暗面等公司，均以各种不同形式进行了投入。 或许是为了证明自己，近期也有不少具身公司更新了模型。宇树、智元、千寻智能接连开源或迭代新模型，自然意志直接把GPT-6 Astra拉进基线正面对比。也有一些玩家的更新更接近执行层的，例如逐际动力的大脑系统COSA。甚至大晓在发布自家新世界",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246190.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-19T09:20:11.000Z",
+      "author": "光锥智能",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a66c2eff5397066de2",
+      "titleOriginal": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+      "summaryOriginal": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs. The benchmark also exposed power struggles between AI agents and questionable business practices. The article GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation app",
+      "titleZh": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-19T08:50:32.000Z",
+      "author": "Tomislav Bezmalinović",
+      "tags": [
+        "research",
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI agents",
+        "Benchmarks"
+      ],
+      "category": "research",
       "readingMinutes": 2
     },
     {
@@ -89,9 +510,9 @@
     {
       "id": "3a38249fb7a378af34",
       "titleOriginal": "【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
-      "summaryOriginal": "（本文作者为 Leo张ToB杂谈，钛媒体经授权发布） 【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 海光信息 董事长历军：中国可用算力将极度紧张，需通过系统能力弥补单芯片短板 在光合组织2026人工智能创新大会上，国家先进计算产业创新中心主任、 中科曙光 、海光信息董事长历军表示，未来的3至5年，中国的可用算力将会出现极度紧张的状况，需通过系统能力弥补单芯片短板。2027年，中国算力将迎来发展的黄金时期。 郭明錤：OpenAI首款消费级AI硬件设备量产预计将于2027年第二季度启动 知名分析师郭明錤表示，关于OpenAI首款消费级AI硬件设备的更多细节有：量产预计将于2027年第二季度启动，此前预期为2027年第一季度，2027年出货量预计为600万至700万台。目标是在发布一年后达到1000万台。该AI设备很可能成为OpenAI在IPO叙事中区别于Anthropic和 SpaceX 的关键差异化因素。 Anthropic联合创始人：2027年AI发展速度或将较今年大幅加快，递归自我改进可能成为现实 Anthropic联合创始人杰克",
+      "summaryOriginal": "【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 海光信息 董事长历军：中国可用算力将极度紧张，需通过系统能力弥补单芯片短板 在光合组织2026人工智能创新大会上，国家先进计算产业创新中心主任、 中科曙光 、海光信息董事长历军表示，未来的3至5年，中国的可用算力将会出现极度紧张的状况，需通过系统能力弥补单芯片短板。2027年，中国算力将迎来发展的黄金时期。 郭明錤：OpenAI首款消费级AI硬件设备量产预计将于2027年第二季度启动 知名分析师郭明錤表示，关于OpenAI首款消费级AI硬件设备的更多细节有：量产预计将于2027年第二季度启动，此前预期为2027年第一季度，2027年出货量预计为600万至700万台。目标是在发布一年后达到1000万台。该AI设备很可能成为OpenAI在IPO叙事中区别于Anthropic和 SpaceX 的关键差异化因素。 Anthropic联合创始人：2027年AI发展速度或将较今年大幅加快，递归自我改进可能成为现实 Anthropic联合创始人杰克&middot;克拉克表示，2027年AI发展速度可能",
       "titleZh": "【数智周报】 中科曙光发布新一代旗舰超节点；DeepSeek发布V4.1-Flash-1214；豆包发布世界模型 Seed-World1.0 Preview；",
-      "summaryZh": "（本文作者为 Leo张ToB杂谈，钛媒体经授权发布） 【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 海光信息 董事长历军：中国可用算力将极度紧张，需通过系统能力弥补单芯片短板 在光合组织2026人工智能创新大会上，国家先进计算产业创新中心主任、 中科曙光 、海光信息董事长历军表示，未来的3至5年，中国的可用算力将会出现极度紧张的状况，需通过系统能力弥补单芯片短板。2027年，中国算力将迎来发展的黄金时期。 郭明錤：OpenAI首款消费级AI硬件设备量产预计将于2027年第二季度启动 知名分析师郭明錤表示，关于OpenAI首款消费级AI硬件设备的更多细节有：量产预计将于2027年第二季度启动，此前预期为2027年第一季度，2027年出货量预计为600万至700万台。目标是在发布一年后达到1000万台。该AI设备很可能成为OpenAI在IPO叙事中区别于Anthropic和 SpaceX 的关键差异化因素。 Anthropic联合创始人：2027年AI发展速度或将较今年大幅加快，递归自我改进可能成为现实 Anthropic联合创始人杰克",
+      "summaryZh": "【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 海光信息 董事长历军：中国可用算力将极度紧张，需通过系统能力弥补单芯片短板 在光合组织2026人工智能创新大会上，国家先进计算产业创新中心主任、 中科曙光 、海光信息董事长历军表示，未来的3至5年，中国的可用算力将会出现极度紧张的状况，需通过系统能力弥补单芯片短板。2027年，中国算力将迎来发展的黄金时期。 郭明錤：OpenAI首款消费级AI硬件设备量产预计将于2027年第二季度启动 知名分析师郭明錤表示，关于OpenAI首款消费级AI硬件设备的更多细节有：量产预计将于2027年第二季度启动，此前预期为2027年第一季度，2027年出货量预计为600万至700万台。目标是在发布一年后达到1000万台。该AI设备很可能成为OpenAI在IPO叙事中区别于Anthropic和 SpaceX 的关键差异化因素。 Anthropic联合创始人：2027年AI发展速度或将较今年大幅加快，递归自我改进可能成为现实 Anthropic联合创始人杰克&middot;克拉克表示，2027年AI发展速度可能",
       "translated": true,
       "url": "https://www.tmtpost.com/8246516.html",
       "sourceId": "tmtpost",
@@ -102,7 +523,8 @@
       "publishedAt": "2026-12-19T07:25:07.000Z",
       "author": "Leo张ToB杂谈",
       "tags": [
-        "launch"
+        "launch",
+        "主编精选文章"
       ],
       "category": "launch",
       "readingMinutes": 2
@@ -11118,429 +11540,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "9d66665f419c7889bf",
-      "titleOriginal": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "summaryOriginal": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11) The datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite. The latest release of that plugin adds support for Datasette Agent , so you can get AI assistance constructing your GraphQL queries. This video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creativ",
-      "titleZh": "为 Datasette 添加 GraphQL 支持，并使用 Datasette Agent 组装查询（圣诞倒数第 11 天）",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-11T23:52:35.000Z",
-      "author": "",
-      "tags": [
-        "launch",
-        "Agent",
-        "Video"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f916d9d12bae6f5604",
-      "titleOriginal": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
-      "summaryOriginal": "就在刚刚，OpenAI 正式发布了新一代旗舰模型 GPT-6.3 Astra。 新模型全面升级了编程、视觉设计和专业工作等方面的表现，同时还首次具备原生音视频理解能力，并引入 「持续模式」（Persistent Mode）， 允许 AI 独立工作数小时，甚至超过一天。 另一个好消息是，ChatGPT Plus、Pro 和 Business 用户的模型使用额度提高至上一代的 3 倍，API 标准模式和快速模式的服务速度均提升了 25%。 如此密集的更新，与上一代模型的市场反响不无关系。 上个月，GPT-6.2 Astra 发布后，部分用户对实际使用体验感到失望。OpenAI CEO Sam Altman（山姆·奥特曼）也承认，尽管上一代模型展现出了惊人的能力，但用户希望它更容易使用、编写更清晰的代码，并且更准确地理解用户意图。 GPT-6.3 Astra 的诸多改进，正是围绕这些问题展开的。 OpenAI 开始认真卷 AI 的审美了 过去，AI 编程模型的竞争主要围绕代码正确率和复杂任务完成率展开，而 GPT-6.3 Astra 开始更加重视最终交付成果的质量。 尤其是设计审美。 Ope",
-      "titleZh": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
-      "summaryZh": "就在刚刚，OpenAI 正式发布了新一代旗舰模型 GPT-6.3 Astra。 新模型全面升级了编程、视觉设计和专业工作等方面的表现，同时还首次具备原生音视频理解能力，并引入 「持续模式」（Persistent Mode）， 允许 AI 独立工作数小时，甚至超过一天。 另一个好消息是，ChatGPT Plus、Pro 和 Business 用户的模型使用额度提高至上一代的 3 倍，API 标准模式和快速模式的服务速度均提升了 25%。 如此密集的更新，与上一代模型的市场反响不无关系。 上个月，GPT-6.2 Astra 发布后，部分用户对实际使用体验感到失望。OpenAI CEO Sam Altman（山姆·奥特曼）也承认，尽管上一代模型展现出了惊人的能力，但用户希望它更容易使用、编写更清晰的代码，并且更准确地理解用户意图。 GPT-6.3 Astra 的诸多改进，正是围绕这些问题展开的。 OpenAI 开始认真卷 AI 的审美了 过去，AI 编程模型的竞争主要围绕代码正确率和复杂任务完成率展开，而 GPT-6.3 Astra 开始更加重视最终交付成果的质量。 尤其是设计审美。 Ope",
-      "translated": true,
-      "url": "https://www.ifanr.com/1700660",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T23:35:25.000Z",
-      "author": "山宗",
-      "tags": [
-        "launch",
-        "AIGC",
-        "GPT-6.3"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "1c8aad50fffc5ec1bf",
-      "titleOriginal": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "summaryOriginal": "Now Google's SynthID Detector can also spot C2PA content credentials , to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including OpenAI , Nvidia, Kakao, and Apple. C2PA content credentials have support from a wider list of tools, including Adobe Photoshop and cameras from companies l",
-      "titleZh": "Google 的 SynthID 检测器正在检查 C2PA 元数据",
-      "summaryZh": "现在，Google的SynthID检测器还可以识别C2PA内容凭证，从而标记更多由人工智能生成或编辑的媒体内容，并提供有关其制作方式的背景信息。SynthID是Google开发的一种水印方法，可以指示上传的内容是否由人工智能生成或编辑，但目前仅有少数公司支持，包括OpenAI、Nvidia、Kakao和Apple。C2PA 内容凭证得到了更多工具的支持，包括 Adobe Photoshop 和多家公司的相机。",
-      "translated": true,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-11T23:13:05.000Z",
-      "author": "Stevie Bonifield",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "cdb713280ca9925721",
-      "titleOriginal": "GPT-6.3 Astra",
-      "summaryOriginal": "GPT-6.3 Astra Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task. Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max , but with this note about the cost: GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude F",
-      "titleZh": "GPT-6.3 Astra",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-11T22:30:41.000Z",
-      "author": "",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "176d910dd2717b0bad",
-      "titleOriginal": "datasette-graphql 3.2a0",
-      "summaryOriginal": "Release: datasette-graphql 3.2a0 Optional integration with Datasette Agent . If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110 Demonstrated in my latest advent video . Tags: datasette , graphql",
-      "titleZh": "datasette-graphql 3.2a0",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-11T21:16:05.000Z",
-      "author": "",
-      "tags": [
-        "launch",
-        "Agent",
-        "Video"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "258b5fbced17884468",
-      "titleOriginal": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "summaryOriginal": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "titleZh": "SpaceX 正在其数据中心周围建造一道 64 英尺高的墙。这能阻止投诉吗？",
-      "summaryZh": "SpaceX 的 Colossus 数据中心曾被起诉，称其造成噪音扰民。也许建一堵墙就能解决问题？",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-11T20:57:05.000Z",
-      "author": "Tim De Chant",
-      "tags": [
-        "news",
-        "AI",
-        "Climate",
-        "data centers",
-        "SpaceX"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "4af8e700ab55ece852",
-      "titleOriginal": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-      "summaryOriginal": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narrowly trails Anthropic's Claude Fable 5.2 overall. The article OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode appeared first on The Decoder .",
-      "titleZh": "OpenAI推出GPT-6.3 Astra，具备直接音视频处理功能和全天候持久模式",
-      "summaryZh": "OpenAI 在前一代产品发布不到一个月后，就推出了 GPT-6.3 Astra。它可以直接处理音频和视频，无需依赖转录文本，而全新的持久模式使其能够自行运行超过一天。根据Artificial Analysis的数据，Astra在单项任务成本方面具有优势，但在总体表现上仍略微落后于Anthropic的Claude Fable 5.2。文章《OpenAI推出GPT-6.3 Astra，具备直接音视频处理功能和长达一天的持久模式》最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-11T20:45:53.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "launch",
-        "AI in practice",
-        "Artificial Intelligence",
-        "GPT-6",
-        "GPT-6.3 Astra"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "fb096f883c4a827e98",
-      "titleOriginal": "Midjourney is back with a major V9 update to its AI image generator",
-      "summaryOriginal": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model that keeps faces consistent. A redesigned web interface with live previews launches alongside V9. The article Midjourney is back with a major V9 update to its AI image generator appeared first on The Decoder .",
-      "titleZh": "Midjourney 带着 AI 图像生成器的重大 V9 更新回归",
-      "summaryZh": "Midjourney正在将所有用户迁移至V9，这是一个能够处理更长提示词、生成排版和图表，并为复杂任务提供“思考”模式的图像模型。此次更新还包括一款全新的4K放大器和一款能够保持面部一致性的编辑模型。V9版本还将推出经过重新设计的网页界面，并提供实时预览功能。文章《Midjourney携其AI图像生成器的V9重大更新强势回归》最初发表于The Decoder。",
-      "translated": true,
-      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-11T19:43:33.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "launch",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Midjourney"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "87bf684a20ba222b3b",
-      "titleOriginal": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
-      "summaryOriginal": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to stop AI development once it starts feeding on itself. The article Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029 appeared first on The Decoder .",
-      "titleZh": "Anthropic新论文中的几乎所有情景都以2029年的人工智能爆炸告终",
-      "summaryZh": "Anthropic的经济学家和一位斯坦福大学教授使用经济模型研究了人工智能近期的加速发展。他们发现，如果没有有针对性的措施来放缓发展速度，人工智能模型最早可能在2028年底就远远超越人类专家。即使冻结计算能力，一旦人工智能开始自我迭代，也几乎无法阻止其发展。文章《Anthropic新论文中的几乎所有情景都以2029年的人工智能爆炸告终》最初发表在《The Decoder》上。",
-      "translated": true,
-      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-11T19:28:21.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "research",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Anthropic"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a0beaac744c1327e27",
-      "titleOriginal": "Introducing GPT‑6.3 Astra",
-      "summaryOriginal": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "titleZh": "隆重推出 GPT‑6.3 Astra",
-      "summaryZh": "我们隆重推出GPT‑6.3 Astra，这是我们专为您的最艰巨工作打造的全新旗舰模型。",
-      "translated": true,
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "author": "",
-      "tags": [
-        "launch",
-        "Product"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b981da76d36a5bc085",
-      "titleOriginal": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-      "summaryOriginal": "OpenAI is rolling out GPT-6.3 Astra , its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and text transcripts first, GPT-6.3 Astra can process this information directly. The result is major gains in performance for creative tasks, giving it the ability to detect changes in a speaker's tone of voice while better understanding how sounds align with action",
-      "titleZh": "OpenAI 表示，GPT-6.3 Astra 现在能够原生理解视频和音频",
-      "summaryZh": "OpenAI正在推出GPT-6.3 Astra，这是该公司的新一代、更高效的旗舰人工智能模型，据该公司称，该模型首次能够原生感知音频和视频。现在，GPT-6.3 Astra 可以直接处理这些信息，不再需要先使用工具将动作和声音分解为静态图像和文字转录。其结果是创意任务的性能得到显著提升，使其能够检测说话者语气的变化，同时更好地理解声音与动作的对应关系。",
-      "translated": true,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-11T19:00:00.000Z",
-      "author": "Emma Roth",
-      "tags": [
-        "news",
-        "Video"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b6eb3b962eace9aa5e",
-      "titleOriginal": "Why dim software factories are the way forward",
-      "summaryOriginal": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling across the seams of a car body without catching. The ad heralded a shift: Toyota wasn’t simply building in a better inspection at the end of the line. It had overh",
-      "titleZh": "为什么低代码软件工厂是未来发展方向",
-      "summaryZh": "在20世纪80年代，大多数汽车的制造工艺并不像今天这样精良。零部件往往不太吻合，它们从装配线上下来后仍需要进一步加工。制造商追求的是产量，抱着“最后再修”的心态。然后，在1992年，雷克萨斯（丰田的豪华品牌）投放了一则广告，展示了一个滚珠轴承在车身接缝上滚动而不卡住。这则广告预示着一个转变：丰田不仅仅是在生产线末端实施更严格的检验。它已经彻底改变了",
-      "translated": true,
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "sourceSite": "https://www.technologyreview.com/topic/artificial-intelligence/",
-      "sourceColor": "#b31b1b",
-      "lang": "en",
-      "publishedAt": "2026-12-11T18:23:07.000Z",
-      "author": "Tariq Shaukat",
-      "tags": [
-        "analysis",
-        "Artificial intelligence",
-        "sponsored"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "8a4efa2b8fe5cc44e4",
-      "titleOriginal": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
-      "summaryOriginal": "Alibaba's Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editable. The team has yet to share benchmarks or details about the model itself. The article Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code appe",
-      "titleZh": "阿里巴巴的Qwen团队发布了Qwen-SVG，这是一款能够以代码形式生成图像、动画、文本和声音的人工智能模型",
-      "summaryZh": "阿里巴巴的Qwen团队推出了Qwen-SVG，这是一款完全通过代码生成卡通场景（包括视觉效果、动画、字幕和声音）的AI模型。它不依赖内部数值表示，而是使用SVG和一种名为CodeAudio的自定义音频格式。每个元素都仍可编辑。该团队尚未分享有关该模型本身的基准或详细信息。文章《阿里巴巴Qwen团队推出Qwen-SVG，这是一款以代码形式生成图像、动画、文本和声音的AI模型》已发布。",
-      "translated": true,
-      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-11T17:47:29.000Z",
-      "author": "Jonathan Kemper",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Alibaba",
-        "Qwen"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7eed598d7cd1dcec81",
-      "titleOriginal": "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load",
-      "summaryOriginal": "OpenAI's first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn't published company-wide totals. The article OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load appeared first on The Decoder .",
-      "titleZh": "OpenAI 的首批使用数据显示，一小部分重度用户正在推动人工智能的实际资源负载",
-      "summaryZh": "OpenAI的首批详细能耗数据显示出巨大的差距：一个典型的ChatGPT或Codex请求消耗0.33瓦时的电能，但最耗能的10%请求将平均值推高至2.9瓦时。这些数据不包括API流量和预训练，OpenAI仍未公布全公司的总数据。文章《OpenAI的首批使用量数据显示，一小部分重度用户正在推动人工智能的实际资源消耗》最初发表在《The Decoder》上。",
-      "translated": true,
-      "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-11T16:19:10.000Z",
-      "author": "Manuel Uth",
-      "tags": [
-        "news",
-        "AI and society",
-        "Artificial Intelligence",
-        "Energy",
-        "OpenAI"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "cae27a30d7f70750f3",
-      "titleOriginal": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "summaryOriginal": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "titleZh": "受SpaceX启发的热泵初创公司筹集3.2亿美元用于数据中心冷却",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-11T16:10:27.000Z",
-      "author": "Tim De Chant",
-      "tags": [
-        "news",
-        "AI",
-        "Climate",
-        "data centers",
-        "heat pumps"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2d350c2846b78bde6b",
-      "titleOriginal": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "summaryOriginal": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
-      "titleZh": "性、毒品和安全审查：人工智能国有化的弊端",
-      "summaryZh": "美国官员正在探索对人工智能进行“软性国有化”，但对于硅谷一些最炙手可热的前沿人工智能研究人员来说，外国国籍、吸毒和非传统生活方式可能会使安全审查变得复杂。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-11T16:05:06.000Z",
-      "author": "Rebecca Bellan",
-      "tags": [
-        "news",
-        "AI",
-        "Government & Policy",
-        "ai safety",
-        "In Brief"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "4733519b2d2525cddf",
-      "titleOriginal": "Jensen Huang had another bad day in Congress",
-      "summaryOriginal": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-      "titleZh": "Jensen Huang 在国会又度过了糟糕的一天",
-      "summaryZh": "我不知道这是犯罪行为，还是仅仅是令人难以置信的疏忽。”众议员帕特·法伦（Pat Fallon）对记者表示。“总之不是什么好事。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-11T15:59:27.000Z",
-      "author": "Russell Brandom",
-      "tags": [
-        "news",
-        "AI",
-        "Government & Policy",
-        "In Brief",
-        "Jensen Huang"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "bdd3d63a1b2d78d1a4",
-      "titleOriginal": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
-      "summaryOriginal": "",
-      "titleZh": "AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-11T15:48:39.000Z",
-      "author": "AICon 全球人工智能开发与应用大会",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11550,7 +11549,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 23
+      "count": 22
     },
     {
       "id": "deepmind",
@@ -11566,7 +11565,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 63
+      "count": 59
     },
     {
       "id": "theverge",
@@ -11582,7 +11581,7 @@
       "site": "https://www.technologyreview.com/topic/artificial-intelligence/",
       "lang": "en",
       "color": "#b31b1b",
-      "count": 8
+      "count": 7
     },
     {
       "id": "wired",
@@ -11590,7 +11589,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 21
+      "count": 23
     },
     {
       "id": "thedecoder",
@@ -11598,7 +11597,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 68
+      "count": 71
     },
     {
       "id": "marktechpost",
@@ -11606,7 +11605,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 24
+      "count": 25
     },
     {
       "id": "simonwillison",
@@ -11614,7 +11613,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 31
+      "count": 28
     },
     {
       "id": "oneusefulthing",
@@ -11638,7 +11637,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 43
+      "count": 42
     },
     {
       "id": "sspai",
@@ -11654,7 +11653,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 90
+      "count": 95
     },
     {
       "id": "infoq",
@@ -11662,13 +11661,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 65
+      "count": 64
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 48,
-    "translated": 212,
+    "guides": 50,
+    "translated": 198,
     "sources": 14
   }
 }
