@@ -1,6 +1,197 @@
 {
-  "generatedAt": "2026-12-20T05:17:17.076Z",
+  "generatedAt": "2026-12-20T12:35:55.132Z",
   "articles": [
+    {
+      "id": "8b5da70f1e7e385987",
+      "titleOriginal": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "summaryOriginal": "",
+      "titleZh": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T15:33:42.000Z",
+      "author": "AICon 全球人工智能开发与应用大会",
+      "tags": [
+        "news",
+        "Agent"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c42d35410246bad74c",
+      "titleOriginal": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "summaryOriginal": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a \"millennia",
+      "titleZh": "OpenAI声称已解决了数学领域的另一项著名千禧年大奖难题",
+      "summaryZh": "OpenAI首席执行官萨姆·阿尔特曼出席G20领导人晚宴。| AFP via Getty Images OpenAI表示，它已经解决了数学中最棘手的未解难题之一，克服了数十年来让世界上一些最优秀的数学家都束手无策的挑战。如果得到证实，这将成为一系列不断涌现的突破性人工智能成就之一，这些成就迅速颠覆了该领域，让数学家们疲于应付。OpenAI科学家丹·罗伯茨（Dan Roberts）在一篇措辞轻松的X帖文中表示，该公司已经解决了“一个千年",
+      "translated": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-20T11:59:15.000Z",
+      "author": "Robert Hart",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "f65b349a0494627157",
+      "titleOriginal": "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+      "summaryOriginal": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackling real problems, Lawrence says, governments indulge in a \"Situation Room complex\" and prefer to take their cues from science fiction. The article Neil Lawrence says AI can now handle \"almost any abstract deductive think",
+      "titleZh": "Neil Lawrence表示，人工智能现在可以处理人类所进行的“几乎所有抽象的演绎推理”。",
+      "summaryZh": "剑桥大学人工智能研究员Neil Lawrence总结道：机器现在几乎可以处理任何抽象的、逻辑的思维过程。他指出，真正的挑战在于社会智能，以及人工智能如何真正帮助医疗保健、教育和社会关怀的问题。Lawrence 表示，政府不去解决真正的问题，而是沉迷于“指挥中心情结”，更愿意从科幻小说中汲取灵感。文章《Neil Lawrence表示，人工智能现在能够处理“几乎所有抽象的演绎思维”》",
+      "translated": true,
+      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-20T11:56:11.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI and society",
+        "Artificial Intelligence",
+        "Short News",
+        "Society"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "983c357237d3d7c2f2",
+      "titleOriginal": "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+      "summaryOriginal": "OpenAI says an internal AI model has produced a proof of the weak form of the Birch and Swinnerton-Dyer conjecture, a Millennium Prize Problem that's gone unsolved for more than 60 years. A Lean formalization and a natural-language proof are available on GitHub, but the proof hasn't been peer-reviewed yet. The article OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics appeared first on The Decoder .",
+      "titleZh": "OpenAI声称其内部人工智能模型已破解数学领域的又一大未解难题",
+      "summaryZh": "OpenAI表示，其内部人工智能模型已得出比奇和斯温纳顿-戴尔猜想弱形式的证明，该猜想是千年大奖难题之一，60多年来一直未获解决。GitHub上提供了Lean形式化证明和自然语言证明，但该证明尚未经过同行评审。这篇文章《OpenAI声称其内部人工智能模型已攻克数学领域另一大未解难题》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-20T11:15:08.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "launch",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and math"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "af258b0fd4e3cf121e",
+      "titleOriginal": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+      "summaryOriginal": "China's \"World AI Cooperation Organization\" officially launched in Shanghai with about 300 delegates in attendance. Beijing has promised member countries help training AI models, building language databases, and developing an open-source ecosystem. The organization strengthens Beijing's position in the Global South as a counterweight to the Western approach to AI governance. The article China's \"World AI Cooperation Organization\" officially begins operations in Shanghai appeared first on The Dec",
+      "titleZh": "中国“世界人工智能合作组织”在上海正式启动运营",
+      "summaryZh": "中国的“世界人工智能合作组织”在上海正式成立，约有300名代表出席。北京已承诺帮助成员国训练人工智能模型、建立语言数据库和发展开源生态系统。该组织巩固了北京在全球南方的地位，成为对西方人工智能治理方式的制衡力量。文章《中国的“世界人工智能合作组织”在上海正式启动运营》最初发表于The Dec",
+      "translated": true,
+      "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-20T10:35:53.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI in practice",
+        "Artificial Intelligence",
+        "AI in China",
+        "China"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "77f0aee425cbb5dac7",
+      "titleOriginal": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "summaryOriginal": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "titleZh": "我让OpenAI的Skydive在我的iPhone上自由发挥——我几乎跟不上它的节奏",
+      "summaryZh": "OpenAI 的桌面代理玩了《糖果传奇》，回复了我的 TikTok 私信，还为一双马丁靴讨价还价。它快得惊人，还帮我省了 20 美元。",
+      "translated": true,
+      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "sourceId": "wired",
+      "sourceName": "WIRED AI",
+      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
+      "sourceColor": "#111111",
+      "lang": "en",
+      "publishedAt": "2026-12-20T10:30:00.000Z",
+      "author": "Reece Rogers",
+      "tags": [
+        "analysis",
+        "Gear",
+        "Gear / Gear News and Events",
+        "Agent"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "aa26817334659a52ee",
+      "titleOriginal": "当AI不再稀缺，什么才是最值钱的资源？",
+      "summaryOriginal": "（本文作者为 出海参考，钛媒体经授权发布） Steve Hoffman曾在电影学院学习，过去他很难想象自己能够独立制作一部好莱坞水准的电影。演员、设备、特效以及动辄上千万美元的制作成本，限制了普通电影创作者的想象力。 如今，AI正在打破这些限制。在这位硅谷创业孵化器Founders Space创始人看来，一个人、一家一人公司（One Person Company，简称OPC），已经有可能以极低的成本制作出过去需要好莱坞投入上千万美元才能制作的电影。 但能够制作一部好莱坞水准的电影，并不意味着能够获得一家好莱坞电影公司的商业回报。 过去两年，AI正在降低各行各业的生产门槛，也在降低创业门槛。然而，当所有人都拥有相似的生产能力，商业竞争并不会因此变得容易。 12月10日，2027 WAIC HONG KONG全球启新盛会现场，Hoffman谈到了AI时代的两个商业命题：当内容生产不再稀缺，谁能够获得用户的注意力？当所有创业者都能调用先进的AI模型，一家公司的竞争壁垒又是什么？ 这两个问题分别指向AI时代依然稀缺的两种商业资源：分发渠道与创新能力。 AI让供给 爆发，但分发渠道仍在少数人手里",
+      "titleZh": "当AI不再稀缺，什么才是最值钱的资源？",
+      "summaryZh": "（本文作者为 出海参考，钛媒体经授权发布） Steve Hoffman曾在电影学院学习，过去他很难想象自己能够独立制作一部好莱坞水准的电影。演员、设备、特效以及动辄上千万美元的制作成本，限制了普通电影创作者的想象力。 如今，AI正在打破这些限制。在这位硅谷创业孵化器Founders Space创始人看来，一个人、一家一人公司（One Person Company，简称OPC），已经有可能以极低的成本制作出过去需要好莱坞投入上千万美元才能制作的电影。 但能够制作一部好莱坞水准的电影，并不意味着能够获得一家好莱坞电影公司的商业回报。 过去两年，AI正在降低各行各业的生产门槛，也在降低创业门槛。然而，当所有人都拥有相似的生产能力，商业竞争并不会因此变得容易。 12月10日，2027 WAIC HONG KONG全球启新盛会现场，Hoffman谈到了AI时代的两个商业命题：当内容生产不再稀缺，谁能够获得用户的注意力？当所有创业者都能调用先进的AI模型，一家公司的竞争壁垒又是什么？ 这两个问题分别指向AI时代依然稀缺的两种商业资源：分发渠道与创新能力。 AI让供给 爆发，但分发渠道仍在少数人手里",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8247069.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T10:13:04.000Z",
+      "author": "出海参考",
+      "tags": [
+        "launch",
+        "出海参考",
+        "出海",
+        "2027 WAIC HONG KONG 全球启新盛会"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "12605614caff340100",
+      "titleOriginal": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+      "summaryOriginal": "Anthropic published a study showing that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team discovered previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security module. The article Simple AI agents outperform complex analysis tools at detecting software logic bugs appeared first on The Decoder .",
+      "titleZh": "在检测软件逻辑漏洞方面，简单的人工智能代理优于复杂的分析工具",
+      "summaryZh": "Anthropic发布的一项研究表明，基于Claude构建的简单AI代理在发现软件中的逻辑漏洞方面，表现显著优于传统分析工具。该团队在macOS、Linux内核、Rust编译器和Caliptra芯片安全模块中发现了此前未知的漏洞。文章《在检测软件逻辑漏洞方面，简单的人工智能代理的表现优于复杂的分析工具》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-20T10:00:20.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "research",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Coding"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
     {
       "id": "7c030769541ccddb57",
       "titleOriginal": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
@@ -21,6 +212,141 @@
         "Coding"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "33222f9d6fb0e3a10c",
+      "titleOriginal": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+      "summaryOriginal": "（本文作者为 定焦One，钛媒体经授权发布） 文｜定焦One，作者 | 陈丹 金玙璠 雷晶 王璐 李梦冉，编辑 | 王璐 2026年，大厂扎堆AI办公，腾讯、阿里和字节展开正面竞争。 WorkBuddy日活已超过1000万，豆包工作日活突破1200万，据QuestMobile统计，千问办公多端月活也已超过4670万。尽管统计口径不同，但三家AI办公产品都已积累了相当规模的用户。 抛开厂商公布的数字，真正每天使用这些产品的人，对它们的评价如何？「定焦One」和五位深度使用过这三款产品的用户聊了聊。 他们所处的行业跨度很大， 一位中学老师借助AI将两三个晚上的备课工作压缩到一个晚上；一位内容运营每天使用WorkBuddy五个小时，却也曾因为AI弄混客户资料，返工比重做还费劲；一位经营分析经理同时使用三款AI办公产品，让它们互相校验数据。 有意思的是，尽管AI已经深度参与他们的工作，但没有哪款产品在能力上展现出压倒性优势。有人根据公司的办公软件选择AI，有人更看重背后的模型，还有人不愿意更换产品，仅仅是因为不想把自己的工作流程再教一遍。 以下是他们的故事。 AI办公 产品 也有“脾气”，我更",
+      "titleZh": "打工人自述：WorkBuddy、千问办公、豆包工作，谁更懂我？",
+      "summaryZh": "（本文作者为 定焦One，钛媒体经授权发布） 文｜定焦One，作者 | 陈丹 金玙璠 雷晶 王璐 李梦冉，编辑 | 王璐 2026年，大厂扎堆AI办公，腾讯、阿里和字节展开正面竞争。 WorkBuddy日活已超过1000万，豆包工作日活突破1200万，据QuestMobile统计，千问办公多端月活也已超过4670万。尽管统计口径不同，但三家AI办公产品都已积累了相当规模的用户。 抛开厂商公布的数字，真正每天使用这些产品的人，对它们的评价如何？「定焦One」和五位深度使用过这三款产品的用户聊了聊。 他们所处的行业跨度很大， 一位中学老师借助AI将两三个晚上的备课工作压缩到一个晚上；一位内容运营每天使用WorkBuddy五个小时，却也曾因为AI弄混客户资料，返工比重做还费劲；一位经营分析经理同时使用三款AI办公产品，让它们互相校验数据。 有意思的是，尽管AI已经深度参与他们的工作，但没有哪款产品在能力上展现出压倒性优势。有人根据公司的办公软件选择AI，有人更看重背后的模型，还有人不愿意更换产品，仅仅是因为不想把自己的工作流程再教一遍。 以下是他们的故事。 AI办公 产品 也有“脾气”，我更",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246734.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T09:00:32.000Z",
+      "author": "定焦One",
+      "tags": [
+        "guide",
+        "投稿"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "547f4674c07039298a",
+      "titleOriginal": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文｜字母AI，作者｜苗正，编辑｜王靖 微信有个功能，可以一键清理缓存。假如DeepSeek也有一个同样的按钮，点一下，能腾出多大地方？ 12月18日，DeepSeek在GitHub上更新了自家的开源文件系统3FS，顺手公布了自家机房里的一组数据。 光是给大模型回答问题用的缓存，DeepSeek就存了约100PiB。 换成咱们熟悉的单位，差不多能塞满11万多块1TB的硬盘。 这些东西存下来，还真没少用。按照DeepSeek公布的实测数据，在一天的时间里，平均每秒从这些硬盘中读取的缓存，就能装满六块多1TB的硬盘。 有意思的是，早在梁文锋做量化的时候，幻方就为自家的超算“萤火二号”开发了3FS。那会儿，工程师嫌文件缓存占地方，特意把它关了。 如今，为了弄清楚一份缓存到底值不值得多留一天，DeepSeek的工程师连咱们周末放几天假都考虑进去了。 3FS到底是干什么的？ 3FS是幻方自己开发的一套分布式文件系统。一句话概括，它能把几百台服务器上的几千块固态硬盘，管成整个机房共用的一个“D盘”。 3FS的全名叫Fire-Flyer File Syste",
+      "titleZh": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文｜字母AI，作者｜苗正，编辑｜王靖 微信有个功能，可以一键清理缓存。假如DeepSeek也有一个同样的按钮，点一下，能腾出多大地方？ 12月18日，DeepSeek在GitHub上更新了自家的开源文件系统3FS，顺手公布了自家机房里的一组数据。 光是给大模型回答问题用的缓存，DeepSeek就存了约100PiB。 换成咱们熟悉的单位，差不多能塞满11万多块1TB的硬盘。 这些东西存下来，还真没少用。按照DeepSeek公布的实测数据，在一天的时间里，平均每秒从这些硬盘中读取的缓存，就能装满六块多1TB的硬盘。 有意思的是，早在梁文锋做量化的时候，幻方就为自家的超算“萤火二号”开发了3FS。那会儿，工程师嫌文件缓存占地方，特意把它关了。 如今，为了弄清楚一份缓存到底值不值得多留一天，DeepSeek的工程师连咱们周末放几天假都考虑进去了。 3FS到底是干什么的？ 3FS是幻方自己开发的一套分布式文件系统。一句话概括，它能把几百台服务器上的几千块固态硬盘，管成整个机房共用的一个“D盘”。 3FS的全名叫Fire-Flyer File Syste",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246901.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T08:46:15.000Z",
+      "author": "字母AI",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "8e56c609d85d370fe1",
+      "titleOriginal": "告别按token算账，AI生意转向按结果成交",
+      "summaryOriginal": "（本文作者为 硅碳变量，钛媒体经授权发布） 文｜硅碳变量，作者｜胡一刀 近日，Meta推出Muse Ember 1.1，这是一款专为日常任务设计的AI模型，应用场景包括审查合同、编写代码以及为代理企业开展工作的智能体提供支持。 Meta在一份声明中表示，更新后的模型在处理这些商业工作流方面有所改进，能够更轻松地处理较长的输入内容，并且运行成本更低。 据悉，该模型即日起在Muse Code和Meta Model API上线，12月15日前免费，之后输入和输出价格分别为每百万0.07美元和0.35美元，较1.0版本下降30%，并取消长上下文附加费。 比价不能只看单价，大模型生意算的是总账 第三方评测机构Artificial Analysis同日更新了综合智能榜，Ember 1.1从上代的36.1分涨到了40.8分，跑完一题的平均花费从0.136美元降到0.077美元。而同档对手里，Claude Haiku 5.5拿36.5分，每题却要花0.411美元；GPT-6 Luna拿27.9分，每题花0.152美元。 这么来看，在Artificial Analysis的同档对比里，Ember 1.1",
+      "titleZh": "告别按token算账，AI生意转向按结果成交",
+      "summaryZh": "（本文作者为 硅碳变量，钛媒体经授权发布） 文｜硅碳变量，作者｜胡一刀 近日，Meta推出Muse Ember 1.1，这是一款专为日常任务设计的AI模型，应用场景包括审查合同、编写代码以及为代理企业开展工作的智能体提供支持。 Meta在一份声明中表示，更新后的模型在处理这些商业工作流方面有所改进，能够更轻松地处理较长的输入内容，并且运行成本更低。 据悉，该模型即日起在Muse Code和Meta Model API上线，12月15日前免费，之后输入和输出价格分别为每百万0.07美元和0.35美元，较1.0版本下降30%，并取消长上下文附加费。 比价不能只看单价，大模型生意算的是总账 第三方评测机构Artificial Analysis同日更新了综合智能榜，Ember 1.1从上代的36.1分涨到了40.8分，跑完一题的平均花费从0.136美元降到0.077美元。而同档对手里，Claude Haiku 5.5拿36.5分，每题却要花0.411美元；GPT-6 Luna拿27.9分，每题花0.152美元。 这么来看，在Artificial Analysis的同档对比里，Ember 1.1",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246993.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T06:48:07.000Z",
+      "author": "硅碳变量",
+      "tags": [
+        "guide",
+        "投稿",
+        "Coding"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ce4fc22c6d475c810a",
+      "titleOriginal": "“不务正业”曾毓群：电池之外又造了一个千亿帝国",
+      "summaryOriginal": "（本文作者为 华夏能源网，钛媒体经授权发布） 文｜华夏能源网 进入12月，“宁王”在AI及机器人领域接连出手。 华夏能源网获悉，近日，深圳芯智思科技有限公司成立，经营范围涉及人工智能基础软件开发、云计算装备技术服务等，宁德时代（SZ：300750，HK：03750）旗下问鼎投资持股49%。 此外，柔性薄膜传感器企业苏州灵动佳芯科技有限公司最近宣布完成超亿元融资，由宁德时代与元禾璞华联合领投。其产品既能给人形机器人做触觉“电子皮肤”，也能用于锂电池安全监测。 而这，不过是曾毓群庞大投资版图的一角。当外界的目光还聚焦于“宁王”的电池装车量、市场份额与技术迭代时，曾毓群麾下的资本力量已经悄悄扩张起来，间接投资企业超过9900家。除了主业动力及储能电池外，宁德时代还延着电池产业链广泛布局，从上游矿企到下游车企都有它的身影；而在电池产业链之外，宁德时代还跨界到AI算力、具身智能、核电等领域。 到今年9月末，宁王的长期股权投资、其他权益工具投资及其他非流动金融资产三项合计已经近千亿元，悄然搭建起了一个庞大的投资帝国。 间接投资近万家企业 “宁王”的投资帝国，究竟有多大？ 天眼查数据显示，目前宁德时",
+      "titleZh": "“不务正业”曾毓群：电池之外又造了一个千亿帝国",
+      "summaryZh": "（本文作者为 华夏能源网，钛媒体经授权发布） 文｜华夏能源网 进入12月，“宁王”在AI及机器人领域接连出手。 华夏能源网获悉，近日，深圳芯智思科技有限公司成立，经营范围涉及人工智能基础软件开发、云计算装备技术服务等，宁德时代（SZ：300750，HK：03750）旗下问鼎投资持股49%。 此外，柔性薄膜传感器企业苏州灵动佳芯科技有限公司最近宣布完成超亿元融资，由宁德时代与元禾璞华联合领投。其产品既能给人形机器人做触觉“电子皮肤”，也能用于锂电池安全监测。 而这，不过是曾毓群庞大投资版图的一角。当外界的目光还聚焦于“宁王”的电池装车量、市场份额与技术迭代时，曾毓群麾下的资本力量已经悄悄扩张起来，间接投资企业超过9900家。除了主业动力及储能电池外，宁德时代还延着电池产业链广泛布局，从上游矿企到下游车企都有它的身影；而在电池产业链之外，宁德时代还跨界到AI算力、具身智能、核电等领域。 到今年9月末，宁王的长期股权投资、其他权益工具投资及其他非流动金融资产三项合计已经近千亿元，悄然搭建起了一个庞大的投资帝国。 间接投资近万家企业 “宁王”的投资帝国，究竟有多大？ 天眼查数据显示，目前宁德时",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246981.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T06:23:33.000Z",
+      "author": "华夏能源网",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c44dcadb7c63786bcc",
+      "titleOriginal": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning",
+      "summaryOriginal": "Google Research has introduced Model Specializer , an experimental agent system for agentic LLM fine-tuning. It lets domain experts adapt foundation models to their own data through natural language. The agent checks data, picks metrics, and chooses between fine-tuning and prompt optimization. Google team reports held-out gains in 76% of runs across 5 core tasks. For developers, the interesting part is the guardrail design, not the tuning itself. TL;DR Size: It is an agent system. Experiments tu",
+      "titleZh": "Google Research发布用于Agentic LLM微调的模型专家（Model Specializer）",
+      "summaryZh": "Google Research 推出了 Model Specializer ，这是一个用于代理式 LLM 微调的实验性代理系统。它让领域专家能够通过自然语言将基础模型适配到自己的数据。该代理会检查数据、选择指标，并在微调和提示优化之间做出选择。Google团队报告称，在5项核心任务的76%的运行中取得了留出样本的提升。对于开发者来说，有趣的部分是防护机制设计，而不是微调本身。TL;DR 大小：这是一个代理系统。实验tu",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-20T06:17:58.000Z",
+      "author": "Michal Sutter",
+      "tags": [
+        "research",
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d4ab88b1670f6d6e96",
+      "titleOriginal": "价值判断： 涨停板的机会与风险 （12月18日）｜上市公司观察",
+      "summaryOriginal": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 作者 | Barrons巴伦 一、市场概览 12月18日，A股三大指数全天震荡下行、涨跌不一。上证指数涨0.10%报3619.74点，深证成指跌0.84%报10722.55点，创业板指跌1.19%报2338.39点。沪深两市成交额约1.35万亿元，较前一交易日缩量约48亿元。全市场超1600只个股上涨，全天57只涨停、22只跌停。 盘面上海南自贸区、旅游及酒店、免税店、机场航运、港口航运涨幅居前，AIPC、元件、自动化设备、CPO、人形机器人、电机跌幅居前，光通信板块高开低走、全天收跌。消息面上光大证券研报称光纤光缆需求由通信刚需升级为算力刚需；汇源通信早盘涨停走出3连板，但公司前夜已澄清无空芯光纤等产能。国家原子能机构等十三部门印发核技术应用产业发展指导意见，可控核聚变概念活跃，海陆重工早盘涨停。本期4只标的：海陆重工首板涨停、处低估一端，按济安定价折价46.44%；汇源通信3连板、茂硕电源与太极股份2连板均处高估一端，分别溢价131.59%、63.01%与59.47%。 二、动态价值判断依据 本文的价值判断依据是济安金信提供的最",
+      "titleZh": "价值判断： 涨停板的机会与风险 （12月18日）｜上市公司观察",
+      "summaryZh": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 作者 | Barrons巴伦 一、市场概览 12月18日，A股三大指数全天震荡下行、涨跌不一。上证指数涨0.10%报3619.74点，深证成指跌0.84%报10722.55点，创业板指跌1.19%报2338.39点。沪深两市成交额约1.35万亿元，较前一交易日缩量约48亿元。全市场超1600只个股上涨，全天57只涨停、22只跌停。 盘面上海南自贸区、旅游及酒店、免税店、机场航运、港口航运涨幅居前，AIPC、元件、自动化设备、CPO、人形机器人、电机跌幅居前，光通信板块高开低走、全天收跌。消息面上光大证券研报称光纤光缆需求由通信刚需升级为算力刚需；汇源通信早盘涨停走出3连板，但公司前夜已澄清无空芯光纤等产能。国家原子能机构等十三部门印发核技术应用产业发展指导意见，可控核聚变概念活跃，海陆重工早盘涨停。本期4只标的：海陆重工首板涨停、处低估一端，按济安定价折价46.44%；汇源通信3连板、茂硕电源与太极股份2连板均处高估一端，分别溢价131.59%、63.01%与59.47%。 二、动态价值判断依据 本文的价值判断依据是济安金信提供的最",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246934.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T05:40:34.000Z",
+      "author": "Barrons巴伦",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -48,9 +374,9 @@
     {
       "id": "f6a5393d3677bd708c",
       "titleOriginal": "卖算力的地平线，开始反思算力崇拜了",
-      "summaryOriginal": "在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并未回避地平线过去在算力宣传方面的做法。 按照他",
+      "summaryOriginal": "（本文作者为 花卷不塞车，钛媒体经授权发布） 在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并",
       "titleZh": "卖算力的地平线，开始反思算力崇拜了",
-      "summaryZh": "在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并未回避地平线过去在算力宣传方面的做法。 按照他",
+      "summaryZh": "（本文作者为 花卷不塞车，钛媒体经授权发布） 在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并",
       "translated": true,
       "url": "https://www.tmtpost.com/8246814.html",
       "sourceId": "tmtpost",
@@ -61,13 +387,13 @@
       "publishedAt": "2026-12-20T03:15:42.000Z",
       "author": "花卷不塞车",
       "tags": [
-        "news",
+        "launch",
         "钛度车库",
         "自动驾驶",
         "芯片",
         "AI智驾"
       ],
-      "category": "news",
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -97,9 +423,9 @@
     {
       "id": "2c4163f031768a07de",
       "titleOriginal": "Edge AI Daily 早报（12月20日）",
-      "summaryOriginal": "硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、选址与合同条款重估，全球AI算力市场沿技术来源与合规体系分层。",
+      "summaryOriginal": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、",
       "titleZh": "Edge AI Daily 早报（12月20日）",
-      "summaryZh": "硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、选址与合同条款重估，全球AI算力市场沿技术来源与合规体系分层。",
+      "summaryZh": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、",
       "translated": true,
       "url": "https://www.tmtpost.com/8246828.html",
       "sourceId": "tmtpost",
@@ -115,6 +441,27 @@
         "大模型"
       ],
       "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "fe55410d9be2e2d9c2",
+      "titleOriginal": "美股重要调整，下周一生效",
+      "summaryOriginal": "（本文作者为 北京日报，钛媒体经授权发布） 据美国纳斯达克交易所近日公布的纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿全球控股、金佰利和Medline五家公司将被纳入，调整将于12月21日（下周一，美东时间）美股开盘前正式生效。 纳斯达克此前发布公告确认，Anthropic此次纳入是依据纳斯达克100指数编制方案中的“快速纳入”（Fast Entry）条款实施。 Anthropic于2026年11月19日在纳斯达克挂牌。此前，SpaceX于今年6月12日在纳斯达克挂牌，随后依据同一规则于7月7日美股开盘前正式纳入纳斯达克100指数，距上市仅15个交易日。 作为本次年度重组的一部分，另有5家公司将被移出指数，包括Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology、Old Dominion Freight Line。 纳斯达克100指数追踪在纳斯达克上市的100家最大非金融公司，也是全球众多ETF、指数基金跟踪的重要基准，据纳斯达克数据，全球有超过200只投资产品跟踪该指数，对应管理资产规模超过",
+      "titleZh": "美股重要调整，下周一生效",
+      "summaryZh": "（本文作者为 北京日报，钛媒体经授权发布） 据美国纳斯达克交易所近日公布的纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿全球控股、金佰利和Medline五家公司将被纳入，调整将于12月21日（下周一，美东时间）美股开盘前正式生效。 纳斯达克此前发布公告确认，Anthropic此次纳入是依据纳斯达克100指数编制方案中的“快速纳入”（Fast Entry）条款实施。 Anthropic于2026年11月19日在纳斯达克挂牌。此前，SpaceX于今年6月12日在纳斯达克挂牌，随后依据同一规则于7月7日美股开盘前正式纳入纳斯达克100指数，距上市仅15个交易日。 作为本次年度重组的一部分，另有5家公司将被移出指数，包括Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology、Old Dominion Freight Line。 纳斯达克100指数追踪在纳斯达克上市的100家最大非金融公司，也是全球众多ETF、指数基金跟踪的重要基准，据纳斯达克数据，全球有超过200只投资产品跟踪该指数，对应管理资产规模超过",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8247087.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T00:45:16.000Z",
+      "author": "北京日报",
+      "tags": [
+        "research"
+      ],
+      "category": "research",
       "readingMinutes": 2
     },
     {
@@ -660,9 +1007,9 @@
     {
       "id": "d8a1fd3591e25920bd",
       "titleOriginal": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
-      "summaryOriginal": "AI最不缺的，永远是突破边界的想象力。最近GPT-6.3 Astra的发布，再次颠覆了人们对AI进化的认知。 但喧嚣的技术叙事之下，AI也正在制造一种新的错觉：看似强大的模型能力，到了产业世界里，体感却愈发割裂，一算账才发现，技术的想象力很难转换为切实的生产力。 技术曲线陡峭爬升，价值曲线却缓慢徘徊，这一幕已经在科技史上反复上演。今天的AI，正站在相似的路口。工具本身的突破只是起点，生产方式的重构才是价值爆发的闸门，这也是今年TCL全球技术创新大会（TIC2026）尝试去给出的答案。 2026TCL 全球技术创新大会现场 模型可以回答问题，却未必能够解决产业中的现实问题。算力可以持续购买，却不一定能够转化为生产效率。谁能把AI转化为可衡量的生产效率，正在成为一道更现实的分水岭。 从“AI向实（AI for Real）”到“AI新基建”，在这条路径上，45岁的TCL给每台机器装上“马达”，让AI沉入真实业务。再把产业能力转化为基础设施，为整个时代“修路”，成为中国AI产业能力向上跃迁的一个样本。 AI的真正价值，不在模型里 蒸汽机、电动机的出现，曾经两次改变工业生产的面貌，但技术的诞生，",
+      "summaryOriginal": "（本文作者为 科技指北，钛媒体经授权发布） AI最不缺的，永远是突破边界的想象力。最近GPT-6.3 Astra的发布，再次颠覆了人们对AI进化的认知。 但喧嚣的技术叙事之下，AI也正在制造一种新的错觉：看似强大的模型能力，到了产业世界里，体感却愈发割裂，一算账才发现，技术的想象力很难转换为切实的生产力。 技术曲线陡峭爬升，价值曲线却缓慢徘徊，这一幕已经在科技史上反复上演。今天的AI，正站在相似的路口。工具本身的突破只是起点，生产方式的重构才是价值爆发的闸门，这也是今年TCL全球技术创新大会（TIC2026）尝试去给出的答案。 2026TCL 全球技术创新大会现场 模型可以回答问题，却未必能够解决产业中的现实问题。算力可以持续购买，却不一定能够转化为生产效率。谁能把AI转化为可衡量的生产效率，正在成为一道更现实的分水岭。 从“AI向实（AI for Real）”到“AI新基建”，在这条路径上，45岁的TCL给每台机器装上“马达”，让AI沉入真实业务。再把产业能力转化为基础设施，为整个时代“修路”，成为中国AI产业能力向上跃迁的一个样本。 AI的真正价值，不在模型里 蒸汽机、电动机的出现",
       "titleZh": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
-      "summaryZh": "AI最不缺的，永远是突破边界的想象力。最近GPT-6.3 Astra的发布，再次颠覆了人们对AI进化的认知。 但喧嚣的技术叙事之下，AI也正在制造一种新的错觉：看似强大的模型能力，到了产业世界里，体感却愈发割裂，一算账才发现，技术的想象力很难转换为切实的生产力。 技术曲线陡峭爬升，价值曲线却缓慢徘徊，这一幕已经在科技史上反复上演。今天的AI，正站在相似的路口。工具本身的突破只是起点，生产方式的重构才是价值爆发的闸门，这也是今年TCL全球技术创新大会（TIC2026）尝试去给出的答案。 2026TCL 全球技术创新大会现场 模型可以回答问题，却未必能够解决产业中的现实问题。算力可以持续购买，却不一定能够转化为生产效率。谁能把AI转化为可衡量的生产效率，正在成为一道更现实的分水岭。 从“AI向实（AI for Real）”到“AI新基建”，在这条路径上，45岁的TCL给每台机器装上“马达”，让AI沉入真实业务。再把产业能力转化为基础设施，为整个时代“修路”，成为中国AI产业能力向上跃迁的一个样本。 AI的真正价值，不在模型里 蒸汽机、电动机的出现，曾经两次改变工业生产的面貌，但技术的诞生，",
+      "summaryZh": "（本文作者为 科技指北，钛媒体经授权发布） AI最不缺的，永远是突破边界的想象力。最近GPT-6.3 Astra的发布，再次颠覆了人们对AI进化的认知。 但喧嚣的技术叙事之下，AI也正在制造一种新的错觉：看似强大的模型能力，到了产业世界里，体感却愈发割裂，一算账才发现，技术的想象力很难转换为切实的生产力。 技术曲线陡峭爬升，价值曲线却缓慢徘徊，这一幕已经在科技史上反复上演。今天的AI，正站在相似的路口。工具本身的突破只是起点，生产方式的重构才是价值爆发的闸门，这也是今年TCL全球技术创新大会（TIC2026）尝试去给出的答案。 2026TCL 全球技术创新大会现场 模型可以回答问题，却未必能够解决产业中的现实问题。算力可以持续购买，却不一定能够转化为生产效率。谁能把AI转化为可衡量的生产效率，正在成为一道更现实的分水岭。 从“AI向实（AI for Real）”到“AI新基建”，在这条路径上，45岁的TCL给每台机器装上“马达”，让AI沉入真实业务。再把产业能力转化为基础设施，为整个时代“修路”，成为中国AI产业能力向上跃迁的一个样本。 AI的真正价值，不在模型里 蒸汽机、电动机的出现",
       "translated": true,
       "url": "https://www.tmtpost.com/8246373.html",
       "sourceId": "tmtpost",
@@ -11206,351 +11553,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "77edadc1211cf3ffea",
-      "titleOriginal": "OpenAI reportedly sees major revenue slowdown",
-      "summaryOriginal": "OpenAI reportedly missed most of its revenue targets in November.",
-      "titleZh": "据报道，OpenAI的收入大幅放缓",
-      "summaryZh": "据报道，OpenAI 在 11 月未能实现其大部分收入目标。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-12T17:27:55.000Z",
-      "author": "Anthony Ha",
-      "tags": [
-        "news",
-        "AI",
-        "In Brief",
-        "OpenAI"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "be3cd8a1227feda556",
-      "titleOriginal": "OpenAI’s new water and power numbers are missing the big picture",
-      "summaryOriginal": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or roughly 15 seconds of television - and 0.002 milliliters of water, a drop the size of a sesame seed. But buried in the disclosures is a crucial caveat: OpenAI is measuring individual queries, not the massiv",
-      "titleZh": "OpenAI 的新用水量和用电量数据没有反映出整体情况",
-      "summaryZh": "OpenAI正在以芝麻粒和观看电视的秒数来衡量其环境影响，而不是以数据中心实际对社区造成的损害来衡量。在最近发布的一份新技术报告和博客文章中，OpenAI透露，一次ChatGPT查询平均消耗0.33瓦时的能量（相当于观看约15秒的电视）和0.002毫升的水（一滴芝麻大小的水）。但隐藏在这些披露信息中的是一个至关重要的警告：OpenAI衡量的是单个查询，而不是……",
-      "translated": true,
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-12T17:24:57.000Z",
-      "author": "Justine Calma",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b2d30294be70d6409c",
-      "titleOriginal": "Britain's AI safety watchdog laid out its first playbook for frontier models",
-      "summaryOriginal": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its first playbook for frontier models appeared first on The Decoder .",
-      "titleZh": "英国人工智能安全监管机构发布了首份前沿模型指南",
-      "summaryZh": "英国人工智能安全研究所发布了首批三项技术指南，概述了尖端人工智能开发者应如何监控其系统、报告其研究成果以及记录风险。Anthropic、Google Deepmind和OpenAI对早期的草案提供了反馈，但该研究所表示，仅遵守这些指南并不足以认为开发者是安全的。题为《英国人工智能安全监管机构发布首份前沿模型指南》的文章最初发表在《The Decoder》上。",
-      "translated": true,
-      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-12T17:18:55.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "research",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "AI and safety"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "57e77f2880aa61df1e",
-      "titleOriginal": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
-      "summaryOriginal": "",
-      "titleZh": "快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T15:00:00.000Z",
-      "author": "AICon 全球人工智能开发与应用大会",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "438868b7a10a763c7f",
-      "titleOriginal": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "summaryOriginal": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "titleZh": "人工智能安全风险已造成“危险窗口即将关闭”的局面",
-      "summaryZh": "CISA前任负责人Jen Easterly接受WIRED采访，阐述她对当前黑客攻击、服务中断和恐慌情绪的看法。",
-      "translated": true,
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-12T13:00:00.000Z",
-      "author": "Lily Hay Newman, Matt Burgess",
-      "tags": [
-        "analysis",
-        "Security"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "e00583a93afdb1eab7",
-      "titleOriginal": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-      "summaryOriginal": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller. The article Molmo 3 brings open-source 3D spatial understanding to compact vision models appeared first on The Decoder .",
-      "titleZh": "Molmo 3 为紧凑型视觉模型带来开源的 3D 空间理解能力",
-      "summaryZh": "艾伦人工智能研究所发布了Molmo 3，这是一款开放式视觉模型，能够估算距离、判断表面的朝向以及检测三维物体。其40亿和80亿参数版本在深度估算方面优于Gemini 4 Argon和GPT-6 Astra等规模大得多的API模型。它作为机器人控制器的基础也显示出明显的优势。文章《Molmo 3 为紧凑型视觉模型带来开源 3D 空间理解》最初发表在 The Decoder 上。",
-      "translated": true,
-      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-12T12:41:15.000Z",
-      "author": "Jonathan Kemper",
-      "tags": [
-        "news",
-        "AI research",
-        "Artificial Intelligence",
-        "Ai2",
-        "Computer Vision"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "59d26c23f9461262ad",
-      "titleOriginal": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-      "summaryOriginal": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters. The article OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-      "titleZh": "研究发现，OpenAI、谷歌和Anthropic依赖于同一小群数据供应商",
-      "summaryZh": "根据arXiv上发布的一项研究，OpenAI、谷歌和Anthropic的训练数据来自一个令人惊讶的小型共享供应商群体。研究人员分析了1950个供应商关系，发现像Scale AI这样的公司发生服务中断或数据篡改，可能会同时影响多家竞争对手开发商。供应网络还按国家界限划分为美国和中国两个集群。文章《研究发现，OpenAI、谷歌和Anthropic依赖于同一小群数据供应商》",
-      "translated": true,
-      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-12T12:20:45.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "research",
-        "AI research",
-        "Artificial Intelligence",
-        "Short News",
-        "Anthropic"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c4d283eb67132a0e97",
-      "titleOriginal": "AI fan films have none of their low-budget predecessors’ human charm",
-      "summaryOriginal": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of professionally produced, prestige features. But one of the latest series of AI productions to hit the internet appears instead to be inspired by the kinds of low-budget, fan-made projects that used to go viral every few months. But these newer AI videos lack the heart and homespun i",
-      "titleZh": "AI 粉丝电影不具备其低成本前作的人文魅力",
-      "summaryZh": "今年大多数像《奥德修斯：陨落》这样的大型AI“电影”都只是对影院大片的拙劣模仿。这些作品粗制滥造，但你可以看出创作者试图模仿专业制作的知名电影的外观和感觉。然而，最近在互联网上走红的一系列AI作品似乎却受到了低成本粉丝制作项目的启发，这类项目过去每隔几个月就会爆火一次。但这些较新的AI视频缺乏真情实感和质朴的风格。",
-      "translated": true,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "author": "Charles Pulliam-Moore",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7a650622ecbc945974",
-      "titleOriginal": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
-      "summaryOriginal": "",
-      "titleZh": "面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T12:00:00.000Z",
-      "author": "AICon 全球人工智能开发与应用大会",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "bda16c3aff3672f3af",
-      "titleOriginal": "Real-world business test shows leading AI agents still cannot turn a profit",
-      "summaryOriginal": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity. The article Real-world business test shows leading AI agents still cannot turn a profit appeared first on The Decoder .",
-      "titleZh": "现实世界的业务测试表明，领先的 AI 代理仍无法盈利",
-      "summaryZh": "Andon Labs为三大领先的人工智能模型——GPT-6.2 Astra、Claude Fable 5.2和Gemini 4 Neon——提供了每家1,000美元的资金，用于创办真正的企业。15家初创企业无一实现盈利。GPT削减了支出，但未能赢得客户；Claude的销售额最高；Gemini则虚报了账户持有人的身份。文章《现实世界的商业测试表明，领先的AI代理仍无法实现盈利》最初发表于《The Decoder》。",
-      "translated": true,
-      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-12T11:58:53.000Z",
-      "author": "Tomislav Bezmalinović",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "AI agents",
-        "Benchmarks"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3e51395fcbc49ad857",
-      "titleOriginal": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
-      "summaryOriginal": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic to leave it behind. The article OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO appeared first on The Decoder .",
-      "titleZh": "据报道，OpenAI 几乎未实现 11 月的所有目标，但仍瞄准 2027 年的 IPO",
-      "summaryZh": "据《华尔街日报》报道，OpenAI 在11月份几乎未达到所有季度目标，其企业业务的业绩比目标低42%。主要原因是GPT-6.2 Astra的发布表现不佳。尽管如此，该公司仍坚持计划在2027年上半年进行IPO。如果不想被Anthropic甩在后面，它就必须这样做。题为《据报道，OpenAI 几乎未达到 11 月的所有目标，但仍计划于 2027 年上市》的文章最初发表在 The Decoder 上。",
-      "translated": true,
-      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-12T11:01:38.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "launch",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Anthropic"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "688ba7fa89ddd52516",
-      "titleOriginal": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
-      "summaryOriginal": "",
-      "titleZh": "我看着没问题：评判 AI 输出，需要你自身具备知识基础",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T11:00:00.000Z",
-      "author": "Ben Linders",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a3a5a38c3c2484c824",
-      "titleOriginal": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
-      "summaryOriginal": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
-      "titleZh": "WhatsApp即将推出诈骗警报工具。以下是其工作原理",
-      "summaryZh": "这项新功能使用在设备上本地运行的AI来检测潜在的诈骗，暂时暂停聊天，并提供替代方案来保护用户。",
-      "translated": true,
-      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-12T10:30:00.000Z",
-      "author": "Fernanda González",
-      "tags": [
-        "analysis",
-        "Gear",
-        "Gear / How To and Advice"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "29769554161380dca3",
-      "titleOriginal": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁",
-      "summaryOriginal": "（本文作者为 青橙财经，钛媒体经授权发布） 文 | 青橙财经 想用AI研究密码？Claude说，想都别想。 当地时间12月8日，Anthropic宣布即日起禁止用户利用Claude开发新的或改进现有的密码破解方法，以及求解广泛使用的密码技术赖以保障安全的数学问题。 *图源Anthropic 新的使用政策基本断绝了外部人员靠Claude研究密码的可能性，以至于有用户吐槽：其实是除了Dario自己，其他人不能用Claude破解密码。 不过12月以来这一周多时间，全球确实因为AI陷入了密码恐慌： 因为市场担心机制被破解，比特币一度大跌导致50万人爆仓；人类用了几十年的密码技术被AI逼出了安全隐患，巨头联合发声呼吁向后量子密码标准迁移；就连A股量子密码概念股也搭上顺风车，短短几天就出现了翻倍股。 经此事件，大多数人才意识到，原来如今的网络安全靠密码，而密码的技术基础本身竟然不一定可靠。一旦非常擅长推演的AI成为破壁人，从加密资产到日常通信、金融系统乃至很多机密，全社会都会被卷入一场前所未有的安全升级赛跑。 「惊魂七日」 今年7月，Anthropic曾发文介绍用Claude发现密码学弱点，连《N",
-      "titleZh": "全景复盘12月密码惊魂周：从币圈大爆仓到全球基建换锁",
-      "summaryZh": "（本文作者为 青橙财经，钛媒体经授权发布） 文 | 青橙财经 想用AI研究密码？Claude说，想都别想。 当地时间12月8日，Anthropic宣布即日起禁止用户利用Claude开发新的或改进现有的密码破解方法，以及求解广泛使用的密码技术赖以保障安全的数学问题。 *图源Anthropic 新的使用政策基本断绝了外部人员靠Claude研究密码的可能性，以至于有用户吐槽：其实是除了Dario自己，其他人不能用Claude破解密码。 不过12月以来这一周多时间，全球确实因为AI陷入了密码恐慌： 因为市场担心机制被破解，比特币一度大跌导致50万人爆仓；人类用了几十年的密码技术被AI逼出了安全隐患，巨头联合发声呼吁向后量子密码标准迁移；就连A股量子密码概念股也搭上顺风车，短短几天就出现了翻倍股。 经此事件，大多数人才意识到，原来如今的网络安全靠密码，而密码的技术基础本身竟然不一定可靠。一旦非常擅长推演的AI成为破壁人，从加密资产到日常通信、金融系统乃至很多机密，全社会都会被卷入一场前所未有的安全升级赛跑。 「惊魂七日」 今年7月，Anthropic曾发文介绍用Claude发现密码学弱点，连《N",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238236.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T10:06:56.000Z",
-      "author": "青橙财经",
-      "tags": [
-        "research",
-        "投稿"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a3b1902ade046b04e0",
-      "titleOriginal": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
-      "summaryOriginal": "",
-      "titleZh": "面向企业 Agent 规模化生产的沙箱运行时：部署、状态与成本治理实践｜AICon北京",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/5175ki1D34fEiKI2DBkY",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T10:00:00.000Z",
-      "author": "AICon 全球人工智能开发与应用大会",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11576,7 +11578,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 60
+      "count": 59
     },
     {
       "id": "theverge",
@@ -11584,7 +11586,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 39
+      "count": 38
     },
     {
       "id": "mittr",
@@ -11600,7 +11602,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 23
+      "count": 22
     },
     {
       "id": "thedecoder",
@@ -11608,7 +11610,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 72
+      "count": 71
     },
     {
       "id": "marktechpost",
@@ -11616,7 +11618,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 26
+      "count": 27
     },
     {
       "id": "simonwillison",
@@ -11664,7 +11666,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 91
+      "count": 97
     },
     {
       "id": "infoq",
@@ -11672,13 +11674,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 65
+      "count": 62
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 50,
-    "translated": 226,
+    "guides": 52,
+    "translated": 223,
     "sources": 14
   }
 }
