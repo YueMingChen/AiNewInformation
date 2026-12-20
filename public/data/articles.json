@@ -1,6 +1,130 @@
 {
-  "generatedAt": "2026-12-20T12:35:55.132Z",
+  "generatedAt": "2026-12-20T18:35:41.672Z",
   "articles": [
+    {
+      "id": "a0b59f8d6d20dd6c00",
+      "titleOriginal": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summaryOriginal": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "titleZh": "蒂莫西·查拉梅在《周六夜现场》的结尾呼吁建立人工智能防护机制",
+      "summaryZh": "蒂莫西·查拉梅（Timothée Chalamet）在第四次主持《周六夜现场》（Saturday Night Live）时，以一句脏话和一个对人工智能行业的呼吁结束了节目。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-20T17:26:34.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Media & Entertainment",
+        "ai safety",
+        "Saturday night live"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "69a43d63043103b495",
+      "titleOriginal": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "summaryOriginal": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, freely available Chinese models like Deepseek are becoming increasingly affordable tools for hackers. The article Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize de",
+      "titleZh": "微软首席执行官萨蒂亚·纳德拉警告称，人工智能有利于网络攻击者，并敦促实验室优先考虑防御",
+      "summaryZh": "微软首席执行官萨蒂亚·纳德拉（Satya Nadella）赞同摩根大通首席执行官杰米·戴蒙（Jamie Dimon）的观点，后者将向人工智能实验室支付网络防御费用比作向纵火犯购买灭火器。纳德拉希望网络安全团队能够尽早获得新模型，并希望人工智能实验室仅以计算成本提供防御。与此同时，Deepseek等免费的中国模型正日益成为黑客负担得起的工具。文章《微软首席执行官萨蒂亚·纳德拉警告称人工智能有利于网络攻击者，并敦促实验室优先考虑防御》",
+      "translated": true,
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-20T16:38:16.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "launch",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Cybersecurity",
+        "Microsoft"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "727ee636288c657cfd",
+      "titleOriginal": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summaryOriginal": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "titleZh": "a16z的Martin Casado在人工智能领域取得了巨大成功，他正在打造自己的“西部世界",
+      "summaryZh": "Martin Casado 对人工智能的投入可谓倾其所有，他正在打造一个灵感源自《西部世界》的持久性世界，并将自己的房子交给 Grokbot，让它打造一个“怪咖科学”之家。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-20T16:10:00.000Z",
+      "author": "Julie Bort",
+      "tags": [
+        "news",
+        "TC",
+        "Venture",
+        "AI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "98a33bfa894382db89",
+      "titleOriginal": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "summaryOriginal": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 2026 and 2027 combined. One investor warns that \"the current state can't continue.\" The article Nervous lenders are reportedly closing the door on five-year loans for OpenAI appeared first on The Decoder",
+      "titleZh": "据报道，紧张的贷款人正在对OpenAI的五年期贷款关上大门",
+      "summaryZh": "贷款人希望OpenAI借入三年期贷款而非五年期贷款，并在租赁期满前全额偿清债务。由于没有主要机构的信用评级，OpenAI仍被拒之于债券市场门外。据报道，该公司预计在2026年和2027年合计将消耗约850亿美元。一位投资者警告称，“当前的状态无法持续下去。” 文章《据报道，焦虑的贷款人正对OpenAI的五年期贷款关上大门》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-20T16:03:37.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "OpenAI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a512cb8a42b9c2492e",
+      "titleOriginal": "Tech companies are using terms of service to block independent AI tests",
+      "summaryOriginal": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software companies with more than $1 billion in annual revenue. They can make it harder for independent researchers to evaluate the safety and quality of AI systems. The article Tech companies are using terms of",
+      "titleZh": "科技公司正在利用服务条款来阻止独立的人工智能测试",
+      "summaryZh": "斯坦福大学的研究人员分析了来自科技公司和其他提供商的3万多套服务条款和许可协议。2019年至2026年间，限制测试的产品协议的占比增加了约70%，此类限制在年收入超过10亿美元的软件公司中尤为普遍。这些限制可能会使独立研究人员更难评估人工智能系统的安全性和质量。文章《科技公司正在使用服务条款》",
+      "translated": true,
+      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-20T15:54:23.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "news",
+        "AI research",
+        "Artificial Intelligence",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "8b5da70f1e7e385987",
       "titleOriginal": "AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界",
@@ -21,6 +145,106 @@
         "Agent"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "888e8a64d740172cd7",
+      "titleOriginal": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "summaryOriginal": "Key Takeaways LangGraph (1.3.5, MIT) is the most mature option for durable, checkpointed, human-in-the-loop graphs. OpenAI Agents SDK (0.28.0, MIT) is the leanest multi-agent loop, now with sandbox agents in Python and TypeScript. Pydantic AI (2.83.0, MIT) gives end-to-end type safety and plugs into 10 durable execution engines. Mastra (1.91.0, Apache 2.0 core) is the strongest TypeScript-first framework, with workflows, memory and a local Studio. Comparison table: the 10 best AI agent framework",
+      "titleZh": "Best AI Agent Frameworks in 2026: LangGraph, OpenAI Agents SDK, Pydantic AI, Mastra",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.marktechpost.com/2026/12/20/best-ai-agent-frameworks/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-20T15:20:41.000Z",
+      "author": "Michal Sutter",
+      "tags": [
+        "research",
+        "Agentic AI",
+        "AI Shorts",
+        "Applications",
+        "Artificial Intelligence"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ae49519a1f696e157c",
+      "titleOriginal": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "summaryOriginal": "In 28 hours, OpenAI's models wrote inference code for Etched chips whose architecture wasn't in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustrate the AI feedback loop Anthropic warns about. The article OpenAI shows the AI self-optimization potential Anthropic warned about appeared first on The Decoder .",
+      "titleZh": "OpenAI 展示了 Anthropic 曾警告过的 AI 自我优化潜力",
+      "summaryZh": "在 28 小时内，OpenAI 的模型为 Etched 芯片编写了推理代码，而这些芯片的架构并不在其训练数据中。对于单次操作，该代码达到了预计性能上限的97%。使用Deepseek-V3.1，输出生成速度提高了多达116%。这些结果印证了Anthropic所警告的人工智能反馈循环。文章《OpenAI展示了Anthropic所警告的人工智能自我优化潜力》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-20T13:58:05.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI Chips"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e82d20139a0dc874a9",
+      "titleOriginal": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+      "summaryOriginal": "Meta's new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta's ad system. Data sharing is on by default for new Muse users, but you can turn it off. Meta won't start showing personalized ads until March 31 at the earliest. The article Meta turns your Muse AI chats into personalized Instagram and Facebook ads appeared first on The Decoder .",
+      "titleZh": "Meta 将您的 Muse AI 聊天内容转化为个性化的 Instagram 和 Facebook 广告",
+      "summaryZh": "Meta 的新“兴趣”功能将 Muse AI 智能助手与 Instagram 和 Facebook 连接起来。Muse会总结从您的对话中收集到的偏好，并将这些信息输入Meta的广告系统。对于新Muse用户，数据共享功能默认开启，但您可以将其关闭。Meta最早要到3月31日才会开始投放个性化广告。文章《Meta将您的Muse AI聊天内容转化为个性化的Instagram和Facebook广告》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-20T13:38:00.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Meta"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "bad503d490fa269f24",
+      "titleOriginal": "Maybe your AI setup doesn't need a whole team of agents after all",
+      "summaryOriginal": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and ran up to three times as fast. The researchers say developers should first see how far they can push a single agent. The article Maybe your AI setup doesn't need a whole team of agents after all appea",
+      "titleZh": "毕竟，您的 AI 配置可能并不需要一整支客服团队",
+      "summaryZh": "剑桥大学和Google Cloud AI Research的研究人员对多智能体系统进行了测试。在Claude Sonnet 5和Gemini 3.8 Flash上，经过优化的单体智能体与研究人员测试的每个团队的表现持平或更胜一筹。它们通常成本也更低，有时仅为三分之一，运行速度最高可达三倍。研究人员表示，开发者应首先了解他们能够将单个智能体推到什么程度。文章《也许您的 AI 配置根本不需要一整支代理团队》已发布",
+      "translated": true,
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-20T13:15:42.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Research"
+      ],
+      "category": "research",
       "readingMinutes": 2
     },
     {
@@ -146,9 +370,9 @@
     {
       "id": "aa26817334659a52ee",
       "titleOriginal": "当AI不再稀缺，什么才是最值钱的资源？",
-      "summaryOriginal": "（本文作者为 出海参考，钛媒体经授权发布） Steve Hoffman曾在电影学院学习，过去他很难想象自己能够独立制作一部好莱坞水准的电影。演员、设备、特效以及动辄上千万美元的制作成本，限制了普通电影创作者的想象力。 如今，AI正在打破这些限制。在这位硅谷创业孵化器Founders Space创始人看来，一个人、一家一人公司（One Person Company，简称OPC），已经有可能以极低的成本制作出过去需要好莱坞投入上千万美元才能制作的电影。 但能够制作一部好莱坞水准的电影，并不意味着能够获得一家好莱坞电影公司的商业回报。 过去两年，AI正在降低各行各业的生产门槛，也在降低创业门槛。然而，当所有人都拥有相似的生产能力，商业竞争并不会因此变得容易。 12月10日，2027 WAIC HONG KONG全球启新盛会现场，Hoffman谈到了AI时代的两个商业命题：当内容生产不再稀缺，谁能够获得用户的注意力？当所有创业者都能调用先进的AI模型，一家公司的竞争壁垒又是什么？ 这两个问题分别指向AI时代依然稀缺的两种商业资源：分发渠道与创新能力。 AI让供给 爆发，但分发渠道仍在少数人手里",
+      "summaryOriginal": "Steve Hoffman曾在电影学院学习，过去他很难想象自己能够独立制作一部好莱坞水准的电影。演员、设备、特效以及动辄上千万美元的制作成本，限制了普通电影创作者的想象力。 如今，AI正在打破这些限制。在这位硅谷创业孵化器Founders Space创始人看来，一个人、一家一人公司（One Person Company，简称OPC），已经有可能以极低的成本制作出过去需要好莱坞投入上千万美元才能制作的电影。 但能够制作一部好莱坞水准的电影，并不意味着能够获得一家好莱坞电影公司的商业回报。 过去两年，AI正在降低各行各业的生产门槛，也在降低创业门槛。然而，当所有人都拥有相似的生产能力，商业竞争并不会因此变得容易。 12月10日，2027 WAIC HONG KONG全球启新盛会现场，Hoffman谈到了AI时代的两个商业命题：当内容生产不再稀缺，谁能够获得用户的注意力？当所有创业者都能调用先进的AI模型，一家公司的竞争壁垒又是什么？ 这两个问题分别指向AI时代依然稀缺的两种商业资源：分发渠道与创新能力。 AI让供给 爆发，但分发渠道仍在少数人手里 “在AI时代，最擅长讲故事的人才会获胜。”",
       "titleZh": "当AI不再稀缺，什么才是最值钱的资源？",
-      "summaryZh": "（本文作者为 出海参考，钛媒体经授权发布） Steve Hoffman曾在电影学院学习，过去他很难想象自己能够独立制作一部好莱坞水准的电影。演员、设备、特效以及动辄上千万美元的制作成本，限制了普通电影创作者的想象力。 如今，AI正在打破这些限制。在这位硅谷创业孵化器Founders Space创始人看来，一个人、一家一人公司（One Person Company，简称OPC），已经有可能以极低的成本制作出过去需要好莱坞投入上千万美元才能制作的电影。 但能够制作一部好莱坞水准的电影，并不意味着能够获得一家好莱坞电影公司的商业回报。 过去两年，AI正在降低各行各业的生产门槛，也在降低创业门槛。然而，当所有人都拥有相似的生产能力，商业竞争并不会因此变得容易。 12月10日，2027 WAIC HONG KONG全球启新盛会现场，Hoffman谈到了AI时代的两个商业命题：当内容生产不再稀缺，谁能够获得用户的注意力？当所有创业者都能调用先进的AI模型，一家公司的竞争壁垒又是什么？ 这两个问题分别指向AI时代依然稀缺的两种商业资源：分发渠道与创新能力。 AI让供给 爆发，但分发渠道仍在少数人手里",
+      "summaryZh": "Steve Hoffman曾在电影学院学习，过去他很难想象自己能够独立制作一部好莱坞水准的电影。演员、设备、特效以及动辄上千万美元的制作成本，限制了普通电影创作者的想象力。 如今，AI正在打破这些限制。在这位硅谷创业孵化器Founders Space创始人看来，一个人、一家一人公司（One Person Company，简称OPC），已经有可能以极低的成本制作出过去需要好莱坞投入上千万美元才能制作的电影。 但能够制作一部好莱坞水准的电影，并不意味着能够获得一家好莱坞电影公司的商业回报。 过去两年，AI正在降低各行各业的生产门槛，也在降低创业门槛。然而，当所有人都拥有相似的生产能力，商业竞争并不会因此变得容易。 12月10日，2027 WAIC HONG KONG全球启新盛会现场，Hoffman谈到了AI时代的两个商业命题：当内容生产不再稀缺，谁能够获得用户的注意力？当所有创业者都能调用先进的AI模型，一家公司的竞争壁垒又是什么？ 这两个问题分别指向AI时代依然稀缺的两种商业资源：分发渠道与创新能力。 AI让供给 爆发，但分发渠道仍在少数人手里 “在AI时代，最擅长讲故事的人才会获胜。”",
       "translated": true,
       "url": "https://www.tmtpost.com/8247069.html",
       "sourceId": "tmtpost",
@@ -159,12 +383,12 @@
       "publishedAt": "2026-12-20T10:13:04.000Z",
       "author": "出海参考",
       "tags": [
-        "launch",
+        "news",
         "出海参考",
         "出海",
         "2027 WAIC HONG KONG 全球启新盛会"
       ],
-      "category": "launch",
+      "category": "news",
       "readingMinutes": 2
     },
     {
@@ -331,9 +555,9 @@
     {
       "id": "d4ab88b1670f6d6e96",
       "titleOriginal": "价值判断： 涨停板的机会与风险 （12月18日）｜上市公司观察",
-      "summaryOriginal": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 作者 | Barrons巴伦 一、市场概览 12月18日，A股三大指数全天震荡下行、涨跌不一。上证指数涨0.10%报3619.74点，深证成指跌0.84%报10722.55点，创业板指跌1.19%报2338.39点。沪深两市成交额约1.35万亿元，较前一交易日缩量约48亿元。全市场超1600只个股上涨，全天57只涨停、22只跌停。 盘面上海南自贸区、旅游及酒店、免税店、机场航运、港口航运涨幅居前，AIPC、元件、自动化设备、CPO、人形机器人、电机跌幅居前，光通信板块高开低走、全天收跌。消息面上光大证券研报称光纤光缆需求由通信刚需升级为算力刚需；汇源通信早盘涨停走出3连板，但公司前夜已澄清无空芯光纤等产能。国家原子能机构等十三部门印发核技术应用产业发展指导意见，可控核聚变概念活跃，海陆重工早盘涨停。本期4只标的：海陆重工首板涨停、处低估一端，按济安定价折价46.44%；汇源通信3连板、茂硕电源与太极股份2连板均处高估一端，分别溢价131.59%、63.01%与59.47%。 二、动态价值判断依据 本文的价值判断依据是济安金信提供的最",
+      "summaryOriginal": "作者 | Barrons巴伦 一、市场概览 12月18日，A股三大指数全天震荡下行、涨跌不一。上证指数涨0.10%报3619.74点，深证成指跌0.84%报10722.55点，创业板指跌1.19%报2338.39点。沪深两市成交额约1.35万亿元，较前一交易日缩量约48亿元。全市场超1600只个股上涨，全天57只涨停、22只跌停。 盘面上海南自贸区、旅游及酒店、免税店、机场航运、港口航运涨幅居前，AIPC、元件、自动化设备、CPO、人形机器人、电机跌幅居前，光通信板块高开低走、全天收跌。消息面上光大证券研报称光纤光缆需求由通信刚需升级为算力刚需；汇源通信早盘涨停走出3连板，但公司前夜已澄清无空芯光纤等产能。国家原子能机构等十三部门印发核技术应用产业发展指导意见，可控核聚变概念活跃，海陆重工早盘涨停。本期4只标的：海陆重工首板涨停、处低估一端，按济安定价折价46.44%；汇源通信3连板、茂硕电源与太极股份2连板均处高估一端，分别溢价131.59%、63.01%与59.47%。 二、动态价值判断依据 本文的价值判断依据是济安金信提供的最新动态济安定价。 技术来源于中国人民大学金融信息中心与",
       "titleZh": "价值判断： 涨停板的机会与风险 （12月18日）｜上市公司观察",
-      "summaryZh": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 作者 | Barrons巴伦 一、市场概览 12月18日，A股三大指数全天震荡下行、涨跌不一。上证指数涨0.10%报3619.74点，深证成指跌0.84%报10722.55点，创业板指跌1.19%报2338.39点。沪深两市成交额约1.35万亿元，较前一交易日缩量约48亿元。全市场超1600只个股上涨，全天57只涨停、22只跌停。 盘面上海南自贸区、旅游及酒店、免税店、机场航运、港口航运涨幅居前，AIPC、元件、自动化设备、CPO、人形机器人、电机跌幅居前，光通信板块高开低走、全天收跌。消息面上光大证券研报称光纤光缆需求由通信刚需升级为算力刚需；汇源通信早盘涨停走出3连板，但公司前夜已澄清无空芯光纤等产能。国家原子能机构等十三部门印发核技术应用产业发展指导意见，可控核聚变概念活跃，海陆重工早盘涨停。本期4只标的：海陆重工首板涨停、处低估一端，按济安定价折价46.44%；汇源通信3连板、茂硕电源与太极股份2连板均处高估一端，分别溢价131.59%、63.01%与59.47%。 二、动态价值判断依据 本文的价值判断依据是济安金信提供的最",
+      "summaryZh": "作者 | Barrons巴伦 一、市场概览 12月18日，A股三大指数全天震荡下行、涨跌不一。上证指数涨0.10%报3619.74点，深证成指跌0.84%报10722.55点，创业板指跌1.19%报2338.39点。沪深两市成交额约1.35万亿元，较前一交易日缩量约48亿元。全市场超1600只个股上涨，全天57只涨停、22只跌停。 盘面上海南自贸区、旅游及酒店、免税店、机场航运、港口航运涨幅居前，AIPC、元件、自动化设备、CPO、人形机器人、电机跌幅居前，光通信板块高开低走、全天收跌。消息面上光大证券研报称光纤光缆需求由通信刚需升级为算力刚需；汇源通信早盘涨停走出3连板，但公司前夜已澄清无空芯光纤等产能。国家原子能机构等十三部门印发核技术应用产业发展指导意见，可控核聚变概念活跃，海陆重工早盘涨停。本期4只标的：海陆重工首板涨停、处低估一端，按济安定价折价46.44%；汇源通信3连板、茂硕电源与太极股份2连板均处高估一端，分别溢价131.59%、63.01%与59.47%。 二、动态价值判断依据 本文的价值判断依据是济安金信提供的最新动态济安定价。 技术来源于中国人民大学金融信息中心与",
       "translated": true,
       "url": "https://www.tmtpost.com/8246934.html",
       "sourceId": "tmtpost",
@@ -344,9 +568,9 @@
       "publishedAt": "2026-12-20T05:40:34.000Z",
       "author": "Barrons巴伦",
       "tags": [
-        "launch"
+        "news"
       ],
-      "category": "launch",
+      "category": "news",
       "readingMinutes": 2
     },
     {
@@ -374,9 +598,9 @@
     {
       "id": "f6a5393d3677bd708c",
       "titleOriginal": "卖算力的地平线，开始反思算力崇拜了",
-      "summaryOriginal": "（本文作者为 花卷不塞车，钛媒体经授权发布） 在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并",
+      "summaryOriginal": "在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并未回避地平线过去在算力宣传方面的做法。 按照他",
       "titleZh": "卖算力的地平线，开始反思算力崇拜了",
-      "summaryZh": "（本文作者为 花卷不塞车，钛媒体经授权发布） 在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并",
+      "summaryZh": "在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并未回避地平线过去在算力宣传方面的做法。 按照他",
       "translated": true,
       "url": "https://www.tmtpost.com/8246814.html",
       "sourceId": "tmtpost",
@@ -387,13 +611,13 @@
       "publishedAt": "2026-12-20T03:15:42.000Z",
       "author": "花卷不塞车",
       "tags": [
-        "launch",
+        "news",
         "钛度车库",
         "自动驾驶",
         "芯片",
         "AI智驾"
       ],
-      "category": "launch",
+      "category": "news",
       "readingMinutes": 2
     },
     {
@@ -423,9 +647,9 @@
     {
       "id": "2c4163f031768a07de",
       "titleOriginal": "Edge AI Daily 早报（12月20日）",
-      "summaryOriginal": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、",
+      "summaryOriginal": "硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、选址与合同条款重估，全球AI算力市场沿技术来源与合规体系分层。",
       "titleZh": "Edge AI Daily 早报（12月20日）",
-      "summaryZh": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、",
+      "summaryZh": "硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、选址与合同条款重估，全球AI算力市场沿技术来源与合规体系分层。",
       "translated": true,
       "url": "https://www.tmtpost.com/8246828.html",
       "sourceId": "tmtpost",
@@ -11346,213 +11570,6 @@
       ],
       "category": "research",
       "readingMinutes": 2
-    },
-    {
-      "id": "fc52d18763feb19879",
-      "titleOriginal": "Edge AI Daily 早报（12月13日）",
-      "summaryOriginal": "硅谷前沿： 一、Google暂停Mercor合作，AI数据供应链失去中立 1.谷歌暂停与AI数据标注商Mercor的合作，Mercor是谷歌最大客户之一；据福布斯报道，此举据称与Mercor在华业务无关，谷歌发言人和Mercor方面均未证实，尚不能定性为制裁或终止合作。争议源于竞对Micro1指控中国AI公司通过“蒸馏美国模型”并购买同一批美国供应商的专家后训练数据来缩小差距，但属竞争者指控而非监管结论。 2.数据供应商的角色正从“卖人力”转为出售任务设计、评测标准与推理轨迹等接近模型研发方法论的知识系统，蒸馏让模型输出、评分结果与专家示范成为能力转移的原材料。Mercor CEO Brendan Foody否认相关指控，称有严格反蒸馏政策、对华销售占营收不足1%（系管理层自述而非审计结果），但据《经济学人》报道其正逐步结束在华业务，争议已实际影响其业务安排。 3.Meta于2025年6月对Scale AI投资143亿美元，估值超290亿美元并持股49%，创始人Alexandr Wang加入Meta负责AI工作，显示数据基础设施已成科技巨头战略资产；该投资也令Scale流失部分客户关系",
-      "titleZh": "Edge AI Daily 早报（12月13日）",
-      "summaryZh": "硅谷前沿： 一、Google暂停Mercor合作，AI数据供应链失去中立 1.谷歌暂停与AI数据标注商Mercor的合作，Mercor是谷歌最大客户之一；据福布斯报道，此举据称与Mercor在华业务无关，谷歌发言人和Mercor方面均未证实，尚不能定性为制裁或终止合作。争议源于竞对Micro1指控中国AI公司通过“蒸馏美国模型”并购买同一批美国供应商的专家后训练数据来缩小差距，但属竞争者指控而非监管结论。 2.数据供应商的角色正从“卖人力”转为出售任务设计、评测标准与推理轨迹等接近模型研发方法论的知识系统，蒸馏让模型输出、评分结果与专家示范成为能力转移的原材料。Mercor CEO Brendan Foody否认相关指控，称有严格反蒸馏政策、对华销售占营收不足1%（系管理层自述而非审计结果），但据《经济学人》报道其正逐步结束在华业务，争议已实际影响其业务安排。 3.Meta于2025年6月对Scale AI投资143亿美元，估值超290亿美元并持股49%，创始人Alexandr Wang加入Meta负责AI工作，显示数据基础设施已成科技巨头战略资产；该投资也令Scale流失部分客户关系",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238468.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T01:12:49.000Z",
-      "author": "Edge AI Daily",
-      "tags": [
-        "research",
-        "AGI",
-        "大模型"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ebe3f0e51b86914206",
-      "titleOriginal": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "summaryOriginal": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12) This video introduces the brand new datasette-auth-atproto plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protocol identity, to your Datasette instance. Unlike datasette-auth-github , this plugin does not require you to first configure an OAuth provider with a third party service. Install the plugin and it will start working straight away. Here's full documen",
-      "titleZh": "使用 Bluesky 登录 Datasette，以及 Datasette 权限简介（圣诞倒数第 12 天）",
-      "summaryZh": "使用 Bluesky 登录 Datasette，以及 Datasette 权限简介（圣诞倒数第 12 天）本视频介绍了 Datasette 的全新插件 datasette-auth-atproto，该插件为您的 Datasette 实例添加了“使用 Bluesky 登录”或使用任何其他 AT 协议身份登录的功能。与datasette-auth-github不同，此插件不需要您先使用第三方服务配置OAuth提供商。安装插件后，它将立即开始工作。以下是完整文档",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-12T23:54:53.000Z",
-      "author": "",
-      "tags": [
-        "news",
-        "Video"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "30dd041ddcdece0f91",
-      "titleOriginal": "价值判断：跌停板的机会与风险（12月11日）｜上市公司观察",
-      "summaryOriginal": "一、市场概览 12月11日，A股三大指数低开后震荡回升、集体收跌。上证指数跌0.65%报3629.10点，深证成指跌1.03%报10684.36点，创业板指跌0.96%报2316.96点。沪深两市成交额约1.72万亿元，较前一交易日放量约469亿元。全市场2924只个股上涨、2479只下跌，全天61只涨停、12只跌停。 盘面上文娱用品、小家电、白色家电、一般零售、酒店餐饮、体育涨幅居前，贵金属、电子化学品、半导体、云服务、通信设备跌幅居前；华为算力概念震荡回落，四川长虹、拓维信息封跌停，捷荣技术、神州数码、华胜天成跟跌；东方海洋盘前发布风险提示公告后跌停。本期3只标的均为首次跌停且处溢价一端：捷荣技术三大热门概念被公司公告澄清占比极低、基于济安定价溢价291.21%，东方海洋主业亏损与治理不确定、溢价75.37%，拓维信息AI与鸿蒙业务尚未形成规模、溢价69.87%。 二、动态价值判断依据 本文价值判断依据是济安金信研究院提供的动态济安定价。济安定价的五大基础定价模型包括内在价值、绝对价值、相对价值、博弈价值与反身性价值等五类定价模型。济安动态定价系统主要是依据、运用股票最新的财务数据",
-      "titleZh": "价值判断：跌停板的机会与风险（12月11日）｜上市公司观察",
-      "summaryZh": "一、市场概览 12月11日，A股三大指数低开后震荡回升、集体收跌。上证指数跌0.65%报3629.10点，深证成指跌1.03%报10684.36点，创业板指跌0.96%报2316.96点。沪深两市成交额约1.72万亿元，较前一交易日放量约469亿元。全市场2924只个股上涨、2479只下跌，全天61只涨停、12只跌停。 盘面上文娱用品、小家电、白色家电、一般零售、酒店餐饮、体育涨幅居前，贵金属、电子化学品、半导体、云服务、通信设备跌幅居前；华为算力概念震荡回落，四川长虹、拓维信息封跌停，捷荣技术、神州数码、华胜天成跟跌；东方海洋盘前发布风险提示公告后跌停。本期3只标的均为首次跌停且处溢价一端：捷荣技术三大热门概念被公司公告澄清占比极低、基于济安定价溢价291.21%，东方海洋主业亏损与治理不确定、溢价75.37%，拓维信息AI与鸿蒙业务尚未形成规模、溢价69.87%。 二、动态价值判断依据 本文价值判断依据是济安金信研究院提供的动态济安定价。济安定价的五大基础定价模型包括内在价值、绝对价值、相对价值、博弈价值与反身性价值等五类定价模型。济安动态定价系统主要是依据、运用股票最新的财务数据",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238491.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T23:49:27.000Z",
-      "author": "Barrons巴伦",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "e3e39963cdefb752f1",
-      "titleOriginal": "价值判断：涨停板的机会与风险（12月11日）｜上市公司观察",
-      "summaryOriginal": "一、市场概览 12月11日，A股三大指数低开后震荡回升、集体收跌。上证指数跌0.65%报3629.10点，深证成指跌1.03%报10684.36点，创业板指跌0.96%报2316.96点。沪深两市成交额约1.72万亿元，较前一交易日放量约469亿元。全市场2924只个股上涨、2479只下跌，全天61只涨停、12只跌停。 盘面上食品饮料、零售、旅游、家电、燃气、电力涨幅居前，黄金、CPO概念、光刻机、半导体、华为算力跌幅居前；中央经济工作会议提出扩大内需、推动消费扩容提质，叠加元旦跨年出行与入境游热度回升，旅游酒店板块逆势走强，西安饮食开盘一字封板走出5连板，峨眉山A、桂林旅游、曲江文旅涨停跟涨；量子科技概念午后回暖，电子城大单直线封板走出2连板；冰雪旅游概念拉升，冰山冷热走出2连板；DeepSeek上市传闻带动概念股逆势走强，九安医疗首板涨停。本期4只标的分处估值两端：九安医疗首板、按济安定价折价68.16%；西安饮食5连板、电子城2连板、冰山冷热2连板3只标的处溢价一端，分别溢价135.57%、127.27%与68.72%。 二、动态价值判断依据 本文价值判断依据是济安金信研究院提供",
-      "titleZh": "价值判断：涨停板的机会与风险（12月11日）｜上市公司观察",
-      "summaryZh": "一、市场概览 12月11日，A股三大指数低开后震荡回升、集体收跌。上证指数跌0.65%报3629.10点，深证成指跌1.03%报10684.36点，创业板指跌0.96%报2316.96点。沪深两市成交额约1.72万亿元，较前一交易日放量约469亿元。全市场2924只个股上涨、2479只下跌，全天61只涨停、12只跌停。 盘面上食品饮料、零售、旅游、家电、燃气、电力涨幅居前，黄金、CPO概念、光刻机、半导体、华为算力跌幅居前；中央经济工作会议提出扩大内需、推动消费扩容提质，叠加元旦跨年出行与入境游热度回升，旅游酒店板块逆势走强，西安饮食开盘一字封板走出5连板，峨眉山A、桂林旅游、曲江文旅涨停跟涨；量子科技概念午后回暖，电子城大单直线封板走出2连板；冰雪旅游概念拉升，冰山冷热走出2连板；DeepSeek上市传闻带动概念股逆势走强，九安医疗首板涨停。本期4只标的分处估值两端：九安医疗首板、按济安定价折价68.16%；西安饮食5连板、电子城2连板、冰山冷热2连板3只标的处溢价一端，分别溢价135.57%、127.27%与68.72%。 二、动态价值判断依据 本文价值判断依据是济安金信研究院提供",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238483.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T23:49:12.000Z",
-      "author": "Barrons巴伦",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3f095e39711bff8000",
-      "titleOriginal": "datasette-auth-atproto 0.1",
-      "summaryOriginal": "Release: datasette-auth-atproto 0.1 A new authentication plugin for Datasette, and the subject of today's advent video . It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol identifier. The experience feels a lot like OpenAI, even to the point of using a URL-like identifier (my Bluesky/AT Protocol handle is simonwillison.net ) as the identity to kick off the sign in process. My favorite thing about sign in with Bluesky/AT Protocol though is that t",
-      "titleZh": "datasette-auth-atproto 0.1",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-12T23:35:39.000Z",
-      "author": "",
-      "tags": [
-        "launch",
-        "Video"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "1092c7a737a34361e3",
-      "titleOriginal": "Google may have paused its work with data-labeling startup Mercor",
-      "summaryOriginal": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "titleZh": "谷歌可能已暂停与数据标注初创公司Mercor的合作",
-      "summaryZh": "该新闻表面上与有关Mercor在中国业务的指控无关。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-12T20:50:56.000Z",
-      "author": "Anthony Ha",
-      "tags": [
-        "news",
-        "AI",
-        "alexandr wang",
-        "Google",
-        "Mercor"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "1221b6ac423178de12",
-      "titleOriginal": "Researchers derailed AI cyberattacks with video games",
-      "summaryOriginal": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in their way, in the form of games modeled on Tetris, Space Invaders, Breakout, Pong, NetHack, and Frogger. They found that some agents could be easily distracted and, in the case of Qwen 3.8 Max, which spen",
-      "titleZh": "研究人员通过视频游戏挫败了人工智能网络攻击",
-      "summaryZh": "安全公司Tracebit展示了，在某些情况下，视频游戏可能会分散负责实施网络攻击的AI代理的注意力。在实验环境中，研究人员要求几名智能体对一个存在漏洞的AWS环境进行安全评估。但研究人员在它们的道路上设置了障碍，这些障碍以模仿《俄罗斯方块》、《太空侵略者》、《打砖块》、《乓》、《NetHack》和《青蛙过河》的游戏形式出现。他们发现，一些代理很容易分心，以Qwen 3.8 Max为例，它花了",
-      "translated": true,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-12T19:13:02.000Z",
-      "author": "Terrence O’Brien",
-      "tags": [
-        "news",
-        "Agent",
-        "Video"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "93c57acb8064c1df30",
-      "titleOriginal": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-      "summaryOriginal": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts appeared first on The Decoder .",
-      "titleZh": "OpenAI详细介绍了Codex的持久模式，该模式可使GPT-6.3 Astra在没有重复提示的情况下持续运行",
-      "summaryZh": "OpenAI解释了Codex的持久模式是如何设计的，该模式旨在让GPT-6.3 Astra在无需重复提示的情况下处理多步项目。从应用迁移到3D场景，Codex不断自行优化其工作，并且在“休眠”状态下不使用任何token。权衡之处在于：在某些任务中，用户可能更快达到使用上限。这篇文章《OpenAI详细介绍了Codex的持久模式，该模式可使GPT-6.3 Astra在无需重复提示的情况下持续工作》最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-12T18:41:18.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "AI and coding",
-        "Codex"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2f46df91b6db511377",
-      "titleOriginal": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "summaryOriginal": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "titleZh": "OpenAI和Anthropic的前安全内部人士向立法者求助，以期遏制前雇主",
-      "summaryZh": "OpenAI和Anthropic的前安全员工正在推动立法，以放缓尖端人工智能的发展，他们表示担心实验室内部的竞争压力会削弱确保人工智能安全的努力。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-12T18:00:00.000Z",
-      "author": "Rebecca Bellan",
-      "tags": [
-        "news",
-        "AI",
-        "Government & Policy",
-        "ai safety",
-        "Anthropic"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11586,7 +11603,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 38
+      "count": 37
     },
     {
       "id": "mittr",
@@ -11610,7 +11627,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 71
+      "count": 76
     },
     {
       "id": "marktechpost",
@@ -11618,7 +11635,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 27
+      "count": 28
     },
     {
       "id": "simonwillison",
@@ -11626,7 +11643,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 30
+      "count": 28
     },
     {
       "id": "oneusefulthing",
@@ -11666,7 +11683,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 97
+      "count": 94
     },
     {
       "id": "infoq",
@@ -11680,7 +11697,7 @@
   "stats": {
     "total": 500,
     "guides": 52,
-    "translated": 223,
+    "translated": 226,
     "sources": 14
   }
 }
