@@ -1,6 +1,75 @@
 {
-  "generatedAt": "2026-12-20T18:35:41.672Z",
+  "generatedAt": "2026-12-20T23:41:11.413Z",
   "articles": [
+    {
+      "id": "c8f82caec708ccbc9f",
+      "titleOriginal": "The Web Component (Datasette Advent Day 20)",
+      "summaryOriginal": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Dataset",
+      "titleZh": "Web 组件（Datasette 圣诞倒数第 20 天）",
+      "summaryZh": "<datasette-lite> Web 组件（Datasette 圣诞倒数第 20 天）Datasette Lite 使用 Pyodide 和 WebAssembly 完全在您的 Web 浏览器中运行 Datasette——请观看此前的视频，进一步了解其工作原理。直到最近，在您自己的网站上自托管 Datasette Lite 一直是一个没有文档记录且复杂的过程。我刚刚发布了一个datasette-lite npm包，它将Datasette Lite转变为一个可重用的Web组件——您可以使用npm安装它，也可以直接从CDN加载它。新的Dataset",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-20T22:50:17.000Z",
+      "author": "",
+      "tags": [
+        "research",
+        "Video"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a7de0e012d46f7b303",
+      "titleOriginal": "‘Dune’ director says ‘there’s no AI in the film’",
+      "summaryOriginal": "\"If it replaces human creativity, then there's a problem.\"",
+      "titleZh": "《沙丘》导演表示“电影中没有人工智能",
+      "summaryZh": "如果它取代了人类的创造力，那就有问题了。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-20T21:48:42.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Media & Entertainment"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b58f6db9e0471ae6ef",
+      "titleOriginal": "US Senate passes new chip export controls",
+      "summaryOriginal": "The House could take up the bill on Monday.",
+      "titleZh": "美国参议院通过新的芯片出口管制法案",
+      "summaryZh": "众议院可能会在周一审议该法案。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-20T21:05:06.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Government & Policy",
+        "elizabeth warren"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "a0b59f8d6d20dd6c00",
       "titleOriginal": "Timothée Chalamet closes SNL with a plea for AI guardrails",
@@ -370,9 +439,9 @@
     {
       "id": "aa26817334659a52ee",
       "titleOriginal": "当AI不再稀缺，什么才是最值钱的资源？",
-      "summaryOriginal": "Steve Hoffman曾在电影学院学习，过去他很难想象自己能够独立制作一部好莱坞水准的电影。演员、设备、特效以及动辄上千万美元的制作成本，限制了普通电影创作者的想象力。 如今，AI正在打破这些限制。在这位硅谷创业孵化器Founders Space创始人看来，一个人、一家一人公司（One Person Company，简称OPC），已经有可能以极低的成本制作出过去需要好莱坞投入上千万美元才能制作的电影。 但能够制作一部好莱坞水准的电影，并不意味着能够获得一家好莱坞电影公司的商业回报。 过去两年，AI正在降低各行各业的生产门槛，也在降低创业门槛。然而，当所有人都拥有相似的生产能力，商业竞争并不会因此变得容易。 12月10日，2027 WAIC HONG KONG全球启新盛会现场，Hoffman谈到了AI时代的两个商业命题：当内容生产不再稀缺，谁能够获得用户的注意力？当所有创业者都能调用先进的AI模型，一家公司的竞争壁垒又是什么？ 这两个问题分别指向AI时代依然稀缺的两种商业资源：分发渠道与创新能力。 AI让供给 爆发，但分发渠道仍在少数人手里 “在AI时代，最擅长讲故事的人才会获胜。”",
+      "summaryOriginal": "（本文作者为 出海参考，钛媒体经授权发布） Steve Hoffman曾在电影学院学习，过去他很难想象自己能够独立制作一部好莱坞水准的电影。演员、设备、特效以及动辄上千万美元的制作成本，限制了普通电影创作者的想象力。 如今，AI正在打破这些限制。在这位硅谷创业孵化器Founders Space创始人看来，一个人、一家一人公司（One Person Company，简称OPC），已经有可能以极低的成本制作出过去需要好莱坞投入上千万美元才能制作的电影。 但能够制作一部好莱坞水准的电影，并不意味着能够获得一家好莱坞电影公司的商业回报。 过去两年，AI正在降低各行各业的生产门槛，也在降低创业门槛。然而，当所有人都拥有相似的生产能力，商业竞争并不会因此变得容易。 12月10日，2027 WAIC HONG KONG全球启新盛会现场，Hoffman谈到了AI时代的两个商业命题：当内容生产不再稀缺，谁能够获得用户的注意力？当所有创业者都能调用先进的AI模型，一家公司的竞争壁垒又是什么？ 这两个问题分别指向AI时代依然稀缺的两种商业资源：分发渠道与创新能力。 AI让供给 爆发，但分发渠道仍在少数人手里",
       "titleZh": "当AI不再稀缺，什么才是最值钱的资源？",
-      "summaryZh": "Steve Hoffman曾在电影学院学习，过去他很难想象自己能够独立制作一部好莱坞水准的电影。演员、设备、特效以及动辄上千万美元的制作成本，限制了普通电影创作者的想象力。 如今，AI正在打破这些限制。在这位硅谷创业孵化器Founders Space创始人看来，一个人、一家一人公司（One Person Company，简称OPC），已经有可能以极低的成本制作出过去需要好莱坞投入上千万美元才能制作的电影。 但能够制作一部好莱坞水准的电影，并不意味着能够获得一家好莱坞电影公司的商业回报。 过去两年，AI正在降低各行各业的生产门槛，也在降低创业门槛。然而，当所有人都拥有相似的生产能力，商业竞争并不会因此变得容易。 12月10日，2027 WAIC HONG KONG全球启新盛会现场，Hoffman谈到了AI时代的两个商业命题：当内容生产不再稀缺，谁能够获得用户的注意力？当所有创业者都能调用先进的AI模型，一家公司的竞争壁垒又是什么？ 这两个问题分别指向AI时代依然稀缺的两种商业资源：分发渠道与创新能力。 AI让供给 爆发，但分发渠道仍在少数人手里 “在AI时代，最擅长讲故事的人才会获胜。”",
+      "summaryZh": "（本文作者为 出海参考，钛媒体经授权发布） Steve Hoffman曾在电影学院学习，过去他很难想象自己能够独立制作一部好莱坞水准的电影。演员、设备、特效以及动辄上千万美元的制作成本，限制了普通电影创作者的想象力。 如今，AI正在打破这些限制。在这位硅谷创业孵化器Founders Space创始人看来，一个人、一家一人公司（One Person Company，简称OPC），已经有可能以极低的成本制作出过去需要好莱坞投入上千万美元才能制作的电影。 但能够制作一部好莱坞水准的电影，并不意味着能够获得一家好莱坞电影公司的商业回报。 过去两年，AI正在降低各行各业的生产门槛，也在降低创业门槛。然而，当所有人都拥有相似的生产能力，商业竞争并不会因此变得容易。 12月10日，2027 WAIC HONG KONG全球启新盛会现场，Hoffman谈到了AI时代的两个商业命题：当内容生产不再稀缺，谁能够获得用户的注意力？当所有创业者都能调用先进的AI模型，一家公司的竞争壁垒又是什么？ 这两个问题分别指向AI时代依然稀缺的两种商业资源：分发渠道与创新能力。 AI让供给 爆发，但分发渠道仍在少数人手里",
       "translated": true,
       "url": "https://www.tmtpost.com/8247069.html",
       "sourceId": "tmtpost",
@@ -383,12 +452,12 @@
       "publishedAt": "2026-12-20T10:13:04.000Z",
       "author": "出海参考",
       "tags": [
-        "news",
+        "launch",
         "出海参考",
         "出海",
         "2027 WAIC HONG KONG 全球启新盛会"
       ],
-      "category": "news",
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -555,9 +624,9 @@
     {
       "id": "d4ab88b1670f6d6e96",
       "titleOriginal": "价值判断： 涨停板的机会与风险 （12月18日）｜上市公司观察",
-      "summaryOriginal": "作者 | Barrons巴伦 一、市场概览 12月18日，A股三大指数全天震荡下行、涨跌不一。上证指数涨0.10%报3619.74点，深证成指跌0.84%报10722.55点，创业板指跌1.19%报2338.39点。沪深两市成交额约1.35万亿元，较前一交易日缩量约48亿元。全市场超1600只个股上涨，全天57只涨停、22只跌停。 盘面上海南自贸区、旅游及酒店、免税店、机场航运、港口航运涨幅居前，AIPC、元件、自动化设备、CPO、人形机器人、电机跌幅居前，光通信板块高开低走、全天收跌。消息面上光大证券研报称光纤光缆需求由通信刚需升级为算力刚需；汇源通信早盘涨停走出3连板，但公司前夜已澄清无空芯光纤等产能。国家原子能机构等十三部门印发核技术应用产业发展指导意见，可控核聚变概念活跃，海陆重工早盘涨停。本期4只标的：海陆重工首板涨停、处低估一端，按济安定价折价46.44%；汇源通信3连板、茂硕电源与太极股份2连板均处高估一端，分别溢价131.59%、63.01%与59.47%。 二、动态价值判断依据 本文的价值判断依据是济安金信提供的最新动态济安定价。 技术来源于中国人民大学金融信息中心与",
+      "summaryOriginal": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 作者 | Barrons巴伦 一、市场概览 12月18日，A股三大指数全天震荡下行、涨跌不一。上证指数涨0.10%报3619.74点，深证成指跌0.84%报10722.55点，创业板指跌1.19%报2338.39点。沪深两市成交额约1.35万亿元，较前一交易日缩量约48亿元。全市场超1600只个股上涨，全天57只涨停、22只跌停。 盘面上海南自贸区、旅游及酒店、免税店、机场航运、港口航运涨幅居前，AIPC、元件、自动化设备、CPO、人形机器人、电机跌幅居前，光通信板块高开低走、全天收跌。消息面上光大证券研报称光纤光缆需求由通信刚需升级为算力刚需；汇源通信早盘涨停走出3连板，但公司前夜已澄清无空芯光纤等产能。国家原子能机构等十三部门印发核技术应用产业发展指导意见，可控核聚变概念活跃，海陆重工早盘涨停。本期4只标的：海陆重工首板涨停、处低估一端，按济安定价折价46.44%；汇源通信3连板、茂硕电源与太极股份2连板均处高估一端，分别溢价131.59%、63.01%与59.47%。 二、动态价值判断依据 本文的价值判断依据是济安金信提供的最",
       "titleZh": "价值判断： 涨停板的机会与风险 （12月18日）｜上市公司观察",
-      "summaryZh": "作者 | Barrons巴伦 一、市场概览 12月18日，A股三大指数全天震荡下行、涨跌不一。上证指数涨0.10%报3619.74点，深证成指跌0.84%报10722.55点，创业板指跌1.19%报2338.39点。沪深两市成交额约1.35万亿元，较前一交易日缩量约48亿元。全市场超1600只个股上涨，全天57只涨停、22只跌停。 盘面上海南自贸区、旅游及酒店、免税店、机场航运、港口航运涨幅居前，AIPC、元件、自动化设备、CPO、人形机器人、电机跌幅居前，光通信板块高开低走、全天收跌。消息面上光大证券研报称光纤光缆需求由通信刚需升级为算力刚需；汇源通信早盘涨停走出3连板，但公司前夜已澄清无空芯光纤等产能。国家原子能机构等十三部门印发核技术应用产业发展指导意见，可控核聚变概念活跃，海陆重工早盘涨停。本期4只标的：海陆重工首板涨停、处低估一端，按济安定价折价46.44%；汇源通信3连板、茂硕电源与太极股份2连板均处高估一端，分别溢价131.59%、63.01%与59.47%。 二、动态价值判断依据 本文的价值判断依据是济安金信提供的最新动态济安定价。 技术来源于中国人民大学金融信息中心与",
+      "summaryZh": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 作者 | Barrons巴伦 一、市场概览 12月18日，A股三大指数全天震荡下行、涨跌不一。上证指数涨0.10%报3619.74点，深证成指跌0.84%报10722.55点，创业板指跌1.19%报2338.39点。沪深两市成交额约1.35万亿元，较前一交易日缩量约48亿元。全市场超1600只个股上涨，全天57只涨停、22只跌停。 盘面上海南自贸区、旅游及酒店、免税店、机场航运、港口航运涨幅居前，AIPC、元件、自动化设备、CPO、人形机器人、电机跌幅居前，光通信板块高开低走、全天收跌。消息面上光大证券研报称光纤光缆需求由通信刚需升级为算力刚需；汇源通信早盘涨停走出3连板，但公司前夜已澄清无空芯光纤等产能。国家原子能机构等十三部门印发核技术应用产业发展指导意见，可控核聚变概念活跃，海陆重工早盘涨停。本期4只标的：海陆重工首板涨停、处低估一端，按济安定价折价46.44%；汇源通信3连板、茂硕电源与太极股份2连板均处高估一端，分别溢价131.59%、63.01%与59.47%。 二、动态价值判断依据 本文的价值判断依据是济安金信提供的最",
       "translated": true,
       "url": "https://www.tmtpost.com/8246934.html",
       "sourceId": "tmtpost",
@@ -568,9 +637,9 @@
       "publishedAt": "2026-12-20T05:40:34.000Z",
       "author": "Barrons巴伦",
       "tags": [
-        "news"
+        "launch"
       ],
-      "category": "news",
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -598,9 +667,9 @@
     {
       "id": "f6a5393d3677bd708c",
       "titleOriginal": "卖算力的地平线，开始反思算力崇拜了",
-      "summaryOriginal": "在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并未回避地平线过去在算力宣传方面的做法。 按照他",
+      "summaryOriginal": "（本文作者为 花卷不塞车，钛媒体经授权发布） 在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并",
       "titleZh": "卖算力的地平线，开始反思算力崇拜了",
-      "summaryZh": "在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并未回避地平线过去在算力宣传方面的做法。 按照他",
+      "summaryZh": "（本文作者为 花卷不塞车，钛媒体经授权发布） 在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并",
       "translated": true,
       "url": "https://www.tmtpost.com/8246814.html",
       "sourceId": "tmtpost",
@@ -611,13 +680,13 @@
       "publishedAt": "2026-12-20T03:15:42.000Z",
       "author": "花卷不塞车",
       "tags": [
-        "news",
+        "launch",
         "钛度车库",
         "自动驾驶",
         "芯片",
         "AI智驾"
       ],
-      "category": "news",
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -647,9 +716,9 @@
     {
       "id": "2c4163f031768a07de",
       "titleOriginal": "Edge AI Daily 早报（12月20日）",
-      "summaryOriginal": "硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、选址与合同条款重估，全球AI算力市场沿技术来源与合规体系分层。",
+      "summaryOriginal": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、",
       "titleZh": "Edge AI Daily 早报（12月20日）",
-      "summaryZh": "硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、选址与合同条款重估，全球AI算力市场沿技术来源与合规体系分层。",
+      "summaryZh": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、",
       "translated": true,
       "url": "https://www.tmtpost.com/8246828.html",
       "sourceId": "tmtpost",
@@ -11500,76 +11569,6 @@
       ],
       "category": "guide",
       "readingMinutes": 2
-    },
-    {
-      "id": "785a1b094bde252596",
-      "titleOriginal": "被丈母娘疯抢的AI从业者，为什么开始不受大厂待见了？",
-      "summaryOriginal": "（本文作者为 锌刻度，钛媒体经授权发布） 文 | 锌刻度，作者 | 孟会缘，编辑 | 黎文婕 一个字节Seed的实习生，去年日薪8000元，折合月薪17万。今年，某知名基模初创为同一套配置（奥赛金牌、清北背景、顶会论文），开出的实习日薪是250元。 猎头圈的说法是“offer通胀得太快了”，而凤凰网科技的报道给出了一个更精确的答案：全国真正站在大模型最核心研发位置上的人，加起来不超过200人。这200个席位早已被行业元老和最顶尖实验室的“嫡系”毕业生占满，清北天才在门外徘徊。 与此同时，相亲角里的丈母娘还在疯狂争抢“AI人”做女婿。湾区婚介把OpenAI和Anthropic的员工排进“第一梯队”，合肥“王婆说媒”现场一个男生只报“我在长鑫存储”就引来尖叫。 一边是丈母娘在相亲角为一个“AI身份”竞价，另一边却是大厂纷纷进行HC收缩。这两件事，指向的是同一个被“AI人=高薪”的叙事遮蔽的事实：AI行业本身正在经历一场剧烈的“K型分化”，而就业市场对“AI人才”的定价逻辑，已然从“身份溢价”转向“席位溢价”。 拿到大结果的只有一小撮人 若是只看表面数字，AI薪资仍在爬升，相关从业者确实配得",
-      "titleZh": "被丈母娘疯抢的AI从业者，为什么开始不受大厂待见了？",
-      "summaryZh": "（本文作者为 锌刻度，钛媒体经授权发布） 文 | 锌刻度，作者 | 孟会缘，编辑 | 黎文婕 一个字节Seed的实习生，去年日薪8000元，折合月薪17万。今年，某知名基模初创为同一套配置（奥赛金牌、清北背景、顶会论文），开出的实习日薪是250元。 猎头圈的说法是“offer通胀得太快了”，而凤凰网科技的报道给出了一个更精确的答案：全国真正站在大模型最核心研发位置上的人，加起来不超过200人。这200个席位早已被行业元老和最顶尖实验室的“嫡系”毕业生占满，清北天才在门外徘徊。 与此同时，相亲角里的丈母娘还在疯狂争抢“AI人”做女婿。湾区婚介把OpenAI和Anthropic的员工排进“第一梯队”，合肥“王婆说媒”现场一个男生只报“我在长鑫存储”就引来尖叫。 一边是丈母娘在相亲角为一个“AI身份”竞价，另一边却是大厂纷纷进行HC收缩。这两件事，指向的是同一个被“AI人=高薪”的叙事遮蔽的事实：AI行业本身正在经历一场剧烈的“K型分化”，而就业市场对“AI人才”的定价逻辑，已然从“身份溢价”转向“席位溢价”。 拿到大结果的只有一小撮人 若是只看表面数字，AI薪资仍在爬升，相关从业者确实配得",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238373.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T02:48:20.000Z",
-      "author": "锌刻度",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "bbcc7a3b2793fd4873",
-      "titleOriginal": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
-      "summaryOriginal": "Cloudflare has released Clef 2 , the second generation of its open-weight decision models. The Cloudflare Clef 2 decision model is live on Workers AI as @cf/cloudflare/clef-2 . It ships under Apache 2.0 with weights on Hugging Face . Developers get typed answers their code can branch on, with better accuracy than the first Clef. You can check the deployment options and specs here through our GPULeaderboard.com chrome extension . TL;DR Size: 57B total parameters per the Hugging Face listing ; act",
-      "titleZh": "Cloudflare 在 Workers AI 上发布了开放权重决策模型 Clef 2",
-      "summaryZh": "Cloudflare 推出了 Clef 2 ，这是其第二代开放权重决策模型。Cloudflare Clef 2 决策模型已在 Workers AI 上上线，名称为 @cf/cloudflare/clef-2 。它在 Apache 2.0 下发布，权重托管在 Hugging Face 上。开发人员可以获得其代码可以分支的类型化答案，其准确性比第一代 Clef 更高。您可以通过我们的 GPULeaderboard.com Chrome 扩展程序在此处查看部署选项和规格。TL;DR 大小：根据 Hugging Face 的列表，总参数量为 570 亿；行为",
-      "translated": true,
-      "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
-      "sourceId": "marktechpost",
-      "sourceName": "MarkTechPost",
-      "sourceSite": "https://www.marktechpost.com/",
-      "sourceColor": "#9a6b00",
-      "lang": "en",
-      "publishedAt": "2026-12-13T02:41:28.000Z",
-      "author": "Asif Razzaq",
-      "tags": [
-        "research",
-        "Agentic AI",
-        "AI Infrastructure",
-        "AI Shorts",
-        "Applications"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "be742873b2c6a530af",
-      "titleOriginal": "AI没有攻破公钥密码，后量子迁移却提前了",
-      "summaryOriginal": "作者 | 硅谷Tech news，编辑 | 碳基001 十二月的第一周，密码学领域接连发生的事情，让一件原本属于技术圈内部议题的工作，突然进入政策制定者、企业采购部门和安全团队的共同视野。 12月2日，美国国家安全局罕见地公开发出公告，敦促国家安全系统的所有者、运营者和供应商加快向后量子密码迁移。同一天，九家科技公司联合表态；紧接着，英国媒体披露，触发这轮警示的，是OpenAI与Anthropic在密码学上的新发现。两家公司随后把自身的迁移完成时间提前到2027年上半年。 外界很容易把这组消息读成又一个“AI攻破加密”的惊悚故事。这种理解偏离了事实。两家公司反复强调，这些弱点源于底层数学原理，长期存在，既不构成即时威胁，也没有动摇美国国家标准与技术研究院（NIST）确定的后量子标准。 真正值得留意的， 不是某个算法在这一周被破解，而是发现弱点这件事本身，正在被AI改变。 这场变化的影响不会停留在实验室。它把密码学从关于未来量子计算机的远期议题，变成每家依赖加密保护数据的机构都要面对的成本、采购和责任问题。理解这一点，需要先把事件理清楚。 一周之内 把散落在一周内的信息按时间排开，事件的",
-      "titleZh": "AI没有攻破公钥密码，后量子迁移却提前了",
-      "summaryZh": "作者 | 硅谷Tech news，编辑 | 碳基001 十二月的第一周，密码学领域接连发生的事情，让一件原本属于技术圈内部议题的工作，突然进入政策制定者、企业采购部门和安全团队的共同视野。 12月2日，美国国家安全局罕见地公开发出公告，敦促国家安全系统的所有者、运营者和供应商加快向后量子密码迁移。同一天，九家科技公司联合表态；紧接着，英国媒体披露，触发这轮警示的，是OpenAI与Anthropic在密码学上的新发现。两家公司随后把自身的迁移完成时间提前到2027年上半年。 外界很容易把这组消息读成又一个“AI攻破加密”的惊悚故事。这种理解偏离了事实。两家公司反复强调，这些弱点源于底层数学原理，长期存在，既不构成即时威胁，也没有动摇美国国家标准与技术研究院（NIST）确定的后量子标准。 真正值得留意的， 不是某个算法在这一周被破解，而是发现弱点这件事本身，正在被AI改变。 这场变化的影响不会停留在实验室。它把密码学从关于未来量子计算机的远期议题，变成每家依赖加密保护数据的机构都要面对的成本、采购和责任问题。理解这一点，需要先把事件理清楚。 一周之内 把散落在一周内的信息按时间排开，事件的",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238095.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T02:31:50.000Z",
-      "author": "硅谷Tech news",
-      "tags": [
-        "research",
-        "主编精选文章",
-        "AGI",
-        "大模型"
-      ],
-      "category": "research",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11595,7 +11594,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 59
+      "count": 61
     },
     {
       "id": "theverge",
@@ -11635,7 +11634,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 28
+      "count": 27
     },
     {
       "id": "simonwillison",
@@ -11643,7 +11642,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 28
+      "count": 29
     },
     {
       "id": "oneusefulthing",
@@ -11683,7 +11682,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 94
+      "count": 92
     },
     {
       "id": "infoq",
@@ -11697,7 +11696,7 @@
   "stats": {
     "total": 500,
     "guides": 52,
-    "translated": 226,
+    "translated": 228,
     "sources": 14
   }
 }

@@ -3233,5 +3233,13 @@
   "472aa51069a77b626d90db76": "CANOS-PST 和 CANOS-Switch 可帮助电网运营商在毫秒级的时间内缓解电网拥堵。",
   "b032db1d8ef8e8bb275da806": "针对真实音频的准确、稳健的转录",
   "8061c6d21b753cc9a0f49653": "AlphaFold Kinome：绘制细胞内部线路图",
-  "253c479e5004c1f1de57b669": "AlphaFold Kinome利用3D蛋白质结构来绘制细胞如何在六个物种之间传递信号。"
+  "253c479e5004c1f1de57b669": "AlphaFold Kinome利用3D蛋白质结构来绘制细胞如何在六个物种之间传递信号。",
+  "6957bb88eec0e9a41d95dd19": "Web 组件（Datasette 圣诞倒数第 20 天）",
+  "47f10cc4b06e7822f6c6d604": "<datasette-lite> Web 组件（Datasette 圣诞倒数第 20 天）Datasette Lite 使用 Pyodide 和 WebAssembly 完全在您的 Web 浏览器中运行 Datasette——请观看此前的视频，进一步了解其工作原理。直到最近，在您自己的网站上自托管 Datasette Lite 一直是一个没有文档记录且复杂的过程。我刚刚发布了一个datasette-lite npm包，它将Datasette Lite转变为一个可重用的Web组件——您可以使用npm安装它，也可以直接从CDN加载它。新的Dataset",
+  "9608470436f26d0dbaa4d831": "《沙丘》导演表示“电影中没有人工智能",
+  "1fcfa866f96dbe7bac2b5cb6": "如果它取代了人类的创造力，那就有问题了。",
+  "71ce570b2be95d1d2d4ff244": "美国参议院通过新的芯片出口管制法案",
+  "6a4539703e43af546670eb1f": "众议院可能会在周一审议该法案。",
+  "444571ec4160ed2973211ffe": "[AINews] Nano Banana 3：可编辑性就是您所需要的一切",
+  "1d80f61746667fc6d01a195b": "对于Adobe来说，现在是个艰难的时期。首先，数以百万计的人为 Photoshop 的一个粗制滥造的克隆版欢呼。现在，图像生成模型正在推出可编辑图层，其所需的技能或用户界面并不比简单的聊天多：Google DeepMind 今天发布的 Nano Banana 3 问世不到一天，就已经成为其有史以来第二受欢迎的产品发布，仅次于 Argon ：在 X 上查看帖子 ↗ 当然，说到模型，每个优秀的竞争对手也是优秀的合作伙伴——Adobe 也是 Google 的发布合作伙伴之一，与 Figma 一样。"
 }
