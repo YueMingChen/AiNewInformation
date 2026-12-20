@@ -1,6 +1,145 @@
 {
-  "generatedAt": "2026-12-19T23:10:44.104Z",
+  "generatedAt": "2026-12-20T05:17:17.076Z",
   "articles": [
+    {
+      "id": "7c030769541ccddb57",
+      "titleOriginal": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "summaryOriginal": "",
+      "titleZh": "e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T10:00:00.000Z",
+      "author": "作者：Daniel Curtis",
+      "tags": [
+        "news",
+        "Coding"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a39a98dc482a4629d7",
+      "titleOriginal": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？",
+      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文｜字母AI，作者｜袁心玥，编辑｜王靖 GPT越来越聪明、也越来越有“眼力见”了。 丹妮尔（Danielle）是一位盲人，每次化妆之前，她都要先把自己想尝试的妆容研究个透。不过，有一样东西，她一直不太敢碰——眼影盘。 最近，在AI的实时指导下，她尝试了一组此前从未尝试过的眼影配色，给自己画了一个淡淡的烟熏妆。在她化妆的过程中，AI会告诉她应该在哪些地方轻轻扫上一点眼影，甚至还帮她确认了两边的眼妆是否对称。 “以前还没有哪个模型的反应速度快到能做到这一点。”丹妮尔在反馈中写道。 丹妮尔是视觉辅助应用Be My Eyes的一名用户。 这一次，为她提供实时视觉辅助的，正是OpenAI最新发布的全双工语音大模型GPT-Live-1.2。 北京时间12月19日凌晨，OpenAI正式发布GPT-Live-1.2。据OpenAI介绍，这是其迄今为止最智能、声音最自然的语音模型，也是GPT-Live系列中首款原生支持全双工视频的模型。 简单来说，现在的ChatGPT可以一心三用，边听、边看、边说，甚至能够根据眼前发生的事情，主动判断什么时候应该开口。 比如，",
+      "titleZh": "连盲人都能跟着画眼影了，GPT-Live-1.2到底强在哪？",
+      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文｜字母AI，作者｜袁心玥，编辑｜王靖 GPT越来越聪明、也越来越有“眼力见”了。 丹妮尔（Danielle）是一位盲人，每次化妆之前，她都要先把自己想尝试的妆容研究个透。不过，有一样东西，她一直不太敢碰——眼影盘。 最近，在AI的实时指导下，她尝试了一组此前从未尝试过的眼影配色，给自己画了一个淡淡的烟熏妆。在她化妆的过程中，AI会告诉她应该在哪些地方轻轻扫上一点眼影，甚至还帮她确认了两边的眼妆是否对称。 “以前还没有哪个模型的反应速度快到能做到这一点。”丹妮尔在反馈中写道。 丹妮尔是视觉辅助应用Be My Eyes的一名用户。 这一次，为她提供实时视觉辅助的，正是OpenAI最新发布的全双工语音大模型GPT-Live-1.2。 北京时间12月19日凌晨，OpenAI正式发布GPT-Live-1.2。据OpenAI介绍，这是其迄今为止最智能、声音最自然的语音模型，也是GPT-Live系列中首款原生支持全双工视频的模型。 简单来说，现在的ChatGPT可以一心三用，边听、边看、边说，甚至能够根据眼前发生的事情，主动判断什么时候应该开口。 比如，",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246629.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T03:39:18.000Z",
+      "author": "字母AI",
+      "tags": [
+        "research",
+        "投稿"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "f6a5393d3677bd708c",
+      "titleOriginal": "卖算力的地平线，开始反思算力崇拜了",
+      "summaryOriginal": "在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并未回避地平线过去在算力宣传方面的做法。 按照他",
+      "titleZh": "卖算力的地平线，开始反思算力崇拜了",
+      "summaryZh": "在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。 12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。 “从地平线角度，我们是一家芯片公司，卖的是算力，重建信任的第一步，是让算力营销回归真实。”余凯表示。 过去几年，算力几乎成为衡量一辆汽车智能化水平最直观的参数。随着高阶辅助驾驶逐渐普及，车企对芯片数量、算力规模的宣传，也从高端车型一路延伸至十万元级市场。 地平线既是这场算力竞赛的参与者，也是受益者。 如今，这家累计交付超过1700万套车规级芯片方案的中国企业，开始尝试推动竞争规则发生变化。 颇具意味的是，就在同一场大会上，地平线公布了面向L4级自动驾驶的下一代旗舰计算平台征程7P，并计划进一步扩大智能驾驶大模型的参数规模。 在余凯看来，智能驾驶行业对算力的营销已经有些过度，但技术本身对算力的需求，距离饱和还相当遥远。 算力这笔账，越来越难算 在当天的演讲中，余凯并未回避地平线过去在算力宣传方面的做法。 按照他",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246814.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T03:15:42.000Z",
+      "author": "花卷不塞车",
+      "tags": [
+        "news",
+        "钛度车库",
+        "自动驾驶",
+        "芯片",
+        "AI智驾"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "2c646a10d4db9584fa",
+      "titleOriginal": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+      "summaryOriginal": "人类数学界难以攀登的七座高峰，如今正逐渐迎来了一位势头惊人的挑战者：AI。 就在刚刚，OpenAI CEO Sam Altman 在 X 上公布了一项新的数学研究成果：OpenAI 宣布证明了有理数域上所有椭圆曲线的 BSD 秩猜想。 这是一道困扰数学界超过 60 年的数学难题。与之一起公布的，是一篇长达 896 页的数学论文，作者署名为 OpenAI。 图｜ https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture 今年以来，AI 已经在多道千禧年数学难题上取得了重要研究进展。 2000 年，克雷数学研究所公布了七道「千禧年大奖难题」，每道题悬赏 100 万美元。此后的二十多年里，只有俄罗斯数学家佩雷尔曼证明的庞加莱猜想得到正式认可。 但今年以来，情况正在发生变化。 9 月 8 日，OpenAI 公布了纳维斯托克斯方程存在性与光滑性问题的证明，指出在平滑外力作用下，描述三维流体运动的方程可以在有限时间内产生奇点。 10 月 6 日，OpenAI 宣布证明了具有复乘结构的阿贝尔簇的有理霍奇猜想",
+      "titleZh": "OpenAI 宣称攻克 BSD 秩猜想，千禧年难题快被 AI 包圆了",
+      "summaryZh": "人类数学界难以攀登的七座高峰，如今正逐渐迎来了一位势头惊人的挑战者：AI。 就在刚刚，OpenAI CEO Sam Altman 在 X 上公布了一项新的数学研究成果：OpenAI 宣布证明了有理数域上所有椭圆曲线的 BSD 秩猜想。 这是一道困扰数学界超过 60 年的数学难题。与之一起公布的，是一篇长达 896 页的数学论文，作者署名为 OpenAI。 图｜ https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture 今年以来，AI 已经在多道千禧年数学难题上取得了重要研究进展。 2000 年，克雷数学研究所公布了七道「千禧年大奖难题」，每道题悬赏 100 万美元。此后的二十多年里，只有俄罗斯数学家佩雷尔曼证明的庞加莱猜想得到正式认可。 但今年以来，情况正在发生变化。 9 月 8 日，OpenAI 公布了纳维斯托克斯方程存在性与光滑性问题的证明，指出在平滑外力作用下，描述三维流体运动的方程可以在有限时间内产生奇点。 10 月 6 日，OpenAI 宣布证明了具有复乘结构的阿贝尔簇的有理霍奇猜想",
+      "translated": true,
+      "url": "https://www.ifanr.com/1702743",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T03:11:08.000Z",
+      "author": "山宗",
+      "tags": [
+        "research",
+        "公司",
+        "AI",
+        "ChatGPT"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "2c4163f031768a07de",
+      "titleOriginal": "Edge AI Daily 早报（12月20日）",
+      "summaryOriginal": "硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、选址与合同条款重估，全球AI算力市场沿技术来源与合规体系分层。",
+      "titleZh": "Edge AI Daily 早报（12月20日）",
+      "summaryZh": "硅谷前沿： 一、美国芯片管制开始追踪算力使用 1.美国商务部工业与安全局（BIS）于2026年11月19日发布并即时生效《Addressing Remote Access to Advanced Semiconductors》临时最终规则，首次把先进算力的“远程访问”纳入出口管制，针对第三国数据中心向总部位于Country Group D:5或澳门的企业提供达门槛远程算力的场景，新增许可与客户尽职调查要求，监管对象从“芯片运往哪里”延伸到“谁在何处远程使用”。 2.规则同步新增对印尼、马来西亚、新加坡、泰国、巴西五国先进芯片出口的许可要求，并正式撤销拜登时期“AI扩散规则”；过渡安排上，截至2026年11月19日已提供且规模超1200万aggregate TPP的既有服务可在2027年2月17日前向BIS申请授权，此后新增的受覆盖远程访问无同等宽限期。 3.合规重心由“交货前检查”转向“运行中监测”（客户身份、最终用途、资源隔离、日志留痕），大型云厂商与中小托管商出现能力分层；算力供给瓶颈或从芯片转向许可证，资产可用率分化、选址与合同条款重估，全球AI算力市场沿技术来源与合规体系分层。",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246828.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T01:11:10.000Z",
+      "author": "Edge AI Daily",
+      "tags": [
+        "launch",
+        "AGI",
+        "大模型"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "0aef20c228a3368a18",
+      "titleOriginal": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "summaryOriginal": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+      "titleZh": "datasette.io（以及 Datasette 圣诞倒数日历）是如何在 Datasette 的基础上构建的（圣诞倒数第 19 天）",
+      "summaryZh": "datasette.io（以及Datasette圣诞倒数日历）是如何在Datasette的基础上构建的（圣诞倒数第19天）深入了解datasette.io是如何在Datasette的基础上运行的、新的圣诞倒数日历是如何运作的，以及如何使用MacWhisper和Claude Code构建视频字幕页面。另请参阅“Baked Data”架构模式和GitHub上的simonw/datasette.io仓库。标签：youtube、datasette、baked-data",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-19T23:56:01.000Z",
+      "author": "",
+      "tags": [
+        "news",
+        "Video",
+        "Coding"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "bbc5bb7a87e2b81ad2",
       "titleOriginal": "Quoting Maciej Cegłowski",
@@ -648,7 +787,8 @@
       "publishedAt": "2026-12-19T09:20:11.000Z",
       "author": "光锥智能",
       "tags": [
-        "launch"
+        "launch",
+        "主编精选文章"
       ],
       "category": "launch",
       "readingMinutes": 2
@@ -8551,9 +8691,9 @@
       "id": "365b5631931128cb66",
       "titleOriginal": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
       "summaryOriginal": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14) Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" ( PR here ), which adds a UI to Datasette for refactoring a denormalized table by extracting one or several columns into a separate foreign key relationship table. I'm evolving Datasette to add more features for cleaning data. This one is a UI over the sqlite-utils extract mechanism, which is becoming a bit of a tr",
-      "titleZh": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "使用“提取列”重构 Datasette 中的表（Datasette 圣诞倒数第 14 天）",
+      "summaryZh": "使用“提取列”重构 Datasette 中的表（Datasette 圣诞倒数第 14 天）今天的演示是一个我刚刚完成但尚未在 alpha 版本中发布的功能——“提取列”（ PR 在此 ），它为 Datasette 添加了一个 UI，用于通过将一列或多列提取到单独的外键关系表中来重构反规范化表。我正在改进Datasette，以添加更多用于清理数据的功能。这个功能是基于sqlite-utils提取机制的UI，它正在成为一种……",
+      "translated": true,
       "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
       "sourceId": "simonwillison",
       "sourceName": "Simon Willison",
@@ -8572,9 +8712,9 @@
       "id": "028845f087578b5c2f",
       "titleOriginal": "Quoting Sarah Drasner",
       "summaryOriginal": "AI has changed things : it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...] You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edge compute, multi-client shared logic, or sandboxes for agent-generated code, the math on WASM has changed. Worth a fresh look if you wrote it off a couple years ago. — Sarah Drasner , Recalculating How We U",
-      "titleZh": "Quoting Sarah Drasner",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "引用莎拉·德拉斯纳（Sarah Drasner）的话",
+      "summaryZh": "人工智能改变了一切：它消解了许多工具链和FFI/绑定方面的摩擦，这些摩擦曾让团队望而却步，不敢将WASM作为目标，同时又催生了对快速、便携式沙盒的巨大新需求。[...] 您不再需要一个像谷歌那样庞大的平台团队来关注这些问题。如果您正在构建插件系统、边缘计算、多客户端共享逻辑或用于代理生成代码的沙盒，那么WASM的数学原理已经发生了变化。如果您几年前放弃了WASM，不妨重新审视一下。— Sarah Drasner，《重新审视我们的使用方式》",
+      "translated": true,
       "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
       "sourceId": "simonwillison",
       "sourceName": "Simon Willison",
@@ -8665,9 +8805,9 @@
       "id": "596894ac2d3e333ef0",
       "titleOriginal": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "summaryOriginal": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "titleZh": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "OpenAI和北美防空联合司令部为“北美防空联合司令部追踪圣诞老人”带来更多节日惊喜",
+      "summaryZh": "在节日工坊中探索 OpenAI 和 NORAD 的三项节日活动。为小精灵打扮，设计您自己的玩具，或者为经典节日故事增添您自己的创意。",
+      "translated": true,
       "url": "https://openai.com/index/norad-tracks-santa-2026",
       "sourceId": "openai",
       "sourceName": "OpenAI",
@@ -8918,9 +9058,9 @@
       "id": "f87c9385f8d3d05885",
       "titleOriginal": "We might be easier to clone than we think",
       "summaryOriginal": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here . In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was asking him all about his experience getting paid to train an AI clone of himself. The company paying Michel to do so is a startup called Brox, which has brought on more than a thousand",
-      "titleZh": "We might be easier to clone than we think",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "克隆我们可能比我们想象的要容易",
+      "summaryZh": "这篇文章最初刊登在我们的每周人工智能通讯《The Algorithm》上。如需第一时间在收件箱中收到此类报道，请在此处订阅。10月，我与半退休的肾脏病专家（即专门研究肾脏的医生）布莱恩·米歇尔（Brian Michel）在他位于新泽西州的家中进行了一次愉快而又令人不安的通话。我向他详细询问了自己被付费训练自己的人工智能克隆体的经历。向Michel支付报酬的公司是一家名为Brox的初创企业，该公司已经吸引了1000多名",
+      "translated": true,
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "sourceId": "mittr",
       "sourceName": "MIT Technology Review",
@@ -8943,9 +9083,9 @@
       "id": "250fe17bbcbb989ed0",
       "titleOriginal": "Meet Skydive",
       "summaryOriginal": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "titleZh": "Meet Skydive",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "认识 Skydive",
+      "summaryZh": "Skydive 让 ChatGPT 能够实时查看和操作您的 Mac。向它提供文字或语音指令，并在它工作时进行引导。",
+      "translated": true,
       "url": "https://openai.com/index/meet-skydive",
       "sourceId": "openai",
       "sourceName": "OpenAI",
@@ -8965,9 +9105,9 @@
       "id": "6b47347d51fbf3ad47",
       "titleOriginal": "Is insurance the answer?",
       "summaryOriginal": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "titleZh": "Is insurance the answer?",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "保险是答案吗？",
+      "summaryZh": "Dean Ball探讨了保险公司如何利用独立评估来为研究实验室内部的前沿人工智能代理失控风险定价。",
+      "translated": true,
       "url": "https://openai.com/index/is-insurance-the-answer",
       "sourceId": "openai",
       "sourceName": "OpenAI",
@@ -9400,9 +9540,9 @@
       "id": "763f7b94f11864e557",
       "titleOriginal": "Preserving human understanding in the age of superintelligence",
       "summaryOriginal": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "titleZh": "Preserving human understanding in the age of superintelligence",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "在超智能时代保留人类的理解力",
+      "summaryZh": "OpenAI概述了其计划如何使人工智能研究始终在人类的指导下进行，以及为什么它不会追求完全的递归自我改进。",
+      "translated": true,
       "url": "https://openai.com/index/preserving-human-understanding",
       "sourceId": "openai",
       "sourceName": "OpenAI",
@@ -9964,9 +10104,9 @@
       "id": "b14c2b6f4293d59934",
       "titleOriginal": "How teams across MIXI build software with Codex",
       "summaryOriginal": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "titleZh": "How teams across MIXI build software with Codex",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "MIXI 各团队如何使用 Codex 构建软件",
+      "summaryZh": "MIXI 使用 Codex 测试手游，并在各个团队之间构建工具。一位从未编写过代码的员工用大约一周的时间将机器人连接到传感器上进行测试。",
+      "translated": true,
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "sourceId": "openai",
       "sourceName": "OpenAI",
@@ -9985,9 +10125,9 @@
       "id": "9c6dcac455d4dd972d",
       "titleOriginal": "At CodeRabbit, a designer turns ideas into software with Codex",
       "summaryOriginal": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "titleZh": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "在 CodeRabbit，设计师使用 Codex 将创意转化为软件",
+      "summaryZh": "从她的第一个拉取请求到客户喜爱的动画，Isabella Wang使用Codex将她的设计一路推进到生产阶段。",
+      "translated": true,
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
       "sourceId": "openai",
       "sourceName": "OpenAI",
@@ -10006,9 +10146,9 @@
       "id": "e7d1442e165695bf50",
       "titleOriginal": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "summaryOriginal": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "titleZh": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "Ollive AI 通过 Decisions API 和 Codex 让坐席始终处于受控状态",
+      "summaryZh": "Ollive AI 正在使用 Decisions API 为人工智能责任构建一个保险层，以标记潜在的违规行为，并使用 Codex 测试解决方案。",
+      "translated": true,
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
       "sourceId": "openai",
       "sourceName": "OpenAI",
@@ -11411,138 +11551,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "98eefba7427c670703",
-      "titleOriginal": "2026年，打工人给AI烧了多少钱？",
-      "summaryOriginal": "（本文作者为 定焦One，钛媒体经授权发布） 文 | 定焦One，作者 | 金玙璠、王汉星、雷晶、王璐、陈丹，编辑 | 王汉星 2026年即将结束，不少人的年度账单上，多了一项固定开支：AI。 今年6月，长期提供免费服务的豆包正式推出付费版本，最高月费达到500元。12月初，OpenAI公布了一组新数据，ChatGPT周活跃用户达到12亿，付费订阅用户超过1亿。CNNIC《生成式人工智能应用发展报告（2026）》显示，截至2026年上半年，中国生成式AI用户规模已超7亿，普及率突破50%，日均Token调用量突破500万亿，2年间暴增5000倍。 越来越多的人开始使用AI，也有越来越多的人愿意为AI付费。那么，过去一年，人们究竟在AI上花了多少钱？ 「定焦One」和五位不同职业背景的AI用户算了一笔账。有电商视频自由职业者一年花8000多元，用AI生成商品场景和广告视频；有大学生一年拿出1500元生活费，用AI查资料、梳理作业和聊天解闷；还有医学博士一年投入上万元，用AI训练“读片”模型。 五份账单中，有人是今年第一次为AI付费，有人已经开始精简订阅的产品。有人靠AI赚钱，有人花钱购买",
-      "titleZh": "2026年，打工人给AI烧了多少钱？",
-      "summaryZh": "（本文作者为 定焦One，钛媒体经授权发布） 文 | 定焦One，作者 | 金玙璠、王汉星、雷晶、王璐、陈丹，编辑 | 王汉星 2026年即将结束，不少人的年度账单上，多了一项固定开支：AI。 今年6月，长期提供免费服务的豆包正式推出付费版本，最高月费达到500元。12月初，OpenAI公布了一组新数据，ChatGPT周活跃用户达到12亿，付费订阅用户超过1亿。CNNIC《生成式人工智能应用发展报告（2026）》显示，截至2026年上半年，中国生成式AI用户规模已超7亿，普及率突破50%，日均Token调用量突破500万亿，2年间暴增5000倍。 越来越多的人开始使用AI，也有越来越多的人愿意为AI付费。那么，过去一年，人们究竟在AI上花了多少钱？ 「定焦One」和五位不同职业背景的AI用户算了一笔账。有电商视频自由职业者一年花8000多元，用AI生成商品场景和广告视频；有大学生一年拿出1500元生活费，用AI查资料、梳理作业和聊天解闷；还有医学博士一年投入上万元，用AI训练“读片”模型。 五份账单中，有人是今年第一次为AI付费，有人已经开始精简订阅的产品。有人靠AI赚钱，有人花钱购买",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238085.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T09:55:09.000Z",
-      "author": "定焦One",
-      "tags": [
-        "research",
-        "投稿"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "989c797d74a3f9d826",
-      "titleOriginal": "独家｜轻舟智航两位高管离职，业务产生调整",
-      "summaryOriginal": "我们从独立信源处获悉，临近年底，头部智能驾驶供应商轻舟智航正在经历新的人员调整，目前已经有两位副总裁相继离开，另外工程、算法等核心研发部门也受到波及。 有知情人士透露，此轮调整始于今年七八月份，年底进一步扩大。此次人员调整主要涉及北京和苏州两地。此前受影响最大的是工程团队，近期则进一步波及算法部门，部分业务线下属小组的受影响比例达到30%—35%。 管理层也出现变动。12月10日晚，据知情人士称，轻舟智航副总裁兼L4业务线总经理李燚博宣布离开，结束了在轻舟智航五年的工作经历。此外，另内部人士意外的是，负责商务、生态合作及出海落地的副总裁赵刚也已选择了离开。 对此，轻舟智航回应称，相关消息不实。目前，公司正加大L4业务投入，稳定L2业务基本盘。轻舟智航辅助驾驶搭载量已突破100万台，在中算力市场处于头部位置。公司正持续聚焦量产交付及技术研发，L4 Robovan是未来发力重点。 业务产生调整 多位知情人士将此次调整与公司业务量调整联系在一起，其中，理想汽车的业务变化尤为关键。 作为轻舟智航的重要客户，理想汽车过去在其业务中占据较高比重。目前，双方的量产合作主要集中于AD Pro辅助驾驶方",
-      "titleZh": "独家｜轻舟智航两位高管离职，业务产生调整",
-      "summaryZh": "我们从独立信源处获悉，临近年底，头部智能驾驶供应商轻舟智航正在经历新的人员调整，目前已经有两位副总裁相继离开，另外工程、算法等核心研发部门也受到波及。 有知情人士透露，此轮调整始于今年七八月份，年底进一步扩大。此次人员调整主要涉及北京和苏州两地。此前受影响最大的是工程团队，近期则进一步波及算法部门，部分业务线下属小组的受影响比例达到30%—35%。 管理层也出现变动。12月10日晚，据知情人士称，轻舟智航副总裁兼L4业务线总经理李燚博宣布离开，结束了在轻舟智航五年的工作经历。此外，另内部人士意外的是，负责商务、生态合作及出海落地的副总裁赵刚也已选择了离开。 对此，轻舟智航回应称，相关消息不实。目前，公司正加大L4业务投入，稳定L2业务基本盘。轻舟智航辅助驾驶搭载量已突破100万台，在中算力市场处于头部位置。公司正持续聚焦量产交付及技术研发，L4 Robovan是未来发力重点。 业务产生调整 多位知情人士将此次调整与公司业务量调整联系在一起，其中，理想汽车的业务变化尤为关键。 作为轻舟智航的重要客户，理想汽车过去在其业务中占据较高比重。目前，双方的量产合作主要集中于AD Pro辅助驾驶方",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8237799.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T09:14:04.000Z",
-      "author": "花卷不塞车",
-      "tags": [
-        "news",
-        "自动驾驶",
-        "钛度车库"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "8500b784e844d4fa15",
-      "titleOriginal": "当字节开始为故事下注",
-      "summaryOriginal": "（本文作者为 新眸，钛媒体经授权发布） 文 | 新眸，作者 | 桑明强 今年11月5日，三个已经合作了两个多月的人，在北京的一座高铁站认出了彼此。据他们后来接受采访时的说法，平时连线工作时不开摄像头，碰面时，声音反倒比长相熟悉。 他们是《持械入宋》的主创。8月下旬，这部AI短剧在红果等平台上线，到11月初已连更十季，将近一千集。没人扮演剧中穿越到北宋的五名现代军人，也没有为他们搭过一座宋代的城池。故事来自番茄小说，作者是一位哈尔滨的英语老师，笔名茶根儿。 外界对这件事的好奇，很大一部分落在了成本和收益上。网上甚至有人替团队算出了挣多少钱的账。制片人张汉生否认了其中流传的一些数字，说团队还没有来得及核算收益。 比钱更有意思的是他们对时间的安排。 老十一剧场曾经一个月最多能做20部AI短剧。11月接受采访时，团队已将月产量降至个位数。最初几年里，追求生产效率是许多短剧公司的生存之道，如今有了可以让影像生成得更快的工具，这群人却想多花些时间在剧本上。 另一头，今年5月，短剧行业的一场大会在长沙举行。抖音集团短剧版权中心公布，2026年真人短剧的保底扶持预算将超过15亿元，平均到单部作品的保底",
-      "titleZh": "当字节开始为故事下注",
-      "summaryZh": "（本文作者为 新眸，钛媒体经授权发布） 文 | 新眸，作者 | 桑明强 今年11月5日，三个已经合作了两个多月的人，在北京的一座高铁站认出了彼此。据他们后来接受采访时的说法，平时连线工作时不开摄像头，碰面时，声音反倒比长相熟悉。 他们是《持械入宋》的主创。8月下旬，这部AI短剧在红果等平台上线，到11月初已连更十季，将近一千集。没人扮演剧中穿越到北宋的五名现代军人，也没有为他们搭过一座宋代的城池。故事来自番茄小说，作者是一位哈尔滨的英语老师，笔名茶根儿。 外界对这件事的好奇，很大一部分落在了成本和收益上。网上甚至有人替团队算出了挣多少钱的账。制片人张汉生否认了其中流传的一些数字，说团队还没有来得及核算收益。 比钱更有意思的是他们对时间的安排。 老十一剧场曾经一个月最多能做20部AI短剧。11月接受采访时，团队已将月产量降至个位数。最初几年里，追求生产效率是许多短剧公司的生存之道，如今有了可以让影像生成得更快的工具，这群人却想多花些时间在剧本上。 另一头，今年5月，短剧行业的一场大会在长沙举行。抖音集团短剧版权中心公布，2026年真人短剧的保底扶持预算将超过15亿元，平均到单部作品的保底",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238009.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T06:48:51.000Z",
-      "author": "新眸",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "5bbee94c6952fd0c69",
-      "titleOriginal": "视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦",
-      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI OpenAI新旗舰GPT-6.3 Astra来了。 它渲染出如同真人实拍质感的电影，还支持原生音频感知，最重要的，它的价格要远比Fable 5.2便宜。 发布不到半小时，就有人发布了这样一段视频。这位开发者称，整个视频都由GPT-6.3 Astra生成，他没有给模型任何素材，是模型自己上网搜索相关照片，再一帧一帧渲染出来的。 t3.gg的CEO，坐拥45.9万粉的技术主播Theo，他曾经在GPT-6.2 Astra的时候骂它是“OpenAI发布过最差的模型”。然而这次他评价道：“GPT-6.3 Astra对我来说已经到了AGI边缘。我从没体验过这种感觉，千万别错过这个模型。” 连沃顿商学院教授伊森&middot;默里克（Ethan Mollick）也说：“GPT-6.3 Astra的可控性比6.2提升巨大，也顺手得多。” 不过也有人不同意他们的观点，Every创始人丹&middot;希伯（Dan Shipper）认为，虽然GPT-6.3 Astra较6.2有所提升，但还没强到让团队从Claude那边切回来。 OpenAI给出",
-      "titleZh": "视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦",
-      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI OpenAI新旗舰GPT-6.3 Astra来了。 它渲染出如同真人实拍质感的电影，还支持原生音频感知，最重要的，它的价格要远比Fable 5.2便宜。 发布不到半小时，就有人发布了这样一段视频。这位开发者称，整个视频都由GPT-6.3 Astra生成，他没有给模型任何素材，是模型自己上网搜索相关照片，再一帧一帧渲染出来的。 t3.gg的CEO，坐拥45.9万粉的技术主播Theo，他曾经在GPT-6.2 Astra的时候骂它是“OpenAI发布过最差的模型”。然而这次他评价道：“GPT-6.3 Astra对我来说已经到了AGI边缘。我从没体验过这种感觉，千万别错过这个模型。” 连沃顿商学院教授伊森&middot;默里克（Ethan Mollick）也说：“GPT-6.3 Astra的可控性比6.2提升巨大，也顺手得多。” 不过也有人不同意他们的观点，Every创始人丹&middot;希伯（Dan Shipper）认为，虽然GPT-6.3 Astra较6.2有所提升，但还没强到让团队从Claude那边切回来。 OpenAI给出",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238012.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T06:48:46.000Z",
-      "author": "字母AI",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "83ffe7aedd2e533748",
-      "titleOriginal": "百度，成了BAT里最后一个给老板送礼的",
-      "summaryOriginal": "（本文作者为 超聚焦，钛媒体经授权发布） 文 | 超聚焦 12月10日，百度董事会批准了一项特殊的决定，向股东派发总额约1.5亿美元的现金股息，这是百度上市以来的第一次现金分红。 如果把BAT三家公司比作打工人，腾讯早就养成了年底给老板送礼的习惯，阿里也已经把分红纳入了年度安排，百度直到2026年，才终于想起来给投资人发感恩大礼包。 1.5亿美元，折合人民币约10亿元。对于账上拥有2766亿元现金及投资的百度来说，这笔钱实在不够看，但百度选在这个时候倒是有几分深意。 一边是阿里为了AI基础设施扩张，刚刚完成800亿港元的 股权融资 ；另一边是腾讯持续增加AI投入，提前锁定 算力 资源；百度却拿出一小笔钱，开始给股东发红包。 AI军备竞赛还在继续，百度却已经开始琢磨怎么哄老板开心了。 百度是BAT里最后一个发红包的 腾讯早在20年前就开始给股东发红包了，阿里也早已把分红和回购做成常规操作，百度一直忍到2026年，才终于想起来给投资人送上一份现金礼物。 腾讯可以说是BAT里最会哄老板开心的员工之一。 2004年6月登陆港交所，2005年腾讯便开始向股东派发上市后的首笔年度现金股息，每股0.",
-      "titleZh": "百度，成了BAT里最后一个给老板送礼的",
-      "summaryZh": "（本文作者为 超聚焦，钛媒体经授权发布） 文 | 超聚焦 12月10日，百度董事会批准了一项特殊的决定，向股东派发总额约1.5亿美元的现金股息，这是百度上市以来的第一次现金分红。 如果把BAT三家公司比作打工人，腾讯早就养成了年底给老板送礼的习惯，阿里也已经把分红纳入了年度安排，百度直到2026年，才终于想起来给投资人发感恩大礼包。 1.5亿美元，折合人民币约10亿元。对于账上拥有2766亿元现金及投资的百度来说，这笔钱实在不够看，但百度选在这个时候倒是有几分深意。 一边是阿里为了AI基础设施扩张，刚刚完成800亿港元的 股权融资 ；另一边是腾讯持续增加AI投入，提前锁定 算力 资源；百度却拿出一小笔钱，开始给股东发红包。 AI军备竞赛还在继续，百度却已经开始琢磨怎么哄老板开心了。 百度是BAT里最后一个发红包的 腾讯早在20年前就开始给股东发红包了，阿里也早已把分红和回购做成常规操作，百度一直忍到2026年，才终于想起来给投资人送上一份现金礼物。 腾讯可以说是BAT里最会哄老板开心的员工之一。 2004年6月登陆港交所，2005年腾讯便开始向股东派发上市后的首笔年度现金股息，每股0.",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8237990.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T06:48:42.000Z",
-      "author": "超聚焦",
-      "tags": [
-        "guide",
-        "投稿"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "e1ef4f5d509ec07001",
-      "titleOriginal": "2026 全球主流 AI 大模型实测盘点",
-      "summaryOriginal": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？ 查看全文",
-      "titleZh": "2026 全球主流 AI 大模型实测盘点",
-      "summaryZh": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？ 查看全文",
-      "translated": true,
-      "url": "https://sspai.com/post/120297",
-      "sourceId": "sspai",
-      "sourceName": "少数派",
-      "sourceSite": "https://sspai.com/",
-      "sourceColor": "#d71920",
-      "lang": "zh",
-      "publishedAt": "2026-12-12T06:40:34.000Z",
-      "author": "潦草学者",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11616,7 +11624,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 29
+      "count": 30
     },
     {
       "id": "oneusefulthing",
@@ -11640,7 +11648,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 41
+      "count": 42
     },
     {
       "id": "sspai",
@@ -11648,7 +11656,7 @@
       "site": "https://sspai.com/",
       "lang": "zh",
       "color": "#d71920",
-      "count": 8
+      "count": 7
     },
     {
       "id": "tmtpost",
@@ -11656,7 +11664,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 93
+      "count": 91
     },
     {
       "id": "infoq",
@@ -11664,13 +11672,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 64
+      "count": 65
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 51,
-    "translated": 215,
+    "guides": 50,
+    "translated": 226,
     "sources": 14
   }
 }
