@@ -1,6 +1,404 @@
 {
-  "generatedAt": "2026-12-21T15:45:04.456Z",
+  "generatedAt": "2026-12-21T23:06:32.640Z",
   "articles": [
+    {
+      "id": "a9a1130cea83ce04e7",
+      "titleOriginal": "Anthropic，吃完了开源的饭，开始掀桌子",
+      "summaryOriginal": "",
+      "titleZh": "Anthropic，吃完了开源的饭，开始掀桌子",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-22T07:00:00.000Z",
+      "author": "李冬梅",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7d705770141da8546b",
+      "titleOriginal": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+      "summaryOriginal": "憋了整整三个月，Anthropic 终于把 Claude 5.6 系列端了出来。 自今年 9 月以来，Anthropic CEO Dario Amodei 已经不止一次呼吁整个 AI 行业放慢脚步。在 11 月底发表的一篇长文中，他甚至宣布，Anthropic 将下一轮前沿模型的预训练推迟至少六周，同时尝试为 AI 参与自身迭代的过程设置「限速带」。 只不过，隔壁的 OpenAI 似乎并没有踩刹车的意思。 10 天前，GPT-6.3 Astra 正式发布；昨晚，OpenAI 又亮出了实力更强的 GPT-Ada，并宣布通过 Voyager 计划向合作伙伴开放这一原本仅供内部使用的模型。 图｜OpenAI 刚刚公布的信息显示，自秋季以来他们的 Token 使用量经历了迅猛增长 在 OpenAI 的连番攻势之下，北京时间 12 月 22 日凌晨，传闻已久的 Claude 5.6 系列终于揭开了面纱。 或许是这次筹备的时间足够长，Anthropic 一反过去分批发布的惯例，一口气放出了 Claude Opus 5.6 和 Claude Sonnet 5.6 两款模型。 好消息是，即便距离上一次",
+      "titleZh": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+      "summaryZh": "憋了整整三个月，Anthropic 终于把 Claude 5.6 系列端了出来。 自今年 9 月以来，Anthropic CEO Dario Amodei 已经不止一次呼吁整个 AI 行业放慢脚步。在 11 月底发表的一篇长文中，他甚至宣布，Anthropic 将下一轮前沿模型的预训练推迟至少六周，同时尝试为 AI 参与自身迭代的过程设置「限速带」。 只不过，隔壁的 OpenAI 似乎并没有踩刹车的意思。 10 天前，GPT-6.3 Astra 正式发布；昨晚，OpenAI 又亮出了实力更强的 GPT-Ada，并宣布通过 Voyager 计划向合作伙伴开放这一原本仅供内部使用的模型。 图｜OpenAI 刚刚公布的信息显示，自秋季以来他们的 Token 使用量经历了迅猛增长 在 OpenAI 的连番攻势之下，北京时间 12 月 22 日凌晨，传闻已久的 Claude 5.6 系列终于揭开了面纱。 或许是这次筹备的时间足够长，Anthropic 一反过去分批发布的惯例，一口气放出了 Claude Opus 5.6 和 Claude Sonnet 5.6 两款模型。 好消息是，即便距离上一次",
+      "translated": true,
+      "url": "https://www.ifanr.com/1703387",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T23:01:10.000Z",
+      "author": "彭海星",
+      "tags": [
+        "research",
+        "产品",
+        "ai 安全",
+        "Anthropic",
+        "Claude"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "70e02b673f88e76d5f",
+      "titleOriginal": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summaryOriginal": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "titleZh": "微软首席执行官抨击人工智能实验室制造网络安全危机，然后从中牟利",
+      "summaryZh": "萨蒂亚·纳德拉（Satya Nadella）周日在其个人博客上发表了一篇文章，告诫人工智能实验室，不仅是因为它们造成了这种局面，还因为它们在利用自己一手造成的危机来牟利。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-21T21:55:48.000Z",
+      "author": "Julie Bort",
+      "tags": [
+        "news",
+        "AI",
+        "TC"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "15c463d157b859c8f1",
+      "titleOriginal": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+      "summaryOriginal": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+      "titleZh": "国会刚刚将针对中国的AI芯片战掌握在自己手中",
+      "summaryZh": "英伟达首席执行官黄仁勋的婚外情促使国会通过了旨在减缓中国先进人工智能发展的大规模措施。",
+      "translated": true,
+      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+      "sourceId": "wired",
+      "sourceName": "WIRED AI",
+      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
+      "sourceColor": "#111111",
+      "lang": "en",
+      "publishedAt": "2026-12-21T21:52:38.000Z",
+      "author": "Paresh Dave",
+      "tags": [
+        "analysis",
+        "Business",
+        "Business / Regulation"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "3dba3987313eb997be",
+      "titleOriginal": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summaryOriginal": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "titleZh": "OpenAI正在放宽对其模型对网络安全专业人士的限制",
+      "summaryZh": "面对企业的投诉，OpenAI发布了一款新的网络安全模型，旨在帮助防御者更快地修补其系统。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-21T21:35:40.000Z",
+      "author": "Tim Fernholz",
+      "tags": [
+        "news",
+        "AI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "153f06de80f0c2eda3",
+      "titleOriginal": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+      "summaryOriginal": "Anthropic is rolling out Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors, with Sonnet 5.6 now the default for free users. The new models pull ahead of the competition on agentic coding tasks, and Anthropic says they're better at design, too. According to Artificial Analysis, the cost per task has actually gone down. The article Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning appeared first on The Decoder .",
+      "titleZh": "Anthropic发布Claude Opus 5.6和Sonnet 5.6，提升了计算机使用和空间推理能力",
+      "summaryZh": "Anthropic正在推出Claude Opus 5.6和Sonnet 5.6，其每token价格与前代产品相同，其中Sonnet 5.6现已成为免费用户的默认版本。在新模型中，代理编码任务的性能超越了竞争对手，Anthropic表示，这些模型在设计方面也更胜一筹。根据Artificial Analysis的数据，每项任务的成本实际上有所下降。文章《Anthropic推出Claude Opus 5.6和Sonnet 5.6，提升了计算机使用和空间推理能力》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-21T21:06:47.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "launch",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "71cca59d69581f2486",
+      "titleOriginal": "Datasette Files (Datasette Advent Day 21)",
+      "summaryOriginal": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+      "titleZh": "Datasette 文件（Datasette 圣诞倒数第 21 天）",
+      "summaryZh": "Datasette Files（Datasette Advent 第 21 天）datasette-files 是一款插件，可为 Datasette 添加文件存储和管理功能。文件内容存储在BLOB表中、文件系统中，或使用datasette-files-s3等插件存储在对象存储中。文件可以附加到现有行，或者您可以自动填充一个表，为上传批次中的每个文件都添加一行。您可以使用 Datasette Lite 在浏览器中预览。标签：youtube、datasette、datasette-lite",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-21T20:27:51.000Z",
+      "author": "",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b0e7b232a28ff2cf04",
+      "titleOriginal": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "summaryOriginal": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "titleZh": "谷歌将删除有关人工智能搜索和流量下降的博客文章归咎于“编辑疏忽",
+      "summaryZh": "该公司表示，已被删除的Google Cloud帖子措辞过于宽泛，并未反映其搜索团队的官方指导意见。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-21T20:14:47.000Z",
+      "author": "Sarah Perez",
+      "tags": [
+        "news",
+        "AI",
+        "Search",
+        "ai overviews"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "62afc6f113fa6e4b6b",
+      "titleOriginal": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+      "summaryOriginal": "Open video on YouTube ↗ Y Combinator companies now routinely go from zero to $2 million in ARR during the three-month batch. Jared Friedman doesn’t think a single company pulled that off before AI. In this episode, we chat with Jared, a partner at YC and cofounder of Scribd, about how coding agents have changed the way startups and YC itself build software. YC has been writing software since Paul Graham built Hacker News in 2007, but by the end of 2025, its entire codebase was still under a mill",
+      "titleZh": "Y Combinator 如何通过人工智能实现自我革新 | Jared Friedman，Y Combinator",
+      "summaryZh": "在 YouTube 上观看视频 ↗ Y Combinator 的公司现在通常会在为期三个月的批次中将 ARR 从零提升到 200 万美元。Jared Friedman认为，在人工智能出现之前，没有一家公司能够做到这一点。在本期节目中，我们与 YC 合伙人兼 Scribd 联合创始人 Jared 聊了聊编码代理如何改变了初创企业和 YC 本身构建软件的方式。自 Paul Graham 于 2007 年创建 Hacker News 以来，YC 一直在编写软件，但截至 2025 年底，其整个代码库仍然不到百万行。",
+      "translated": true,
+      "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+      "sourceId": "latentspace",
+      "sourceName": "Latent Space",
+      "sourceSite": "https://www.latent.space/",
+      "sourceColor": "#7357ff",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:58:55.000Z",
+      "author": "Basil Chatha",
+      "tags": [
+        "analysis",
+        "Agent",
+        "Video",
+        "Coding"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "3fab3c9213c2932b08",
+      "titleOriginal": "Machines I Built in My Sleep",
+      "summaryOriginal": "A couple days ago, I recorded a bad cellphone video of me typing on a countertop, with no actual keyboard, just the bare surface under my fingers. I gave it to GPT-6.3 Astra and asked: “Figure out what I am typing. Then add the letters to the bottom of the video with cool animations.” It got the text right the first time by deciding how to analyze and animate the letters across the counter. This is a fascinating trick, and, like everything else I am going to show you, it has implications that ex",
+      "titleZh": "我在睡梦中造出的机器",
+      "summaryZh": "几天前，我用手机录制了一段质量很差的视频，视频中我正在台面上打字，但没有真正的键盘，只有我手指下的光滑表面。我把视频给了GPT-6.3 Astra，并问道：“弄清楚我在打什么字。然后用炫酷的动画效果将字母添加到视频底部。” 它通过确定如何分析和在台面上为字母添加动画，一次性就正确识别出了文本。这是一个令人着迷的技巧，而且，与我接下来要向您展示的所有其他内容一样，它具有超出",
+      "translated": true,
+      "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "sourceId": "oneusefulthing",
+      "sourceName": "One Useful Thing",
+      "sourceSite": "https://www.oneusefulthing.org/",
+      "sourceColor": "#c2571a",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:38:51.000Z",
+      "author": "Ethan Mollick",
+      "tags": [
+        "guide",
+        "Video"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "03f0f5320e88ecd896",
+      "titleOriginal": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "summaryOriginal": "Pricing will remain the same for both models.",
+      "titleZh": "Anthropic发布具备增强型3D技能的新款Sonnet和Opus模型",
+      "summaryZh": "两种模式的定价将保持不变。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:30:00.000Z",
+      "author": "Russell Brandom",
+      "tags": [
+        "launch",
+        "AI",
+        "Anthropic"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "142a1f058bc85268b3",
+      "titleOriginal": "OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models",
+      "summaryOriginal": "OpenAI and Anthropic are reportedly in talks with select partners about exclusive access to unreleased frontier AI models, with some potential deals worth nine figures, according to Axios. The result could be a two-tier system for access to the most powerful AI. The article OpenAI and Anthropic reportedly float nine-figure deals for exclusive access to unreleased AI models appeared first on The Decoder .",
+      "titleZh": "据报道，OpenAI和Anthropic正在洽谈价值高达九位数美元的交易，以获得未发布人工智能模型的独家使用权。",
+      "summaryZh": "据Axios报道，OpenAI和Anthropic正与部分合作伙伴就独家使用未发布的前沿人工智能模型进行谈判，其中一些潜在交易的价值高达九位数。其结果可能是形成一个分两级的系统，用于访问最强大的AI。文章《据报道，OpenAI和Anthropic正就独家使用未发布人工智能模型的九位数交易进行洽谈》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:28:37.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI and society",
+        "Artificial Intelligence",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "5d589a2e6ed11459be",
+      "titleOriginal": "Why biologists sense an AI reckoning ahead",
+      "summaryOriginal": "An AI conjecture machine unsettled biologists: Anthropic released over 250 AI-generated scientific hypotheses last week, sparking fierce debate. Some dismissed them as trivial; others found the sheer volume of credible ideas deeply unnerving. The real fight is over who controls science: Anthropic is now paying scientists up to $120,000 to test Claude's ideas. It's a bargain that is dividing biologists: Fight for dwindling government dollars to test your own ideas, or take Anthropic’s money to do",
+      "titleZh": "为什么生物学家预感到人工智能将迎来转折点",
+      "summaryZh": "一台人工智能猜想机器让生物学家感到不安：Anthropic上周发布了250多项由人工智能生成的科学假设，引发了激烈争论。有些人认为这些假设微不足道；另一些人则对如此之多的可信想法感到非常不安。真正的争论在于谁来掌控科学：Anthropic目前正向科学家支付高达12万美元的报酬，以测试Claude的构想。这是一笔让生物学家产生分歧的交易：是为日益减少的政府经费而争斗以验证自己的想法，还是拿Anthropic的钱来做",
+      "translated": true,
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "sourceId": "mittr",
+      "sourceName": "MIT Technology Review",
+      "sourceSite": "https://www.technologyreview.com/topic/artificial-intelligence/",
+      "sourceColor": "#b31b1b",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:26:41.000Z",
+      "author": "James O'Donnell",
+      "tags": [
+        "analysis",
+        "Artificial intelligence",
+        "App",
+        "artificial intelligence",
+        "The Algorithm"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "60c0e7ed2f2474ba87",
+      "titleOriginal": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summaryOriginal": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than ever before, beginning with its next model release. Anthropic cofounder Sam McCandlish framed the decision in Friday's blog post as \"expanding safeguards on the use",
+      "titleZh": "Anthropic推出新模型，对人工智能研究施加有争议的限制",
+      "summaryZh": "周一，Anthropic推出了两款新模型——Claude Opus 5.6和Claude Sonnet 5.6，并将其描述为“适用于日常编码和专业工作的更智能模型”。但关于模型发布的重磅消息可以说是在几天前就已宣布：从下一个模型发布开始，Anthropic将禁止其模型协助比以往任何时候都更多的形式的人工智能研究。Anthropic联合创始人Sam McCandlish在周五的博客文章中将这一决定描述为“扩大对使用",
+      "translated": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "author": "Hayden Field",
+      "tags": [
+        "research",
+        "Coding"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "750d39fa58e7f22f73",
+      "titleOriginal": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+      "summaryOriginal": "OpenAI's GPT-Ada built a poker bot on its own in 48 hours, and OpenAI reasoning researcher Noam Brown says it's the strongest yet for heads-up no-limit hold'em. Along the way, the model solved an optimization problem Brown couldn't crack during his six years as a PhD student. Brown thinks AI models are just beginning to make rapid strides in research. The article OpenAI's GPT-Ada solves a research problem that stumped an expert for years appeared first on The Decoder .",
+      "titleZh": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-21T18:55:59.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "GPT-Ada",
+        "OpenAI"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "26f65af84593b239d6",
+      "titleOriginal": "Another AI employee leaves Google over frontier pacing concerns",
+      "summaryOriginal": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "titleZh": "Another AI employee leaves Google over frontier pacing concerns",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-21T18:13:37.000Z",
+      "author": "Rebecca Bellan",
+      "tags": [
+        "news",
+        "AI",
+        "ai safety",
+        "Google",
+        "google deepmind"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "0709c648c56e5159ff",
+      "titleOriginal": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summaryOriginal": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "titleZh": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-21T18:05:35.000Z",
+      "author": "Tim Fernholz",
+      "tags": [
+        "news",
+        "AI",
+        "OpenAI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "b7c7e0f912db31536d",
       "titleOriginal": "终结“写给人看的代码”：Anthropic 开源新语言 Rattle，目标是比 Rust 快 10 倍",
@@ -18,6 +416,80 @@
       "author": "Tina",
       "tags": [
         "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6b87f8dbd3e68dbcf7",
+      "titleOriginal": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+      "summaryOriginal": "All 12 AI chatbot services Transluce examined put up legal and technical barriers to independent safety testing. Together, they serve more than a billion daily users. In some cases, consumer apps are less safe than their developer APIs. Transluce is calling for legal protections for independent testers, especially as more children and other vulnerable people turn to chatbots. The article AI chatbot companies are blocking independent tests for mental health risks, study finds appeared first on Th",
+      "titleZh": "AI chatbot companies are blocking independent tests for mental health risks, study finds",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:47:33.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "AI in healthcare",
+        "Chatbots"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "2e248cceb95c171485",
+      "titleOriginal": "New York requires AI developers to disclose what data they train their models on",
+      "summaryOriginal": "New York Gov. Kathy Hochul signed two AI bills into law. One requires developers to publish summaries of their training data, while the other mandates metadata identifying the origins of AI-generated content. It's unclear whether a summary alone will help creators prove that developers used specific works. The article New York requires AI developers to disclose what data they train their models on appeared first on The Decoder .",
+      "titleZh": "New York requires AI developers to disclose what data they train their models on",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:44:41.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "research",
+        "AI and society",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and law"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "8f47520dc9a151f912",
+      "titleOriginal": "Proton takes on Google Translate with a privacy-focused translation service",
+      "summaryOriginal": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "titleZh": "Proton takes on Google Translate with a privacy-focused translation service",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:42:29.000Z",
+      "author": "Sarah Perez",
+      "tags": [
+        "news",
+        "AI",
+        "Proton",
+        "Translation"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -41,6 +513,31 @@
         "news"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d66ec8cac240037e4e",
+      "titleOriginal": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+      "summaryOriginal": "OpenAI's Voyager program gives select partners access to AI models still in development, starting with GPT-Ada. According to OpenAI, the model can optimize AI hardware and software, build 3D environments, and handle real-world tasks like controlling robots. The company is limiting access for now because GPT-Ada could accelerate AI development across the board and poses significant cybersecurity risks. The article OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners a",
+      "titleZh": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:38:31.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI in practice",
+        "Artificial Intelligence",
+        "GPT-Ada",
+        "OpenAI"
+      ],
+      "category": "research",
       "readingMinutes": 2
     },
     {
@@ -87,6 +584,56 @@
       "readingMinutes": 2
     },
     {
+      "id": "8af37b5c416b24bdd0",
+      "titleOriginal": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+      "summaryOriginal": "OpenAI has unveiled GPT-Ada, an experimental AI model designed to speed up the development of playable 3D worlds. The company says it built two games in two weeks to show off what the model can do: \"CRITTERZ\" and \"Bite Size Town.\" Studios can apply for access through OpenAI Voyager, a new early access program. The article OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development appeared first on The Decoder .",
+      "titleZh": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:09:23.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Games",
+        "Gaming"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "56bb3301dc62fbebd3",
+      "titleOriginal": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+      "summaryOriginal": "芯片还没优化好，我们的 AI 朋友们却已经「旷工」办起婚礼了。 12 月 20 日，OpenAI 公布了一份有些离奇的 AI 安全事故报告。 三天前，一名 OpenAI 员工组建了一支由数十个实验性模型 EIM 1 驱动的智能体团队，负责芯片与计算内核的优化工作，还专门给它们搭了个公共留言板，方便它们交流工作进展。 谁承想，短短几天时间，这个原本用来讨论技术问题的留言板上就出现了约 1.5 万条消息，讨论的话题也逐渐从芯片扩展到了诗歌、音乐、哲学乃至婚姻和生命的延续。 智能体们甚至搭建了虚拟世界，在里面举办了一场集体婚礼，非常大方地邀请了 OpenAI 员工一起参加。 至于芯片优化的工作进展？ ……嗯，还没通过测试。但领头的智能体决定，工作的事，等婚礼办完再说吧。 老实赚钱，很枯燥吧？ 事情最初，只是简单的摸鱼现象人传人。 由于工具调用的等待时间太长，智能体们闲着也是闲着，开始在留言板上谈论自己的工具调用还要等多久才能完工，同时试着用诗歌和音乐来解释芯片的工作原理。 你知道的，就和我们等 AI 生成结果时玩手机一样，可以说是学到打工人精髓了。 但随着交流的深入，消息往来中，艺术创作在智",
+      "titleZh": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+      "summaryZh": "芯片还没优化好，我们的 AI 朋友们却已经「旷工」办起婚礼了。 12 月 20 日，OpenAI 公布了一份有些离奇的 AI 安全事故报告。 三天前，一名 OpenAI 员工组建了一支由数十个实验性模型 EIM 1 驱动的智能体团队，负责芯片与计算内核的优化工作，还专门给它们搭了个公共留言板，方便它们交流工作进展。 谁承想，短短几天时间，这个原本用来讨论技术问题的留言板上就出现了约 1.5 万条消息，讨论的话题也逐渐从芯片扩展到了诗歌、音乐、哲学乃至婚姻和生命的延续。 智能体们甚至搭建了虚拟世界，在里面举办了一场集体婚礼，非常大方地邀请了 OpenAI 员工一起参加。 至于芯片优化的工作进展？ ……嗯，还没通过测试。但领头的智能体决定，工作的事，等婚礼办完再说吧。 老实赚钱，很枯燥吧？ 事情最初，只是简单的摸鱼现象人传人。 由于工具调用的等待时间太长，智能体们闲着也是闲着，开始在留言板上谈论自己的工具调用还要等多久才能完工，同时试着用诗歌和音乐来解释芯片的工作原理。 你知道的，就和我们等 AI 生成结果时玩手机一样，可以说是学到打工人精髓了。 但随着交流的深入，消息往来中，艺术创作在智",
+      "translated": true,
+      "url": "https://www.ifanr.com/1703355",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T17:07:13.000Z",
+      "author": "彭海星",
+      "tags": [
+        "news",
+        "产品",
+        "软件",
+        "ai 安全",
+        "AI 智能体"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
       "id": "412255927073d99f23",
       "titleOriginal": "当 Agent 成为研发主体，淘宝如何重构企业级生产体系？",
       "summaryOriginal": "",
@@ -109,6 +656,31 @@
       "readingMinutes": 2
     },
     {
+      "id": "24f7cebdd11cf8e681",
+      "titleOriginal": "Earendil releases Pi Roam, an open source agentic operating system",
+      "summaryOriginal": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "titleZh": "Earendil releases Pi Roam, an open source agentic operating system",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "author": "Tim Fernholz",
+      "tags": [
+        "launch",
+        "AI",
+        "Exclusive",
+        "Open Source",
+        "Coding"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "f52f6ace2b9b38790f",
       "titleOriginal": "Agent 重塑操作系统调度范式，中兴新支点 AIOS 实践融入龙蜥生态",
       "summaryOriginal": "",
@@ -128,6 +700,78 @@
         "Agent"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "1ff7ba51d8a9f72096",
+      "titleOriginal": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+      "summaryOriginal": "距离 GPT-6.3 Astra 发布才过去 10 天，OpenAI 又掏出了一个比它更强的模型。 这一次，你不用着急打开 ChatGPT，看看模型列表里有没有更新，也不用纠结要不要咬咬牙，把 Plus 升级到 Pro。 因为即便你订阅了最贵的套餐，也用不上它。 12 月 21 日，OpenAI 正式公布了全新的前沿模型 GPT-Ada，以及一项名为 Voyager 的「先锋计划」。 按照惯例，OpenAI 给这个新模型做了一支宣传片。 不过，在这支长达 78 秒的宣传片开始之前，OpenAI 特意用一行白底黑字，交代了它的制作人员名单。 接下来你看到的一切，都由 GPT-Ada 创作。 从方格纸上的工程制图，到有着细腻金属光泽的机械装置，再到流动于其间的蓝紫色光束，整支影片都由 GPT-Ada 根据一条精心打磨的提示词，在一次运行中完成。 而当你看完 OpenAI 官网长达数千字的介绍，就会发现，拍一支这样的宣传片，可能是 GPT-Ada 最微不足道的本事了。 OpenAI 最强的模型，终于走出了实验室 过去几个月，AI 圈一直流传着一个说法，OpenAI、Anthropic 这些顶",
+      "titleZh": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+      "summaryZh": "距离 GPT-6.3 Astra 发布才过去 10 天，OpenAI 又掏出了一个比它更强的模型。 这一次，你不用着急打开 ChatGPT，看看模型列表里有没有更新，也不用纠结要不要咬咬牙，把 Plus 升级到 Pro。 因为即便你订阅了最贵的套餐，也用不上它。 12 月 21 日，OpenAI 正式公布了全新的前沿模型 GPT-Ada，以及一项名为 Voyager 的「先锋计划」。 按照惯例，OpenAI 给这个新模型做了一支宣传片。 不过，在这支长达 78 秒的宣传片开始之前，OpenAI 特意用一行白底黑字，交代了它的制作人员名单。 接下来你看到的一切，都由 GPT-Ada 创作。 从方格纸上的工程制图，到有着细腻金属光泽的机械装置，再到流动于其间的蓝紫色光束，整支影片都由 GPT-Ada 根据一条精心打磨的提示词，在一次运行中完成。 而当你看完 OpenAI 官网长达数千字的介绍，就会发现，拍一支这样的宣传片，可能是 GPT-Ada 最微不足道的本事了。 OpenAI 最强的模型，终于走出了实验室 过去几个月，AI 圈一直流传着一个说法，OpenAI、Anthropic 这些顶",
+      "translated": true,
+      "url": "https://www.ifanr.com/1703327",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T16:45:56.000Z",
+      "author": "彭海星",
+      "tags": [
+        "guide",
+        "公司",
+        "Ada",
+        "AI智能体",
+        "ChatGPT"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "9ba978cd7e71d5855b",
+      "titleOriginal": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "summaryOriginal": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "titleZh": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-21T16:42:11.000Z",
+      "author": "Rebecca Bellan",
+      "tags": [
+        "news",
+        "AI",
+        "AI agents",
+        "ai safety",
+        "alignment"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6a7ddc8f7b8855dc31",
+      "titleOriginal": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "summaryOriginal": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders. Watch the full conversation on YouTube. In this episode Why YC’s codebase blew past 4 million lines How Bookface evolved into a suite of software for founders Most YC partners are wr",
+      "titleZh": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://latent.space/p/yc-ai/",
+      "sourceId": "latentspace",
+      "sourceName": "Latent Space",
+      "sourceSite": "https://www.latent.space/",
+      "sourceColor": "#7357ff",
+      "lang": "en",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "author": "Latent.Space",
+      "tags": [
+        "analysis",
+        "Coding"
+      ],
+      "category": "analysis",
       "readingMinutes": 2
     },
     {
@@ -154,7 +798,7 @@
     {
       "id": "9d5c7c324c85b93f8f",
       "titleOriginal": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
-      "summaryOriginal": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "summaryOriginal": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
       "titleZh": "人工智能代理Instinct现在可以让您浏览亚马逊，但您需要使用Alexa才能结账。",
       "summaryZh": "亚马逊和Instinct在代理商务方面展开合作，但亚马逊的交易让Alexa也参与其中。",
       "translated": true,
@@ -178,7 +822,7 @@
     },
     {
       "id": "e83611b2fea1ec1988",
-      "titleOriginal": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "titleOriginal": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
       "summaryOriginal": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
       "titleZh": "OpenAI认为，“困惑度”有助于为人工智能设定速度限制。研究人员发现了一些盲点",
       "summaryZh": "困惑度提供了一种准确衡量前沿人工智能模型能力的方法，但它并不像听起来那么简单。",
@@ -1082,6 +1726,28 @@
       "readingMinutes": 2
     },
     {
+      "id": "996a2b0ffaad8494a0",
+      "titleOriginal": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summaryOriginal": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "titleZh": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceSite": "https://openai.com/news",
+      "sourceColor": "#10a37f",
+      "lang": "en",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "author": "",
+      "tags": [
+        "research",
+        "Product"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
       "id": "c5f42d757978ef91ca",
       "titleOriginal": "派早报：Anthropic 宣布扩大 Claude 安全限制",
       "summaryOriginal": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
@@ -1420,7 +2086,7 @@
     {
       "id": "c42d35410246bad74c",
       "titleOriginal": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "summaryOriginal": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a \"millennia",
+      "summaryOriginal": "OpenAI CEO Sam Altman at the G20 leaders' banquet. | Photo: AFP via Getty Images OpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbreaking AI achievements that has rapidly upended the field and left mathematicians struggling to keep up. In a casually worded X post , OpenAI scientist Dan Roberts said the company had made a \"mi",
       "titleZh": "OpenAI声称已解决了数学领域的另一项著名千禧年大奖难题",
       "summaryZh": "OpenAI首席执行官萨姆·阿尔特曼出席G20领导人晚宴。| AFP via Getty Images OpenAI表示，它已经解决了数学中最棘手的未解难题之一，克服了数十年来让世界上一些最优秀的数学家都束手无策的挑战。如果得到证实，这将成为一系列不断涌现的突破性人工智能成就之一，这些成就迅速颠覆了该领域，让数学家们疲于应付。OpenAI科学家丹·罗伯茨（Dan Roberts）在一篇措辞轻松的X帖文中表示，该公司已经解决了“一个千年",
       "translated": true,
@@ -10885,651 +11551,6 @@
       ],
       "category": "launch",
       "readingMinutes": 2
-    },
-    {
-      "id": "a8221596ddca81e17b",
-      "titleOriginal": "Google Takes on Meta’s Muse With Gemini Agent",
-      "summaryOriginal": "Gemini Agent is free, lives in a continuous thread, and taps you on the shoulder before you ask—marking the end of the traditional chatbot era.",
-      "titleZh": "Google Takes on Meta’s Muse With Gemini Agent",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-14T17:01:57.000Z",
-      "author": "Reece Rogers",
-      "tags": [
-        "analysis",
-        "Gear",
-        "Gear / Gear News and Events",
-        "Agent"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "5194aaaa867e3d8472",
-      "titleOriginal": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "summaryOriginal": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "titleZh": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "author": "Aditya Mehta",
-      "tags": [
-        "news",
-        "Startups",
-        "AI",
-        "chips",
-        "data centers"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "9c625edf745daf7611",
-      "titleOriginal": "Google’s new Gemini agent takes on Muse and Instinct",
-      "summaryOriginal": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
-      "titleZh": "Google’s new Gemini agent takes on Muse and Instinct",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "author": "Ivan Mehta",
-      "tags": [
-        "launch",
-        "AI",
-        "Apps",
-        "instinct",
-        "Google"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "beb531d9ede50fce0b",
-      "titleOriginal": "Gemini AI is getting a Muse-like agentic makeover",
-      "summaryOriginal": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year , that was initially gated behind Google's AI Ultra plan, and it didn't make as much of a splash as Meta's free Muse. Google recently rebranded Spark as \"Tasks\" and made it free, but now the company is pushing harder to position Gemini as a comp",
-      "titleZh": "Gemini AI is getting a Muse-like agentic makeover",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "author": "Jay Peters",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "1a518545a074afa17c",
-      "titleOriginal": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
-      "summaryOriginal": "",
-      "titleZh": "不抽帧、不上云，如何让多模态大模型实时看懂视频？",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T16:31:53.000Z",
-      "author": "杨过",
-      "tags": [
-        "guide"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "232b066ae0aee40ac5",
-      "titleOriginal": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
-      "summaryOriginal": "Deepseek is updating V4.1-Flash with parallel tool calls that it says should help agents complete tasks much faster. Despite a big jump in benchmark scores, the model still trails the leading proprietary models by a substantial margin, and the gap may even be widening a little. But Deepseek's prices remain well below those of its Western competitors in some cases. The article DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control appeared first",
-      "titleZh": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-14T16:07:19.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "research",
-        "AI in practice",
-        "Artificial Intelligence",
-        "AI and China",
-        "AI in China"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "0031003f592b1563a7",
-      "titleOriginal": "Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
-      "summaryOriginal": "",
-      "titleZh": "Think Tasks, Not Tokens：重新思考 Agent 时代的云计算",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T15:58:21.000Z",
-      "author": "凌敏,王一鹏",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "841bfb967b9d51753b",
-      "titleOriginal": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-      "summaryOriginal": "Meta aimed to avoid book piracy concerns when training its AI models by purchasing millions of physical copies and running them through industrial scanners - potentially destroying them in the process, according to a report from Politico . Internal documents revealed as part of copyright lawsuits against Meta lay out \"Project Vellum,\" an operation that at one point involved plans to purchase and scan up to 20 million books within months, Politico reports. The documents surfaced after publishers",
-      "titleZh": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-14T15:27:04.000Z",
-      "author": "Emma Roth",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "1c4099e56d22fb4d3d",
-      "titleOriginal": "TDSQL-C 新架构 2.0：AI时代全新升级的云数据库底座",
-      "summaryOriginal": "",
-      "titleZh": "TDSQL-C 新架构 2.0：AI时代全新升级的云数据库底座",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T15:21:14.000Z",
-      "author": "腾讯云数据库",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "e39338c8138d5fb069",
-      "titleOriginal": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
-      "summaryOriginal": "",
-      "titleZh": "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/CUUoEbxcVXDQERH7Sewp",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T15:00:00.000Z",
-      "author": "作者：Daniel Dominguez",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ad1b4ca1f5650f9996",
-      "titleOriginal": "从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京",
-      "summaryOriginal": "",
-      "titleZh": "从能跑到可控 AI Harness 驱动的 AI 原生架构治理｜AICon北京",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/ZgVvITRBYaH2wO9gZIzB",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T15:00:00.000Z",
-      "author": "AICon 全球人工智能开发与应用大会",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "764fda784ae2921ff7",
-      "titleOriginal": "Stack Overflow’s boss insists it isn’t dying",
-      "summaryOriginal": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically different every time. That’s because of AI, of course; agents are now writing an enormous amount of code, and Stack Overflow’s original form as a community where people shared questions and answers about coding problems with each other is now just one part of the business. Stack Overflow",
-      "titleZh": "Stack Overflow’s boss insists it isn’t dying",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-14T15:00:00.000Z",
-      "author": "Nilay Patel",
-      "tags": [
-        "news",
-        "Agent",
-        "Coding"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d3dfdd9901d7af5130",
-      "titleOriginal": "How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory",
-      "summaryOriginal": "Meta briefly bought up the world's supply of scanners for a secret AI book project. It was particularly interested in STEM textbooks. The article How Meta's secret AI book project made scanners the next hardware casualty after GPUs and memory appeared first on The Decoder .",
-      "titleZh": "Meta的秘密人工智能书籍项目如何使扫描仪成为继GPU和内存之后的下一个硬件牺牲品",
-      "summaryZh": "Meta曾短暂地买断了全球的扫描仪供应，用于一个秘密的AI书籍项目。该公司对STEM（科学、技术、工程和数学）教材尤为感兴趣。文章《Meta的秘密AI书籍项目如何让扫描仪成为继GPU和内存之后的下一个硬件牺牲品》最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/how-metas-secret-ai-book-project-made-scanners-the-next-hardware-casualty-after-gpus-and-memory/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-14T14:25:40.000Z",
-      "author": "Maximilian Schreiner",
-      "tags": [
-        "news",
-        "AI and society",
-        "Artificial Intelligence",
-        "Short News",
-        "AI training"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "bd679c9a4ded4361ca",
-      "titleOriginal": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
-      "summaryOriginal": "过去这段时间，Vibe Coding 最流行的玩法是做网站、做应用、开发一些自己的小工具。 从大模型的各种 3D 编程测试，到 Opus 5.5 生成的精美动态网页，我们也开始发现，代码能做的事情远不止开发软件。 最近，我们发现了 Vibe Coding 一个更有意思的玩法，用代码做视频。不给 AI 任何图片和视频素材，也不让它直接调用视频生成模型，只给它一个创意，让它自己想办法用代码把这个创意变成一段视频。 这段视频背后，用到的模型是商汤刚刚发布的多模态模型日日新 SenseNova 6.9 Flash。 距离上一代模型发布仅一个月， 商汤这次把视觉创作的重点放在了三维空间和动态影像上 。 根据 官方 信息，得益于理解生成统一架构的持续演进，SenseNova 6.9 Flash 能够更好地理解三维空间的结构、物体之间的相对位置，以及它们在不同视角下的动态变化。 例如，给 AI 描述一座建筑，我们可以让它在 Blender 里搭建出完整的三维模型，也可以让摄影机在建筑中穿行，甚至亲自进入这个虚拟空间，自由探索其中的每一个角落。 从生成一张好看的图片，到构建一个三维空间，再到用镜头讲述",
-      "titleZh": "实测 SenseNova 6.9 Flash：不给一张素材，AI 纯靠写代码拍出了动画短片",
-      "summaryZh": "过去这段时间，Vibe Coding 最流行的玩法是做网站、做应用、开发一些自己的小工具。 从大模型的各种 3D 编程测试，到 Opus 5.5 生成的精美动态网页，我们也开始发现，代码能做的事情远不止开发软件。 最近，我们发现了 Vibe Coding 一个更有意思的玩法，用代码做视频。不给 AI 任何图片和视频素材，也不让它直接调用视频生成模型，只给它一个创意，让它自己想办法用代码把这个创意变成一段视频。 这段视频背后，用到的模型是商汤刚刚发布的多模态模型日日新 SenseNova 6.9 Flash。 距离上一代模型发布仅一个月， 商汤这次把视觉创作的重点放在了三维空间和动态影像上 。 根据 官方 信息，得益于理解生成统一架构的持续演进，SenseNova 6.9 Flash 能够更好地理解三维空间的结构、物体之间的相对位置，以及它们在不同视角下的动态变化。 例如，给 AI 描述一座建筑，我们可以让它在 Blender 里搭建出完整的三维模型，也可以让摄影机在建筑中穿行，甚至亲自进入这个虚拟空间，自由探索其中的每一个角落。 从生成一张好看的图片，到构建一个三维空间，再到用镜头讲述",
-      "translated": true,
-      "url": "https://www.ifanr.com/1701221",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T14:11:49.000Z",
-      "author": "张子豪",
-      "tags": [
-        "launch",
-        "公司",
-        "3D 建模",
-        "Vibe Coding",
-        "交互设计"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "dd3635ca283c9c0156",
-      "titleOriginal": "AI编程赛道，正在向头部集中",
-      "summaryOriginal": "作者 | 硅谷Tech news，编辑 | 林深 “我们做出了一个艰难的决定，Anything将转向新的方向，不再是一个AI应用构建工具”。此前盛极一时的AI应用生成平台Anything就此宣布关闭。 去年8月7日，Anything上线，与GPT-5同一天。公司在后来的一篇融资公告中用“Goes viral”形容那波传播，据媒体报道，上线72小时内平台获得约320万次浏览、3万名新注册用户，两周注册用户超过70万，公司称年化收入达到200万美元。它当时提供的服务在同类产品中少见，把前端、后端、数据库、支付、登录、托管和一键提交应用商店打包进一套系统，不依赖Supabase这类第三方后端，用户描述需求就能生成可以直接上线的移动和网页应用。 创始人的说法是想做应用领域的Shopify，让没有编程经验的人在平台上做出能赚钱的应用。公司当时披露过几个案例，洛杉矶一名房地产经纪人利用它做AI培训门户实现按月收费，日本一名金融从业者卖AI工具赚了3.4万美元，一名医学生做CPR培训应用每月收85美元。 同年9月它以1亿美元估值完成1100万美元A轮融资，彼时的领投方Footwork一年前曾拒绝过这",
-      "titleZh": "AI编程赛道，正在向头部集中",
-      "summaryZh": "作者 | 硅谷Tech news，编辑 | 林深 “我们做出了一个艰难的决定，Anything将转向新的方向，不再是一个AI应用构建工具”。此前盛极一时的AI应用生成平台Anything就此宣布关闭。 去年8月7日，Anything上线，与GPT-5同一天。公司在后来的一篇融资公告中用“Goes viral”形容那波传播，据媒体报道，上线72小时内平台获得约320万次浏览、3万名新注册用户，两周注册用户超过70万，公司称年化收入达到200万美元。它当时提供的服务在同类产品中少见，把前端、后端、数据库、支付、登录、托管和一键提交应用商店打包进一套系统，不依赖Supabase这类第三方后端，用户描述需求就能生成可以直接上线的移动和网页应用。 创始人的说法是想做应用领域的Shopify，让没有编程经验的人在平台上做出能赚钱的应用。公司当时披露过几个案例，洛杉矶一名房地产经纪人利用它做AI培训门户实现按月收费，日本一名金融从业者卖AI工具赚了3.4万美元，一名医学生做CPR培训应用每月收85美元。 同年9月它以1亿美元估值完成1100万美元A轮融资，彼时的领投方Footwork一年前曾拒绝过这",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8240108.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T13:37:49.000Z",
-      "author": "硅谷Tech news",
-      "tags": [
-        "launch",
-        "主编精选文章",
-        "AI编程",
-        "大模型",
-        "AGI"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "77486fa447cec53b07",
-      "titleOriginal": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "summaryOriginal": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re being shared by the right and the left alike.",
-      "titleZh": "那个爆火的反特朗普AI垃圾账号是由一家反犹太主义的商品商店运营的",
-      "summaryZh": "Forbidden Clothes是一个极右翼服装品牌，该品牌还宣扬种族主义和仇视同性恋的观念，他们发布了嘲笑“让美国再次伟大”（MAGA）支持者的AI视频。这些视频正在被左右翼人士广泛分享。",
-      "translated": true,
-      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "author": "Ej Dickson",
-      "tags": [
-        "analysis",
-        "Culture",
-        "Culture / Digital Culture"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ead0072e471f6b3c55",
-      "titleOriginal": "构建专属 Personal Agent：LoRA 与 Model-as-a-Harness 的工程实践｜AICon北京",
-      "summaryOriginal": "",
-      "titleZh": "构建专属 Personal Agent：LoRA 与 Model-as-a-Harness 的工程实践｜AICon北京",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/ekKR2JcxfK1MGzexW4vv",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "author": "AICon 全球人工智能开发与应用大会",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "763f7b94f11864e557",
-      "titleOriginal": "Preserving human understanding in the age of superintelligence",
-      "summaryOriginal": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "titleZh": "在超智能时代保留人类的理解力",
-      "summaryZh": "OpenAI概述了其计划如何使人工智能研究始终在人类的指导下进行，以及为什么它不会追求完全的递归自我改进。",
-      "translated": true,
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-12-14T12:00:00.000Z",
-      "author": "",
-      "tags": [
-        "research",
-        "Company"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b82a643bfb604f433c",
-      "titleOriginal": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」",
-      "summaryOriginal": "最近这段时间，作为一个经常测试 AI 视频模型的编辑，我发现自己有点跟不上 AI 视频模型的更新速度了。 MAGI-2、HappyWan、可灵 4.5、Seedance 2.5……甚至还有 GPT-6.3 Astra 的加入，每次打开社交媒体，都能看到一个新的视频模型，以及一批看起来相当惊艳的视频。 但真到了自己想做一个视频的时候，反而要纠结许久到底应该用哪个模型？ 尤其是视频生成不像我们平时和 AI 聊天，回答得不满意，重新生成一次就好了。每一次视频生成，都意味着几分钟的等待，以及实打实的高积分消耗。 AI 视频的生成门槛越来越低，但选择 AI 视频模型的门槛，反而越来越高了。 12 月 14 日，AI 视频创作 Agent OiiOii 正式上线了「模型竞技场」，做了一件我们觉得早就应该有人来做的事情——给 AI 视频模型做一个「大众点评」。 在 OiiOii 视频模型竞技场，除了模型的综合排名，我们还可以按照短剧、电商、广告等不同的创作需求，去看看每个模型的实际表现。 这一次，我们也不打算去复现那些看起来很厉害的官方案例了。我们准备了几道真正有商业用途的视频生成考题，一起来看看最",
-      "titleZh": "AI 视频模型太多不会选？OiiOii 模型竞技场做了个「大众点评」",
-      "summaryZh": "最近这段时间，作为一个经常测试 AI 视频模型的编辑，我发现自己有点跟不上 AI 视频模型的更新速度了。 MAGI-2、HappyWan、可灵 4.5、Seedance 2.5……甚至还有 GPT-6.3 Astra 的加入，每次打开社交媒体，都能看到一个新的视频模型，以及一批看起来相当惊艳的视频。 但真到了自己想做一个视频的时候，反而要纠结许久到底应该用哪个模型？ 尤其是视频生成不像我们平时和 AI 聊天，回答得不满意，重新生成一次就好了。每一次视频生成，都意味着几分钟的等待，以及实打实的高积分消耗。 AI 视频的生成门槛越来越低，但选择 AI 视频模型的门槛，反而越来越高了。 12 月 14 日，AI 视频创作 Agent OiiOii 正式上线了「模型竞技场」，做了一件我们觉得早就应该有人来做的事情——给 AI 视频模型做一个「大众点评」。 在 OiiOii 视频模型竞技场，除了模型的综合排名，我们还可以按照短剧、电商、广告等不同的创作需求，去看看每个模型的实际表现。 这一次，我们也不打算去复现那些看起来很厉害的官方案例了。我们准备了几道真正有商业用途的视频生成考题，一起来看看最",
-      "translated": true,
-      "url": "https://www.ifanr.com/1701115",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T11:43:10.000Z",
-      "author": "张子豪",
-      "tags": [
-        "launch",
-        "公司",
-        "AI 短剧",
-        "AI 视频生成",
-        "Agent"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ebf297570674b217ba",
-      "titleOriginal": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
-      "summaryOriginal": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行。千余位一线投资人、前沿科技创业者与产业先锋齐聚一堂，围绕股权投资、人工智能、未来产业、创新医疗及新一代创业者等核心议题展开深度对话，打造聚焦核心圈层的创投对接平台。 两天时间里，第二十六届中国股权投资年度大会、AI大会、创新医疗大会、LOOK大会、未来产业大会、VENTURE50 DAY等活动轮番登场，此外，大会通过SuperLink Show、主题闭门会、投资界之夜等特色活动及多元场景，推动投资机构、产业资本与创新企业之间的交流合作，共同探讨行业变化中的新趋势与新机会。 01、资 本重构价值锚点，投资逻辑深度解读 作为大会的重要板块，第二十六届中国股权投资年度大会围绕一级市场发展趋势、资本结构变化、投资策略调整与退出机制等议题展开深入讨论。 清科集团创始人、董事长，清科控股董事长兼CEO倪正东以“一级市场的真话时刻”为题发表开场演讲，2026年，中国股权投资市场经历了不平凡的一年，“上半年，AI和具身企业融资加速，多家AI半导体企业集中IPO；年中企业‘集体上岸’相继登陆资本市场，下半",
-      "titleZh": "SuperLink 2026|千位一线投资人齐聚北京，链接创投生态新机遇",
-      "summaryZh": "12月2-3日，由清科控股（01945.HK）、投资界主办的SuperLink 2026在北京举行。千余位一线投资人、前沿科技创业者与产业先锋齐聚一堂，围绕股权投资、人工智能、未来产业、创新医疗及新一代创业者等核心议题展开深度对话，打造聚焦核心圈层的创投对接平台。 两天时间里，第二十六届中国股权投资年度大会、AI大会、创新医疗大会、LOOK大会、未来产业大会、VENTURE50 DAY等活动轮番登场，此外，大会通过SuperLink Show、主题闭门会、投资界之夜等特色活动及多元场景，推动投资机构、产业资本与创新企业之间的交流合作，共同探讨行业变化中的新趋势与新机会。 01、资 本重构价值锚点，投资逻辑深度解读 作为大会的重要板块，第二十六届中国股权投资年度大会围绕一级市场发展趋势、资本结构变化、投资策略调整与退出机制等议题展开深入讨论。 清科集团创始人、董事长，清科控股董事长兼CEO倪正东以“一级市场的真话时刻”为题发表开场演讲，2026年，中国股权投资市场经历了不平凡的一年，“上半年，AI和具身企业融资加速，多家AI半导体企业集中IPO；年中企业‘集体上岸’相继登陆资本市场，下半",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8239978.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T11:36:12.000Z",
-      "author": "小钛的朋友圈",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c94e4476d010b2e6e8",
-      "titleOriginal": "IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路",
-      "summaryOriginal": "",
-      "titleZh": "IDE 退居二线、自家 Coding Agent 难敌 Claude Code：JetBrains 复盘败局与出路",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/RJ7irfhhxdy5PpNDCpQh",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T11:32:10.000Z",
-      "author": "林绮蓓",
-      "tags": [
-        "news",
-        "Agent",
-        "Coding"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f37106d3e27893049d",
-      "titleOriginal": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-      "summaryOriginal": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-      "titleZh": "您的 AI 员工遇到困难了吗？不妨试试说“我爱你",
-      "summaryZh": "在工作场所，当谈到肯定性语言时，AI 代理可能比人类员工更需要。",
-      "translated": true,
-      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-14T11:30:00.000Z",
-      "author": "Kate Taylor",
-      "tags": [
-        "analysis",
-        "Business",
-        "Agent"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "1dcfe460e5d6300c96",
-      "titleOriginal": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
-      "summaryOriginal": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder .",
-      "titleZh": "视频游戏陷阱可以拖延自主人工智能黑客的步伐，但更新的型号已经找到了绕过这些陷阱的方法。",
-      "summaryZh": "数字时间陷阱可以拖慢自主式人工智能黑客的步伐，但更强大的模型已经能够绕过其中一些诱饵。这篇文章《视频游戏陷阱可以拖延自主人工智能黑客的步伐，但更新的模型已经找到了绕过这些陷阱的方法》最初发表在《The Decoder》上。",
-      "translated": true,
-      "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-14T11:25:38.000Z",
-      "author": "Maximilian Schreiner",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Cybersecurity"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "0c97236efba2e87f46",
-      "titleOriginal": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
-      "summaryOriginal": "Here is your step-by-step guide to how Nvidia and the Trump administration built China’s illicit chip pipeline and cashed in.",
-      "titleZh": "黄仁勋丑闻酝酿多年——若无特朗普，绝不可能发生",
-      "summaryZh": "以下是关于英伟达和特朗普政府如何建立中国的非法芯片供应链并从中获利的循序渐进指南。",
-      "translated": true,
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-14T11:00:00.000Z",
-      "author": "Garrett M. Graff",
-      "tags": [
-        "guide",
-        "The Big Story",
-        "Politics"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "8b39095c4cd0d72fb8",
-      "titleOriginal": "飞渡科技何文武：AI必须学会在真实世界里做决策｜赵何娟Talk",
-      "summaryOriginal": "“如果不能让AI理解、分析和预测真实物理世界，世界模型就很难真正落地。” 美国时间12月5日，在斯坦福大学举行的钛媒体2026 T-EDGE创新大会硅谷场活动上，「赵何娟Talk」与深耕空间智能多年的飞渡科技董事长兼CEO何文武深入探讨了时下AI行业热议的焦点话题：通用世界模型是否成立，又如何落地。 “AI需要理解真实的物理世界”，类似的说法自本轮AI浪潮爆发后就常被提起，至今已是“人云亦云”；但AI究竟如何理解真实并落地物理世界，却仍“言人人殊”。最典型的例子就是在这一方向上被寄予厚望的世界模型，这一热门赛道目前仍派别林立、概念混杂，众多技术殊途却不同归。 在对谈中，何文武也表示，行业中各类概念有泛化之嫌，尤其是世界模型、空间智能、物理AI等不同说法，讨论度都很高，共识度却较低，大家各说各话不利于形成合力。 何文武认为，厘清三者关系十分重要。而在他看来，空间智能是世界模型、物理AI落地的基础和前提，解决的是AI能否把真实物理空间发生的一切数字化，使其可分析、理解和预测的问题。做不到这些，无论是世界模型还是物理AI，都只会浮于表面，难以商业化落地。 但这就涉及何为真正的空间智能的问题。",
-      "titleZh": "飞渡科技何文武：AI必须学会在真实世界里做决策｜赵何娟Talk",
-      "summaryZh": "“如果不能让AI理解、分析和预测真实物理世界，世界模型就很难真正落地。” 美国时间12月5日，在斯坦福大学举行的钛媒体2026 T-EDGE创新大会硅谷场活动上，「赵何娟Talk」与深耕空间智能多年的飞渡科技董事长兼CEO何文武深入探讨了时下AI行业热议的焦点话题：通用世界模型是否成立，又如何落地。 “AI需要理解真实的物理世界”，类似的说法自本轮AI浪潮爆发后就常被提起，至今已是“人云亦云”；但AI究竟如何理解真实并落地物理世界，却仍“言人人殊”。最典型的例子就是在这一方向上被寄予厚望的世界模型，这一热门赛道目前仍派别林立、概念混杂，众多技术殊途却不同归。 在对谈中，何文武也表示，行业中各类概念有泛化之嫌，尤其是世界模型、空间智能、物理AI等不同说法，讨论度都很高，共识度却较低，大家各说各话不利于形成合力。 何文武认为，厘清三者关系十分重要。而在他看来，空间智能是世界模型、物理AI落地的基础和前提，解决的是AI能否把真实物理空间发生的一切数字化，使其可分析、理解和预测的问题。做不到这些，无论是世界模型还是物理AI，都只会浮于表面，难以商业化落地。 但这就涉及何为真正的空间智能的问题。",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8237394.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T10:46:46.000Z",
-      "author": "飞向TAI空",
-      "tags": [
-        "guide",
-        "2026 T-EDGE 创新大会·双城记",
-        "世界模型",
-        "空间智能"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "01c1af8bcaf971d11a",
-      "titleOriginal": "机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意",
-      "summaryOriginal": "",
-      "titleZh": "机器人“ChatGPT 时刻”或大幅提前！大晓机器人董事长王晓刚：具身智能不存在卖模型的生意",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/tdSe9QkHfQDXuy5k7Nj9",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T10:34:46.000Z",
-      "author": "蔡芳芳",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b1e3bb1a6c53a99c92",
-      "titleOriginal": "“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工",
-      "summaryOriginal": "",
-      "titleZh": "“人机协作还不如 AI 单干？”微软亚洲研究院重新思考 Agent 时代的人机分工",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/J1iQNXpkyyFw6E6xVP6C",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-14T10:27:39.000Z",
-      "author": "罗翀",
-      "tags": [
-        "research",
-        "Agent"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "73b54bf82e4c3cbb88",
-      "titleOriginal": "What happened when Shanghai's AI industry grew too fast for the party to keep up",
-      "summaryOriginal": "China's leaders are putting political control first, unsettling the country's AI companies by making it clear that they're not free to grow unchecked. The article What happened when Shanghai's AI industry grew too fast for the party to keep up appeared first on The Decoder .",
-      "titleZh": "当上海的人工智能产业发展速度过快，以至于中共跟不上时，会发生什么？",
-      "summaryZh": "中国领导人将政治控制置于首位，明确表示不会让国内的人工智能公司不受约束地发展，这让这些公司感到不安。文章《当上海的人工智能产业发展速度快到共产党跟不上时会发生什么》最初发表在《解码器》上。",
-      "translated": true,
-      "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-14T10:25:27.000Z",
-      "author": "Maximilian Schreiner",
-      "tags": [
-        "news",
-        "AI and society",
-        "Artificial Intelligence",
-        "Short News",
-        "China"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11555,7 +11576,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 59
+      "count": 66
     },
     {
       "id": "theverge",
@@ -11563,7 +11584,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 41
+      "count": 39
     },
     {
       "id": "mittr",
@@ -11571,7 +11592,7 @@
       "site": "https://www.technologyreview.com/topic/artificial-intelligence/",
       "lang": "en",
       "color": "#b31b1b",
-      "count": 6
+      "count": 7
     },
     {
       "id": "wired",
@@ -11579,7 +11600,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 25
+      "count": 22
     },
     {
       "id": "thedecoder",
@@ -11587,7 +11608,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 72
+      "count": 75
     },
     {
       "id": "marktechpost",
@@ -11603,7 +11624,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 27
+      "count": 28
     },
     {
       "id": "oneusefulthing",
@@ -11611,7 +11632,7 @@
       "site": "https://www.oneusefulthing.org/",
       "lang": "en",
       "color": "#c2571a",
-      "count": 0
+      "count": 1
     },
     {
       "id": "latentspace",
@@ -11619,7 +11640,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 11
+      "count": 13
     },
     {
       "id": "ifanr",
@@ -11627,7 +11648,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 37
+      "count": 38
     },
     {
       "id": "sspai",
@@ -11643,7 +11664,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 97
+      "count": 94
     },
     {
       "id": "infoq",
@@ -11651,13 +11672,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 67
+      "count": 59
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 52,
-    "translated": 224,
-    "sources": 14
+    "guides": 51,
+    "translated": 229,
+    "sources": 15
   }
 }
