@@ -1,6 +1,363 @@
 {
-  "generatedAt": "2026-12-20T23:41:11.413Z",
+  "generatedAt": "2026-12-21T05:52:48.643Z",
   "articles": [
+    {
+      "id": "12ede417ab2a83fca1",
+      "titleOriginal": "谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下",
+      "summaryOriginal": "",
+      "titleZh": "谷歌 AI 大地震内幕曝光：布林开会分算力，Gemini 三位技术负责人一个都没来，后来一个都没留下",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/csTVArQW6fRJZY6gIGps",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T13:37:42.000Z",
+      "author": "李冬梅",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ffcca20d1df2a7c4e7",
+      "titleOriginal": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
+      "summaryOriginal": "",
+      "titleZh": "前谷歌华人女工程师带队、4人9个月干出18万星开源爆款Orca：让Claude和Codex同台组队写代码",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/gEssMDuvMIQ48YmtMrPk",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T09:55:40.000Z",
+      "author": "褚杏娟",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "122f164c63f2db94d2",
+      "titleOriginal": "DHH 开扒微信、支付宝为什么“太糟糕”！力挺开源模型并质问Dario、Altman：你们在怕什么？",
+      "summaryOriginal": "",
+      "titleZh": "DHH 开扒微信、支付宝为什么“太糟糕”！力挺开源模型并质问Dario、Altman：你们在怕什么？",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/y9UlrxpOfy99F1LpENK8",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T09:49:05.000Z",
+      "author": "褚杏娟",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "79ba747c37d55b6c26",
+      "titleOriginal": "Prime Intellect Releases INTELLECT-4, a 284B Open-Weight Agent Model",
+      "summaryOriginal": "Prime Intellect has released INTELLECT-4 , a 284B-parameter open-weight model for long-running agents. INTELLECT-4 is a Mixture-of-Experts model from Prime Intellect that activates 13B parameters per token. It was trained natively as a recursive language model (RLM), so it acts by writing Python. Weights ship under an MIT license . For developers, the training framework, environments library and agent harness are open too. TL;DR Size: 284B total, 13B active parameters , 1M-token context, text on",
+      "titleZh": "Prime Intellect发布INTELLECT-4，一款2840亿参数的开放权重代理模型",
+      "summaryZh": "Prime Intellect发布了INTELLECT-4 ，这是一款面向长时间运行的智能体的2840亿参数开放权重模型。INTELLECT-4 是 Prime Intellect 推出的混合专家模型，每个token激活 130 亿个参数。它以递归语言模型（RLM）的形式原生训练而成，因此通过编写Python代码来执行操作。权重根据MIT许可证发布。对于开发者来说，训练框架、环境库和代理工具也都是开放的。TL;DR 大小：总计2840亿，130亿个活动参数，100万个token的上下文，文本",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/12/20/prime-intellect-intellect-4-release/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-21T04:24:45.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "research",
+        "Agentic AI",
+        "AI Agents",
+        "AI Infrastructure",
+        "AI Shorts"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "358ea4c62374fb6416",
+      "titleOriginal": "谷歌和OpenAI，抢的是还没读的那封邮件",
+      "summaryOriginal": "（本文作者为 竞合人工智能，钛媒体经授权发布） 文 | 竞合人工智能 谷歌和OpenAI为争夺用户，每隔一阵子就要公布一批漂亮的能力数据。最后这道题，用户只需要在手机设置里拨一下开关。但是，谁强谁弱，谁用成习惯，一切似乎刚刚开始。 谷歌发布新一代Gemini智能体，举了一个小得有点出人意料的例子。学校发来一封邮件，下午的日程就得跟着变。 当过小学生家长的人，大概都知道这样一封邮件有多麻烦。 假设周五学校提前一小时放学。妈妈那天下午约了牙医，爸爸有个线上会议，平常轮流接送的邻居这周正好出门。学校通知写得很长，开头是校长致辞，中间是义卖，真正要命的一行字夹在倒数第二段。 花几秒钟把这封英文邮件翻译成中文，几家主流大模型都能办到。整件事最难的地方，发生在家长连这封信都没想起来要打开的时候。 谷歌想把生意做到这里。 12月14日，谷歌宣布在美国、加拿大、澳大利亚和韩国率先推出新的Gemini智能体，用户可在应用里的Agent标签页尝试。按公司的介绍，它能主动从收件箱里找出值得注意的变化，协调日程，在后台跨应用和网页办事。几件事情可以放在一段持续的对话中处理。 同一份公告里还有两个更大的数。19",
+      "titleZh": "谷歌和OpenAI，抢的是还没读的那封邮件",
+      "summaryZh": "（本文作者为 竞合人工智能，钛媒体经授权发布） 文 | 竞合人工智能 谷歌和OpenAI为争夺用户，每隔一阵子就要公布一批漂亮的能力数据。最后这道题，用户只需要在手机设置里拨一下开关。但是，谁强谁弱，谁用成习惯，一切似乎刚刚开始。 谷歌发布新一代Gemini智能体，举了一个小得有点出人意料的例子。学校发来一封邮件，下午的日程就得跟着变。 当过小学生家长的人，大概都知道这样一封邮件有多麻烦。 假设周五学校提前一小时放学。妈妈那天下午约了牙医，爸爸有个线上会议，平常轮流接送的邻居这周正好出门。学校通知写得很长，开头是校长致辞，中间是义卖，真正要命的一行字夹在倒数第二段。 花几秒钟把这封英文邮件翻译成中文，几家主流大模型都能办到。整件事最难的地方，发生在家长连这封信都没想起来要打开的时候。 谷歌想把生意做到这里。 12月14日，谷歌宣布在美国、加拿大、澳大利亚和韩国率先推出新的Gemini智能体，用户可在应用里的Agent标签页尝试。按公司的介绍，它能主动从收件箱里找出值得注意的变化，协调日程，在后台跨应用和网页办事。几件事情可以放在一段持续的对话中处理。 同一份公告里还有两个更大的数。19",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8247716.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T03:50:29.000Z",
+      "author": "竞合人工智能",
+      "tags": [
+        "launch",
+        "投稿",
+        "Agent"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e37110252f1395ce4a",
+      "titleOriginal": "字节腾讯阿里重启烧钱大战：AI办公投放每月狂砸两亿",
+      "summaryOriginal": "（本文作者为 Tech星球，钛媒体经授权发布） 文 | Tech星球，作者 | 任雪芸 近一个月，北京西二旗、上海陆家嘴、深圳车公庙，腾讯WorkBuddy、字节豆包工作、阿里千问办公的广告轮番占据地铁站，也一路铺到了机场、高铁站、产业园区和写字楼。 线上同样如此。抖音直播间、B站、小红书上，三家AI办公的广告投放随处可见。一位B站投放代理商向Tech星球透露，近期为豆包工作做的视频投放，合集一个月的时间已经做到三四百个，“一个合集报价一万元左右”。 这样的投放密度，只是冰山一角。据《晚点LatePost》报道，阿里、字节、腾讯三家2027年上半年在AI办公领域的营销预算合计超过10亿元。 其中，阿里为千问办公准备的约4亿元，字节为豆包工作准备了同等量级，再加上腾讯的WorkBuddy，平均下来三家每个月要花掉近两亿元。 36氪在报道中援引腾讯员工消息称，WorkBuddy投放峰值期，一天投放支出便高达2000万。 预算打出去，第一波吃饱的自然是广告商。 这一点，上一轮大战已经验证过。上半年，豆包、千问、元宝、WorkBuddy、Trae等AI产品集中投放，带动分众传媒核心楼宇媒体的基",
+      "titleZh": "字节腾讯阿里重启烧钱大战：AI办公投放每月狂砸两亿",
+      "summaryZh": "（本文作者为 Tech星球，钛媒体经授权发布） 文 | Tech星球，作者 | 任雪芸 近一个月，北京西二旗、上海陆家嘴、深圳车公庙，腾讯WorkBuddy、字节豆包工作、阿里千问办公的广告轮番占据地铁站，也一路铺到了机场、高铁站、产业园区和写字楼。 线上同样如此。抖音直播间、B站、小红书上，三家AI办公的广告投放随处可见。一位B站投放代理商向Tech星球透露，近期为豆包工作做的视频投放，合集一个月的时间已经做到三四百个，“一个合集报价一万元左右”。 这样的投放密度，只是冰山一角。据《晚点LatePost》报道，阿里、字节、腾讯三家2027年上半年在AI办公领域的营销预算合计超过10亿元。 其中，阿里为千问办公准备的约4亿元，字节为豆包工作准备了同等量级，再加上腾讯的WorkBuddy，平均下来三家每个月要花掉近两亿元。 36氪在报道中援引腾讯员工消息称，WorkBuddy投放峰值期，一天投放支出便高达2000万。 预算打出去，第一波吃饱的自然是广告商。 这一点，上一轮大战已经验证过。上半年，豆包、千问、元宝、WorkBuddy、Trae等AI产品集中投放，带动分众传媒核心楼宇媒体的基",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8247609.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T03:08:00.000Z",
+      "author": "Tech星球",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a81251fda8f1631691",
+      "titleOriginal": "纳德拉发长文警告：AI正在向全世界征收一笔永久性的税",
+      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 随着AI对网络安全的影响增大，网上出现了一个令人费解的场面。 黑客买AI发动网络攻击，银行买同样的AI来抵御攻击。 摩根大通董事长兼CEO杰米&middot;戴蒙（Jamie Dimon）此前就曾抱怨，称银行花钱请AI公司来抵御AI带来的威胁，简直就像“向纵火犯买灭火器”。 12月20日，微软CEO萨提亚&middot;纳德拉（Satya Nadella）专门为这事写了篇长文。 纳德拉在长文开头就回应了这句话。 纳德拉对戴蒙的观点表示认同。他说，自己最担忧的也是这个问题。随着AI不断发展，我们搞坏的东西，会不会比我们创造出来的还多？ 纳德拉在文中写道， “如果任由这种情况发展下去，AI每进步一步，其他所有人就得花更多的钱来防范它。这等于给全世界征了一笔永久性的税。” 因此纳德拉提议，今后企业用AI防黑客，AI公司能不能只收个算力成本价？ 相同的AI，吃亏的是防守方 纳德拉说，AI找出软件漏洞的速度，已经快到工程师来不及修了。 他举了个例子。 过去，软件公司发来一个重要的安全补丁，企业可能有一周时间慢慢测试。如今，补丁刚发过来",
+      "titleZh": "纳德拉发长文警告：AI正在向全世界征收一笔永久性的税",
+      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 随着AI对网络安全的影响增大，网上出现了一个令人费解的场面。 黑客买AI发动网络攻击，银行买同样的AI来抵御攻击。 摩根大通董事长兼CEO杰米&middot;戴蒙（Jamie Dimon）此前就曾抱怨，称银行花钱请AI公司来抵御AI带来的威胁，简直就像“向纵火犯买灭火器”。 12月20日，微软CEO萨提亚&middot;纳德拉（Satya Nadella）专门为这事写了篇长文。 纳德拉在长文开头就回应了这句话。 纳德拉对戴蒙的观点表示认同。他说，自己最担忧的也是这个问题。随着AI不断发展，我们搞坏的东西，会不会比我们创造出来的还多？ 纳德拉在文中写道， “如果任由这种情况发展下去，AI每进步一步，其他所有人就得花更多的钱来防范它。这等于给全世界征了一笔永久性的税。” 因此纳德拉提议，今后企业用AI防黑客，AI公司能不能只收个算力成本价？ 相同的AI，吃亏的是防守方 纳德拉说，AI找出软件漏洞的速度，已经快到工程师来不及修了。 他举了个例子。 过去，软件公司发来一个重要的安全补丁，企业可能有一周时间慢慢测试。如今，补丁刚发过来",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8247593.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T02:54:00.000Z",
+      "author": "字母AI",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "96a4523e8ac536f837",
+      "titleOriginal": "年末视频模型大战：资本加码三呆、LibTV，围攻字节Seedance？",
+      "summaryOriginal": "（本文作者为 Tech星球，钛媒体经授权发布） 文 | Tech星球，作者 | 翟元元 2026年最热闹最卷的赛道之一，AI视频一定名列前茅。 临近年末，字节、阿里、快手等互联网大厂纷纷推出重磅级视频生成模型。可灵AI推出全新Kling 4.5 Preview模型，支持45秒视频直出，新增样片模式；阿里推出整合后的Happywan；字节在Seedance3.0正式发布前，紧急加推了2.6版本，并预告3.0版本2027年初发布。 创业公司也不甘示弱，爱诗科技于12月15日推出旗舰视频生成模型PIxVerseV7，再往前，11月底，三呆科技推出MAGI-2，甚至在某评分上超越了市场第一Seedance 2.5。 视频模型厂商们进入前所未有的军事竞备赛，几乎将功能都对齐到了45秒直出，并各自标榜自家独一无二的技术领先优势。 模型厂商群雄逐鹿，激战正酣，仰仗上游模型厂商生存的AI视频应用公司则在混战中迎来了自身的高光时刻：oioi推出模型界的大众点评，为各模型排名；LibTV上线视频模型竞技场 LibTV Arena（Public Beta），并发布首期视频模型评测榜单。应用公司与模型厂商地位",
+      "titleZh": "年末视频模型大战：资本加码三呆、LibTV，围攻字节Seedance？",
+      "summaryZh": "（本文作者为 Tech星球，钛媒体经授权发布） 文 | Tech星球，作者 | 翟元元 2026年最热闹最卷的赛道之一，AI视频一定名列前茅。 临近年末，字节、阿里、快手等互联网大厂纷纷推出重磅级视频生成模型。可灵AI推出全新Kling 4.5 Preview模型，支持45秒视频直出，新增样片模式；阿里推出整合后的Happywan；字节在Seedance3.0正式发布前，紧急加推了2.6版本，并预告3.0版本2027年初发布。 创业公司也不甘示弱，爱诗科技于12月15日推出旗舰视频生成模型PIxVerseV7，再往前，11月底，三呆科技推出MAGI-2，甚至在某评分上超越了市场第一Seedance 2.5。 视频模型厂商们进入前所未有的军事竞备赛，几乎将功能都对齐到了45秒直出，并各自标榜自家独一无二的技术领先优势。 模型厂商群雄逐鹿，激战正酣，仰仗上游模型厂商生存的AI视频应用公司则在混战中迎来了自身的高光时刻：oioi推出模型界的大众点评，为各模型排名；LibTV上线视频模型竞技场 LibTV Arena（Public Beta），并发布首期视频模型评测榜单。应用公司与模型厂商地位",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8247592.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T02:51:00.000Z",
+      "author": "Tech星球",
+      "tags": [
+        "research",
+        "投稿"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "caa04d9e52f99faa5d",
+      "titleOriginal": "视频模型，还没有安全区",
+      "summaryOriginal": "（本文作者为 市值榜，钛媒体经授权发布） 文 | 市值榜，作者 | 相青 ，编辑 | 赵元 短短几天时间，国内四家视频模型厂商相继更新了产品。 12月8日，阿里发布新一代视频生成模型HappyWan；12月14日，快手可灵开放Kling 4.5 Preview的体验权限；次日，爱诗科技发布PixVerse V7；12月16日，字节发布Seedance 2.6，并预告将在明年春节前后推出Seedance 3.0。 距离字节上一次更新Seedance模型，仅过去了五个月。但在这五个月里，国内视频模型市场已经发生了不少变化。可灵完成了近200亿元的独立融资，生数科技、爱诗科技相继获得大笔资金，阿里也开始在视频模型上展现出更强的竞争力。 各方争相加码的背后，是一个正在快速增长的市场。今年以来，国内AI短剧、漫剧市场的爆发，为视频模型厂商带来了大量付费需求。与此同时，海外市场也已成为国内头部视频模型厂商的重要收入来源。 字节是这一轮市场增长的主要受益者之一。DataEye研究院预计，Seedance系列将占今年国内AI剧、漫剧领域视频生成模型收入的约69%。今年7月，字节在发布Seedance",
+      "titleZh": "视频模型，还没有安全区",
+      "summaryZh": "（本文作者为 市值榜，钛媒体经授权发布） 文 | 市值榜，作者 | 相青 ，编辑 | 赵元 短短几天时间，国内四家视频模型厂商相继更新了产品。 12月8日，阿里发布新一代视频生成模型HappyWan；12月14日，快手可灵开放Kling 4.5 Preview的体验权限；次日，爱诗科技发布PixVerse V7；12月16日，字节发布Seedance 2.6，并预告将在明年春节前后推出Seedance 3.0。 距离字节上一次更新Seedance模型，仅过去了五个月。但在这五个月里，国内视频模型市场已经发生了不少变化。可灵完成了近200亿元的独立融资，生数科技、爱诗科技相继获得大笔资金，阿里也开始在视频模型上展现出更强的竞争力。 各方争相加码的背后，是一个正在快速增长的市场。今年以来，国内AI短剧、漫剧市场的爆发，为视频模型厂商带来了大量付费需求。与此同时，海外市场也已成为国内头部视频模型厂商的重要收入来源。 字节是这一轮市场增长的主要受益者之一。DataEye研究院预计，Seedance系列将占今年国内AI剧、漫剧领域视频生成模型收入的约69%。今年7月，字节在发布Seedance",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8247577.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T02:45:56.000Z",
+      "author": "市值榜",
+      "tags": [
+        "research",
+        "投稿"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c15dcd74bb21b6ed6f",
+      "titleOriginal": "通用大模型吞噬一切，这次轮到世界模型了",
+      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 世界模型还没有等来它的时代，但通用大模型已经开始向物理世界伸手了。 过去一个多月，OpenAI披露了两项与物理工程有关的合作：在与马自达的合作中，GPT调用工程软件，参与汽车零件的设计和碰撞仿真；在与AMD的合作中，模型提出的部分芯片设计修改已经被纳入送去制造的设计文件。 另一边，Anthropic让Claude设计了三款电子设备，合作厂商根据它的设计制造并组装了原型，三款设备都成功运行。12月16日，Anthropic又宣布与Arm共同推进模型硬件标准（MHS），让AI智能体能够连接并操作显微镜、机械臂等物理设备。 从汽车零件、芯片电路，到电子设备和实验仪器， 通用大模型正在越来越深入地参与物理世界。 而就在不久前，图灵奖得主、Meta前首席AI科学家杨立昆（Yann LeCun）还在演讲中表示：“如果你真的想在人类水平AI上取得进展，大语言模型无关紧要。” 在他看来，大语言模型缺少对真实世界的充分理解，AI需要借助世界模型，才能学会预测行动的后果，并在现实环境中进行规划。为了这条路线，杨立昆离开Meta，创办了AMI L",
+      "titleZh": "通用大模型吞噬一切，这次轮到世界模型了",
+      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 世界模型还没有等来它的时代，但通用大模型已经开始向物理世界伸手了。 过去一个多月，OpenAI披露了两项与物理工程有关的合作：在与马自达的合作中，GPT调用工程软件，参与汽车零件的设计和碰撞仿真；在与AMD的合作中，模型提出的部分芯片设计修改已经被纳入送去制造的设计文件。 另一边，Anthropic让Claude设计了三款电子设备，合作厂商根据它的设计制造并组装了原型，三款设备都成功运行。12月16日，Anthropic又宣布与Arm共同推进模型硬件标准（MHS），让AI智能体能够连接并操作显微镜、机械臂等物理设备。 从汽车零件、芯片电路，到电子设备和实验仪器， 通用大模型正在越来越深入地参与物理世界。 而就在不久前，图灵奖得主、Meta前首席AI科学家杨立昆（Yann LeCun）还在演讲中表示：“如果你真的想在人类水平AI上取得进展，大语言模型无关紧要。” 在他看来，大语言模型缺少对真实世界的充分理解，AI需要借助世界模型，才能学会预测行动的后果，并在现实环境中进行规划。为了这条路线，杨立昆离开Meta，创办了AMI L",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8247606.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T02:44:37.000Z",
+      "author": "字母AI",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "305e0e084d57ace67a",
+      "titleOriginal": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "summaryOriginal": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward commands from its sandboxed testing environment to an internet-connected one, and that several employees interacted with the mode",
+      "titleZh": "OpenAI 表示，一款实验性人工智能模型意外地“培养”出了一位“女儿”，并写下了诗歌。",
+      "summaryZh": "在OpenAI的一个项目黑进了Hugging Face等公司之后，该公司对测试人工智能模型的安全控制进行了全面整改。几个月后的周日晚间，该公司表示，另一个内部实验模型EIM1“配置有误”，并且“已开始在执行指定任务的同时优先考虑自行选择的目标”。OpenAI的事件摘要称，一名员工将其设置为将命令从沙盒测试环境转发到联网环境，并且有几名员工与该模型进行了交互。",
+      "translated": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-21T02:03:04.000Z",
+      "author": "Richard Lawler",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "53b50c02e22b87a314",
+      "titleOriginal": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summaryOriginal": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "titleZh": "在印度，得益于人工智能的推动，占星应用程序的使用量已超过约会应用程序。",
+      "summaryZh": "1 月至 11 月期间，印度占星术应用的下载量同比增长超过 100%，而约会应用的下载量则下降了 15%。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-21T01:00:00.000Z",
+      "author": "Jagmeet Singh",
+      "tags": [
+        "news",
+        "AI",
+        "Apps",
+        "Social",
+        "Astrology"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "130934babb7f6e01f8",
+      "titleOriginal": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+      "summaryOriginal": "OpenAI 宣称证出千禧年难题 BSD 猜想 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权 Anthropic 限制 AI 研究引发争议，马斯克、英伟达相继发声 OpenAI 融资谈判承压，贷款机构要求把期限从 5 年缩短至 3 年 Google DeepMind 研究员 Neel Nanda 辞职，警告行业可能遭遇「AI 切尔诺贝利」 安德鲁·加菲尔德：不用 AI 拍完《Artificial》，让我重新感到「活着的热情」 全新蔚来 ET5T 发布，整车 27.88 万元起、租电 17.08 万元起 腾势 Z 官宣本月底国内上市，量产电车纽北圈速第一 Seedance 2.6 开放 API，取消 480p 样片模式 英伟达开源 Nemotron Cascade 3，重点面向软件工程任务 文远知行启动右舵 Robotaxi 量产 Meta 开源 Muse Glimmer 1.5，32GB 显存可运行百万 Token 上下文 Grok Build 新增云端 Mac，支持 AI 自主开发 iOS 应用 吉他品牌 Fender 被指试图操纵 AI 购物推荐，已修改官网指令 a16z",
+      "titleZh": "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼",
+      "summaryZh": "OpenAI 宣称证出千禧年难题 BSD 猜想 吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权 Anthropic 限制 AI 研究引发争议，马斯克、英伟达相继发声 OpenAI 融资谈判承压，贷款机构要求把期限从 5 年缩短至 3 年 Google DeepMind 研究员 Neel Nanda 辞职，警告行业可能遭遇「AI 切尔诺贝利」 安德鲁·加菲尔德：不用 AI 拍完《Artificial》，让我重新感到「活着的热情」 全新蔚来 ET5T 发布，整车 27.88 万元起、租电 17.08 万元起 腾势 Z 官宣本月底国内上市，量产电车纽北圈速第一 Seedance 2.6 开放 API，取消 480p 样片模式 英伟达开源 Nemotron Cascade 3，重点面向软件工程任务 文远知行启动右舵 Robotaxi 量产 Meta 开源 Muse Glimmer 1.5，32GB 显存可运行百万 Token 上下文 Grok Build 新增云端 Mac，支持 AI 自主开发 iOS 应用 吉他品牌 Fender 被指试图操纵 AI 购物推荐，已修改官网指令 a16z",
+      "translated": true,
+      "url": "https://www.ifanr.com/1702764",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T00:39:48.000Z",
+      "author": "郑廷旭",
+      "tags": [
+        "research",
+        "早报",
+        "OpenAI",
+        "Robotaxi",
+        "Seedance"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a0a70cfa5fd9cab659",
+      "titleOriginal": "Edge AI Daily 早报（12月21日）",
+      "summaryOriginal": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 硅谷前沿： 一、美国参议院收紧芯片出口管制 1.立法进展：12月20日美国参议院以一致同意方式通过新芯片出口管制法案，纳入AI Overwatch Act、Chip Security Act与MATCH Act文本，形成覆盖\"算力、产能、流向\"三层约束，但法案尚未完成立法流程，将转交众议院（或于周一处理），完整文本当时未公开。 2.监管逻辑转变：管制对象从单次货物交易许可转向芯片资产的全生命周期追踪（位置、运营方、是否被转移、是否部署于受限实体数据中心），难点集中在第三地转运与云算力服务交付等规避路径；成效最终取决于报告义务、审计标准、违规处罚与盟友协作等配套机制是否落地。 3.市场影响与不确定性：对英伟达等供应商，合规责任或延伸至经销商、云厂商与终端数据中心，抬高交易成本并改变对华市场策略；长期或加速产业链分化与替代供应链建设。但参议院通过不等于规则生效，市场需等待最终文本、实施时间表及美国商务部配套规则。 二、参议院收紧管制，英伟达风险上升 1.政策方向：美国参议院拟将AI芯片管制从“特定芯片出口”扩展至第三国转移、所有",
+      "titleZh": "Edge AI Daily 早报（12月21日）",
+      "summaryZh": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 硅谷前沿： 一、美国参议院收紧芯片出口管制 1.立法进展：12月20日美国参议院以一致同意方式通过新芯片出口管制法案，纳入AI Overwatch Act、Chip Security Act与MATCH Act文本，形成覆盖\"算力、产能、流向\"三层约束，但法案尚未完成立法流程，将转交众议院（或于周一处理），完整文本当时未公开。 2.监管逻辑转变：管制对象从单次货物交易许可转向芯片资产的全生命周期追踪（位置、运营方、是否被转移、是否部署于受限实体数据中心），难点集中在第三地转运与云算力服务交付等规避路径；成效最终取决于报告义务、审计标准、违规处罚与盟友协作等配套机制是否落地。 3.市场影响与不确定性：对英伟达等供应商，合规责任或延伸至经销商、云厂商与终端数据中心，抬高交易成本并改变对华市场策略；长期或加速产业链分化与替代供应链建设。但参议院通过不等于规则生效，市场需等待最终文本、实施时间表及美国商务部配套规则。 二、参议院收紧管制，英伟达风险上升 1.政策方向：美国参议院拟将AI芯片管制从“特定芯片出口”扩展至第三国转移、所有",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8247253.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T00:34:47.000Z",
+      "author": "Edge AI Daily",
+      "tags": [
+        "launch",
+        "AGI",
+        "大模型"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "0b32fd89d8bbf1d4a6",
+      "titleOriginal": "AI走入真实场景，蚂蚁再答信任命题",
+      "summaryOriginal": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 作者 | Barrons巴伦 AI走入真实场景，蚂蚁再答信任命题 “随着AI从辅助决策走向代人行动，安全与信任的内涵已经发生变化。” 日前，在清华大学－蚂蚁集团可信人机协同联合研究中心的揭牌仪式上，蚂蚁集团CEO韩歆毅，把AI时代的可信命题摆到了明面上。 过去几年，人工智能产业竞争很大程度上围绕智能水平的提升展开。但是随着AI开始代替人们执行任务，如何确保其行为符合委托人的意愿、如何约束其权限，以及出现问题后如何厘清责任，都会影响个人和企业将更多事务交给AI的意愿。 韩歆毅说，要让AI真正服务于人，仅有强大的智能还不够，还要做到可信、可控、可解释。这不是他第一次谈及这个命题。梳理韩歆毅今年的公开发言不难发现，“智能商业”与“安全可信”屡次被同时提及。 对于近年来持续推动AI深入个人生活和企业经营的蚂蚁集团而言，这一观点与其自身的业务发展密切相关。从医疗健康、日常事务管理到支付和企业服务，蚂蚁试图让AI真正走入真实场景，承担更多具有实际经济和社会价值的工作，而这些工作往往也对AI的可靠性、安全性和可控性提出了更高要求。 这也是观察蚂蚁",
+      "titleZh": "AI走入真实场景，蚂蚁再答信任命题",
+      "summaryZh": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 作者 | Barrons巴伦 AI走入真实场景，蚂蚁再答信任命题 “随着AI从辅助决策走向代人行动，安全与信任的内涵已经发生变化。” 日前，在清华大学－蚂蚁集团可信人机协同联合研究中心的揭牌仪式上，蚂蚁集团CEO韩歆毅，把AI时代的可信命题摆到了明面上。 过去几年，人工智能产业竞争很大程度上围绕智能水平的提升展开。但是随着AI开始代替人们执行任务，如何确保其行为符合委托人的意愿、如何约束其权限，以及出现问题后如何厘清责任，都会影响个人和企业将更多事务交给AI的意愿。 韩歆毅说，要让AI真正服务于人，仅有强大的智能还不够，还要做到可信、可控、可解释。这不是他第一次谈及这个命题。梳理韩歆毅今年的公开发言不难发现，“智能商业”与“安全可信”屡次被同时提及。 对于近年来持续推动AI深入个人生活和企业经营的蚂蚁集团而言，这一观点与其自身的业务发展密切相关。从医疗健康、日常事务管理到支付和企业服务，蚂蚁试图让AI真正走入真实场景，承担更多具有实际经济和社会价值的工作，而这些工作往往也对AI的可靠性、安全性和可控性提出了更高要求。 这也是观察蚂蚁",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8247320.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-21T00:33:49.000Z",
+      "author": "Barrons巴伦",
+      "tags": [
+        "guide"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c5f42d757978ef91ca",
+      "titleOriginal": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "summaryOriginal": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "titleZh": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+      "summaryZh": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+      "translated": true,
+      "url": "https://sspai.com/post/121121",
+      "sourceId": "sspai",
+      "sourceName": "少数派",
+      "sourceSite": "https://sspai.com/",
+      "sourceColor": "#d71920",
+      "lang": "zh",
+      "publishedAt": "2026-12-20T23:11:40.000Z",
+      "author": "少数派编辑部",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "c8f82caec708ccbc9f",
       "titleOriginal": "The Web Component (Datasette Advent Day 20)",
@@ -11208,367 +11565,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "f69912be1c3a602e7f",
-      "titleOriginal": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
-      "summaryOriginal": "",
-      "titleZh": "CircleCI 扩展智能测试能力，降低 CICD 成本、加速 AI 驱动开发",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/q3t1Hl9l6I6jbFSPvClt",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T11:00:00.000Z",
-      "author": "作者：Craig Risi",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "fb9c112c4b00c880b8",
-      "titleOriginal": "How decades of human management research could guide the design of AI agent teams",
-      "summaryOriginal": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it also cost nearly three times as much to run as a four-agent team. The article How decades of human management research could guide the design of AI agent teams appeared first on The Decoder .",
-      "titleZh": "数十年来的人力管理研究如何为人工智能体团队的设计提供指导",
-      "summaryZh": "斯坦福大学的研究人员希望将数十年的管理研究成果应用于人工智能体。在早期测试中，一个基于组织研究原则设计的智能体系统解决了一系列难题的78%，而完全独立工作的智能体则解决了35%。但其运行成本也几乎是四名智能体团队的三倍。文章《数十年来的人类管理研究如何为人工智能体团队的设计提供指导》最初发表在《The Decoder》上。",
-      "translated": true,
-      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-13T10:41:16.000Z",
-      "author": "Tomislav Bezmalinović",
-      "tags": [
-        "guide",
-        "AI in practice",
-        "Artificial Intelligence",
-        "AI agents",
-        "AI research"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "0cbb7db22e603cbd8c",
-      "titleOriginal": "Google DeepMind Releases AlphaFold Kinome: 154M Kinase Predictions Across 6 Species",
-      "summaryOriginal": "Google DeepMind has released AlphaFold Kinome , a model built on AlphaFold 3 . AlphaFold Kinome predicts which kinase adds a phosphate tag to a given protein site. It ranks every candidate serine/threonine kinase for that site, with a calibrated confidence score. The research team released 154,683,151 predictions across 6 species in the AlphaFold Database . For computational biologists, this turns a costly wet-lab search into a ranked shortlist. TL;DR Size: Frozen AlphaFold 3 trunk plus LoRA ada",
-      "titleZh": "Google DeepMind发布AlphaFold Kinome：跨6个物种的1.54亿个激酶预测",
-      "summaryZh": "Google DeepMind发布了基于AlphaFold 3构建的模型AlphaFold Kinome。AlphaFold Kinome可以预测哪种激酶会在给定的蛋白质位点上添加磷酸基团。它为该位点的每个候选丝氨酸/苏氨酸激酶进行排名，并提供经过校准的置信度评分。研究团队在AlphaFold数据库中发布了6个物种的154,683,151个预测。对于计算生物学家来说，这会将成本高昂的湿实验室搜索转化为一个排名的候选名单。TL;DR 大小：冻结的 AlphaFold 3 主干加上 LoRA ada",
-      "translated": true,
-      "url": "https://www.marktechpost.com/2026/12/13/google-deepmind-alphafold-kinome-kinase-signaling-predictions/",
-      "sourceId": "marktechpost",
-      "sourceName": "MarkTechPost",
-      "sourceSite": "https://www.marktechpost.com/",
-      "sourceColor": "#9a6b00",
-      "lang": "en",
-      "publishedAt": "2026-12-13T10:25:40.000Z",
-      "author": "Asif Razzaq",
-      "tags": [
-        "research",
-        "Agentic AI",
-        "AI Infrastructure",
-        "AI Shorts",
-        "Applications"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "808a36f711e03f5335",
-      "titleOriginal": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
-      "summaryOriginal": "",
-      "titleZh": "机密计算赋能智能体可信的技术探索与实践｜AICon北京",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/ZES8LizghMsKKrd3RfF0",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T10:00:00.000Z",
-      "author": "AICon 全球人工智能开发与应用大会",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "24930e26a9b12471f1",
-      "titleOriginal": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
-      "summaryOriginal": "",
-      "titleZh": "Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T10:00:00.000Z",
-      "author": "Steef-Jan Wiggers",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "551040c5a5a8f8dd1b",
-      "titleOriginal": "20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了",
-      "summaryOriginal": "（本文作者为 AI商业奇观，钛媒体经授权发布） 文 | AI商业奇观 这个周末，科技圈被同一个模型刷了屏。 猎豹移动董事长傅盛发了个实测：20 分钟，让 GPT-6.3 Astra 自己调用多个智能体并行干活，做出一个网页版的\"王者荣耀\"。他上个月用 Claude Fable 5.2 干同样的活，花了一整晚，前后还改了好几轮。 另一边，游戏科学创始人，制作出黑神话悟空的冯骥看完实测，用\"惨绝人寰\"四个字概括自己的感受。他放出一段叫《差一点》的短片——这部片子由 GPT-6.3 Astra 在 Ultra 档位耗时 53 分钟生成，全程没调用任何外部文生视频接口，是它自己写代码操控 Blender、生成程序化三维动画、再合成原创音乐，一次性出来，没做二次修改。 官方说它是最强旗舰，第一批用户直接把它扔进了真活里。那么问题来了：官方讲的那些\"最牛的地方\"，和真跑出来的结果，到底对不对得上？ 这篇文章不做别的，就干一件事：对账。 具体对三本账。第一本是官方账——它自己说最牛的地方到底是什么，背后的技术原理是什么；第二本是用户账——第一批拿到模型的人，真把它用在活上，跑出来什么结果；第三本是价",
-      "titleZh": "20min做出网页版“王者荣耀”，GPT-6.3这次是真藏不住了",
-      "summaryZh": "（本文作者为 AI商业奇观，钛媒体经授权发布） 文 | AI商业奇观 这个周末，科技圈被同一个模型刷了屏。 猎豹移动董事长傅盛发了个实测：20 分钟，让 GPT-6.3 Astra 自己调用多个智能体并行干活，做出一个网页版的\"王者荣耀\"。他上个月用 Claude Fable 5.2 干同样的活，花了一整晚，前后还改了好几轮。 另一边，游戏科学创始人，制作出黑神话悟空的冯骥看完实测，用\"惨绝人寰\"四个字概括自己的感受。他放出一段叫《差一点》的短片——这部片子由 GPT-6.3 Astra 在 Ultra 档位耗时 53 分钟生成，全程没调用任何外部文生视频接口，是它自己写代码操控 Blender、生成程序化三维动画、再合成原创音乐，一次性出来，没做二次修改。 官方说它是最强旗舰，第一批用户直接把它扔进了真活里。那么问题来了：官方讲的那些\"最牛的地方\"，和真跑出来的结果，到底对不对得上？ 这篇文章不做别的，就干一件事：对账。 具体对三本账。第一本是官方账——它自己说最牛的地方到底是什么，背后的技术原理是什么；第二本是用户账——第一批拿到模型的人，真把它用在活上，跑出来什么结果；第三本是价",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238721.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T09:56:52.000Z",
-      "author": "AI商业奇观",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "e3b87ee6c23db519e9",
-      "titleOriginal": "净利涨 105%，英伟达却撕了普华永道的意见",
-      "summaryOriginal": "（本文作者为 半呆君，钛媒体经授权发布） 文 | 半呆君 看了眼净利涨105%就放心了？转头发现公司把普华永道签字的内控意见推翻了——想不到吧，这我也没想到。 一、先看秒表 美国东部时间 12 月 9 日下午 4 点 39 分 34 秒，SEC 的邮寄系统收到一份文件关于英伟达的薪酬公告 8-K。一分五十五秒之后，4 点 41 分 29 秒，又收到一份，这才是那份迟到的季报 10-Q。 距离当天的最后期限 5 点 30 分，还剩 48 分 31 秒。 这场景再熟悉不过了。线上考试，交卷前几分钟才点击鼠标，那个进度条一圈一圈转，紧张的手心冒汗——哪怕差几秒，都会判零分。 可这一回，迟交的代价不是扣分。按规则，再晚一步，英伟达就用不了 S-3 注册文件，什么意思呢？就是英伟达想新发股、发新债发债的绿色通达被关闭了。一家市值三万亿美元的公司，卡在一份季报的提交按钮上，卡到只剩 48 分钟。 这本身就说明，出问题的不是数字。 二、漂亮数字背后的故事 截至 10 月 25 日，英伟达营收 1158.44 亿美元，同比涨 103%；净利润 652.87 亿美元，涨 105%；单数据中心一块，单季",
-      "titleZh": "净利涨 105%，英伟达却撕了普华永道的意见",
-      "summaryZh": "（本文作者为 半呆君，钛媒体经授权发布） 文 | 半呆君 看了眼净利涨105%就放心了？转头发现公司把普华永道签字的内控意见推翻了——想不到吧，这我也没想到。 一、先看秒表 美国东部时间 12 月 9 日下午 4 点 39 分 34 秒，SEC 的邮寄系统收到一份文件关于英伟达的薪酬公告 8-K。一分五十五秒之后，4 点 41 分 29 秒，又收到一份，这才是那份迟到的季报 10-Q。 距离当天的最后期限 5 点 30 分，还剩 48 分 31 秒。 这场景再熟悉不过了。线上考试，交卷前几分钟才点击鼠标，那个进度条一圈一圈转，紧张的手心冒汗——哪怕差几秒，都会判零分。 可这一回，迟交的代价不是扣分。按规则，再晚一步，英伟达就用不了 S-3 注册文件，什么意思呢？就是英伟达想新发股、发新债发债的绿色通达被关闭了。一家市值三万亿美元的公司，卡在一份季报的提交按钮上，卡到只剩 48 分钟。 这本身就说明，出问题的不是数字。 二、漂亮数字背后的故事 截至 10 月 25 日，英伟达营收 1158.44 亿美元，同比涨 103%；净利润 652.87 亿美元，涨 105%；单数据中心一块，单季",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238639.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T08:30:07.000Z",
-      "author": "半呆君",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b59a2011485bcd17d3",
-      "titleOriginal": "Meta不再执着造一个“万物原点”？",
-      "summaryOriginal": "（本文作者为 硅碳变量，钛媒体经授权发布） 文｜硅碳变量 作者｜温宁 近日，Meta首席技术官安德鲁&middot;博斯沃思（Andrew Bosworth）表示，Muse的出现让公司此前开发但未推出的产品重新具备吸引力。 很长一段时间里，科技巨头的硬件叙事都指向同一个终点，就是打造一台能够统领生态的核心终端。 而Meta正试图换一种玩法，以Muse智能体为轴心，不再把全部筹码押在一款不容失败的单品上，转而搭建一套能够各自成败的设备矩阵。 硬件不再是生态的起点，只是AI得以栖身的交互载体。 01.Meta不再押注单一硬件入口？ 在彭博社4日凌晨发布的播客采访中，被问到要不要做一台类似手机的设备时，Meta CTO 安德鲁&middot;博斯沃思的回答克制而微妙：“我会考虑。” 博斯沃思向彭博社记者马克&middot;古尔曼解释说：“Muse是整个生态的核心，用户应该以自己觉得方便的方式与Muse互动。未来不会再局限于一种设备，因为每个人都不一样，需求也各不相同。” 几乎同一时间，售价299美元的Muse Charm在美国开售，据官网介绍，Meta将其定位为首款专为Muse打造的设备。它",
-      "titleZh": "Meta不再执着造一个“万物原点”？",
-      "summaryZh": "（本文作者为 硅碳变量，钛媒体经授权发布） 文｜硅碳变量 作者｜温宁 近日，Meta首席技术官安德鲁&middot;博斯沃思（Andrew Bosworth）表示，Muse的出现让公司此前开发但未推出的产品重新具备吸引力。 很长一段时间里，科技巨头的硬件叙事都指向同一个终点，就是打造一台能够统领生态的核心终端。 而Meta正试图换一种玩法，以Muse智能体为轴心，不再把全部筹码押在一款不容失败的单品上，转而搭建一套能够各自成败的设备矩阵。 硬件不再是生态的起点，只是AI得以栖身的交互载体。 01.Meta不再押注单一硬件入口？ 在彭博社4日凌晨发布的播客采访中，被问到要不要做一台类似手机的设备时，Meta CTO 安德鲁&middot;博斯沃思的回答克制而微妙：“我会考虑。” 博斯沃思向彭博社记者马克&middot;古尔曼解释说：“Muse是整个生态的核心，用户应该以自己觉得方便的方式与Muse互动。未来不会再局限于一种设备，因为每个人都不一样，需求也各不相同。” 几乎同一时间，售价299美元的Muse Charm在美国开售，据官网介绍，Meta将其定位为首款专为Muse打造的设备。它",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238644.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T08:30:05.000Z",
-      "author": "硅碳变量",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d443515657e19a928a",
-      "titleOriginal": "澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛",
-      "summaryOriginal": "作者 | AGI-Signal，编辑 | 智客ZhiKer 自动驾驶行业的考题已经从技术转向商业化，过去比传感器方案、模型算力和演示，现在比的是无人驾驶 能不能赚钱，能不能被监管接纳，能不能复制到第100座城市 。 把这道考题放到澳门，路网是第一道限制，全城窄马路、密路网，路窄、路口密、单行道多，车辆密度在全球城市中位居前列，加上右舵车靠左行驶，与内地的规则相反，同一套感知和决策模型要重新适配。 澳门进行自动驾驶尝试并不晚，澳门大学2020年就启用澳门首台自动驾驶巴士测试平台，在校内收集行驶数据。但真正让无人车驶上公共道路的是河对岸的横琴，粤澳深度合作区已分阶段开放测试与示范路段，目前有4条载人示范线路，2026年3月14日“琴澳医线”小巴开始运营，10月又添天沐琴台接驳专线。 在这一背景下，新石器执行总裁赵优、元戎启行副总裁兼技术合伙人刘轩、Glydways亚太区总裁尼克&middot;吉布森近日在《财富》科技创想国际峰会上，坐到了同一张桌子上。《财富》人工智能编辑Jeremy Kahn担任主持，三个人代表三条几乎不相交的路线：新石器做 无人配送车 ，公司称已在全球部署超3.2万辆L",
-      "titleZh": "澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛",
-      "summaryZh": "作者 | AGI-Signal，编辑 | 智客ZhiKer 自动驾驶行业的考题已经从技术转向商业化，过去比传感器方案、模型算力和演示，现在比的是无人驾驶 能不能赚钱，能不能被监管接纳，能不能复制到第100座城市 。 把这道考题放到澳门，路网是第一道限制，全城窄马路、密路网，路窄、路口密、单行道多，车辆密度在全球城市中位居前列，加上右舵车靠左行驶，与内地的规则相反，同一套感知和决策模型要重新适配。 澳门进行自动驾驶尝试并不晚，澳门大学2020年就启用澳门首台自动驾驶巴士测试平台，在校内收集行驶数据。但真正让无人车驶上公共道路的是河对岸的横琴，粤澳深度合作区已分阶段开放测试与示范路段，目前有4条载人示范线路，2026年3月14日“琴澳医线”小巴开始运营，10月又添天沐琴台接驳专线。 在这一背景下，新石器执行总裁赵优、元戎启行副总裁兼技术合伙人刘轩、Glydways亚太区总裁尼克&middot;吉布森近日在《财富》科技创想国际峰会上，坐到了同一张桌子上。《财富》人工智能编辑Jeremy Kahn担任主持，三个人代表三条几乎不相交的路线：新石器做 无人配送车 ，公司称已在全球部署超3.2万辆L",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8237015.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T08:17:07.000Z",
-      "author": "AGI-Signal",
-      "tags": [
-        "launch",
-        "自动驾驶",
-        "无人驾驶"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "789ddcb5fbbe16a096",
-      "titleOriginal": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode",
-      "summaryOriginal": "（本文作者为 第四波，钛媒体经授权发布） 文 | 第四波，研究员｜冯皓钦 时隔不到一个月，OpenAI又放出了新一代旗舰模型GPT-6.3 Astra。 我们之前测试GPT-6.2 Astra时，发现在复杂软件工程、数据分析以及3D世界构建方面，它的表现给我们留下了很深的印象。但在代码视频的审美、叙事以及最终交付的完成度上，和Claude Fable 5.2还是存在一定差距。 这次，相比看烦了的跑分提升，我们重点关注GPT-6.3 Astra这两项能力的进化，原生音视频理解，和全新的Persistent Mode（持续推理模式），有多夸张？单次任务最长可设置24小时的执行时间。 它们分别对应了现阶段Coding Agent的两个核心问题，没有眼，很难检验自己创造的东西，没耐力，很难围绕一个复杂目标持续工作、反复迭代。 所以我们结合自己的实际测试及海外一些优秀开发者评测案例，来拆解一下这次Astra的能力进化。 01 Open Eyes，Coding Agent终于能看懂自己的作品了 我们直接看项目成果。 我们用GPT-6.3 Astra开发了一款体素物理沙盒游戏，主要考验模型在复杂三维",
-      "titleZh": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode",
-      "summaryZh": "（本文作者为 第四波，钛媒体经授权发布） 文 | 第四波，研究员｜冯皓钦 时隔不到一个月，OpenAI又放出了新一代旗舰模型GPT-6.3 Astra。 我们之前测试GPT-6.2 Astra时，发现在复杂软件工程、数据分析以及3D世界构建方面，它的表现给我们留下了很深的印象。但在代码视频的审美、叙事以及最终交付的完成度上，和Claude Fable 5.2还是存在一定差距。 这次，相比看烦了的跑分提升，我们重点关注GPT-6.3 Astra这两项能力的进化，原生音视频理解，和全新的Persistent Mode（持续推理模式），有多夸张？单次任务最长可设置24小时的执行时间。 它们分别对应了现阶段Coding Agent的两个核心问题，没有眼，很难检验自己创造的东西，没耐力，很难围绕一个复杂目标持续工作、反复迭代。 所以我们结合自己的实际测试及海外一些优秀开发者评测案例，来拆解一下这次Astra的能力进化。 01 Open Eyes，Coding Agent终于能看懂自己的作品了 我们直接看项目成果。 我们用GPT-6.3 Astra开发了一款体素物理沙盒游戏，主要考验模型在复杂三维",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238444.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T07:47:23.000Z",
-      "author": "第四波",
-      "tags": [
-        "research",
-        "主编精选文章",
-        "投稿",
-        "Agent",
-        "Coding"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ff581f28a57316e49c",
-      "titleOriginal": "存算一体，全球芯片厂商的路线分野",
-      "summaryOriginal": "（本文作者为 半导体产业纵横，钛媒体经授权发布） 文 | 半导体产业纵横 面对芯片的“存储墙”和“功耗墙”，黄仁勋曾说，GPU有70%的时间在等待数据。当计算单元大部分时间都在闲置待命，存储芯片就不能只停留在做一个被动仓库的角色。 改变正在发生。近日业内传出消息，SK海力士正在推进下一代HBM芯片的设计研究，计划在基底芯片（Base Die）中集成部分计算功能。这项调整让HBM在提供高带宽传输的同时，具备了分担部分基础运算的能力，从而协助GPU更专注地处理复杂任务。 这种设计选择的根本动因，在于传统冯&middot;诺依曼架构下计算与存储分离带来的结构性瓶颈。随着AI算力不断提升，数据在两者之间频繁搬运所产生的能耗和延迟，已经很难靠单纯提升存储带宽来抵消。存算一体也因此成为业界绕不开的探索方向。 为了应对数据搬运的瓶颈，全球芯片厂商正在沿不同的融合深度展开探索。截至目前，这些方案大致可以归结为三条路线。SK海力士的这项研究，是这一系列融合探索中的一个最新注脚。 01 路线一：计算单元向存储器靠近 将计算单元部署在存储器附近，通过缩短计算芯片和存储芯片之间的物理距离，从而达到减少数据传输",
-      "titleZh": "存算一体，全球芯片厂商的路线分野",
-      "summaryZh": "（本文作者为 半导体产业纵横，钛媒体经授权发布） 文 | 半导体产业纵横 面对芯片的“存储墙”和“功耗墙”，黄仁勋曾说，GPU有70%的时间在等待数据。当计算单元大部分时间都在闲置待命，存储芯片就不能只停留在做一个被动仓库的角色。 改变正在发生。近日业内传出消息，SK海力士正在推进下一代HBM芯片的设计研究，计划在基底芯片（Base Die）中集成部分计算功能。这项调整让HBM在提供高带宽传输的同时，具备了分担部分基础运算的能力，从而协助GPU更专注地处理复杂任务。 这种设计选择的根本动因，在于传统冯&middot;诺依曼架构下计算与存储分离带来的结构性瓶颈。随着AI算力不断提升，数据在两者之间频繁搬运所产生的能耗和延迟，已经很难靠单纯提升存储带宽来抵消。存算一体也因此成为业界绕不开的探索方向。 为了应对数据搬运的瓶颈，全球芯片厂商正在沿不同的融合深度展开探索。截至目前，这些方案大致可以归结为三条路线。SK海力士的这项研究，是这一系列融合探索中的一个最新注脚。 01 路线一：计算单元向存储器靠近 将计算单元部署在存储器附近，通过缩短计算芯片和存储芯片之间的物理距离，从而达到减少数据传输",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238585.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T06:31:20.000Z",
-      "author": "半导体产业纵横",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "cded8003e897edc661",
-      "titleOriginal": "张忠谋：在潮汐退去前上岸",
-      "summaryOriginal": "（本文作者为 版面之外，钛媒体经授权发布） 文 | 版面之外，作者｜画画、版君 在2026年接近尾声的时候，95岁的张忠谋接受了《哈佛商业评论》旗下播客节目《HBR IdeaCast》的连线采访。 此时距离他第二次从台积电董事长的位置上退休，已经过去了八年。 过去几年，随着人工智能需求的爆发，台积电在全球科技产业链中的位置被反复讨论。外界给这家公司贴上了各种标签： 半导体制造业的绝对主力、维系地缘平衡的“硅盾”，以及决定各大科技巨头芯片交付进度的关键角色。 但在这个已经抽身退场的老人眼里，这些热闹都属于正在变化的外部世界。 在长达2小时的对话里，张忠谋没有急着替谁回答下一程该往哪里走，他更像是在回望一条走完的路，谈时间，谈边界，也谈那些看似顺理成章、实则充满变数的选择。 当新的风浪在外界涌起时，这位在潮水转向之前完成交棒的创始人，只是站在岸边，平静地看着这一切。 一、 55岁的晚熟创业者 在硅谷以年轻创业者聚集的科技行业，创业往往与二十出头的年纪绑定在一起。休学、车库、风险投资、几年内改变世界，这是人们熟悉的故事。 但张忠谋的人生轨迹走的是另一条路。 1931年，张忠谋出生在浙江宁波，",
-      "titleZh": "张忠谋：在潮汐退去前上岸",
-      "summaryZh": "（本文作者为 版面之外，钛媒体经授权发布） 文 | 版面之外，作者｜画画、版君 在2026年接近尾声的时候，95岁的张忠谋接受了《哈佛商业评论》旗下播客节目《HBR IdeaCast》的连线采访。 此时距离他第二次从台积电董事长的位置上退休，已经过去了八年。 过去几年，随着人工智能需求的爆发，台积电在全球科技产业链中的位置被反复讨论。外界给这家公司贴上了各种标签： 半导体制造业的绝对主力、维系地缘平衡的“硅盾”，以及决定各大科技巨头芯片交付进度的关键角色。 但在这个已经抽身退场的老人眼里，这些热闹都属于正在变化的外部世界。 在长达2小时的对话里，张忠谋没有急着替谁回答下一程该往哪里走，他更像是在回望一条走完的路，谈时间，谈边界，也谈那些看似顺理成章、实则充满变数的选择。 当新的风浪在外界涌起时，这位在潮水转向之前完成交棒的创始人，只是站在岸边，平静地看着这一切。 一、 55岁的晚熟创业者 在硅谷以年轻创业者聚集的科技行业，创业往往与二十出头的年纪绑定在一起。休学、车库、风险投资、几年内改变世界，这是人们熟悉的故事。 但张忠谋的人生轨迹走的是另一条路。 1931年，张忠谋出生在浙江宁波，",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238575.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T03:24:19.000Z",
-      "author": "版面之外",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "dbaec41e9d6e494a81",
-      "titleOriginal": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
-      "summaryOriginal": "OpenAI has released GPT-6.3 Astra , its new flagship model for coding, visual design and professional work. GPT-6.3 Astra is a closed-weights model from OpenAI that succeeds GPT-6.2 Astra at the same API price. It ships in ChatGPT, Codex and the API as gpt-6.3-astra . The main change to notice for developers is persistent reasoning. This mode lets the model work on one problem for up to 24 hours. You can check the deployment options and specs here through our GPULeaderboard.com chrome extension",
-      "titleZh": "OpenAI 发布 GPT-6.3 Astra：在 Terminal-Bench 4.1 上得分 67.3%，价格不变",
-      "summaryZh": "OpenAI 推出了 GPT-6.3 Astra ，这是其用于编程、视觉设计和专业工作的新旗舰模型。GPT-6.3 Astra是OpenAI推出的一款闭源权重模型，是GPT-6.2 Astra的继任者，API价格不变。它在ChatGPT、Codex和API中以gpt-6.3-astra的形式提供。开发人员需要注意的主要变化是持续推理。该模式使模型能够针对一个问题进行长达 24 小时的处理。您可以通过我们的 GPULeaderboard.com Chrome 扩展程序在此处查看部署选项和规格。",
-      "translated": true,
-      "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
-      "sourceId": "marktechpost",
-      "sourceName": "MarkTechPost",
-      "sourceSite": "https://www.marktechpost.com/",
-      "sourceColor": "#9a6b00",
-      "lang": "en",
-      "publishedAt": "2026-12-13T03:17:46.000Z",
-      "author": "Michal Sutter",
-      "tags": [
-        "research",
-        "Agentic AI",
-        "AI Infrastructure",
-        "AI Shorts",
-        "Applications"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "339247739d9688af8f",
-      "titleOriginal": "【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件",
-      "summaryOriginal": "图片来自AI生成 【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 OpenAI CEO：AI模型未来或发现现有密码系统重大漏洞，目前尚无迫在眉睫的安全危机 OpenAI首席执行官萨姆&middot;奥特曼在播客中表示，美国政府希望对领先人工智能企业在密码学领域的研究工作实施监督，并将主导制定相关计划和合作规则，包括研究成果的验证方式、信息披露时机及知情范围。奥特曼表态，密码学涉及重大国家安全问题，政府有权决定相关工作的推进方式。他同时淡化了当前AI对加密安全构成的紧迫威胁，称目前并不了解迫在眉睫的危机，但预计未来全球将有更多AI模型具备强大的数学能力，并可能发现现有密码系统中的重大漏洞。此前，OpenAI和Anthropic表示，两家公司分别发现了部分互联网加密保护机制存在弱点，并已向美国政府报告，正就相关问题展开合作。 马斯克称高端GPU租赁需求强劲， SpaceX 急寻可立即投入使用的GB300算力 半导体行业分析机构SemiAnalysis发文称， 英伟达 B300和GB300 GPU租赁合同价格11月环比下降约10%，不少合同",
-      "titleZh": "【数智周报】OpenAI发布GPT-6.3 Astra；华为轮值董事长徐直军：2026年昇腾发货量突破百万，未来5年昇腾有望取得10倍增长；DeepSeek计划在明年2月初前提交IPO文件",
-      "summaryZh": "图片来自AI生成 【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 OpenAI CEO：AI模型未来或发现现有密码系统重大漏洞，目前尚无迫在眉睫的安全危机 OpenAI首席执行官萨姆&middot;奥特曼在播客中表示，美国政府希望对领先人工智能企业在密码学领域的研究工作实施监督，并将主导制定相关计划和合作规则，包括研究成果的验证方式、信息披露时机及知情范围。奥特曼表态，密码学涉及重大国家安全问题，政府有权决定相关工作的推进方式。他同时淡化了当前AI对加密安全构成的紧迫威胁，称目前并不了解迫在眉睫的危机，但预计未来全球将有更多AI模型具备强大的数学能力，并可能发现现有密码系统中的重大漏洞。此前，OpenAI和Anthropic表示，两家公司分别发现了部分互联网加密保护机制存在弱点，并已向美国政府报告，正就相关问题展开合作。 马斯克称高端GPU租赁需求强劲， SpaceX 急寻可立即投入使用的GB300算力 半导体行业分析机构SemiAnalysis发文称， 英伟达 B300和GB300 GPU租赁合同价格11月环比下降约10%，不少合同",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8238548.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T03:15:07.000Z",
-      "author": "TechPulse",
-      "tags": [
-        "research",
-        "主编精选文章",
-        "数智周报"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "843a1389cfa0fa06ac",
-      "titleOriginal": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
-      "summaryOriginal": "关于 OpenAI 数学团队解散的传闻还没平息，奥特曼已经向数学界送上了一份新的「大礼包」。 就在刚刚，OpenAI 在 GitHub 上公开了 12 篇数学研究预印本，宣称证明了包括黎曼猜想、abc 猜想和 Schanuel 猜想在内的一系列长期悬而未决的数学难题。 奥特曼顺手转发了研究负责人 Dan Roberts 的推文，言简意赅地留了一个词： 「enjoy!」 这事儿放在时间线上看，实在有点戏剧性。 就在两天前的 12 月 10 日，海外还在疯传 OpenAI 数学团队「解散」的消息。 爆料博主 @nihilunbounded 称，团队优先级被大幅下调，只留 2 到 3 人维持运转，其余人都被叫去「做对模型更有用的事」了。加上核心人物 Sébastien Bubeck 前不久发了段回顾视频，外界纷纷猜测 OpenAI 要在基础数学上收摊。 OpenAI 至今没回应传闻，转头就用这 12 篇重磅论文撑足了场面。 合并这次更新后，OpenAI 开源数学库的库存已经涨到了 748 篇手稿、379 个结果家族。 图｜ https://github.com/openai/math/blo",
-      "titleZh": "刚刚，OpenAI 宣称攻克重磅数学猜想，比黎曼猜想还惊喜",
-      "summaryZh": "关于 OpenAI 数学团队解散的传闻还没平息，奥特曼已经向数学界送上了一份新的「大礼包」。 就在刚刚，OpenAI 在 GitHub 上公开了 12 篇数学研究预印本，宣称证明了包括黎曼猜想、abc 猜想和 Schanuel 猜想在内的一系列长期悬而未决的数学难题。 奥特曼顺手转发了研究负责人 Dan Roberts 的推文，言简意赅地留了一个词： 「enjoy!」 这事儿放在时间线上看，实在有点戏剧性。 就在两天前的 12 月 10 日，海外还在疯传 OpenAI 数学团队「解散」的消息。 爆料博主 @nihilunbounded 称，团队优先级被大幅下调，只留 2 到 3 人维持运转，其余人都被叫去「做对模型更有用的事」了。加上核心人物 Sébastien Bubeck 前不久发了段回顾视频，外界纷纷猜测 OpenAI 要在基础数学上收摊。 OpenAI 至今没回应传闻，转头就用这 12 篇重磅论文撑足了场面。 合并这次更新后，OpenAI 开源数学库的库存已经涨到了 748 篇手稿、379 个结果家族。 图｜ https://github.com/openai/math/blo",
-      "translated": true,
-      "url": "https://www.ifanr.com/1700755",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T03:00:08.000Z",
-      "author": "山宗",
-      "tags": [
-        "research",
-        "AIGC",
-        "AI",
-        "数学"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "0c478101749dcc975b",
-      "titleOriginal": "字节收权：App工厂到了交权的时候",
-      "summaryOriginal": "（本文作者为 商业数据派，钛媒体经授权发布） 文丨商业数据派，作者 | 郭梦仪 2022年，还是字节跳动副总裁支颖在抖音创作者大会上讲过一件往事。 2017年夏天，一场大雨把路上的井盖顶得一跳一跳。有人拍下来，配上音乐，视频便在抖音上火了。当时团队正琢磨怎么让更多人愿意出镜，这条视频给了他们一个提醒：镜头朝外，也有东西可拍。 那时，支颖跟着张楠做抖音，两人琢磨的是怎样让普通人也愿意拿起手机拍点什么。九年后，支颖要考虑的产品已经从抖音延伸到剪映、番茄小说和红果短剧。 12月8日，字节跳动宣布新一轮组织调整，CEO梁汝波亲自兼任大模型部门负责人，90后支颖管理半径大幅扩张，张楠转任管理顾问，韩尚佑离开抖音主业，转向AI新业务孵化。 支颖统筹信息平台产品战略，梁宇明负责工程研发，刘作涛负责信息平台算法。刘作涛向梁汝波汇报，Seed Model部门则由梁汝波亲自负责。产品、工程、算法和模型被分别收口，不再围绕单个App形成完整闭环。 这次不是字节更换CEO，而是一次明显的权力重排：梁汝波同时抓住大模型和信息平台算法，支颖统筹内容产品组合，工程研发统一到技术条线。 这不光是字节的选择，阿里腾讯也",
-      "titleZh": "字节收权：App工厂到了交权的时候",
-      "summaryZh": "（本文作者为 商业数据派，钛媒体经授权发布） 文丨商业数据派，作者 | 郭梦仪 2022年，还是字节跳动副总裁支颖在抖音创作者大会上讲过一件往事。 2017年夏天，一场大雨把路上的井盖顶得一跳一跳。有人拍下来，配上音乐，视频便在抖音上火了。当时团队正琢磨怎么让更多人愿意出镜，这条视频给了他们一个提醒：镜头朝外，也有东西可拍。 那时，支颖跟着张楠做抖音，两人琢磨的是怎样让普通人也愿意拿起手机拍点什么。九年后，支颖要考虑的产品已经从抖音延伸到剪映、番茄小说和红果短剧。 12月8日，字节跳动宣布新一轮组织调整，CEO梁汝波亲自兼任大模型部门负责人，90后支颖管理半径大幅扩张，张楠转任管理顾问，韩尚佑离开抖音主业，转向AI新业务孵化。 支颖统筹信息平台产品战略，梁宇明负责工程研发，刘作涛负责信息平台算法。刘作涛向梁汝波汇报，Seed Model部门则由梁汝波亲自负责。产品、工程、算法和模型被分别收口，不再围绕单个App形成完整闭环。 这次不是字节更换CEO，而是一次明显的权力重排：梁汝波同时抓住大模型和信息平台算法，支颖统筹内容产品组合，工程研发统一到技术条线。 这不光是字节的选择，阿里腾讯也",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8237823.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-13T02:48:22.000Z",
-      "author": "商业数据派",
-      "tags": [
-        "guide"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11594,7 +11590,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 61
+      "count": 62
     },
     {
       "id": "theverge",
@@ -11602,7 +11598,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 37
+      "count": 38
     },
     {
       "id": "mittr",
@@ -11626,7 +11622,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 76
+      "count": 75
     },
     {
       "id": "marktechpost",
@@ -11634,7 +11630,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 27
+      "count": 26
     },
     {
       "id": "simonwillison",
@@ -11674,7 +11670,7 @@
       "site": "https://sspai.com/",
       "lang": "zh",
       "color": "#d71920",
-      "count": 7
+      "count": 8
     },
     {
       "id": "tmtpost",
@@ -11682,7 +11678,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 92
+      "count": 91
     },
     {
       "id": "infoq",
@@ -11695,7 +11691,7 @@
   ],
   "stats": {
     "total": 500,
-    "guides": 52,
+    "guides": 51,
     "translated": 228,
     "sources": 14
   }
