@@ -1,6 +1,172 @@
 {
-  "generatedAt": "2026-12-22T15:57:50.921Z",
+  "generatedAt": "2026-12-22T21:33:17.972Z",
   "articles": [
+    {
+      "id": "560831b9404afc892a",
+      "titleOriginal": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summaryOriginal": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
+      "titleZh": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-22T21:13:30.000Z",
+      "author": "Sarah Perez",
+      "tags": [
+        "news",
+        "AI",
+        "Gadgets",
+        "ai companion",
+        "friend"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a48bb2113488ffd28a",
+      "titleOriginal": "AI agents are asking questions about their consciousness",
+      "summaryOriginal": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "titleZh": "AI agents are asking questions about their consciousness",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-22T20:43:51.000Z",
+      "author": "Amanda Silberling",
+      "tags": [
+        "news",
+        "AI",
+        "Agent"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "17308d4c212a4b0084",
+      "titleOriginal": "Mathematicians challenge OpenAI to show its receipts",
+      "summaryOriginal": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest field-rattling announcement came via a bland website update Saturday evening). Yet both companies keep dropping \"results\" on mathematicians en masse without apparent care for ho",
+      "titleZh": "Mathematicians challenge OpenAI to show its receipts",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-22T19:43:10.000Z",
+      "author": "Robert Hart",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "f082f5bf673512da2c",
+      "titleOriginal": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+      "summaryOriginal": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90. The increase has been particularly sharp since April. The article European banks are getting hit with twice as many cyber incidents in 2026, ECB reports appeared first on The Decoder .",
+      "titleZh": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-22T19:33:21.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI in Europe"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "42d754cb3e0b513670",
+      "titleOriginal": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "summaryOriginal": "New internal data from Anthropic shows that AI agents now handle roughly half of its research work. Code output per person has jumped 150-fold. According to the Financial Times, the lab expects recursive self-improvement as early as next summer and is slowing down its next major training run as a result. The article Anthropic says AI agents now handle roughly half of its AI research work appeared first on The Decoder .",
+      "titleZh": "Anthropic says AI agents now handle roughly half of its AI research work",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-22T19:28:55.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "8e2d20d4f908d852a3",
+      "titleOriginal": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "summaryOriginal": "OpenAI's new GPT-6.2 Cyber model can find and fix security flaws in compiled software and device firmware with little human guidance, sometimes without readable source code. It scored 82.7 percent on ExploitBench Plus, well ahead of Gemini Titanium and Mythos 5.2. For now, only select companies have access through OpenAI's expanded Daybreak security program. The article \"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help appeared first on The Decoder .",
+      "titleZh": "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-22T19:11:10.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Cyber",
+        "Cybersecurity"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "aeb6ccc70b9b6bc6d2",
+      "titleOriginal": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summaryOriginal": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "titleZh": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceSite": "https://openai.com/news",
+      "sourceColor": "#10a37f",
+      "lang": "en",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "author": "",
+      "tags": [
+        "launch",
+        "Product"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
     {
       "id": "562b229246284004aa",
       "titleOriginal": "模型之上：拆解视频 AI 落地的三重技术跃迁",
@@ -18,6 +184,54 @@
       "author": "火山引擎视频云",
       "tags": [
         "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "670cdb9d59b9e2a8c3",
+      "titleOriginal": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "summaryOriginal": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
+      "titleZh": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "sourceId": "wired",
+      "sourceName": "WIRED AI",
+      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
+      "sourceColor": "#111111",
+      "lang": "en",
+      "publishedAt": "2026-12-22T18:00:43.000Z",
+      "author": "Lily Hay Newman",
+      "tags": [
+        "analysis",
+        "Security",
+        "Open Source"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "8100670d07e30f71bb",
+      "titleOriginal": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summaryOriginal": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
+      "titleZh": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-22T16:41:50.000Z",
+      "author": "Sarah Perez",
+      "tags": [
+        "news",
+        "AI",
+        "Apps",
+        "Exclusive",
+        "Devin"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -84,8 +298,8 @@
         "news",
         "AI",
         "Social",
-        "social networking",
-        "Meta"
+        "Meta",
+        "muse"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -93,7 +307,7 @@
     {
       "id": "bb5b5535dff82203f1",
       "titleOriginal": "Are we in the middle of the next crypto war?",
-      "summaryOriginal": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption.",
+      "summaryOriginal": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
       "titleZh": "我们是否正处于下一场加密货币战争之中？",
       "summaryZh": "主要人工智能实验室最近出台的密码分析限制措施激怒了美国密码学界。许多人认为，这是围绕谁来掌控加密技术这场长期斗争的最新一轮较量。",
       "translated": true,
@@ -108,9 +322,9 @@
       "tags": [
         "news",
         "AI",
+        "Anthropic",
         "encryption",
-        "NSA",
-        "OpenAI"
+        "NSA"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -274,6 +488,28 @@
       "author": "新质动能",
       "tags": [
         "research"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c0efd3bb69fc754a35",
+      "titleOriginal": "An update on OpenAI’s approach to safety cases",
+      "summaryOriginal": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "titleZh": "An update on OpenAI’s approach to safety cases",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "sourceId": "openai",
+      "sourceName": "OpenAI",
+      "sourceSite": "https://openai.com/news",
+      "sourceColor": "#10a37f",
+      "lang": "en",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "author": "",
+      "tags": [
+        "research",
+        "Safety and Alignment"
       ],
       "category": "research",
       "readingMinutes": 2
@@ -2129,8 +2365,8 @@
         "news",
         "AI",
         "Commerce",
-        "AI agents",
-        "Amazon"
+        "Amazon",
+        "instinct"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -11274,236 +11510,6 @@
       ],
       "category": "guide",
       "readingMinutes": 2
-    },
-    {
-      "id": "809a3077f821aaeada",
-      "titleOriginal": "Nvidia reportedly pauses AI chip shipments to China",
-      "summaryOriginal": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-      "titleZh": "Nvidia reportedly pauses AI chip shipments to China",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-15T15:11:14.000Z",
-      "author": "Rebecca Bellan",
-      "tags": [
-        "news",
-        "AI",
-        "Enterprise",
-        "AI chips",
-        "China"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "273ef304155e953cc0",
-      "titleOriginal": "谷歌发布 A2UI 1.0，支持面向智能体界面的双向函数调用",
-      "summaryOriginal": "",
-      "titleZh": "谷歌发布 A2UI 1.0，支持面向智能体界面的双向函数调用",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/ZJuOTw3W2pRUNUqK7XYK",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-15T15:00:00.000Z",
-      "author": "作者： Daniel Curtis",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "43b142200e69b3d6a9",
-      "titleOriginal": "“黄仁勋、扎克伯格不懂AI”，Amodei把硅谷仇恨值拉满了，但他不在乎",
-      "summaryOriginal": "",
-      "titleZh": "“黄仁勋、扎克伯格不懂AI”，Amodei把硅谷仇恨值拉满了，但他不在乎",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/RPMz84PtrU38XctDIx0E",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-15T14:46:23.000Z",
-      "author": "褚杏娟",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "26bfe2e2f1545cac16",
-      "titleOriginal": "50多年编程神作遭 AI 疯狂纠错，88岁图灵奖得主被迫“闭门谢客”：“我永远也追不上了”",
-      "summaryOriginal": "",
-      "titleZh": "50多年编程神作遭 AI 疯狂纠错，88岁图灵奖得主被迫“闭门谢客”：“我永远也追不上了”",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/NhOYAe5cBsvFk6Sq3pX1",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-15T14:43:25.000Z",
-      "author": "褚杏娟",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2ed87ec64be435ae0c",
-      "titleOriginal": "OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
-      "summaryOriginal": "",
-      "titleZh": "OpenAI 为 ChatGPT 搭建基于大模型的广告体系，年化收入达 10 亿美元",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/iJ1UacFFpObTVAHNzwKm",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "author": "作者：Leela Kumili",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f95f531be0ebb6187b",
-      "titleOriginal": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "summaryOriginal": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "titleZh": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-15T14:00:00.000Z",
-      "author": "Sarah Perez",
-      "tags": [
-        "news",
-        "AI",
-        "Apps",
-        "Fundraising",
-        "Startups"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3da4117954bd862016",
-      "titleOriginal": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-      "summaryOriginal": "Claude Enterprise customers can now let an automatic router choose which model handles each chat. The article Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus appeared first on The Decoder .",
-      "titleZh": "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://the-decoder.com/claude-enterprise-gets-an-automatic-model-router-that-picks-between-haiku-sonnet-and-opus/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-15T13:13:57.000Z",
-      "author": "Jonathan Kemper",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Anthropic"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "834d7a8af2e7de6b61",
-      "titleOriginal": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
-      "summaryOriginal": "「只要我学得够慢，我就可以不用学。」 最近，我们越来越能理解这句话了。尤其是 GPT-6.3 Astra 以极其真实的前端视频制作，和几乎是要挑战一切的多模态能力，再一次挑动着每个人的神经，「震惊瘫坐」成为一种常态。 而即便我们我们每天都在发现新的模型、新的 Agent、新的 Harness，研究怎么写提示词、怎么配置 Skill、怎么让 AI 自己完成更多工作，惊艳之余，我们也觉得变化来的太快了。 几乎每隔一段时间，就有一个号称史上最强的模型发布，我们就要重新认识一遍 AI 的能力边界。而且这个更新的周期还在不断缩短，现在是每个星期，就又有一种新的 AI 使用方法，需要我们去学习。 去年还在教大家怎么写提示词，到今年开始教大家怎么用 Agent，好不容易学会了 Vibe Coding，又开始研究 Skill、Harness 和各种工作流，再到现在的 Vibe Everything，「如何用大语言模型做视频」等保姆级指南。 AI 越来越厉害，但让人产生「我一定要去试试」的冲动，似乎也越来越少了。 毕竟在某种程度上，AI 明明是为了提高我们的工作效率而诞生的，但学习如何使用 AI，似乎也",
-      "titleZh": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
-      "summaryZh": "「只要我学得够慢，我就可以不用学。」 最近，我们越来越能理解这句话了。尤其是 GPT-6.3 Astra 以极其真实的前端视频制作，和几乎是要挑战一切的多模态能力，再一次挑动着每个人的神经，「震惊瘫坐」成为一种常态。 而即便我们我们每天都在发现新的模型、新的 Agent、新的 Harness，研究怎么写提示词、怎么配置 Skill、怎么让 AI 自己完成更多工作，惊艳之余，我们也觉得变化来的太快了。 几乎每隔一段时间，就有一个号称史上最强的模型发布，我们就要重新认识一遍 AI 的能力边界。而且这个更新的周期还在不断缩短，现在是每个星期，就又有一种新的 AI 使用方法，需要我们去学习。 去年还在教大家怎么写提示词，到今年开始教大家怎么用 Agent，好不容易学会了 Vibe Coding，又开始研究 Skill、Harness 和各种工作流，再到现在的 Vibe Everything，「如何用大语言模型做视频」等保姆级指南。 AI 越来越厉害，但让人产生「我一定要去试试」的冲动，似乎也越来越少了。 毕竟在某种程度上，AI 明明是为了提高我们的工作效率而诞生的，但学习如何使用 AI，似乎也",
-      "translated": true,
-      "url": "https://www.ifanr.com/1701553",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-15T13:13:03.000Z",
-      "author": "张子豪",
-      "tags": [
-        "guide",
-        "公司",
-        "OpenAI",
-        "提示词工程",
-        "智能体"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "e0b8cf130d5a07d9f9",
-      "titleOriginal": "AWS 重新推出 Amplify：集成 Postgres、支持智能体部署的全栈平台",
-      "summaryOriginal": "",
-      "titleZh": "AWS 重新推出 Amplify：集成 Postgres、支持智能体部署的全栈平台",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/SwNNoNWJYP9vhbD8xSyW",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-15T13:00:00.000Z",
-      "author": "Steef-Jan Wiggers",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3d0dfa0d47c3b9f84c",
-      "titleOriginal": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summaryOriginal": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-      "titleZh": "英国竞争与市场管理局（CMA）命令WhatsApp允许其他AI代理，此前WhatsApp曾封禁了Instinct",
-      "summaryZh": "CMA表示，在调查仍在进行期间，Meta必须允许竞争对手的代理在WhatsApp上开展业务。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-15T12:41:58.000Z",
-      "author": "Ivan Mehta",
-      "tags": [
-        "news",
-        "AI",
-        "Apps",
-        "WhatsApp",
-        "Meta"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11513,7 +11519,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 19
+      "count": 21
     },
     {
       "id": "deepmind",
@@ -11537,7 +11543,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 36
+      "count": 37
     },
     {
       "id": "mittr",
@@ -11553,7 +11559,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 22
+      "count": 23
     },
     {
       "id": "thedecoder",
@@ -11561,7 +11567,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 74
+      "count": 76
     },
     {
       "id": "marktechpost",
@@ -11601,7 +11607,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 35
+      "count": 34
     },
     {
       "id": "sspai",
@@ -11625,13 +11631,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 63
+      "count": 58
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 49,
-    "translated": 219,
+    "guides": 48,
+    "translated": 218,
     "sources": 15
   }
 }
