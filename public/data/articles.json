@@ -1,6 +1,277 @@
 {
-  "generatedAt": "2026-12-22T21:33:17.972Z",
+  "generatedAt": "2026-12-23T02:33:50.157Z",
   "articles": [
+    {
+      "id": "d7b179da2b44aa9ef9",
+      "titleOriginal": ".NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件",
+      "summaryOriginal": "",
+      "titleZh": ".NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T10:00:00.000Z",
+      "author": "作者：Almir Vuk",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "5f273748e63c63b47c",
+      "titleOriginal": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
+      "summaryOriginal": "仔细想想，我已经很久没有主动在 Apple Watch 上安装过第三方 App 了。 这几年，watchOS 的演进其实也在悄悄「去 App 化」。从表盘上的复杂功能，到后来滚动数码表冠就能浏览的「智能叠放」，越来越多原本要点开 App 才能看到的信息，被直接摆到了表层。 直到上周，OpenAI 又给了我一个重新捣鼓 Apple Watch 的理由。 12 月 17 日，OpenAI 正式推出了 Apple Watch 版 ChatGPT。 真正住进这块方寸屏幕的，正是 OpenAI 前段时间发布的个人智能体（Personal Agent）Dot。 起初，我对这个第三方手表应用并没有太高的期待。但戴着它用了几天之后，它确实改变了我看待 Apple Watch 的方式。 Apple Watch ，完美的 AI 随身终端 从 Dot 开放测试以来，我在手机和电脑上已经陆陆续续用了几周。 作为 OpenAI 推出的个人智能体，Dot 能够调用过往在 ChatGPT 上的聊天记录和个人记忆，也能接入邮箱、日历等第三方服务。它背后连着一台云端电脑，可以自主调用工具、执行任务，获得授权后甚至能直接",
+      "titleZh": "我用了一周 ChatGPT 手表，AI 让我的 Apple Watch 重获新生｜AI 器物志",
+      "summaryZh": "仔细想想，我已经很久没有主动在 Apple Watch 上安装过第三方 App 了。 这几年，watchOS 的演进其实也在悄悄「去 App 化」。从表盘上的复杂功能，到后来滚动数码表冠就能浏览的「智能叠放」，越来越多原本要点开 App 才能看到的信息，被直接摆到了表层。 直到上周，OpenAI 又给了我一个重新捣鼓 Apple Watch 的理由。 12 月 17 日，OpenAI 正式推出了 Apple Watch 版 ChatGPT。 真正住进这块方寸屏幕的，正是 OpenAI 前段时间发布的个人智能体（Personal Agent）Dot。 起初，我对这个第三方手表应用并没有太高的期待。但戴着它用了几天之后，它确实改变了我看待 Apple Watch 的方式。 Apple Watch ，完美的 AI 随身终端 从 Dot 开放测试以来，我在手机和电脑上已经陆陆续续用了几周。 作为 OpenAI 推出的个人智能体，Dot 能够调用过往在 ChatGPT 上的聊天记录和个人记忆，也能接入邮箱、日历等第三方服务。它背后连着一台云端电脑，可以自主调用工具、执行任务，获得授权后甚至能直接",
+      "translated": true,
+      "url": "https://www.ifanr.com/1703895",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T02:20:49.000Z",
+      "author": "方俊鸣",
+      "tags": [
+        "launch",
+        "产品",
+        "公司",
+        "AI Agent",
+        "Apple Watch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "8344d3faea11fc6bd7",
+      "titleOriginal": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+      "summaryOriginal": "前阵子，我们聊起赛豆科技 AIVA 的 ME7 时，专门提及了豆包上车给这台车带来的几个挺惊艳的小功能，其中就包括了可以帮你盯住股票，跌了就把车内氛围灯调成绿色。 这种功能除了让股民们血压升高之外，似乎算不上什么大作用。但实际上，这背后意味着豆包能够结合网络和车外信息，与车内底层调用相结合，为你带来更加深度的定制化体验。 不过，前阵子露面展示的还只是冰山一角，而在 12 月 21 日的 AIVA 生命进化日技术发布会上，AVIA 为我们展示了更为详细的 ME7 信息，以及它身上的「豆包味儿」。 这款定位中大型纯电轿跑 SUV 的 AIVA ME7 也正式开启预订，预售价格区间 25 万—35 万元。首批展车将于本月底陆续抵达全国 17 座城市，2027 年 1 月展车和试驾车将覆盖全国 46 座城市。 从整场发布会的内容来看，ME7 也许是目前市面上 AI 植入最深、与整车结合最紧密的一台车。 豆包占领座舱 至少在汽车行业，打造一个产品通常来说是先有硬件，再有软件，而 AIVA 表示 ME7 采用「由内向外（Inside Out）」的设计思路——先想清楚人在车里怎么和 AI、和自己相处",
+      "titleZh": "预售 25 万元起，「豆包上车」后，AIVA ME7 想让 AI 接管你的出行",
+      "summaryZh": "前阵子，我们聊起赛豆科技 AIVA 的 ME7 时，专门提及了豆包上车给这台车带来的几个挺惊艳的小功能，其中就包括了可以帮你盯住股票，跌了就把车内氛围灯调成绿色。 这种功能除了让股民们血压升高之外，似乎算不上什么大作用。但实际上，这背后意味着豆包能够结合网络和车外信息，与车内底层调用相结合，为你带来更加深度的定制化体验。 不过，前阵子露面展示的还只是冰山一角，而在 12 月 21 日的 AIVA 生命进化日技术发布会上，AVIA 为我们展示了更为详细的 ME7 信息，以及它身上的「豆包味儿」。 这款定位中大型纯电轿跑 SUV 的 AIVA ME7 也正式开启预订，预售价格区间 25 万—35 万元。首批展车将于本月底陆续抵达全国 17 座城市，2027 年 1 月展车和试驾车将覆盖全国 46 座城市。 从整场发布会的内容来看，ME7 也许是目前市面上 AI 植入最深、与整车结合最紧密的一台车。 豆包占领座舱 至少在汽车行业，打造一个产品通常来说是先有硬件，再有软件，而 AIVA 表示 ME7 采用「由内向外（Inside Out）」的设计思路——先想清楚人在车里怎么和 AI、和自己相处",
+      "translated": true,
+      "url": "https://www.ifanr.com/1703823",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T01:31:55.000Z",
+      "author": "陈世琛",
+      "tags": [
+        "guide",
+        "董车会",
+        "AVIA ME7",
+        "豆包",
+        "豆包大模型"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "691bda09c4f041b710",
+      "titleOriginal": "2026 AI资本开支的隐秘转身：逾1200亿美元被移出表外，风险由谁兜底",
+      "summaryOriginal": "作者 | 硅谷Tech news，编辑 | 碳基001 一笔630亿美元的算力交易，出钱的是 美国银行 、黑石、花旗和 摩根士丹利 ，供货的是 博通 ，租用的是 Anthropic。资金转化为算力设备，装进四家出资方新设的公司，后者除持有这批设备与对应债务外并无其他经营。 与以往的大额交易不同，这笔交易几乎不在 Anthropic 的资产负债表上留痕迹。 以新公司持有设备再回租的做法，2026年在科技公司之间成了惯例。贝恩公司的年度并购回顾显示，2026年全球公告交易额5.6万亿美元，AI相关4660亿，占战略交易金额的14%，却只占交易数量的5%。 但从资金流向来看，大额交易资金并未进入模型公司，而是投向的是模型运行所依赖的产能。 钱 没有流向模型 贝恩的报告里有一组数字，截至11月中旬，67%的十亿美元以上战略交易属于 范围型 ，即买的是新市场、新产品、新技术，而非规模，这是有记录以来的最高比例。资本流向的是模型周边的环节，数据中心、芯片、供电、冷却与工业产能，如今都按AI资产的估值逻辑成交。 这种占比历史上并不多见，过去几轮高峰，巨额交易大多出现在周期顶部，由便宜的资金推动，但这",
+      "titleZh": "2026 AI资本开支的隐秘转身：逾1200亿美元被移出表外，风险由谁兜底",
+      "summaryZh": "作者 | 硅谷Tech news，编辑 | 碳基001 一笔630亿美元的算力交易，出钱的是 美国银行 、黑石、花旗和 摩根士丹利 ，供货的是 博通 ，租用的是 Anthropic。资金转化为算力设备，装进四家出资方新设的公司，后者除持有这批设备与对应债务外并无其他经营。 与以往的大额交易不同，这笔交易几乎不在 Anthropic 的资产负债表上留痕迹。 以新公司持有设备再回租的做法，2026年在科技公司之间成了惯例。贝恩公司的年度并购回顾显示，2026年全球公告交易额5.6万亿美元，AI相关4660亿，占战略交易金额的14%，却只占交易数量的5%。 但从资金流向来看，大额交易资金并未进入模型公司，而是投向的是模型运行所依赖的产能。 钱 没有流向模型 贝恩的报告里有一组数字，截至11月中旬，67%的十亿美元以上战略交易属于 范围型 ，即买的是新市场、新产品、新技术，而非规模，这是有记录以来的最高比例。资本流向的是模型周边的环节，数据中心、芯片、供电、冷却与工业产能，如今都按AI资产的估值逻辑成交。 这种占比历史上并不多见，过去几轮高峰，巨额交易大多出现在周期顶部，由便宜的资金推动，但这",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8246333.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T01:10:00.000Z",
+      "author": "硅谷Tech news",
+      "tags": [
+        "news",
+        "AGI",
+        "大模型",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "4e4eae783cd826091a",
+      "titleOriginal": "Edge AI Daily 早报（12月23日）",
+      "summaryOriginal": "硅谷前沿： 一、331票全票通过，AI芯片管制进入硬约束时代 1.美国参议院于2026年12月20日、众议院于12月21日分别一致通过《2026年出口管制现代化法案》（众议院331票赞成、0票反对），整合“AI Overwatch”“MATCH”“Chip Security”三项内容，已送交总统特朗普待签署，尚未成法；其意义在于把AI硬件贸易管制从可调整的行政许可清单升级为更稳定的法定框架。 2.管制边界外移：覆盖范围由先进芯片延伸至云端远程算力访问、半导体制造设备及维保、芯片流向位置验证与AI模型窃取；合规对象从“货物发往何处”转为“算力由谁使用”，海外数据中心与云服务商需核查客户身份及最终受益人。 3.处罚与市场影响：民事罚款上限拟由30万美元提至120万美元（或交易额4倍），追诉时效延至10年；英伟达Blackwell级芯片至少18个月内不得售予受限地区。短期更可能表现为许可周期拉长、客户筛查趋严，而非出货立即归零；荷兰与欧盟已公开反对MATCH法案，盟友协调决定制度成效。 二、芯片限制令重估半导体确定性 1.美国众议院通过芯片出口管制法案后科技资产分化：半导体ETF SOXX跌",
+      "titleZh": "Edge AI Daily 早报（12月23日）",
+      "summaryZh": "硅谷前沿： 一、331票全票通过，AI芯片管制进入硬约束时代 1.美国参议院于2026年12月20日、众议院于12月21日分别一致通过《2026年出口管制现代化法案》（众议院331票赞成、0票反对），整合“AI Overwatch”“MATCH”“Chip Security”三项内容，已送交总统特朗普待签署，尚未成法；其意义在于把AI硬件贸易管制从可调整的行政许可清单升级为更稳定的法定框架。 2.管制边界外移：覆盖范围由先进芯片延伸至云端远程算力访问、半导体制造设备及维保、芯片流向位置验证与AI模型窃取；合规对象从“货物发往何处”转为“算力由谁使用”，海外数据中心与云服务商需核查客户身份及最终受益人。 3.处罚与市场影响：民事罚款上限拟由30万美元提至120万美元（或交易额4倍），追诉时效延至10年；英伟达Blackwell级芯片至少18个月内不得售予受限地区。短期更可能表现为许可周期拉长、客户筛查趋严，而非出货立即归零；荷兰与欧盟已公开反对MATCH法案，盟友协调决定制度成效。 二、芯片限制令重估半导体确定性 1.美国众议院通过芯片出口管制法案后科技资产分化：半导体ETF SOXX跌",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8249992.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T00:21:44.000Z",
+      "author": "Edge AI Daily",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "71504ea45a9de7be83",
+      "titleOriginal": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
+      "summaryOriginal": "星舰首次实现「一塔双捕」，两级全部被机械臂接住 Omdia：中国大陆第三季度 PC 出货量下降 9%，明年或再降 14% 黄仁勋在播客谈英伟达下一阶段：自己「百分之百回来了」 Epic CEO 回应《堡垒之夜》禁训 AI 争议：自家源码开放，但需保护第三方内容 韩国今年已有 701 起学生用 AI 伪造医疗证明案例 小红书计划明年 1 月上线众筹功能 OpenAI 为开源维护者提供 6 个月 ChatGPT Pro 京东决定向追觅科技注资，知情人士称金额约 20 亿元 揖斐电称 AI 芯片封装基板产能已排到 2035 年 索尼撤回收购腾龙提案，腾龙将继续独立经营 领英联合创始人霍夫曼：大学生应该学会使用 AI REDMI Note 18 系列发布，国补价 1274.15 元起 小米 18T 标准版入网，不支持 n79 频段，有望首发天玑 8600 Grok Bot 接入 iMessage，可加入群聊并发起投票 小鹏 Robotaxi 向公众开放，广州天河和黄埔先行 Kimi K3.2 Flash 发布，支持百万上下文 Things 3.26 加入 MCP，ChatGPT 和 Claud",
+      "titleZh": "早报｜星舰首次「一塔双捕」成功/京东注资追觅，金额或达约20亿/中国大陆PC出货量明年或再降14%",
+      "summaryZh": "星舰首次实现「一塔双捕」，两级全部被机械臂接住 Omdia：中国大陆第三季度 PC 出货量下降 9%，明年或再降 14% 黄仁勋在播客谈英伟达下一阶段：自己「百分之百回来了」 Epic CEO 回应《堡垒之夜》禁训 AI 争议：自家源码开放，但需保护第三方内容 韩国今年已有 701 起学生用 AI 伪造医疗证明案例 小红书计划明年 1 月上线众筹功能 OpenAI 为开源维护者提供 6 个月 ChatGPT Pro 京东决定向追觅科技注资，知情人士称金额约 20 亿元 揖斐电称 AI 芯片封装基板产能已排到 2035 年 索尼撤回收购腾龙提案，腾龙将继续独立经营 领英联合创始人霍夫曼：大学生应该学会使用 AI REDMI Note 18 系列发布，国补价 1274.15 元起 小米 18T 标准版入网，不支持 n79 频段，有望首发天玑 8600 Grok Bot 接入 iMessage，可加入群聊并发起投票 小鹏 Robotaxi 向公众开放，广州天河和黄埔先行 Kimi K3.2 Flash 发布，支持百万上下文 Things 3.26 加入 MCP，ChatGPT 和 Claud",
+      "translated": true,
+      "url": "https://www.ifanr.com/1703760",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-23T00:16:34.000Z",
+      "author": "郑廷旭",
+      "tags": [
+        "launch",
+        "早报",
+        "智能相机",
+        "生成式 AI"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d9564597a0cb07c4ed",
+      "titleOriginal": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "summaryOriginal": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter",
+      "titleZh": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-22T23:58:27.000Z",
+      "author": "",
+      "tags": [
+        "news",
+        "Video"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c68a595181fce3a821",
+      "titleOriginal": "datasette-export-database 0.3a3",
+      "summaryOriginal": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "titleZh": "datasette-export-database 0.3a3",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-22T23:57:20.000Z",
+      "author": "",
+      "tags": [
+        "launch",
+        "Coding"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "113e52f7f09ec76f32",
+      "titleOriginal": "llm-anthropic 0.32",
+      "summaryOriginal": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+      "titleZh": "llm-anthropic 0.32",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "author": "",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "483bd3d7255db784c4",
+      "titleOriginal": "asgi-gzip 0.4",
+      "summaryOriginal": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+      "titleZh": "asgi-gzip 0.4",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-22T23:49:26.000Z",
+      "author": "",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "15b75a8c55468a54db",
+      "titleOriginal": "【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛",
+      "summaryOriginal": "【钛媒体综合】12月22日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局等八部门联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》。 方案在强调严禁违法违规设置参与障碍的基础上，进一步明确鼓励支持民营企业参与的重点领域范围，强化政策指导。一是基础设施，鼓励民营企业参与铁路、公路、机场、核电、水电及水风光一体化基地、进口液化天然气接收和储运设施、供水等领域国家重大项目，支持参与新型基础设施领域国家重大项目。二是新兴产业和未来产业，支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目，支持建设行业共性技术平台等，强化场景开放协同共享。三是科技创新和应用基础研究，支持有能力的民营企业牵头承担量子科技、可控核聚变、生命科学与生物技术等领域国家重大技术攻关任务，参与重大科研设施建设。四是国家发展规划重大工程项目，支持民营企业参与“十五五”规划明确的、适宜民营企业参与的重大工程项目，特别是“六张网”等领域项目。 方案还明确了国家重大项目信息分类分级发布机制，并进一步丰富参与方式，营造公平参与的良好环境。例",
+      "titleZh": "【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛",
+      "summaryZh": "【钛媒体综合】12月22日，国家发展改革委、科技部、工业和信息化部、自然资源部、住房城乡建设部、交通运输部、水利部、国家能源局等八部门联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》。 方案在强调严禁违法违规设置参与障碍的基础上，进一步明确鼓励支持民营企业参与的重点领域范围，强化政策指导。一是基础设施，鼓励民营企业参与铁路、公路、机场、核电、水电及水风光一体化基地、进口液化天然气接收和储运设施、供水等领域国家重大项目，支持参与新型基础设施领域国家重大项目。二是新兴产业和未来产业，支持民营企业主动谋划发起人工智能、集成电路、具身智能、生物制造等领域重大项目，支持建设行业共性技术平台等，强化场景开放协同共享。三是科技创新和应用基础研究，支持有能力的民营企业牵头承担量子科技、可控核聚变、生命科学与生物技术等领域国家重大技术攻关任务，参与重大科研设施建设。四是国家发展规划重大工程项目，支持民营企业参与“十五五”规划明确的、适宜民营企业参与的重大工程项目，特别是“六张网”等领域项目。 方案还明确了国家重大项目信息分类分级发布机制，并进一步丰富参与方式，营造公平参与的良好环境。例",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8249856.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-22T23:20:00.000Z",
+      "author": "钛媒体官方账号",
+      "tags": [
+        "research",
+        "主编精选文章",
+        "钛早了！晨报"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "21babb00ff7ff72f3b",
+      "titleOriginal": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summaryOriginal": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of the experts who appeared in the feature and broke likeness protection laws in New York and California. Grammarly disabled Expert Review in Marc",
+      "titleZh": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-22T22:54:35.000Z",
+      "author": "Stevie Bonifield",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "560831b9404afc892a",
       "titleOriginal": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -29,7 +300,7 @@
     {
       "id": "a48bb2113488ffd28a",
       "titleOriginal": "AI agents are asking questions about their consciousness",
-      "summaryOriginal": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "summaryOriginal": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "titleZh": "AI agents are asking questions about their consciousness",
       "summaryZh": "",
       "translated": false,
@@ -423,6 +694,28 @@
         "AI in China"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "f3e7113f70edab9f6f",
+      "titleOriginal": "Bringing real-time security oversight to AI agents",
+      "summaryOriginal": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "titleZh": "Bringing real-time security oversight to AI agents",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "sourceSite": "https://deepmind.google/blog/",
+      "sourceColor": "#4285f4",
+      "lang": "en",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "author": "",
+      "tags": [
+        "launch",
+        "Agent"
+      ],
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -3001,6 +3294,27 @@
         "Publication"
       ],
       "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "1bf06950b69066e640",
+      "titleOriginal": "Fetching and streaming user-provided URLs with safehttpx",
+      "summaryOriginal": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 http://169.254.169.254/latest/meta-data/ endpoint. You need protection against maliciously large responses, or tarpit URLs that tie up your client by tr",
+      "titleZh": "Fetching and streaming user-provided URLs with safehttpx",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-21T04:55:00.000Z",
+      "author": "",
+      "tags": [
+        "research"
+      ],
+      "category": "research",
       "readingMinutes": 2
     },
     {
@@ -11206,310 +11520,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "3765540da7d1ce8272",
-      "titleOriginal": "Muse AI now has a Windows app",
-      "summaryOriginal": "Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store . Meta initially promised in October that the Muse app for Windows was on the way, and the official launch comes months after Meta released a Muse app for Mac in September . (That Mac launch arrived a little over a week after it released Muse itself .) This new app is a full Windows app, not a progressive web app, and it supports both x64 and ARM64 machines, Windows Central r",
-      "titleZh": "Muse AI now has a Windows app",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-15T18:46:25.000Z",
-      "author": "Jay Peters",
-      "tags": [
-        "launch",
-        "Agent"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "9d1b1541561dab4963",
-      "titleOriginal": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
-      "summaryOriginal": "",
-      "titleZh": "美团企业级 Agent 平台实践：从手脑分离到人机协作",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/sNQiicKGVyu7eYfzWcPX",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-15T18:14:53.000Z",
-      "author": "作者：李凯",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "797e8d8a06621d09cc",
-      "titleOriginal": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "summaryOriginal": "Lyria 4, the latest version of Google's music-making AI , will start with an outline before it generates songs, including \"sections from intro and build-up to verse, chorus, bridge, and outro, alongside BPM, instrumentation, styling, and lyrics.\" The sections are timestamped, so you can tell the AI to revise specific sections, instruments, or lyrics without changing or regenerating the whole song. The expanded editing options in Lyria 4 also include \"prompt-controlled\" stem editing, which Google",
-      "titleZh": "Google’s Lyria 4 lays out a song’s structure before generating it",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-15T18:12:17.000Z",
-      "author": "Stevie Bonifield",
-      "tags": [
-        "news",
-        "Prompt"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c89a305ded372f40f1",
-      "titleOriginal": "Lyria 4: Evolving music generation into co-production",
-      "summaryOriginal": "",
-      "titleZh": "Lyria 4：将音乐生成演变为共同创作",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "sourceSite": "https://deepmind.google/blog/",
-      "sourceColor": "#4285f4",
-      "lang": "en",
-      "publishedAt": "2026-12-15T18:01:30.000Z",
-      "author": "",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3234257a61f6ade953",
-      "titleOriginal": "The judgement bubble",
-      "summaryOriginal": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "titleZh": "判断气泡",
-      "summaryZh": "Hemanth Asirvatham和Elliott Mokski探讨了即使有了超级智能人工智能，采纳建议的成本为何仍有留给人为判断的空间。",
-      "translated": true,
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "author": "",
-      "tags": [
-        "launch",
-        "Intelligence Age"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "4474ad40f1555cd46d",
-      "titleOriginal": "Dynamic Weird Machine Programming",
-      "summaryOriginal": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "titleZh": "动态怪异机器编程",
-      "summaryZh": "OpenAI 使用 GPT-6 Cyber 和动态怪异机器编程来评估 NGINX HTTP/2 漏洞。一些漏洞可能比之前想象的更容易被可靠地利用。",
-      "translated": true,
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "author": "",
-      "tags": [
-        "launch",
-        "Research"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c082269cff0e940cdf",
-      "titleOriginal": "How Gemini 4 is helping scientists accelerate their research",
-      "summaryOriginal": "",
-      "titleZh": "Gemini 4 如何帮助科学家加速研究",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "sourceId": "deepmind",
-      "sourceName": "Google DeepMind",
-      "sourceSite": "https://deepmind.google/blog/",
-      "sourceColor": "#4285f4",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:53:30.000Z",
-      "author": "",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "696f3dec669f51aa60",
-      "titleOriginal": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-      "summaryOriginal": "Kling AI has released Kling 4.5 Preview. The new video model generates clips from 3 to 45 seconds long in a single pass, complete with lip-synced dialogue in dozens of languages, stereo music, and sound effects. The article Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass appeared first on The Decoder .",
-      "titleZh": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-15T17:31:38.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "launch",
-        "AI in practice",
-        "Artificial Intelligence",
-        "AI and Video",
-        "Kling"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a06404bd8c7539b4ae",
-      "titleOriginal": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "summaryOriginal": "The Wikimedia Foundation, the nonprofit that hosts Wikipedia, said in a blog post that price hikes from the ongoing shortage of RAM and other components have tripled its hardware costs over the past year. Its hardware purchases now cost $13 million annually, up from $4 to $5 million in previous years, on top of its other operating costs. Increases in traffic from AI bots and scrapers are making the situation even worse: \"At the same time, costly bot and scraper traffic is straining our infrastru",
-      "titleZh": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-15T16:46:04.000Z",
-      "author": "Stevie Bonifield",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "dd7b1108263f706968",
-      "titleOriginal": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "summaryOriginal": "There's a new AI chat app on the scene - but it's not trying to fully replace ChatGPT, Claude, Copilot, or Gemini. Instead, Galileo, an experimental app developed by former Microsoft executive Joe Belfiore and his son Alexander, aims to connect chats scattered across platforms, creating a database of information that you can draw from or ask about. Joe, who led Windows Phone and Windows 10 user experience at Microsoft before retiring in 2023, and Alexander, a master's student at Stanford Univers",
-      "titleZh": "Former Microsoft exec Joe Belfiore is back with a new AI app",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-15T16:30:00.000Z",
-      "author": "Emma Roth",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ee0c297df332f2fd47",
-      "titleOriginal": "Public’s new trading platform is built around AI",
-      "summaryOriginal": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro , allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could ask its AI assistant to \"create a live options heatmap for Tesla, flagging unusual volume and big jumps in open interest,\" and it will build a module that appears on a fully",
-      "titleZh": "Public’s new trading platform is built around AI",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-15T16:03:16.000Z",
-      "author": "Emma Roth",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "16a126c61ac6af0d9e",
-      "titleOriginal": "Ask HN: How do I stop getting dumber",
-      "summaryOriginal": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to opti",
-      "titleZh": "问HN：我该如何停止变笨？",
-      "summaryZh": "我对Ask HN的评论：我该如何停止变笨——Hacker News。保持好奇心。我听过的最有影响力的编程建议之一来自Brad Fitzpatrick，他创建了LiveJournal（以及memcached等）。在《Coders at Work》一书的采访中，他（转述）表示，他不断发现，学习技术栈中新的、更低层的技术是值得的。在LiveJournal，了解数据是如何排列在旋转的硬盘盘片上，帮助他找到了新的优化方法。",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-15T15:58:40.000Z",
-      "author": "",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "1aefcb394bc92ec89d",
-      "titleOriginal": "从一次越界实验，看亚马逊云科技如何重做 AI 安全",
-      "summaryOriginal": "",
-      "titleZh": "从一次越界实验，看亚马逊云科技如何重做 AI 安全",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/KGm06vkagxOf2EVT4ucN",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-15T15:48:48.000Z",
-      "author": "凌敏",
-      "tags": [
-        "guide"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "04ec6ee05e11bba173",
-      "titleOriginal": "AI Agent 如何进入实时交易系统：货拉拉的三个实践与一套工程方法论",
-      "summaryOriginal": "",
-      "titleZh": "AI Agent 如何进入实时交易系统：货拉拉的三个实践与一套工程方法论",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/9SfwDvwAAcryld3A08d8",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-15T15:34:54.000Z",
-      "author": "亓隆基",
-      "tags": [
-        "guide",
-        "Agent"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11519,7 +11529,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 21
+      "count": 19
     },
     {
       "id": "deepmind",
@@ -11527,7 +11537,7 @@
       "site": "https://deepmind.google/blog/",
       "lang": "en",
       "color": "#4285f4",
-      "count": 4
+      "count": 3
     },
     {
       "id": "techcrunch",
@@ -11543,7 +11553,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 37
+      "count": 33
     },
     {
       "id": "mittr",
@@ -11567,7 +11577,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 76
+      "count": 75
     },
     {
       "id": "marktechpost",
@@ -11583,7 +11593,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 27
+      "count": 31
     },
     {
       "id": "oneusefulthing",
@@ -11607,7 +11617,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 34
+      "count": 37
     },
     {
       "id": "sspai",
@@ -11623,7 +11633,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 107
+      "count": 110
     },
     {
       "id": "infoq",
@@ -11631,13 +11641,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 58
+      "count": 56
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 48,
-    "translated": 218,
+    "guides": 47,
+    "translated": 213,
     "sources": 15
   }
 }
