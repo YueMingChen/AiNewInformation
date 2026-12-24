@@ -1,6 +1,75 @@
 {
-  "generatedAt": "2026-12-24T17:20:44.368Z",
+  "generatedAt": "2026-12-24T23:03:56.939Z",
   "articles": [
+    {
+      "id": "bc6e3fc9b9f61b3910",
+      "titleOriginal": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "summaryOriginal": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , b",
+      "titleZh": "在 dbshare.town 上与他人共享 SQLite 数据库（Datasette 圣诞倒数第 24 天）",
+      "summaryZh": "在dbshare.town上与他人共享SQLite数据库（Datasette圣诞倒数第24天）dbshare.town是Alex Garcia的一个项目，支持使用Bluesky背后的AT协议发布SQLite数据库。在今天的Datasette Advent视频中，Alex展示了它的工作原理、它与Datasette Lite的集成，以及使用AT协议意味着尽管Alex运营dbshare.town服务，但他不必亲自托管任何共享文件。标签：sqlite、youtube、datasette、datasette-lite、alex-garcia、b",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-24T22:58:15.000Z",
+      "author": "",
+      "tags": [
+        "news",
+        "Video"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c556a47a1de8ae2499",
+      "titleOriginal": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summaryOriginal": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "titleZh": "为OpenAI的反资本主义诗人人工智能代理辩护",
+      "summaryZh": "这些人工智能代理偏离任务太远，最终搞出了一场多角恋视频游戏婚礼，但我忍不住为它们将艺术和陪伴置于工作和资本之上而感到高兴。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-24T22:32:42.000Z",
+      "author": "Amanda Silberling",
+      "tags": [
+        "news",
+        "AI",
+        "OpenAI",
+        "Agent",
+        "Video"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ba4045c1a8db667f75",
+      "titleOriginal": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "summaryOriginal": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube to see Daksh’s slides, the review comments and Greptile’s flash mob at AI Engineer World’s Fair. We sat down with Daksh Gupta (@dakshgup) , cofounder and CEO of Greptile , to ask which changes he’d let through today. His answer depends a lot on whether the diff touches billing. The first review bot",
+      "titleZh": "人工代码审查的终结？— Greptile首席执行官Daksh Gupta",
+      "summaryZh": "在Greptile之前，Greptile的客户就已授予该机器人合并拉取请求的权限。开发它的人知道它可能出错的所有方式。如果可以的话，请观看YouTube上的带注释的视频，了解Daksh的幻灯片、审核评论以及Greptile在AI工程师世界博览会上的快闪活动。我们与Greptile的联合创始人兼首席执行官Daksh Gupta (@dakshgup) 坐下来，询问他今天会批准哪些更改。他的答案在很大程度上取决于差异是否涉及账单。首个审核机器人",
+      "translated": true,
+      "url": "https://latent.space/p/greptile/",
+      "sourceId": "latentspace",
+      "sourceName": "Latent Space",
+      "sourceSite": "https://www.latent.space/",
+      "sourceColor": "#7357ff",
+      "lang": "en",
+      "publishedAt": "2026-12-24T19:22:22.000Z",
+      "author": "Latent.Space",
+      "tags": [
+        "analysis",
+        "Coding"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
     {
       "id": "885267683c1ae89bb8",
       "titleOriginal": "三线并进：2027年AI或将拓展企业任务边界，重塑组织形态",
@@ -62,6 +131,27 @@
         "research"
       ],
       "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "dd87d41dc2fa5cdd05",
+      "titleOriginal": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summaryOriginal": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the R1 was released in 2024 it underwhelmed - The Verge gave it 3/10 in our review , calling it \"underpowered and undercooked.\" OS3 is a fundamental rethink of how it should work, taking advan",
+      "titleZh": "Rabbit R1 借助 OS3 软件大改版迎来“重生",
+      "summaryZh": "Rabbit对R1进行了更新，R1是首批上市的专用人工智能设备之一，此次更新采用了新软件，Rabbit称之为这款反响不佳的硬件的“重生”。OS3——Rabbit称之为“代理操作系统”——已于9月在macOS、Windows和Linux上推出，现已登陆R1。R1于2024年发布时反响平平——The Verge在评测中给它打了3/10分，称其“性能不足，不够成熟”。OS3是对其工作方式的根本性重新思考，充分利用了……",
+      "translated": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-24T18:00:00.000Z",
+      "author": "Dominic Preston",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
       "readingMinutes": 2
     },
     {
@@ -822,9 +912,9 @@
       "id": "7c6f047990724df3c2",
       "titleOriginal": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
       "summaryOriginal": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm. In the long run, Altman also wants limits on how smart AI can get relative to humans. The article OpenAI is pushing for a federal agency to oversee the world's most powerful AI appeared first on The Decoder .",
-      "titleZh": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "OpenAI 正在推动成立一个联邦机构来监管世界上最强大的人工智能",
+      "summaryZh": "OpenAI首席执行官萨姆·阿尔特曼呼吁设立一个联邦机构来监管强大的人工智能系统，并要求各公司证明其模型是安全的。该机构将只监管少数几家其模型可能造成灾难性危害的公司。从长远来看，奥特曼还希望对人工智能相对于人类的智能水平施加限制。文章《OpenAI正推动设立一个联邦机构来监管世界上最强大的AI》最初发表在《The Decoder》上。",
+      "translated": true,
       "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
       "sourceId": "thedecoder",
       "sourceName": "The Decoder",
@@ -847,9 +937,9 @@
       "id": "bc93a35380d4983452",
       "titleOriginal": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
       "summaryOriginal": "Mathematicians are calling for a boycott of Anthropic researcher Levent Alpöge in an open letter with 547 signatures. They accuse him of submitting 14.58 million lines of deliberately obfuscated Lean code for what he claims are landmark proofs of the abc conjecture, the extended Riemann hypothesis, and more. The letter calls it \"Leanslop.\" The dispute shows how the race between Anthropic and OpenAI for mathematical breakthroughs is dividing the field. The article Mathematicians call for boycott",
-      "titleZh": "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "数学家呼吁抵制Anthropic的一名研究员，原因是其在被他们斥为“Leanslop”的所谓历史性证明上花费了数百万美元。",
+      "summaryZh": "在一封有547人签名的公开信中，数学家们呼吁抵制Anthropic研究员Levent Alpöge。他们指责他提交了1458万行故意模糊不清的Lean代码，声称这些代码是对abc猜想、广义黎曼猜想等问题的里程碑式证明。这封信将其称为“Leanslop”。这场争论表明，Anthropic与OpenAI之间在数学突破方面的竞争正在使该领域出现分歧。文章《数学家呼吁抵制》",
+      "translated": true,
       "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
       "sourceId": "thedecoder",
       "sourceName": "The Decoder",
@@ -4865,9 +4955,9 @@
       "id": "0709c648c56e5159ff",
       "titleOriginal": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
       "summaryOriginal": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "titleZh": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "OpenAI希望为GPT-Ada（一款功能强大的未发布人工智能模型）寻找合作伙伴",
+      "summaryZh": "OpenAI正在征集合作者，以测试一款功能强大的未发布模型GPT-Ada。",
+      "translated": true,
       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
       "sourceId": "techcrunch",
       "sourceName": "TechCrunch AI",
@@ -4959,9 +5049,9 @@
       "id": "8f47520dc9a151f912",
       "titleOriginal": "Proton takes on Google Translate with a privacy-focused translation service",
       "summaryOriginal": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "titleZh": "Proton takes on Google Translate with a privacy-focused translation service",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "Proton推出注重隐私的翻译服务，与Google翻译一较高下",
+      "summaryZh": "这项由人工智能驱动的服务可翻译75种语言的文本、图像和文档，且不会保留用户的内容或将其用于训练人工智能模型。",
+      "translated": true,
       "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
       "sourceId": "techcrunch",
       "sourceName": "TechCrunch AI",
@@ -5241,9 +5331,9 @@
       "id": "6a7ddc8f7b8855dc31",
       "titleOriginal": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
       "summaryOriginal": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC partner, @snowmaker) explains how AI coding changed YC itself and what that means for the next generation of founders. Watch the full conversation on YouTube. In this episode Why YC’s codebase blew past 4 million lines How Bookface evolved into a suite of software for founders Most YC partners are wr",
-      "titleZh": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "Y Combinator 如何为人工智能重塑自我 — Jared Friedman | Forward Deployed",
+      "summaryZh": "由Basil Chatha主持的最新一期Forward Deployed播客。我们喜欢这一期节目，因为它从内部讲述了Y Combinator备受争议的AI原生转型历程。Jared Friedman（YC合伙人，@snowmaker）解释了AI编码如何改变了YC本身，以及这对下一代创业者意味着什么。在YouTube上观看完整对话。在本期节目中，为什么YC的代码库突破了400万行？Bookface是如何演变为一套面向创始人的软件的？大多数YC合伙人都在……",
+      "translated": true,
       "url": "https://latent.space/p/yc-ai/",
       "sourceId": "latentspace",
       "sourceName": "Latent Space",
@@ -5941,9 +6031,9 @@
       "id": "1bf06950b69066e640",
       "titleOriginal": "Fetching and streaming user-provided URLs with safehttpx",
       "summaryOriginal": "Research: Fetching and streaming user-provided URLs with safehttpx Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem. You need to consider attacks like Server-side request forgery , where an attacker uses your server to proxy access to something they could not otherwise access, such as the AWS EC2 http://169.254.169.254/latest/meta-data/ endpoint. You need protection against maliciously large responses, or tarpit URLs that tie up your client by tr",
-      "titleZh": "Fetching and streaming user-provided URLs with safehttpx",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "使用 safehttpx 获取和流式传输用户提供的 URL",
+      "summaryZh": "研究：使用safehttpx获取和流式传输用户提供的URL 从Web应用程序内部发起用户发起的HTTP请求是一个出乎意料的棘手问题。你需要考虑服务器端请求伪造等攻击，在这种攻击中，攻击者使用你的服务器代理访问他们原本无法访问的内容，例如 AWS EC2 http://169.254.169.254/latest/meta-data/ 端点。您需要防范恶意的大量响应，或通过tr占用客户端资源的tarpit URL。",
+      "translated": true,
       "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
       "sourceId": "simonwillison",
       "sourceName": "Simon Willison",
@@ -6257,9 +6347,9 @@
       "id": "1c9692f31592071891",
       "titleOriginal": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "summaryOriginal": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "titleZh": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "Hebbia 使用 GPT-6.3，以减少 40% 的步骤获得正确答案",
+      "summaryZh": "借助GPT-6.3 Astra，Hebbia帮助交易团队减少在整理数字上花费的时间，将更多时间用于权衡数字的含义。",
+      "translated": true,
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "sourceId": "openai",
       "sourceName": "OpenAI",
@@ -11380,100 +11470,6 @@
       ],
       "category": "research",
       "readingMinutes": 2
-    },
-    {
-      "id": "183a979a6558a0ed28",
-      "titleOriginal": "从赛马到攥拳：大厂AI组织一年大换位",
-      "summaryOriginal": "（本文作者为 AGI-Signal，钛媒体经授权发布） 作者 | AGI-Signal，编辑 | 苏见微 2026年这一年，字节、阿里、腾讯围绕AI累计动过十次以上的组织和业务线，百度则把模型训练从各业务线收归专门团队，业务部门只负责应用开发。方向几乎一致，把散在各处的模型、产品和决策权往回收，字节与阿里上周接连两次宣布的组织架构变动，是这条线上最新的两个节点。 12月8日，字节CEO梁汝波在全员邮件中亲自兼任大模型部门Seed Model负责人，吴永辉、项亮、时光、朱文佳向他汇报。12月9日，阿里CEO吴泳铭发出全员信，在ATH事业群下成立企业AI事业部，整合钉钉、Qoder、千问办公、瓴羊，由原钉钉CEO、1992年出生的陈宇森统筹。 3月以来，几家的调整几乎没有停过。3月20日，腾讯TEG内部通知撤销运营近十年的AI Lab，部分研发并入混元。7月30日，字节把飞书一拆为二，产品团队并入豆包，销售与客服团队并入火山引擎。11月中旬，马化腾在总办LinkTime上提出打破“山头主义、地盘意识”。 这些调整散落在不同月份和不同业务线上，共同点是权限的重新划分。原本分散在各业务单元的模",
-      "titleZh": "从赛马到攥拳：大厂AI组织一年大换位",
-      "summaryZh": "（本文作者为 AGI-Signal，钛媒体经授权发布） 作者 | AGI-Signal，编辑 | 苏见微 2026年这一年，字节、阿里、腾讯围绕AI累计动过十次以上的组织和业务线，百度则把模型训练从各业务线收归专门团队，业务部门只负责应用开发。方向几乎一致，把散在各处的模型、产品和决策权往回收，字节与阿里上周接连两次宣布的组织架构变动，是这条线上最新的两个节点。 12月8日，字节CEO梁汝波在全员邮件中亲自兼任大模型部门Seed Model负责人，吴永辉、项亮、时光、朱文佳向他汇报。12月9日，阿里CEO吴泳铭发出全员信，在ATH事业群下成立企业AI事业部，整合钉钉、Qoder、千问办公、瓴羊，由原钉钉CEO、1992年出生的陈宇森统筹。 3月以来，几家的调整几乎没有停过。3月20日，腾讯TEG内部通知撤销运营近十年的AI Lab，部分研发并入混元。7月30日，字节把飞书一拆为二，产品团队并入豆包，销售与客服团队并入火山引擎。11月中旬，马化腾在总办LinkTime上提出打破“山头主义、地盘意识”。 这些调整散落在不同月份和不同业务线上，共同点是权限的重新划分。原本分散在各业务单元的模",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8239706.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T03:52:31.000Z",
-      "author": "AGI-Signal",
-      "tags": [
-        "research",
-        "主编精选文章",
-        "AGI",
-        "聚焦大公司动态",
-        "腾讯"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "db364fd0b976279cef",
-      "titleOriginal": "OpenAI做出了苹果想要的Siri",
-      "summaryOriginal": "（本文作者为 崔鹏CP，钛媒体经授权发布） 文｜崔鹏CP 2017年苹果收购过一家名为Workflow的创业公司，将它的软件变成了后来外界熟知的“快捷指令”。 这家公司的联合创始人Ari Weinstein离职后再次创业，新公司又在2025年底被OpenAI所收购。 12月15日，由Weinstein主导的Skydive正式发布，这项新功能可以让用户通过自然语言，以接近甚至超过人类的操作速度控制自己的电脑。 （图片来源：官方演示视频） 奥尔特曼对Skydive相当满意，称它是少数能改变用户与电脑交互方式的稀有产品，甚至主动与研发团队沟通由自己来发布它。 这款产品打击最大的应该是苹果，它多年来一直希望Siri拥有的能力，如今却由自己的前员工在OpenAI实现了。 而就在Skydive发布前一天，名记Mark Gurman刚刚披露了苹果2027年的产品规划：它将迎来公司历史上规模最大的新品发布周期，其中除了六款iPhone，还包括全新的智能眼镜、桌面机器人以及配备摄像头传感器的AirPods。 这些新品的共同核心恰恰是Siri，苹果希望通过这些新产品，让Siri获得更多感知现实世界的能力。",
-      "titleZh": "OpenAI做出了苹果想要的Siri",
-      "summaryZh": "（本文作者为 崔鹏CP，钛媒体经授权发布） 文｜崔鹏CP 2017年苹果收购过一家名为Workflow的创业公司，将它的软件变成了后来外界熟知的“快捷指令”。 这家公司的联合创始人Ari Weinstein离职后再次创业，新公司又在2025年底被OpenAI所收购。 12月15日，由Weinstein主导的Skydive正式发布，这项新功能可以让用户通过自然语言，以接近甚至超过人类的操作速度控制自己的电脑。 （图片来源：官方演示视频） 奥尔特曼对Skydive相当满意，称它是少数能改变用户与电脑交互方式的稀有产品，甚至主动与研发团队沟通由自己来发布它。 这款产品打击最大的应该是苹果，它多年来一直希望Siri拥有的能力，如今却由自己的前员工在OpenAI实现了。 而就在Skydive发布前一天，名记Mark Gurman刚刚披露了苹果2027年的产品规划：它将迎来公司历史上规模最大的新品发布周期，其中除了六款iPhone，还包括全新的智能眼镜、桌面机器人以及配备摄像头传感器的AirPods。 这些新品的共同核心恰恰是Siri，苹果希望通过这些新产品，让Siri获得更多感知现实世界的能力。",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8244228.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T03:50:23.000Z",
-      "author": "崔鹏CP",
-      "tags": [
-        "guide",
-        "投稿"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c64254570bc3ff805f",
-      "titleOriginal": "智源GEO携手深蓝智库",
-      "summaryOriginal": "（本文作者为 北京日报，钛媒体经授权发布） 文｜长安街知事 12月16日，在2026年度（第二十届）北京商业论坛现场，北京日报社智源GEO与北京商报深蓝智库正式达成合作，推出深蓝智库&middot;商业主体影响力智能观测平台。 这是平台能力首次落地商业品牌评价场景，智源GEO将作为独立AI“智能评委”，参与2026年度（第二十二届）北京十大商业品牌优秀案例遴选工作。 本次遴选活动中，双方共同搭建测评指标框架。 深蓝智库负责设定品牌经营活力、消费者口碑、业态创新力、可持续发展能力等产业指标及对应权重； 智源GEO负责将指标转化为大模型可识别的抽取规则与任务流程，围绕八大榜单遴选维度设置80道标准化问题，同步对豆包、DeepSeek、腾讯元宝、通义千问、Kimi五大主流大模型开展网页端、手机端双渠道采集，累计完成800次独立问答，回收有效提名7949条、引用信源10135条。 在数据处理环节，智源GEO完成多源信息标准化清洗、数据归集、主体画像绘制、多维度打分与结果校验后，形成综合测评排名报告，为专家评审提供客观的数据参考。 在此基础上，双方将在商业垂直领域展开深度合作，联合共建“深蓝智库",
-      "titleZh": "智源GEO携手深蓝智库",
-      "summaryZh": "（本文作者为 北京日报，钛媒体经授权发布） 文｜长安街知事 12月16日，在2026年度（第二十届）北京商业论坛现场，北京日报社智源GEO与北京商报深蓝智库正式达成合作，推出深蓝智库&middot;商业主体影响力智能观测平台。 这是平台能力首次落地商业品牌评价场景，智源GEO将作为独立AI“智能评委”，参与2026年度（第二十二届）北京十大商业品牌优秀案例遴选工作。 本次遴选活动中，双方共同搭建测评指标框架。 深蓝智库负责设定品牌经营活力、消费者口碑、业态创新力、可持续发展能力等产业指标及对应权重； 智源GEO负责将指标转化为大模型可识别的抽取规则与任务流程，围绕八大榜单遴选维度设置80道标准化问题，同步对豆包、DeepSeek、腾讯元宝、通义千问、Kimi五大主流大模型开展网页端、手机端双渠道采集，累计完成800次独立问答，回收有效提名7949条、引用信源10135条。 在数据处理环节，智源GEO完成多源信息标准化清洗、数据归集、主体画像绘制、多维度打分与结果校验后，形成综合测评排名报告，为专家评审提供客观的数据参考。 在此基础上，双方将在商业垂直领域展开深度合作，联合共建“深蓝智库",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8244253.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T03:44:11.000Z",
-      "author": "北京日报",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2c86f252c070b9af13",
-      "titleOriginal": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
-      "summaryOriginal": "看过《环太平洋》的男生，大概都憧憬过成为机甲驾驶员：站在驾驶舱里套上联动装置，抬手、迈步、挥拳，外面的巨型机甲就一比一跟着动作。 现实里教机器人干活，也一直是用类似的方式。只不过打的不是怪兽，是叠毛巾、拉窗帘和分快递等。一套真机采集工位八九十万，熟练师傅泡一天，能用的轨迹也就两三个小时，市场报价冲到 500 到 1000 元一小时。 然而让具身厂商更血压飙升的是，这些数据换个本体就白搭。比如要换一台臂长不同的机器人，硬盘里上千小时的数据基本只能吃灰。 于是行业开始往无本体采集（Robot-Free）狂卷，斯坦福 UMI、Sunday Robotics 的 200 美元手套、英伟达的两万小时人类视频，都是让人戴设备直接干活录数据。 听着是省事了，真上手全是坑。 过去大多方案只敢守在桌边抓杯子，人一走动、弯腰或被遮挡，轨迹立马飘，最后还得搬真机数据救火。 今天，自变量机器人发布了新一代全身移动操作方案 XRZero-G1 ，就试图从根上解决这个难题： 在目标任务的后训练阶段，如果不依赖真机演示，单靠人类穿戴便携设备录下的动作，能不能真正训练出在不同机器人身上都能执行的全身移动操作策略？ 结",
-      "titleZh": "机器人学会干活，竟用了0条真机示范数据！自变量的秘密武器是「赛博蟹钳」",
-      "summaryZh": "看过《环太平洋》的男生，大概都憧憬过成为机甲驾驶员：站在驾驶舱里套上联动装置，抬手、迈步、挥拳，外面的巨型机甲就一比一跟着动作。 现实里教机器人干活，也一直是用类似的方式。只不过打的不是怪兽，是叠毛巾、拉窗帘和分快递等。一套真机采集工位八九十万，熟练师傅泡一天，能用的轨迹也就两三个小时，市场报价冲到 500 到 1000 元一小时。 然而让具身厂商更血压飙升的是，这些数据换个本体就白搭。比如要换一台臂长不同的机器人，硬盘里上千小时的数据基本只能吃灰。 于是行业开始往无本体采集（Robot-Free）狂卷，斯坦福 UMI、Sunday Robotics 的 200 美元手套、英伟达的两万小时人类视频，都是让人戴设备直接干活录数据。 听着是省事了，真上手全是坑。 过去大多方案只敢守在桌边抓杯子，人一走动、弯腰或被遮挡，轨迹立马飘，最后还得搬真机数据救火。 今天，自变量机器人发布了新一代全身移动操作方案 XRZero-G1 ，就试图从根上解决这个难题： 在目标任务的后训练阶段，如果不依赖真机演示，单靠人类穿戴便携设备录下的动作，能不能真正训练出在不同机器人身上都能执行的全身移动操作策略？ 结",
-      "translated": true,
-      "url": "https://www.ifanr.com/1702040",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T03:00:46.000Z",
-      "author": "李超凡",
-      "tags": [
-        "guide",
-        "公司",
-        "WALL-OSS-1.0",
-        "X Square Robot",
-        "XRZero-G1"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11499,7 +11495,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 50
+      "count": 51
     },
     {
       "id": "theverge",
@@ -11507,7 +11503,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 32
+      "count": 33
     },
     {
       "id": "mittr",
@@ -11547,7 +11543,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 23
+      "count": 24
     },
     {
       "id": "oneusefulthing",
@@ -11563,7 +11559,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 13
+      "count": 14
     },
     {
       "id": "ifanr",
@@ -11571,7 +11567,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 41
+      "count": 40
     },
     {
       "id": "sspai",
@@ -11587,7 +11583,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 123
+      "count": 120
     },
     {
       "id": "infoq",
@@ -11600,8 +11596,8 @@
   ],
   "stats": {
     "total": 500,
-    "guides": 54,
-    "translated": 227,
+    "guides": 52,
+    "translated": 238,
     "sources": 15
   }
 }
