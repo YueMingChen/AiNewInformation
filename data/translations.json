@@ -3479,5 +3479,9 @@
   "7c4451a84c1c90b4b901f548": "新的文本模型旨在让人工智能检测器误以为文本是由人撰写的",
   "d0bde26bb6fede3f56bcfba9": "Slashy Labs和EcoGPT正通过三款新模型加剧人工智能写作的军备竞赛。其中两个模型用于改写人工智能生成的文本，使其听起来像人类写的。第三个模型则试图当场逮住它们。EcoGPT正在两边下注，但两家公司令人印象深刻的成功率均未得到独立证实。这篇文章《新型文本模型旨在欺骗人工智能检测器，使其认为文本是由人撰写的》最初发表在《The Decoder》上。",
   "3f6cdb2b1b39c69c329d06e6": "谷歌Deepmind的新基准测试发现，即使是顶级人工智能代理也仍会错过近三分之一的日常任务",
-  "92928b75878b853df855822e": "Google Deepmind 的新 MultiVerse 基准测试在 Gmail、Slack 和其他 33 项服务的模拟环境中，对 12 个 AI 模型进行了日常任务测试。GPT-6 Astra以约70%的成功率领先。但有近30%的尝试以失败告终，因为代理没有向用户索要缺失的信息。这篇文章《即使是顶级AI代理也仍会错过近三分之一的日常任务，Google Deepmind的新基准测试发现》最初发表在《The Decoder》上。"
+  "92928b75878b853df855822e": "Google Deepmind 的新 MultiVerse 基准测试在 Gmail、Slack 和其他 33 项服务的模拟环境中，对 12 个 AI 模型进行了日常任务测试。GPT-6 Astra以约70%的成功率领先。但有近30%的尝试以失败告终，因为代理没有向用户索要缺失的信息。这篇文章《即使是顶级AI代理也仍会错过近三分之一的日常任务，Google Deepmind的新基准测试发现》最初发表在《The Decoder》上。",
+  "f0ee6f008aaa653cc60a6c85": "FlashCUA 是一款快速的开源替代方案，可替代 OpenAI 的 Skydive 用于计算机使用",
+  "640cd82a5df738630bfda1e0": "卡内基梅隆大学的研究人员发布了FlashCUA，这是一个开源工具包，可将开源模型转换为无需专门训练即可实时操作计算机的AI代理。使用FlashCUA，Qwen4-35B-A3B在单个B300 GPU上每个步骤的响应时间约为100毫秒，比OpenAI的Skydive快约两倍。文章《FlashCUA是OpenAI的Skydive在计算机使用方面的快速开源替代方案》最初发表在The Decoder上。",
+  "a54f2a23491cfc56cda2c17a": "Nvidia 的开源 nano-code2video 代理将代码转换为可编辑的 3D 场景",
+  "d9cabbbcd3dd34b813b29a10": "英伟达的Nanolize团队开源了一个名为“nano-code2video”的代码转视频代理，该代理可在Blender中创建可编辑的3D场景。一个包含轮胎物理特性的拉力赛演示耗费了515个代理、33个小时和约4500美元的成本。一种新的“纳米技能”旨在降低这些人工智能成本。文章《英伟达的开源nano-code2video代理将代码转换为可编辑的3D场景》最初发表在The Decoder上。"
 }

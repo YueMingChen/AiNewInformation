@@ -1,6 +1,56 @@
 {
-  "generatedAt": "2026-12-25T15:49:44.881Z",
+  "generatedAt": "2026-12-25T21:22:47.340Z",
   "articles": [
+    {
+      "id": "8544511bf9014c103c",
+      "titleOriginal": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+      "summaryOriginal": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly twice as fast as OpenAI's Skydive. The article FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use appeared first on The Decoder .",
+      "titleZh": "FlashCUA 是一款快速的开源替代方案，可替代 OpenAI 的 Skydive 用于计算机使用",
+      "summaryZh": "卡内基梅隆大学的研究人员发布了FlashCUA，这是一个开源工具包，可将开源模型转换为无需专门训练即可实时操作计算机的AI代理。使用FlashCUA，Qwen4-35B-A3B在单个B300 GPU上每个步骤的响应时间约为100毫秒，比OpenAI的Skydive快约两倍。文章《FlashCUA是OpenAI的Skydive在计算机使用方面的快速开源替代方案》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-25T19:35:47.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Computer Use",
+        "OpenAI"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c606270bcd8cbbfc62",
+      "titleOriginal": "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+      "summaryOriginal": "Nvidia's Nanolize team has open-sourced a code-to-video agent called \"nano-code2video\" that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new \"nano-skill\" aims to bring down those AI costs. The article Nvidia's open-source nano-code2video agent turns code into editable 3D scenes appeared first on The Decoder .",
+      "titleZh": "Nvidia 的开源 nano-code2video 代理将代码转换为可编辑的 3D 场景",
+      "summaryZh": "英伟达的Nanolize团队开源了一个名为“nano-code2video”的代码转视频代理，该代理可在Blender中创建可编辑的3D场景。一个包含轮胎物理特性的拉力赛演示耗费了515个代理、33个小时和约4500美元的成本。一种新的“纳米技能”旨在降低这些人工智能成本。文章《英伟达的开源nano-code2video代理将代码转换为可编辑的3D场景》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-25T18:45:28.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "AI and Video"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "d270cd718a4e24a756",
       "titleOriginal": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
@@ -104,6 +154,27 @@
         "news"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d6f1688d6f675db723",
+      "titleOriginal": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+      "summaryOriginal": "（本文作者为 Chelsea_Sun，钛媒体经授权发布） TMTPOST -- Artificial intelligence is not simply a technology that engineers program into existence, but something closer to a child that must be trained, taught and guided as it develops, said prominent venture capitalist Steve Jurvetson said at a recent AI summit at Stanford Unversity. “AI development is more akin to parenting than programming,” Jurvetson said in a conversation with NextFin.AI founder and TMTPost Group Chair Jany Zhao and former New York Times repo",
+      "titleZh": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+      "summaryZh": "（本文作者为 Chelsea_Sun，钛媒体经授权发布） TMTPOST -- Artificial intelligence is not simply a technology that engineers program into existence, but something closer to a child that must be trained, taught and guided as it develops, said prominent venture capitalist Steve Jurvetson said at a recent AI summit at Stanford Unversity. “AI development is more akin to parenting than programming,” Jurvetson said in a conversation with NextFin.AI founder and TMTPost Group Chair Jany Zhao and former New York Times repo",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253796.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T16:13:05.000Z",
+      "author": "Chelsea_Sun",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -11342,81 +11413,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "c202a2d7eca8cf87ef",
-      "titleOriginal": "Lovable now lets you vibe-code native iOS and Android apps",
-      "summaryOriginal": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "titleZh": "Lovable 现在让您能够为原生 iOS 和 Android 应用添加氛围代码",
-      "summaryZh": "AI 应用生成器正在将业务扩展到 Web 应用之外，帮助用户创建、测试和向苹果和谷歌的应用商店提交原生移动应用。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:09:35.000Z",
-      "author": "Sarah Perez",
-      "tags": [
-        "news",
-        "AI",
-        "Apps",
-        "Lovable",
-        "Coding"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c8730a398a65be6742",
-      "titleOriginal": "Meta’s Muse wants to be the voice of your app",
-      "summaryOriginal": "The same model powering Muse's voice interactions is now available to developers.",
-      "titleZh": "Meta的Muse希望成为您应用程序的声音",
-      "summaryZh": "现在，为Muse的语音交互提供支持的同一款模型也向开发者开放了。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:00:31.000Z",
-      "author": "Russell Brandom",
-      "tags": [
-        "launch",
-        "AI",
-        "In Brief",
-        "Meta",
-        "meta superintelligence lab"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c2548b031d4fa2009e",
-      "titleOriginal": "Claude will now let you trigger tasks and write emails by voice",
-      "summaryOriginal": "Claude can also now live translate a conversation with another person.",
-      "titleZh": "Claude 现在将允许您通过语音触发任务和撰写电子邮件",
-      "summaryZh": "Claude 现在还可以实时翻译与他人的对话",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:00:08.000Z",
-      "author": "Ivan Mehta",
-      "tags": [
-        "news",
-        "AI",
-        "Apps",
-        "Anthropic",
-        "Claude"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11442,7 +11438,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 46
+      "count": 43
     },
     {
       "id": "theverge",
@@ -11474,7 +11470,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 69
+      "count": 71
     },
     {
       "id": "marktechpost",
@@ -11530,7 +11526,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 133
+      "count": 134
     },
     {
       "id": "infoq",
@@ -11544,7 +11540,7 @@
   "stats": {
     "total": 500,
     "guides": 63,
-    "translated": 223,
+    "translated": 222,
     "sources": 15
   }
 }
