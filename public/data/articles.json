@@ -1,6 +1,246 @@
 {
-  "generatedAt": "2026-12-25T06:23:43.126Z",
+  "generatedAt": "2026-12-25T15:49:44.881Z",
   "articles": [
+    {
+      "id": "d270cd718a4e24a756",
+      "titleOriginal": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "summaryOriginal": "",
+      "titleZh": "当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T18:00:00.000Z",
+      "author": "极客时间企业版",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d6e4ca1b1d10e10de3",
+      "titleOriginal": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+      "summaryOriginal": "",
+      "titleZh": "AIVA“AI定义汽车”技术解码，具身智能SUV AIVA ME7开启预订",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/HGN4r3hop7GytlRAr4lv",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T17:24:47.000Z",
+      "author": "青和",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "4dd8cc1becfff3e992",
+      "titleOriginal": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+      "summaryOriginal": "",
+      "titleZh": "效率为什么没变成利润：一家美业SaaS从60分到95分的AI原生实践",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/uErhTgt26mbueQtsplB9",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T17:00:00.000Z",
+      "author": "极客时间企业版",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "3fdec42d5707b158db",
+      "titleOriginal": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "summaryOriginal": "",
+      "titleZh": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/SSZhkXIBkKPQUHFlk898",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T16:46:57.000Z",
+      "author": "腾讯云",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "77c1132e8918afec7b",
+      "titleOriginal": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+      "summaryOriginal": "",
+      "titleZh": "帮 Kimi 省下 72% 硬件预算，一个人两天写出 JS 引擎！OpenAI 为何没全面放开 GPT-Ada",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/SvWcFIumwMF1QyuHVjx3",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T16:13:46.000Z",
+      "author": "李冬梅",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d383c390fcb42366e3",
+      "titleOriginal": "Pelican brass band Christmas carols",
+      "summaryOriginal": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+      "titleZh": "鹈鹕铜管乐队圣诞颂歌",
+      "summaryZh": "为了庆祝圣诞节，我让 Claude（Opus 5.6）创作了这个动画场景：一支鹈鹕铜管乐队为一群正在舔棒棒糖的海豹观众演奏经典的圣诞颂歌。别错过藏在场景后方礼品盒里的鹈鹕歌后！标签：Claude",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-25T15:45:33.000Z",
+      "author": "",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "f7a4edacd6f9f795b0",
+      "titleOriginal": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
+      "summaryOriginal": "",
+      "titleZh": "亚麻人用 AI 改写的工作日常：走进亚马逊云科技的真实工作现场",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/video/9G1vEwxKNxxCZDXKQyop",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T15:27:51.000Z",
+      "author": "王玮",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "95d15a83ce33735afd",
+      "titleOriginal": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
+      "summaryOriginal": "",
+      "titleZh": "超一年没手写代码，团队连长期路线图都取消了！Claude Code 之父公开最新AI编程工作流",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/53f1kVyZty9TVfMJLMFO",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T15:21:09.000Z",
+      "author": "李冬梅",
+      "tags": [
+        "guide",
+        "Coding"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "42cfe9a7091ae23acf",
+      "titleOriginal": "一个销冠 Agent 项目，看清 FDE 怎么干活",
+      "summaryOriginal": "",
+      "titleZh": "一个销冠 Agent 项目，看清 FDE 怎么干活",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/1tObez0eIqwVvO0rCCQq",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "author": "极客时间企业版",
+      "tags": [
+        "guide",
+        "Agent"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "3a27f28c632ad18cba",
+      "titleOriginal": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+      "summaryOriginal": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses' discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces up to €10 million in penalties if it fails to comply. The article Dutch court orders Meta to stop selling its AI smart glasses immediately appeared first on The Decoder .",
+      "titleZh": "荷兰法院下令Meta立即停止销售其AI智能眼镜",
+      "summaryZh": "荷兰一家法院已下令Meta立即停止销售其AI智能眼镜，并禁止该公司处理用于AI训练的录像。法院认定，这款眼镜的隐蔽设计使得在他人不知情的情况下拍摄变得更加容易，而Meta的行为违反了《通用数据保护条例》（GDPR）。如果Meta不予遵守，将面临高达1000万欧元的罚款。题为《荷兰法院勒令Meta立即停止销售其AI智能眼镜》的文章最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-25T14:43:05.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI and society",
+        "Artificial Intelligence",
+        "Meta"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "305b6cba958ef92102",
+      "titleOriginal": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+      "summaryOriginal": "ChatGPT can personalize your search results even if you've turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you'll need to use a temporary chat. The article OpenAI explains how your personal data shapes what ChatGPT finds on the web appeared first on The Decoder .",
+      "titleZh": "OpenAI解释了您的个人数据如何影响ChatGPT在网络上找到的内容",
+      "summaryZh": "即使您已关闭“记忆”功能，ChatGPT 仍可个性化您的搜索结果。您的位置、之前的消息，甚至其他搜索引擎都可能影响它所引用的来源以及它回答您问题的方式。如需获得中立的答案，您需要使用临时聊天。这篇文章《OpenAI解释您的个人数据如何影响ChatGPT在网络上的搜索结果》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-25T14:32:20.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "ChatGPT",
+        "OpenAI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "6ba8e9847bbf948d56",
       "titleOriginal": "GitLab 19.6 强化智能体开发，升级 AI 治理与安全自动化能力",
@@ -65,6 +305,27 @@
       "readingMinutes": 2
     },
     {
+      "id": "5ec6b100f8cf2d989a",
+      "titleOriginal": "欲斥资5.42亿元拿下通业科技23%股权，彭海荣资本版图再扩张 | 并购一线",
+      "summaryOriginal": "（本文作者为 源Capital笔记，钛媒体经授权发布） 在前三季度净利润几乎腰斩、跨界并购芯片资产折戟7个月后，通业科技（300960.SZ）控股股东谢玮及一致行动人选择将股份卖给华为技术有限公司的一级代理及战略合作伙伴上海朋邦实业有限公司（以下简称“朋邦实业”）。 12月24日晚，通业科技披露公告，实控人谢玮及一致行动人天津英伟达企业管理合伙企业（有限合伙）（以下简称“天津英伟达”）以16.24元/股向上海朋邦实业有限公司（以下简称“朋邦实业”）协议转让3338.34万股，作价5.42亿元。交易完成后朋邦实业将成为上市公司的第二大股东。 通业科技也是在实控人套现的同时，希望能够获得朋邦实业目前拥有的“龙头客户”的业务订单。 对于朋邦实业和其实控人彭海荣来说，通业科技只是其资本版图中最新的一块拼图。目前彭海荣和朋邦实业还通过两次收购，成为另一家上市公司赛微微电（688325.SH）的第二大股东；彭海荣的配偶杨灵还是新三板公司广电五舟的第二大股东；目前，彭海荣旗下的朋熙半导体已经开始上市辅导，并在最近完成一轮超10亿的融资。 套现的同时寻求业务突破 根据公告中披露的信息，控股股东、实际控",
+      "titleZh": "欲斥资5.42亿元拿下通业科技23%股权，彭海荣资本版图再扩张 | 并购一线",
+      "summaryZh": "（本文作者为 源Capital笔记，钛媒体经授权发布） 在前三季度净利润几乎腰斩、跨界并购芯片资产折戟7个月后，通业科技（300960.SZ）控股股东谢玮及一致行动人选择将股份卖给华为技术有限公司的一级代理及战略合作伙伴上海朋邦实业有限公司（以下简称“朋邦实业”）。 12月24日晚，通业科技披露公告，实控人谢玮及一致行动人天津英伟达企业管理合伙企业（有限合伙）（以下简称“天津英伟达”）以16.24元/股向上海朋邦实业有限公司（以下简称“朋邦实业”）协议转让3338.34万股，作价5.42亿元。交易完成后朋邦实业将成为上市公司的第二大股东。 通业科技也是在实控人套现的同时，希望能够获得朋邦实业目前拥有的“龙头客户”的业务订单。 对于朋邦实业和其实控人彭海荣来说，通业科技只是其资本版图中最新的一块拼图。目前彭海荣和朋邦实业还通过两次收购，成为另一家上市公司赛微微电（688325.SH）的第二大股东；彭海荣的配偶杨灵还是新三板公司广电五舟的第二大股东；目前，彭海荣旗下的朋熙半导体已经开始上市辅导，并在最近完成一轮超10亿的融资。 套现的同时寻求业务突破 根据公告中披露的信息，控股股东、实际控",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253648.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T12:29:52.000Z",
+      "author": "源Capital笔记",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "f1acc8e7c30b9e56ba",
       "titleOriginal": "2026 FDE 应用现状与人才培养实践：AI 不缺 Demo，缺把 Demo 送进生产的人",
       "summaryOriginal": "",
@@ -79,6 +340,27 @@
       "lang": "zh",
       "publishedAt": "2026-12-25T12:00:00.000Z",
       "author": "极客时间企业版",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c1091c55604d60f6c2",
+      "titleOriginal": "Jensen Huang and the dark side of the founder myth",
+      "summaryOriginal": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero's welcome among employees on his first day back. Then, days later, we all watched Huang dig a deeper hole for himself in his congressional testimony. At this point, I believe we are dealing with a man",
+      "titleZh": "黄仁勋与创始人神话的阴暗面",
+      "summaryZh": "让黄仁勋重新掌管英伟达显然是个糟糕透顶的主意，我感到好笑的是竟然有人会支持这个主意，更令我惊讶的是董事会居然真的这么做了。但黄仁勋本人就希望如此——他发布帖子表示愿意回归，表明他对辞职感到后悔，而在他回归的第一天，员工们就以英雄般的礼遇迎接了他。然后，几天后，我们都看到黄仁勋在国会作证时把自己越陷越深。此时此刻，我认为我们面对的是一个",
+      "translated": true,
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "author": "Elizabeth Lopatto",
       "tags": [
         "news"
       ],
@@ -107,6 +389,157 @@
       "readingMinutes": 2
     },
     {
+      "id": "c8c84f9757f21c9e42",
+      "titleOriginal": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "summaryOriginal": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+      "titleZh": "我如何构建和发布 Datasette 插件（Datasette 圣诞倒数第 25 天）",
+      "summaryZh": "我如何构建和发布Datasette插件（Datasette圣诞倒数第25天）我使用datasette-plugin cookiecutter模板、GitHub Actions以及Claude Code的一点帮助，来构建和发布新Datasette插件的完整过程。视频中构建的插件是datasette-sparklines ，它可以将数字的JSON数组转换为小型的内联图表。该插件已上线PyPI，您可以在Datasette Lite中试用。标签：youtube、datasette",
+      "translated": true,
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "author": "",
+      "tags": [
+        "launch",
+        "Video",
+        "Coding"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e559c7157a35771d38",
+      "titleOriginal": "FSD正开向全球，谁来给中国的智驾定价？",
+      "summaryOriginal": "（本文作者为 铁骥ViewPoint，钛媒体经授权发布） 文 | 铁骥ViewPoint 12月14日，特斯拉全球官网的FSD订阅地区名单里出现了“中国”，名单标注订阅99美元/月，约合人民币662元。但截至发稿，中国官网上没有订阅入口，客服口径仍是“未收到相关通知”。 同一时间，各个国家和地区接连给FSD放行。12月15日，欧盟22国赞成、1国弃权，表决通过FSD的欧盟全境型式认证授权案，就差欧盟委员会明年1月中旬的正式批准这最后一步。12月21日，瑞士核准并开始向车主推送，成为欧洲第13个开通的国家。南美四国的官网，也挂出了订阅价格。 中国的消息其实来得更早，12月4日晚，特斯拉中国官方微博发了更新公告，跳票多年，FSD借着“特斯拉辅助驾驶套件”的名义开始向国内车主分批推送。首批开通清单只有10款车型，全部要求AI4硬件，Model Y后轮驱动版（基础款）只认原款，且限于2024年2月至2025年1月生产，焕新版后驱不在其中。当晚，官网3.2万元的EAP购买入口已不可见，页面上只剩6.4万元的全套件。 图片来源@特斯拉中国官网 在中国市场，这款推送不久的智驾产品遭遇冰火两重天，人人",
+      "titleZh": "FSD正开向全球，谁来给中国的智驾定价？",
+      "summaryZh": "（本文作者为 铁骥ViewPoint，钛媒体经授权发布） 文 | 铁骥ViewPoint 12月14日，特斯拉全球官网的FSD订阅地区名单里出现了“中国”，名单标注订阅99美元/月，约合人民币662元。但截至发稿，中国官网上没有订阅入口，客服口径仍是“未收到相关通知”。 同一时间，各个国家和地区接连给FSD放行。12月15日，欧盟22国赞成、1国弃权，表决通过FSD的欧盟全境型式认证授权案，就差欧盟委员会明年1月中旬的正式批准这最后一步。12月21日，瑞士核准并开始向车主推送，成为欧洲第13个开通的国家。南美四国的官网，也挂出了订阅价格。 中国的消息其实来得更早，12月4日晚，特斯拉中国官方微博发了更新公告，跳票多年，FSD借着“特斯拉辅助驾驶套件”的名义开始向国内车主分批推送。首批开通清单只有10款车型，全部要求AI4硬件，Model Y后轮驱动版（基础款）只认原款，且限于2024年2月至2025年1月生产，焕新版后驱不在其中。当晚，官网3.2万元的EAP购买入口已不可见，页面上只剩6.4万元的全套件。 图片来源@特斯拉中国官网 在中国市场，这款推送不久的智驾产品遭遇冰火两重天，人人",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253250.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T11:07:10.000Z",
+      "author": "铁骥ViewPoint",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7f025e354f2ec405f4",
+      "titleOriginal": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+      "summaryOriginal": "（本文作者为 港股研究社，钛媒体经授权发布） 文 | 港股研究社 每一场技术革命，最后都会在金融账本上留下一笔。 19世纪，铁路铺进美国腹地，华尔街靠发行铁路债券赚到第一桶金；20世纪，飞机飞越大西洋，全球飞机租赁市场随之成形；今天，AI数据中心遍地开花，一套围绕算力的金融体系也在中国悄悄生长。 当整个资本市场都在讨论谁能制造更多算力、谁能消耗更多算力时，AI产业正在浮现一个新的商业问题：未来价值数千亿元乃至更大规模的算力设备，究竟由谁持有？ 12月22日，国银金租公告与上海顺诠科技订立采购协议，以约10.26亿元购买信息技术计算机设备，再以经营租赁模式出租给第三方。算上11月16日和12月2日披露的另外两笔采购协议，短短一个多月，国银金租三笔相关设备采购协议涉及的金额便超过155亿元。 一家常年经营飞机、船舶租赁的金融机构，如今又为何会突然盯上了服务器？ 一个月出手超150亿元，国银金租为何盯上算力生意？ 国银金租与AI产业的交集，始于两场正在同时发生的产业变革。 一边是科技企业越来越重的资产负担，另一边是金融租赁公司寻找新资产的迫切需求。 回溯过去二十年，互联网行业的核心标签是“轻",
+      "titleZh": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+      "summaryZh": "（本文作者为 港股研究社，钛媒体经授权发布） 文 | 港股研究社 每一场技术革命，最后都会在金融账本上留下一笔。 19世纪，铁路铺进美国腹地，华尔街靠发行铁路债券赚到第一桶金；20世纪，飞机飞越大西洋，全球飞机租赁市场随之成形；今天，AI数据中心遍地开花，一套围绕算力的金融体系也在中国悄悄生长。 当整个资本市场都在讨论谁能制造更多算力、谁能消耗更多算力时，AI产业正在浮现一个新的商业问题：未来价值数千亿元乃至更大规模的算力设备，究竟由谁持有？ 12月22日，国银金租公告与上海顺诠科技订立采购协议，以约10.26亿元购买信息技术计算机设备，再以经营租赁模式出租给第三方。算上11月16日和12月2日披露的另外两笔采购协议，短短一个多月，国银金租三笔相关设备采购协议涉及的金额便超过155亿元。 一家常年经营飞机、船舶租赁的金融机构，如今又为何会突然盯上了服务器？ 一个月出手超150亿元，国银金租为何盯上算力生意？ 国银金租与AI产业的交集，始于两场正在同时发生的产业变革。 一边是科技企业越来越重的资产负担，另一边是金融租赁公司寻找新资产的迫切需求。 回溯过去二十年，互联网行业的核心标签是“轻",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8252822.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T11:07:08.000Z",
+      "author": "港股研究社",
+      "tags": [
+        "research"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e1eb952dd062e618c9",
+      "titleOriginal": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
+      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI Anthropic和数学家们想建一座“黄金图书馆”，把人类已知的数学定义、定理和证明全都收进去。 先拿量子拓扑学这一个分支试了试，Claude就写出了约7700万行代码。 其中有25238行，源自数学家威廉&middot;瑟斯顿（William Thurston）在一份证明中一笔带过的一句话。 当年，瑟斯顿在证明莫斯托刚性定理时提到，自己的证明方法同样适用于另一类几何空间。至于具体怎么证明，他只留下了四个字：细节略去。 结果，轮到Claude补上这些“细节”时，它一口气写出了49个数学定义、838条定理及其证明。 01 这座图书馆里存的是什么？ 一句话概括：“黄金图书馆”是一座开源的数学知识库。它把各类论文和著作里的数学定义、定理和证明逐条整理出来，标明出处，供人和AI查阅、引用。 比如，随便找一条已经通过验证的定理，你既能在黄金图书馆里读到它的英文讲解，也能看到一份用计算机语言Lean写成的证明。 就像开头提到的那样，数学家写论文时，通常会默认，阅读这篇论文的同行已经掌握了相关的数学知识。因此，对于一些他们认为读者有能力自",
+      "titleZh": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
+      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI Anthropic和数学家们想建一座“黄金图书馆”，把人类已知的数学定义、定理和证明全都收进去。 先拿量子拓扑学这一个分支试了试，Claude就写出了约7700万行代码。 其中有25238行，源自数学家威廉&middot;瑟斯顿（William Thurston）在一份证明中一笔带过的一句话。 当年，瑟斯顿在证明莫斯托刚性定理时提到，自己的证明方法同样适用于另一类几何空间。至于具体怎么证明，他只留下了四个字：细节略去。 结果，轮到Claude补上这些“细节”时，它一口气写出了49个数学定义、838条定理及其证明。 01 这座图书馆里存的是什么？ 一句话概括：“黄金图书馆”是一座开源的数学知识库。它把各类论文和著作里的数学定义、定理和证明逐条整理出来，标明出处，供人和AI查阅、引用。 比如，随便找一条已经通过验证的定理，你既能在黄金图书馆里读到它的英文讲解，也能看到一份用计算机语言Lean写成的证明。 就像开头提到的那样，数学家写论文时，通常会默认，阅读这篇论文的同行已经掌握了相关的数学知识。因此，对于一些他们认为读者有能力自",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8252005.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T11:07:05.000Z",
+      "author": "字母AI",
+      "tags": [
+        "guide",
+        "投稿"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "75b70d670ce739fd28",
+      "titleOriginal": "压力又一次给到了姚顺雨",
+      "summaryOriginal": "（本文作者为 山农下山，钛媒体经授权发布） 文 | 山农下山 12月24日，平安夜，字节跳动传出消息，吴永辉要离职了。 这位前Google DeepMind研究副总裁，在谷歌工作了近17年。距离他加入字节跳动，过去了约22个月。 16天前，字节跳动刚刚完成了一轮组织架构调整，CEO梁汝波亲自兼任大模型部门Seed Model负责人。据多家媒体援引知情人士的说法，出于个人和家庭方面的考虑，吴永辉将回到美国硅谷工作生活。 巧的是，就在前一天，腾讯混元团队刚刚经历了一场裁员风波。针对网传混元裁员40%的消息，知情人士向多家媒体否认，称此前的组织调整涉及少量岗位变化，团队仍在持续招聘。 两件原本没有关联的事情挨在一起，难免让人想起另一个名字。 姚顺雨。 一周前，这位不到30岁的年轻人，刚刚迎来自己被正式任命为腾讯首席AI科学家的一周年纪念日。 去年秋天，围绕姚顺雨最大的悬念，是腾讯究竟花了多少钱把他从OpenAI挖了过来。传闻一度夸张到腾讯不得不动用自己的官方公众号，给“上亿薪资加盟”的消息盖上谣言的印章。 一年多过去了，一个新的问题浮出水面。 姚顺雨能在腾讯待多久？ 目前没有可靠消息显示他的",
+      "titleZh": "压力又一次给到了姚顺雨",
+      "summaryZh": "（本文作者为 山农下山，钛媒体经授权发布） 文 | 山农下山 12月24日，平安夜，字节跳动传出消息，吴永辉要离职了。 这位前Google DeepMind研究副总裁，在谷歌工作了近17年。距离他加入字节跳动，过去了约22个月。 16天前，字节跳动刚刚完成了一轮组织架构调整，CEO梁汝波亲自兼任大模型部门Seed Model负责人。据多家媒体援引知情人士的说法，出于个人和家庭方面的考虑，吴永辉将回到美国硅谷工作生活。 巧的是，就在前一天，腾讯混元团队刚刚经历了一场裁员风波。针对网传混元裁员40%的消息，知情人士向多家媒体否认，称此前的组织调整涉及少量岗位变化，团队仍在持续招聘。 两件原本没有关联的事情挨在一起，难免让人想起另一个名字。 姚顺雨。 一周前，这位不到30岁的年轻人，刚刚迎来自己被正式任命为腾讯首席AI科学家的一周年纪念日。 去年秋天，围绕姚顺雨最大的悬念，是腾讯究竟花了多少钱把他从OpenAI挖了过来。传闻一度夸张到腾讯不得不动用自己的官方公众号，给“上亿薪资加盟”的消息盖上谣言的印章。 一年多过去了，一个新的问题浮出水面。 姚顺雨能在腾讯待多久？ 目前没有可靠消息显示他的",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253215.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T11:06:55.000Z",
+      "author": "山农下山",
+      "tags": [
+        "research"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "9543a70f9024a49d8b",
+      "titleOriginal": "SK海力士掏出100亿美元，连基金名都还没公布",
+      "summaryOriginal": "（本文作者为 李爱中，钛媒体经授权发布） 文 | 李爱中｜ ivan泇鸣 你拿着SK海力士的股票，今年会看到两笔钱，各100亿美元：一笔投给董事长已定的公司，一笔投给名字没公布的基金。 12月23日，SK海力士董事会开会，6名独立董事全数出席，全票通过一笔出资：向一只AI及半导体投资基金投13.4万亿韩元，按12月22日韩亚银行汇率折成100亿美元，2027年1月到12月按季度用现金缴。第二天的公示里，基金叫什么、谁来管、还有谁一起出钱都没写，也没写具体投哪几家。 单看这一页，很容易把它读成“SK海力士又掏100亿美元投AI”。可把今年另外两份文件摆在旁边，味道就变了。 1月，公司宣布在美国重组一家AI投资公司，最高也是100亿美元；11月，美国证监会的文件给它定了名字，叫HYAICO，董事长是SK集团会长崔泰源。再往前数，9月18日，公司还把跑了十一年的风投业务正式亮出来，起名“SK hynix Ventures”，发布稿里说累计回报已经超过累计投资额的2倍。 三份文件摆出三套架子，时间全落在同一年。一家公司为什么把AI赚来的钱拆成三本账，每本账给谁管、离产线多远、将来赚了算谁的，才",
+      "titleZh": "SK海力士掏出100亿美元，连基金名都还没公布",
+      "summaryZh": "（本文作者为 李爱中，钛媒体经授权发布） 文 | 李爱中｜ ivan泇鸣 你拿着SK海力士的股票，今年会看到两笔钱，各100亿美元：一笔投给董事长已定的公司，一笔投给名字没公布的基金。 12月23日，SK海力士董事会开会，6名独立董事全数出席，全票通过一笔出资：向一只AI及半导体投资基金投13.4万亿韩元，按12月22日韩亚银行汇率折成100亿美元，2027年1月到12月按季度用现金缴。第二天的公示里，基金叫什么、谁来管、还有谁一起出钱都没写，也没写具体投哪几家。 单看这一页，很容易把它读成“SK海力士又掏100亿美元投AI”。可把今年另外两份文件摆在旁边，味道就变了。 1月，公司宣布在美国重组一家AI投资公司，最高也是100亿美元；11月，美国证监会的文件给它定了名字，叫HYAICO，董事长是SK集团会长崔泰源。再往前数，9月18日，公司还把跑了十一年的风投业务正式亮出来，起名“SK hynix Ventures”，发布稿里说累计回报已经超过累计投资额的2倍。 三份文件摆出三套架子，时间全落在同一年。一家公司为什么把AI赚来的钱拆成三本账，每本账给谁管、离产线多远、将来赚了算谁的，才",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253269.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T11:06:50.000Z",
+      "author": "李爱中",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c0728442cb37ca218d",
+      "titleOriginal": "美光赚了472亿美元，股价却跌了",
+      "summaryOriginal": "（本文作者为 李爱中，钛媒体经授权发布） 作者：李爱中｜ ivan泇鸣 12月17日，美光财报显示，客户在一个季度里交了137亿美元押金，为的是锁住2027年的货和价格。 同一天盘后，美光公布2027财年第一财季（截至12月3日）的成绩：营收636.13亿美元，同比涨366%；按美国会计准则算，净利472.11亿美元，毛利率86.7%，净利率74%。摊到91天，一天净赚5.19亿美元；每卖100美元的内存，成本只有13.3美元。 这一季它的净资本开支是117亿美元，赚进来的净利是472亿，赚的是花的4倍。账上的存货110亿美元，按一季84.48亿美元的营业成本算，只够卖1.3个季度，周转天数115天。 第二天，12月18日，美光股价收跌6.22%，收在806.37美元，前一天收的是859.81美元。这一年它涨了182%。 把三家摆在一起，反差更清楚：美光这一季的营业利润率是82.9%，SK海力士第三季是80%，英伟达是66.9%。一家卖内存的，营业利润率比买它HBM的英伟达高出16个百分点；一个季度472.11亿美元的净利，相当于英伟达同季652.87亿美元的72%。 利润率比客户高，",
+      "titleZh": "美光赚了472亿美元，股价却跌了",
+      "summaryZh": "（本文作者为 李爱中，钛媒体经授权发布） 作者：李爱中｜ ivan泇鸣 12月17日，美光财报显示，客户在一个季度里交了137亿美元押金，为的是锁住2027年的货和价格。 同一天盘后，美光公布2027财年第一财季（截至12月3日）的成绩：营收636.13亿美元，同比涨366%；按美国会计准则算，净利472.11亿美元，毛利率86.7%，净利率74%。摊到91天，一天净赚5.19亿美元；每卖100美元的内存，成本只有13.3美元。 这一季它的净资本开支是117亿美元，赚进来的净利是472亿，赚的是花的4倍。账上的存货110亿美元，按一季84.48亿美元的营业成本算，只够卖1.3个季度，周转天数115天。 第二天，12月18日，美光股价收跌6.22%，收在806.37美元，前一天收的是859.81美元。这一年它涨了182%。 把三家摆在一起，反差更清楚：美光这一季的营业利润率是82.9%，SK海力士第三季是80%，英伟达是66.9%。一家卖内存的，营业利润率比买它HBM的英伟达高出16个百分点；一个季度472.11亿美元的净利，相当于英伟达同季652.87亿美元的72%。 利润率比客户高，",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253370.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T11:06:42.000Z",
+      "author": "李爱中",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "39448199f82d3b1be9",
       "titleOriginal": "编码效率翻倍，全流程只快了15%：AI Native研发卡在哪儿？",
       "summaryOriginal": "",
@@ -125,6 +558,95 @@
         "news"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "05d2c9176a264043f6",
+      "titleOriginal": "关联交易未披露、年报重大遗漏：天晟新材被罚940万，保壳与治理旧账难消",
+      "summaryOriginal": "（本文作者为 蓝湖，钛媒体经授权发布） 图片系AI生成 12月24日晚，天晟新材（300169.SZ）公告收到江苏证监局的《行政处罚决定书》：因未及时披露关联关系及关联交易、2023 年年度报告存在重大遗漏，公司被责令改正、警告并罚款 450 万元，时任董事长吴海宙被警告并罚款 490 万元，合计 940 万元。 此时距2026年2月6日证监会立案已过去10个多月，期间，在激烈的内斗拉锯之中，公司筹划九个月的\"保壳式\"易主——来自\"清华系\"私募的3.84亿定增计划也在10月20日官宣终止；青岛国资股东委派董事在董事会上连投25张反对票，并对2026年半年报、三季报表示\"无法保证真实、准确、完整\"。 2026年前三季度，天晟新材实现营业收入3.45亿元，归母净利润-586万元，扣非-898.8万元；9月末归母净资产0.86亿元，资产负债率87.55%。 罚单落地，或俨然只是其保壳链条上露出的一环。内斗、失血、高杠杆、治理空心化之下，天晟新材的保壳之战还远没打完。 940万罚单：关联贸易疑云和保壳旧账 《行政处罚决定书》显示，天晟新材经查明存在两项违法事实：未及时披露关联关系及关联交易；2",
+      "titleZh": "关联交易未披露、年报重大遗漏：天晟新材被罚940万，保壳与治理旧账难消",
+      "summaryZh": "（本文作者为 蓝湖，钛媒体经授权发布） 图片系AI生成 12月24日晚，天晟新材（300169.SZ）公告收到江苏证监局的《行政处罚决定书》：因未及时披露关联关系及关联交易、2023 年年度报告存在重大遗漏，公司被责令改正、警告并罚款 450 万元，时任董事长吴海宙被警告并罚款 490 万元，合计 940 万元。 此时距2026年2月6日证监会立案已过去10个多月，期间，在激烈的内斗拉锯之中，公司筹划九个月的\"保壳式\"易主——来自\"清华系\"私募的3.84亿定增计划也在10月20日官宣终止；青岛国资股东委派董事在董事会上连投25张反对票，并对2026年半年报、三季报表示\"无法保证真实、准确、完整\"。 2026年前三季度，天晟新材实现营业收入3.45亿元，归母净利润-586万元，扣非-898.8万元；9月末归母净资产0.86亿元，资产负债率87.55%。 罚单落地，或俨然只是其保壳链条上露出的一环。内斗、失血、高杠杆、治理空心化之下，天晟新材的保壳之战还远没打完。 940万罚单：关联贸易疑云和保壳旧账 《行政处罚决定书》显示，天晟新材经查明存在两项违法事实：未及时披露关联关系及关联交易；2",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253396.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T10:56:50.000Z",
+      "author": "蓝湖",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a418850d779cdaae59",
+      "titleOriginal": "罗振宇走进数据中心：中国辅助驾驶的下一轮竞争，拼的是看不见的底座",
+      "summaryOriginal": "（本文作者为 花卷不塞车，钛媒体经授权发布） 判断一套辅助驾驶系统的技术水平，一场试驾可能已经不够了。 在城市道路上完成几次变道、通过几个复杂路口，能够说明系统当下的表现，但那些低频、高风险的复杂场景往往难以在短时间内得到充分验证。随着搭载规模不断扩大，如何将真实道路中的反馈转化为持续迭代的能力，也成为衡量一套智能驾驶系统长期价值的重要维度。 这些问题的答案，有相当一部分藏在汽车之外。 近期，作为“时间的朋友”IP“中国智能出行年度调研”的一部分，得到APP创始人罗振宇走进华为云3D数据中心与华为乾崑合作车企工厂一线，将镜头对准了华为乾崑智驾的技术基础设施，并替消费者追问：算力底座如何变成用户可感知的安全与体验？这提供了一个观察中国智能驾驶产业的新视角，那些消费者平时看不到的技术基础设施，正在深刻影响一辆智能汽车的能力上限。 尤其是在辅助驾驶功能加速普及、技术监管日趋完善的背景下，行业正在经历一轮更深层次的竞争分化。当价格战把配置表越压越薄、把参数越喊越响，一个更朴素的问题反而浮出水面：谁还在为看不见的地方花钱？尽管会开车的AI越来越多，但能够支撑AI持续进化的技术体系，依然稀缺。 辅",
+      "titleZh": "罗振宇走进数据中心：中国辅助驾驶的下一轮竞争，拼的是看不见的底座",
+      "summaryZh": "（本文作者为 花卷不塞车，钛媒体经授权发布） 判断一套辅助驾驶系统的技术水平，一场试驾可能已经不够了。 在城市道路上完成几次变道、通过几个复杂路口，能够说明系统当下的表现，但那些低频、高风险的复杂场景往往难以在短时间内得到充分验证。随着搭载规模不断扩大，如何将真实道路中的反馈转化为持续迭代的能力，也成为衡量一套智能驾驶系统长期价值的重要维度。 这些问题的答案，有相当一部分藏在汽车之外。 近期，作为“时间的朋友”IP“中国智能出行年度调研”的一部分，得到APP创始人罗振宇走进华为云3D数据中心与华为乾崑合作车企工厂一线，将镜头对准了华为乾崑智驾的技术基础设施，并替消费者追问：算力底座如何变成用户可感知的安全与体验？这提供了一个观察中国智能驾驶产业的新视角，那些消费者平时看不到的技术基础设施，正在深刻影响一辆智能汽车的能力上限。 尤其是在辅助驾驶功能加速普及、技术监管日趋完善的背景下，行业正在经历一轮更深层次的竞争分化。当价格战把配置表越压越薄、把参数越喊越响，一个更朴素的问题反而浮出水面：谁还在为看不见的地方花钱？尽管会开车的AI越来越多，但能够支撑AI持续进化的技术体系，依然稀缺。 辅",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8252894.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T10:20:06.000Z",
+      "author": "花卷不塞车",
+      "tags": [
+        "guide",
+        "华为"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "f18390fc4258a4ff84",
+      "titleOriginal": "不卷基模的AI公司，凭什么留在牌桌上？",
+      "summaryOriginal": "（本文作者为 LCC_Beta版，钛媒体经授权发布） 2026年的最后一个月，AI行业没有要休战的意思，而且战线不止一条。 大语言模型端，OpenAI发布的GPT-6.3 Astra首次加入原生音视频理解，MiniMax M4、阶跃星辰Step-5等国产新旗舰密集落地；视频生成端，阿里上线HappyWan把单次生成拉到45秒直出，可灵发布4.5并将1080P会员价打到0.57元/秒，字节以Seedance 2.6收官；音乐生成端，谷歌、阿里相继发布新模型，抢占领先地位。 头部大厂在年末打的，是一场横跨文本、视频、音乐的全模态军备赛。 然而，基座模型的能力趋同的速度以周计，单点技术领先的保鲜期越来越短。格局信号同样清晰，阿里MaaS ARR突破300亿元，字节大模型ARR超500亿元，模型层的收入与资本正在向巨头集中。 这是一场资本与算力的长期较量。对许多中等规模、深耕垂直领域的玩家来说，重点未必是正面争胜，而是怎么找到大厂难深入、自己又能持续积累优势的细分空间，并在其中保持方向感与生命力。 趣丸科技是其中一个值得持续观察的样本。作为移动互联网第一批创业者，当年它凭借“兴趣社交”，在巨头",
+      "titleZh": "不卷基模的AI公司，凭什么留在牌桌上？",
+      "summaryZh": "（本文作者为 LCC_Beta版，钛媒体经授权发布） 2026年的最后一个月，AI行业没有要休战的意思，而且战线不止一条。 大语言模型端，OpenAI发布的GPT-6.3 Astra首次加入原生音视频理解，MiniMax M4、阶跃星辰Step-5等国产新旗舰密集落地；视频生成端，阿里上线HappyWan把单次生成拉到45秒直出，可灵发布4.5并将1080P会员价打到0.57元/秒，字节以Seedance 2.6收官；音乐生成端，谷歌、阿里相继发布新模型，抢占领先地位。 头部大厂在年末打的，是一场横跨文本、视频、音乐的全模态军备赛。 然而，基座模型的能力趋同的速度以周计，单点技术领先的保鲜期越来越短。格局信号同样清晰，阿里MaaS ARR突破300亿元，字节大模型ARR超500亿元，模型层的收入与资本正在向巨头集中。 这是一场资本与算力的长期较量。对许多中等规模、深耕垂直领域的玩家来说，重点未必是正面争胜，而是怎么找到大厂难深入、自己又能持续积累优势的细分空间，并在其中保持方向感与生命力。 趣丸科技是其中一个值得持续观察的样本。作为移动互联网第一批创业者，当年它凭借“兴趣社交”，在巨头",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253063.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T10:19:14.000Z",
+      "author": "LCC_Beta版",
+      "tags": [
+        "guide"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "23b3088b2063dd6b2e",
+      "titleOriginal": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+      "summaryOriginal": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being reliable enough for everyday office work. The article AI agents still struggle to turn meeting videos into finished file edits, study shows appeared first on The Decoder .",
+      "titleZh": "研究表明，AI 代理仍难以将会议视频转换为已编辑的成品文件",
+      "summaryZh": "阿里巴巴的研究人员使用Omni-CoWork来测试AI代理是否能够观看会议，并自行对文件进行与会者讨论的更改。即使是最好的模型也几乎每次都失败，而人类则完成了大多数任务。研究人员表示，AI 代理距离能够胜任日常办公工作的可靠程度还有很长的路要走。这篇文章《研究表明，AI 代理仍难以将会议视频转化为最终的文件编辑》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-25T10:15:53.000Z",
+      "author": "Jonathan Kemper",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "Agents",
+        "AI agents"
+      ],
+      "category": "research",
       "readingMinutes": 2
     },
     {
@@ -193,6 +715,74 @@
       "readingMinutes": 2
     },
     {
+      "id": "75a4ade6a13e9dfc67",
+      "titleOriginal": "活动招募｜从CES看出海品牌新竞争：台上拼创新，台下拼“AI 经营力”",
+      "summaryOriginal": "（本文作者为 出海参考，钛媒体经授权发布） 在2026年CES上，安克的一款45W充电器引起了科技媒体的注意。功率是它最容易写进规格表的数字，但现场报道津津乐道的是另一处设计：插上手机，充电器的小屏幕就能显示设备和充电状态。一件原本藏在桌下的配件，也能凭借自己的设计，让海外消费者记住它的名字。 展会只有几天，把品牌留在海外消费者的日常选择里，则是另一门生意。消费者在CES报道里记住了安克，真正要买充电器，可能是几个月后的一次出行准备中。安克借助Shopify经营品牌独立站，把数字展厅和一对一视频导购带进了Anker官网。让远在海外无法在门店直接选购的顾客，也可以直接向品牌询问产品。便携储能品牌正浩EcoFlow则借助Shopify，在英国、德国、澳大利亚等市场开设本地站点，让当地顾客可以用熟悉的语言了解产品、下单购买。 每年 CES，中国品牌都在用技术创新和产品实力争夺全球消费者的目光。而随着 AI 逐步介入消费决策，一场发生在展台之外的竞争也正在加速。当 AI 成为消费者发现、比较和选购商品的新入口，品牌能否被 AI 准确理解和推荐，能否将新的购物渠道转化为实际订单，并在不同市场快速",
+      "titleZh": "活动招募｜从CES看出海品牌新竞争：台上拼创新，台下拼“AI 经营力”",
+      "summaryZh": "（本文作者为 出海参考，钛媒体经授权发布） 在2026年CES上，安克的一款45W充电器引起了科技媒体的注意。功率是它最容易写进规格表的数字，但现场报道津津乐道的是另一处设计：插上手机，充电器的小屏幕就能显示设备和充电状态。一件原本藏在桌下的配件，也能凭借自己的设计，让海外消费者记住它的名字。 展会只有几天，把品牌留在海外消费者的日常选择里，则是另一门生意。消费者在CES报道里记住了安克，真正要买充电器，可能是几个月后的一次出行准备中。安克借助Shopify经营品牌独立站，把数字展厅和一对一视频导购带进了Anker官网。让远在海外无法在门店直接选购的顾客，也可以直接向品牌询问产品。便携储能品牌正浩EcoFlow则借助Shopify，在英国、德国、澳大利亚等市场开设本地站点，让当地顾客可以用熟悉的语言了解产品、下单购买。 每年 CES，中国品牌都在用技术创新和产品实力争夺全球消费者的目光。而随着 AI 逐步介入消费决策，一场发生在展台之外的竞争也正在加速。当 AI 成为消费者发现、比较和选购商品的新入口，品牌能否被 AI 准确理解和推荐，能否将新的购物渠道转化为实际订单，并在不同市场快速",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8252431.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T09:55:27.000Z",
+      "author": "出海参考",
+      "tags": [
+        "guide"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7b67cd182402d2cb8f",
+      "titleOriginal": "字节的2026：一个豆包，两种生意",
+      "summaryOriginal": "（本文作者为 奇点研究社，钛媒体经授权发布） 文 | 奇点研究社，作者｜行之，编辑｜孟雯 今年8月，一位飞书代理商碰上了一件有点难向客户解释的事。客户续约买的是豆包工作，合同服务条款里写的却是飞书原来的智能体产品Aily。[1] 三个月后，豆包和飞书合并，原有飞书账号改称“豆包飞书账号”，飞书的部分产品及服务，也与豆包、豆包工作一同被列入“豆包系列产品及服务”。 2026年除夕夜，AI助手豆包打响了“全国知名度”，用户拿豆包做了5000多万张新春头像，单日互动量达19亿次；梁汝波将豆包称为字节未来一项主干业务。 到了年底，他亲自接管大模型部门，飞书产品团队并入豆包，火山引擎接过飞书销售体系，剪映也迎来了新负责人。 从模型、产品到销售和人事，豆包正在成为字节AI业务的中心。飞书里的“豆包工作”、改名后的“豆包飞书账号”，以及火山引擎大会上集体冠名“豆包”的视频、3D与世界模型……那些分散在不同赛道的业务，都被悄悄归拢到同一个“豆包”之下。 移动互联网时代，字节最擅长把不同的生意装进不同的APP，让它们依靠独立增长和流量分配各自跑出结果；到了AI时代，却试图用同一个“豆包”，连接过去完全不",
+      "titleZh": "字节的2026：一个豆包，两种生意",
+      "summaryZh": "（本文作者为 奇点研究社，钛媒体经授权发布） 文 | 奇点研究社，作者｜行之，编辑｜孟雯 今年8月，一位飞书代理商碰上了一件有点难向客户解释的事。客户续约买的是豆包工作，合同服务条款里写的却是飞书原来的智能体产品Aily。[1] 三个月后，豆包和飞书合并，原有飞书账号改称“豆包飞书账号”，飞书的部分产品及服务，也与豆包、豆包工作一同被列入“豆包系列产品及服务”。 2026年除夕夜，AI助手豆包打响了“全国知名度”，用户拿豆包做了5000多万张新春头像，单日互动量达19亿次；梁汝波将豆包称为字节未来一项主干业务。 到了年底，他亲自接管大模型部门，飞书产品团队并入豆包，火山引擎接过飞书销售体系，剪映也迎来了新负责人。 从模型、产品到销售和人事，豆包正在成为字节AI业务的中心。飞书里的“豆包工作”、改名后的“豆包飞书账号”，以及火山引擎大会上集体冠名“豆包”的视频、3D与世界模型……那些分散在不同赛道的业务，都被悄悄归拢到同一个“豆包”之下。 移动互联网时代，字节最擅长把不同的生意装进不同的APP，让它们依靠独立增长和流量分配各自跑出结果；到了AI时代，却试图用同一个“豆包”，连接过去完全不",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8249723.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T09:51:18.000Z",
+      "author": "奇点研究社",
+      "tags": [
+        "research",
+        "投稿"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "8ff300d6f93313cb33",
+      "titleOriginal": "New text models aim to fool AI detectors into thinking a human wrote the text",
+      "summaryOriginal": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company's impressive success rates have been independently confirmed. The article New text models aim to fool AI detectors into thinking a human wrote the text appeared first on The Decoder .",
+      "titleZh": "新的文本模型旨在让人工智能检测器误以为文本是由人撰写的",
+      "summaryZh": "Slashy Labs和EcoGPT正通过三款新模型加剧人工智能写作的军备竞赛。其中两个模型用于改写人工智能生成的文本，使其听起来像人类写的。第三个模型则试图当场逮住它们。EcoGPT正在两边下注，但两家公司令人印象深刻的成功率均未得到独立证实。这篇文章《新型文本模型旨在欺骗人工智能检测器，使其认为文本是由人撰写的》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-25T09:20:41.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Pangram",
+        "Text detection"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
       "id": "ae9b21e95df266c7cb",
       "titleOriginal": "从单机、多机、RL 到拼装：AI Infra 演进四个阶段后，下一代引擎该怎么设计？",
       "summaryOriginal": "",
@@ -232,6 +822,56 @@
         "news"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "82ea2ebe5a2fafae63",
+      "titleOriginal": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+      "summaryOriginal": "「我用 ChatGPT 20 分钟就做出来了，你为什么要浪费五年时间？」 这是一位独立游戏开发者，在分享自己最新的游戏开发进展后，收到的一条消息。 过去五年里，独立开发者 Rozz Games 一直在制作一款名为《SPGP Super Polygon Grand Prix》的复古赛车游戏。12 月 14 日，他在 X 上分享了一段游戏视频，顺便表达了自己对于 AI 编程的态度。 花了五年时间开发这款游戏，我打算用老派的方式完成它。没有 Vibe Coding，没有 Token，只有努力和热爱。 一位名叫 drhalto 的网友看到这条推文后，因为看不惯对方的「反 AI」立场，决定给这位不愿意使用 AI 的开发者「上一课」。 图｜drhalto 后续在 LinkedIn 上发布的声明 他下载了这段只有 8 秒钟的游戏视频，交给 ChatGPT，让它制作一款类似的低多边形赛车游戏，随后将生成的游戏免费上传到了 GitHub。 按照他后来在 LinkedIn 上的说法，整个过程花费了约 30 分钟，消耗了价值 4.62 美元的 Token。至于这款游戏到底好不好玩，他自己也不知道， 因为他甚",
+      "titleZh": "花5美元就能抄走别人5年心血，AI正在催生一种廉价的优越感",
+      "summaryZh": "「我用 ChatGPT 20 分钟就做出来了，你为什么要浪费五年时间？」 这是一位独立游戏开发者，在分享自己最新的游戏开发进展后，收到的一条消息。 过去五年里，独立开发者 Rozz Games 一直在制作一款名为《SPGP Super Polygon Grand Prix》的复古赛车游戏。12 月 14 日，他在 X 上分享了一段游戏视频，顺便表达了自己对于 AI 编程的态度。 花了五年时间开发这款游戏，我打算用老派的方式完成它。没有 Vibe Coding，没有 Token，只有努力和热爱。 一位名叫 drhalto 的网友看到这条推文后，因为看不惯对方的「反 AI」立场，决定给这位不愿意使用 AI 的开发者「上一课」。 图｜drhalto 后续在 LinkedIn 上发布的声明 他下载了这段只有 8 秒钟的游戏视频，交给 ChatGPT，让它制作一款类似的低多边形赛车游戏，随后将生成的游戏免费上传到了 GitHub。 按照他后来在 LinkedIn 上的说法，整个过程花费了约 30 分钟，消耗了价值 4.62 美元的 Token。至于这款游戏到底好不好玩，他自己也不知道， 因为他甚",
+      "translated": true,
+      "url": "https://www.ifanr.com/1704388",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T08:54:45.000Z",
+      "author": "张子豪",
+      "tags": [
+        "launch",
+        "公司",
+        "ChatGPT",
+        "Codex",
+        "OpenAI"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6d578a182cf6c70691",
+      "titleOriginal": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "summaryOriginal": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don't ask users for missing information. The article Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds appeared first on The Decoder .",
+      "titleZh": "谷歌Deepmind的新基准测试发现，即使是顶级人工智能代理也仍会错过近三分之一的日常任务",
+      "summaryZh": "Google Deepmind 的新 MultiVerse 基准测试在 Gmail、Slack 和其他 33 项服务的模拟环境中，对 12 个 AI 模型进行了日常任务测试。GPT-6 Astra以约70%的成功率领先。但有近30%的尝试以失败告终，因为代理没有向用户索要缺失的信息。这篇文章《即使是顶级AI代理也仍会错过近三分之一的日常任务，Google Deepmind的新基准测试发现》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-25T08:00:10.000Z",
+      "author": "Jonathan Kemper",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "Agents",
+        "Benchmark"
+      ],
+      "category": "research",
       "readingMinutes": 2
     },
     {
@@ -10777,679 +11417,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "20d7738e2d905c630f",
-      "titleOriginal": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "summaryOriginal": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "titleZh": "英伟达董事会被要求明年公开作证芯片走私事件",
-      "summaryZh": "愤怒的立法者希望就Nvidia在涉嫌向中国走私人工智能芯片一事中的角色得到更多答案。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T17:42:57.000Z",
-      "author": "Tim Fernholz",
-      "tags": [
-        "news",
-        "AI",
-        "Government & Policy",
-        "Jensen Huang",
-        "nvidia"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "758ae1dccfc5f5eb87",
-      "titleOriginal": "Arm and Anthropic want one standard for AI agents in robotics and industry",
-      "summaryOriginal": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal Robots are already testing MHS, with an open-source release planned for the first half of 2027. The article Arm and Anthropic want one standard for AI agents in robotics and industry appeared first on The Decoder .",
-      "titleZh": "Arm和Anthropic希望为机器人和工业领域的人工智能代理制定一个标准",
-      "summaryZh": "Arm、Anthropic和珍利亚研究园区正在将模型硬件标准（MHS）扩展到机器人和工业自动化领域。这一与模型无关的标准使AI代理能够发现和控制网络上不同制造商的设备。AWS、英飞凌和优傲机器人（Universal Robots）已经在测试MHS，计划于2027年上半年发布开源版本。文章《Arm和Anthropic希望为机器人和工业领域的人工智能代理制定一个标准》最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-17T17:41:20.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "research",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Anthropic"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "65e5bf03e936b439f3",
-      "titleOriginal": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-      "summaryOriginal": "",
-      "titleZh": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/x0Vl4gjL1QQvfMmsVVD3",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T17:23:17.000Z",
-      "author": "作者：肖汉松",
-      "tags": [
-        "guide",
-        "Agent"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "5c84684832c5cb32e9",
-      "titleOriginal": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
-      "summaryOriginal": "",
-      "titleZh": "Agent 落地企业，火山引擎给出一揽子开箱即用方案",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/QGgUps2xT411uZzx7NtF",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T17:08:28.000Z",
-      "author": "InfoQ",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f3dbced320f5f4f17f",
-      "titleOriginal": "Google Finance lands on iPhone with AI answers about your portfolio",
-      "summaryOriginal": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder .",
-      "titleZh": "Google财经登陆iPhone，提供有关您投资组合的AI答案",
-      "summaryZh": "iPhone用户现在可以通过专门的Google财经应用跟踪市场和自己的投资组合。题为《Google Finance登陆iPhone，提供有关您投资组合的AI答案》的文章最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-17T17:00:48.000Z",
-      "author": "Jonathan Kemper",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Google"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7379159793efdd5e63",
-      "titleOriginal": "Global post-election report",
-      "summaryOriginal": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "titleZh": "全球选举后报告",
-      "summaryZh": "OpenAI回顾了ChatGPT在2026年如何帮助选民找到可靠信息。该报告介绍了为遏制人工智能滥用和保护选举系统所做的努力。",
-      "translated": true,
-      "url": "https://openai.com/index/global-post-election-report",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "author": "",
-      "tags": [
-        "launch",
-        "Global Affairs"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "fbd471c91c49638b61",
-      "titleOriginal": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "summaryOriginal": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "titleZh": "Pocket表示，在筹备推出工作自动化代理之际，其已售出60万台设备",
-      "summaryZh": "Pocket 目前的年化营收额为 2 亿美元，高于今年年初的 1 亿美元，其中软件营收占比为 30% 至 40%。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "author": "Ivan Mehta",
-      "tags": [
-        "launch",
-        "AI",
-        "Gadgets",
-        "Meeting notetakers",
-        "pocket"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "813c7fa8e92ea88001",
-      "titleOriginal": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
-      "summaryOriginal": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.",
-      "titleZh": "Anthropic希望解决生物学问题。它需要科学家的帮助",
-      "summaryZh": "一项新计划为科学家提供高达1亿美元的资金，用于研究由Claude生成（提出）的生物学猜想。但并非所有人都对人工智能系统确定研究重点感到兴奋。",
-      "translated": true,
-      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "author": "Emily Mullin",
-      "tags": [
-        "research",
-        "Science"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f8177dcc2278e6aafd",
-      "titleOriginal": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
-      "summaryOriginal": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. OpenAI's dream of a mass-market smartphone successor is giving way to the less glamorous realities of enterprise sales. The article OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues appeared first on T",
-      "titleZh": "据报道，由于供应链问题，OpenAI的甜甜圈形AI音箱的发布时间将推迟至3月或4月。",
-      "summaryZh": "据《The Information》报道，OpenAI的甜甜圈造型AI音箱最早要到3月才会上市，也有可能是4月。一位消息人士将原因归咎于供应链问题。这款设备预计售价超过300美元，目前也在重新定位，面向企业客户。OpenAI打造一款面向大众市场的智能手机继任产品的梦想正在让位于不太光鲜的企业销售现实。题为《据报道，受供应链问题影响，OpenAI的甜甜圈形AI音箱的发布时间将推迟至3月或4月》的文章最初发表在T上。",
-      "translated": true,
-      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-17T16:53:32.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "launch",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "ChatGPT"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7132d701cec70f8ad6",
-      "titleOriginal": "从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势",
-      "summaryOriginal": "",
-      "titleZh": "从 AI 试点到销售实效：营收管理者视角下的 Expedition 2026 回顾 ｜ 技术趋势",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/hBYyEJ2TOZMX9muFJl6M",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T16:15:09.000Z",
-      "author": "Snowflake",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "5537250a4071b8bbed",
-      "titleOriginal": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "summaryOriginal": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "titleZh": "尖端实验室不会开放人工智能聊天机器人供用户进行安全测试",
-      "summaryZh": "人工智能安全研究人员表示，如果没有前沿实验室提供更多访问权限，他们就无法确定聊天机器人对用户的心理健康是否安全。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T15:21:16.000Z",
-      "author": "Tim Fernholz",
-      "tags": [
-        "news",
-        "AI",
-        "AI chatbots"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b6aa872a9a0bc554d0",
-      "titleOriginal": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
-      "summaryOriginal": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searched more than 54,000 lines of garbled historical handwriting in a single hour, a task that would be nearly impossible to do by hand. The article AI models uncover earliest known Shakespeare court document from 1593 in digi",
-      "titleZh": "人工智能模型在数字化法律记录中发现了最早的莎士比亚法庭文件，该文件可追溯至1593年。",
-      "summaryZh": "一位研究人员使用Claude和GPT，在人工智能数据库Glyph Machina中发现了此前未知的1593年关于威廉·莎士比亚的法院文件。这一发现将莎士比亚与演员理查德·伯比奇之间最早已知的联系提前了一年半。人工智能在短短一小时内就搜索了超过5.4万行模糊不清的历史手写文字，这项任务如果靠人工来完成几乎是不可能的。文章《AI 模型在数字化档案中发现已知最早的莎士比亚法庭文件，该文件可追溯至 1593 年》",
-      "translated": true,
-      "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-17T15:19:58.000Z",
-      "author": "Manuel Uth",
-      "tags": [
-        "news",
-        "AI research",
-        "Artificial Intelligence",
-        "Short News",
-        "Claude"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7842febc9e89b8ec49",
-      "titleOriginal": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
-      "summaryOriginal": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a specialized model like π1 can compete with fast general-purpose agents like OpenAI's Skydive. The article Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon appeared first on",
-      "titleZh": "Physical Intelligence 发布全新机器人模型 π1，任务时限接近 7 分钟",
-      "summaryZh": "Physical Intelligence 首次训练了一个机器人模型 π1，使其在语言、图像和视频的同时具备运动能力。在内部测试中，π1处理任务的时间长达近7分钟，而其前身的任务处理时间仅为39秒。对于该行业来说，一个悬而未决的问题是，像π1这样的专用模型是否能够与像OpenAI的Skydive这样的快速通用型智能体竞争。文章《Physical Intelligence 揭示新型机器人模型 π1，任务时长接近 7 分钟》最初发表于",
-      "translated": true,
-      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-17T15:06:45.000Z",
-      "author": "Maximilian Schreiner",
-      "tags": [
-        "news",
-        "AI research",
-        "Artificial Intelligence",
-        "Physical Intelligence",
-        "Robotics"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "0fefa541990cf9bd05",
-      "titleOriginal": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "summaryOriginal": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her extensive work in both AI and secure messaging was relatively distinct. That’s all begun to change. Four years ago, when Meredith was on the show , the biggest threat to encryption was governments and politicians with terrib",
-      "titleZh": "Signal的Meredith Whittaker警告称，人工智能可能在两年内终结私人消息",
-      "summaryZh": "今天，我将与Signal基金会主席Meredith Whittaker进行对话。Signal基金会是一家非营利组织，负责监管加密消息应用Signal。Meredith还是独立人工智能研究机构AI Now Institute的联合创始人兼首席顾问。直到最近，她在人工智能和安全消息传递领域的广泛工作还相对泾渭分明。这一切都开始发生变化。四年前，当Meredith参加节目时，对加密的最大威胁是政府和抱有可怕动机的政客。",
-      "translated": true,
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "author": "Nilay Patel",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7b26482e401240b5f1",
-      "titleOriginal": "Top 5 AI Software Development Trends of 2026",
-      "summaryOriginal": "Since we began documenting the rise of the AI engineer in 2023 , software development has continued to undergo a dramatic transformation. To very broadly summarize: we went from prompting LLMs in 2023, to AI coding tools like Cursor and Windsurf in 2024, to agentic development in the terminal in 2025. This year, agent harnesses like Claude Code and Codex took on much more of the background grunt work of coding, shifting the focus of AI engineers toward planning, code review and evals. We also sa",
-      "titleZh": "2026年人工智能软件开发的五大趋势",
-      "summaryZh": "自2023年我们开始记录人工智能工程师的崛起以来，软件开发一直在经历翻天覆地的变革。非常粗略地总结一下：我们从 2023 年的提示大语言模型，发展到 2024 年的 Cursor 和 Windsurf 等 AI 编程工具，再到 2025 年的终端代理开发。今年，Claude Code 和 Codex 等代理工具承担了更多编程的后台繁琐工作，将 AI 工程师的重点转向规划、代码评审和评估。我们还看到",
-      "translated": true,
-      "url": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-12-17T15:00:00.000Z",
-      "author": "Richard MacManus",
-      "tags": [
-        "analysis",
-        "Agent",
-        "Coding"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "837108cf9ff089ce9e",
-      "titleOriginal": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "summaryOriginal": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "titleZh": "应参议员要求，Lutnick就Megaspeed延迟一事作证，参议员提问：“谁在什么时候知道什么？",
-      "summaryZh": "商务部长霍华德·卢特尼克（Howard Lutnick）在参议院银行委员会就Nvidia丑闻作证，参议员们向他施压，质问尽管有四个机构敦促采取行动，但商务部为何拖延将Megaspeed列入黑名单。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T14:30:22.000Z",
-      "author": "Rebecca Bellan",
-      "tags": [
-        "news",
-        "AI",
-        "Government & Policy",
-        "AI chips",
-        "China"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "747d94317bcda00bb1",
-      "titleOriginal": "Perplexity Releases Hydra 1 Flash, a 321B Open-Weight Research Model",
-      "summaryOriginal": "Perplexity has released Perplexity Hydra 1 Flash, an open-weight model for web research. It can work alone or as a team of agents sharing the same weights. For developers, the draw is cost: Vals AI measured $0.09 per legal research task . TL;DR Size: 321B total parameters, 8 of 288 experts active per token, 1M-token context . Runs on: multi-GPU servers (about 328 GB in FP8), or the Perplexity API. Official minimum hardware: not disclosed. Performance: strong, low-cost web research, with scores r",
-      "titleZh": "Perplexity发布Hydra 1 Flash，一款3210亿参数的开放权重研究模型",
-      "summaryZh": "Perplexity 推出了 Perplexity Hydra 1 Flash，这是一款用于网络研究的开放权重模型。它可以单独工作，也可以作为共享相同权重的代理团队工作。对于开发者来说，吸引力在于成本：Vals AI 测算的结果是，每个法律研究任务的成本为 0.09 美元。TL;DR 大小：总参数量为3210亿，每个token有288个专家中的8个处于活跃状态，上下文长度为100万个token。运行环境：多 GPU 服务器（FP8 中约 328 GB）或 Perplexity API。官方最低硬件要求：未披露。性能：强大的低成本网络研究，得分r",
-      "translated": true,
-      "url": "https://www.marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model/",
-      "sourceId": "marktechpost",
-      "sourceName": "MarkTechPost",
-      "sourceSite": "https://www.marktechpost.com/",
-      "sourceColor": "#9a6b00",
-      "lang": "en",
-      "publishedAt": "2026-12-17T14:14:33.000Z",
-      "author": "Asif Razzaq",
-      "tags": [
-        "research",
-        "Agentic AI",
-        "AI Infrastructure",
-        "AI Shorts",
-        "Applications"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "e7c35f168eebdb6ce1",
-      "titleOriginal": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "summaryOriginal": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is harder to catch. A writing agent turns in a perfectly good draft. You can see every document it read and every tool it called. Can you tell whether anyone published it? We sat down with Harrison Chase and Julia Schottenstein to talk about what they’ve learned running their own agents at LangChain .",
-      "titleZh": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://latent.space/p/langchain-agents/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-12-17T14:07:52.000Z",
-      "author": "Latent.Space",
-      "tags": [
-        "analysis",
-        "Agent"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "88e12410974be25760",
-      "titleOriginal": "谷歌扩展了 AI Studio，以支持基于 Firebase 的全栈 Android 应用",
-      "summaryOriginal": "",
-      "titleZh": "谷歌扩展了 AI Studio，以支持基于 Firebase 的全栈 Android 应用",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/TTdu9ZJfBROHaem233aN",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "author": "Sergio De Simone",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "beea060f09140f09f3",
-      "titleOriginal": "Who’s responsible for what an AI agent does with your money? No one’s sure",
-      "summaryOriginal": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their lives, institutions are adding sections to policies specifically detailing how they will handle actions taken by agents like Meta's Muse or ChatGPT's Dots. PNC Bank, for example, is updating its terms effective December",
-      "titleZh": "谁对AI代理如何处置您的资金负责？没人能确定。",
-      "summaryZh": "在过去几个月里，包括花旗银行、美国银行和摩根大通在内的多家金融机构都向其客户发出警告：如果您允许人工智能代理访问您的账户，出了问题就别来找我们哭诉。随着用户开始让代理访问其生活中的几乎所有事物，各机构正在政策中增加专门章节，详细说明他们将如何处理Meta的Muse或ChatGPT的Dots等代理所采取的操作。例如，PNC银行正在更新其条款，将于12月生效。",
-      "translated": true,
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-17T13:30:00.000Z",
-      "author": "Mia Sato",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2dd787e82bdee1933d",
-      "titleOriginal": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
-      "summaryOriginal": "",
-      "titleZh": "继 OpenAI 之后，Google 也押注决策型 AI 模型",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/HgbZ8jHOKNUcQp87RYVs",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T13:00:00.000Z",
-      "author": "作者：Hien Luu",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d34f3a94bc8976fe57",
-      "titleOriginal": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
-      "summaryOriginal": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it. Both OpenAI and the researcher recommend moving quickly to post-quantum cryptography. The article GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryptio",
-      "titleZh": "GPT-6.3 Astra 帮助清华大学的一位研究人员对广泛使用的网络和比特币加密技术进行理论攻击",
-      "summaryZh": "清华大学的一位数学家使用OpenAI的GPT-6.3 Astra开发了一种针对椭圆曲线加密的理论攻击，该加密技术有助于保护比特币、网络流量和消息应用的安全。这种方法对于现实世界的攻击来说仍然太慢，但专家警告称，人工智能可以帮助优化这种方法。OpenAI和该研究人员都建议迅速转向后量子密码学。文章《GPT-6.3 Astra帮助清华大学研究人员构建对广泛使用的网络和比特币加密的理论攻击》",
-      "translated": true,
-      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-17T12:47:00.000Z",
-      "author": "Maximilian Schreiner",
-      "tags": [
-        "news",
-        "AI and society",
-        "Artificial Intelligence",
-        "Short News",
-        "cryptography"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "87ddfca16b6e80a1a2",
-      "titleOriginal": "re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅",
-      "summaryOriginal": "",
-      "titleZh": "re:Invent 2026《赛场内外》：从产品验证到 AI 赛场，两位中国 Builder 的 re:Invent 2026 探索之旅",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/video/aAfj7EudEXOOPKdR3RTp",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T12:39:44.000Z",
-      "author": "汪竹",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f71ac8963ea07857cc",
-      "titleOriginal": "为什么模型总在「大智」与「大傻」之间反复横跳？",
-      "summaryOriginal": "当今的模型，总是令人一惊一乍。 最近的一个例子就是 GPT-6.3 Astra，发布了一个周末，表现再次令人无比惊艳，特别是它是一个文本/通用模型却干了很多视频/多模态/具身模型的事儿，把大家对前沿模型上线的认知再次拔高。 而更早之前，国内的 MiniMax 也甩出了 M4 这张王炸。要知道在此之前，行业里已经给它打到「坐牢」一档了，甚至很多人默认 MiniMax 彻底转向视频多模态了。结果，M4 一上线，极度优秀的完成度、干脆利落的推理表现，再次让所有人大跌眼镜，就连大串子葬AI 都直呼「闫神」…… 你会发现在过去一年多的时间里，用户对于模型智能水平的普遍体感，总是处于一种过山车的状态：今天瘫坐在地、成神封圣，明天又严重降智、滚去坐牢。 无论是海外顶流 GPT、Claude、Gemini，还是 MiniMax、GLM、Kimi 等国内主力军，每一家基模都经历过魔幻的版本迭代。而往往用户刚刚退了订、换另一家的时候，原模型更新又像打通了任督二脉一样，重回巅峰。 你有没有觉得，这违背了我们对技术演进的朴素直觉？ Scaling Law 仍然是有效的，各家 lab 手里的卡总体上是在变多的，",
-      "titleZh": "为什么模型总在「大智」与「大傻」之间反复横跳？",
-      "summaryZh": "当今的模型，总是令人一惊一乍。 最近的一个例子就是 GPT-6.3 Astra，发布了一个周末，表现再次令人无比惊艳，特别是它是一个文本/通用模型却干了很多视频/多模态/具身模型的事儿，把大家对前沿模型上线的认知再次拔高。 而更早之前，国内的 MiniMax 也甩出了 M4 这张王炸。要知道在此之前，行业里已经给它打到「坐牢」一档了，甚至很多人默认 MiniMax 彻底转向视频多模态了。结果，M4 一上线，极度优秀的完成度、干脆利落的推理表现，再次让所有人大跌眼镜，就连大串子葬AI 都直呼「闫神」…… 你会发现在过去一年多的时间里，用户对于模型智能水平的普遍体感，总是处于一种过山车的状态：今天瘫坐在地、成神封圣，明天又严重降智、滚去坐牢。 无论是海外顶流 GPT、Claude、Gemini，还是 MiniMax、GLM、Kimi 等国内主力军，每一家基模都经历过魔幻的版本迭代。而往往用户刚刚退了订、换另一家的时候，原模型更新又像打通了任督二脉一样，重回巅峰。 你有没有觉得，这违背了我们对技术演进的朴素直觉？ Scaling Law 仍然是有效的，各家 lab 手里的卡总体上是在变多的，",
-      "translated": true,
-      "url": "https://www.ifanr.com/1701882",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T12:21:05.000Z",
-      "author": "杜晨",
-      "tags": [
-        "launch",
-        "软件",
-        "LLM",
-        "后训练",
-        "多样性危机"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2ab8cde1678891d31a",
-      "titleOriginal": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
-      "summaryOriginal": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets. The article OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time appeared first on T",
-      "titleZh": "OpenAI的“动态怪异机器编程”使人工智能能够实时适应网络攻击",
-      "summaryZh": "OpenAI介绍了一种名为“动态怪异机器编程”（Dynamic Weird Machine Programming）的技术，该技术使GPT-6 Cyber能够在主动攻击期间实时调整漏洞利用代码，以适应目标系统的内存状态。针对一个NGINX漏洞，在每次测试中，传统脚本都失败了，而人工智能却成功了。这意味着以前被认为难以利用的漏洞可能会成为更可靠的目标。文章《OpenAI的“动态怪异机器编程”使人工智能能够实时调整网络攻击》最初发表于T",
-      "translated": true,
-      "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-17T12:03:01.000Z",
-      "author": "Manuel Uth",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "AI and safety"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "18fba8989130846deb",
-      "titleOriginal": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
-      "summaryOriginal": "",
-      "titleZh": "训练覆盖 5.64 亿个细胞状态！Google DeepMind 开源生物学大模型，专家却质疑其幻觉问题无法解决",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/s1QOjmA0P1gDeSeh2BiZ",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "author": "作者：Robert Krzaczyński",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f1ddcf9bdc3b2b8216",
-      "titleOriginal": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
-      "summaryOriginal": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artificial Analysis, that puts the model in first place on the Speech-to-Speech Index. Live 1 targets production voice agents with support for more than 70 languages. The article Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations appeare",
-      "titleZh": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-17T11:56:38.000Z",
-      "author": "Maximilian Schreiner",
-      "tags": [
-        "launch",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Gemini"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "78aef5725fc91c8860",
-      "titleOriginal": "主业双降豪掷9094万参股英思嘉，佳发教育溢价“追光”大跌",
-      "summaryOriginal": "图片系AI生成 12月15日，佳发教育（300559.SH）公告，拟以9094.37万元参股成都英思嘉半导体技术有限公司（以下简称“英思嘉”），取得其9.75%的股权。交易完成后，英思嘉成为佳发教育参股公司，不纳入上市公司合并报表范围，公司则正式涉足AI算力上游高速光通信电芯片赛道。 12月16日，佳发教育股价大幅低开，盘中一度触及 20CM 跌停价，收盘跌幅仍超过10%，成为A股2026年“追光”潮中的又一幕惨案，12月17日收盘时又收在低位。 围绕其间的诸多争议，在于专业机构折价撤退，上市公司紧随其后溢价进场。作为光通信芯片标的，英思嘉的估值略显便宜，原有的30名股东中有21名借道这笔标准的“增资+老股转让”折价离场，据第三方评估，英思嘉股东全部权益价值 10.67亿元，标的9月末净资产仅 4054万元，对应约 26倍PB。 考虑成长性，这笔交易又难言“便宜”。英思嘉2025年营收4805万元、净利-103万元；2026年上半年净利-635万元；前三季度才转正到 362万元（且未经审计），用PS/G衡量，它比仕佳光子、光库科技更贵。对于佳发教育而言，这笔投资的回报很有限，即使英思嘉",
-      "titleZh": "主业双降豪掷9094万参股英思嘉，佳发教育溢价“追光”大跌",
-      "summaryZh": "图片系AI生成 12月15日，佳发教育（300559.SH）公告，拟以9094.37万元参股成都英思嘉半导体技术有限公司（以下简称“英思嘉”），取得其9.75%的股权。交易完成后，英思嘉成为佳发教育参股公司，不纳入上市公司合并报表范围，公司则正式涉足AI算力上游高速光通信电芯片赛道。 12月16日，佳发教育股价大幅低开，盘中一度触及 20CM 跌停价，收盘跌幅仍超过10%，成为A股2026年“追光”潮中的又一幕惨案，12月17日收盘时又收在低位。 围绕其间的诸多争议，在于专业机构折价撤退，上市公司紧随其后溢价进场。作为光通信芯片标的，英思嘉的估值略显便宜，原有的30名股东中有21名借道这笔标准的“增资+老股转让”折价离场，据第三方评估，英思嘉股东全部权益价值 10.67亿元，标的9月末净资产仅 4054万元，对应约 26倍PB。 考虑成长性，这笔交易又难言“便宜”。英思嘉2025年营收4805万元、净利-103万元；2026年上半年净利-635万元；前三季度才转正到 362万元（且未经审计），用PS/G衡量，它比仕佳光子、光库科技更贵。对于佳发教育而言，这笔投资的回报很有限，即使英思嘉",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8244595.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T11:52:31.000Z",
-      "author": "蓝湖",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "55593e1f7bb01f493c",
-      "titleOriginal": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-      "summaryOriginal": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
-      "titleZh": "这些AI垃圾诈骗者正在发布虚假的明星八卦——而人们却信以为真",
-      "summaryZh": "《连线》杂志采访了两名操纵这些虚假新闻账号的尼日利亚学生。以下是他们这样做的原因。",
-      "translated": true,
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-17T11:45:00.000Z",
-      "author": "Ej Dickson",
-      "tags": [
-        "analysis",
-        "Culture",
-        "Culture / Digital Culture"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11459,7 +11426,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 18
+      "count": 17
     },
     {
       "id": "deepmind",
@@ -11475,7 +11442,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 50
+      "count": 46
     },
     {
       "id": "theverge",
@@ -11483,7 +11450,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 33
+      "count": 32
     },
     {
       "id": "mittr",
@@ -11499,7 +11466,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 23
+      "count": 21
     },
     {
       "id": "thedecoder",
@@ -11507,7 +11474,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 72
+      "count": 69
     },
     {
       "id": "marktechpost",
@@ -11515,7 +11482,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 15
+      "count": 14
     },
     {
       "id": "simonwillison",
@@ -11523,7 +11490,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 24
+      "count": 26
     },
     {
       "id": "oneusefulthing",
@@ -11539,7 +11506,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 13
+      "count": 11
     },
     {
       "id": "ifanr",
@@ -11563,7 +11530,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 122
+      "count": 133
     },
     {
       "id": "infoq",
@@ -11571,13 +11538,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 75
+      "count": 76
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 58,
-    "translated": 233,
+    "guides": 63,
+    "translated": 223,
     "sources": 15
   }
 }
