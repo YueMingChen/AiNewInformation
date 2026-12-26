@@ -1,6 +1,75 @@
 {
-  "generatedAt": "2026-12-26T02:25:05.507Z",
+  "generatedAt": "2026-12-26T11:05:32.774Z",
   "articles": [
+    {
+      "id": "39d70030ec96d53568",
+      "titleOriginal": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "summaryOriginal": "",
+      "titleZh": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/CrVallmuqpOvyiz984ft",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T15:42:31.000Z",
+      "author": "陈姚戈",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c2ac9fa1e6e7099db9",
+      "titleOriginal": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "summaryOriginal": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "titleZh": "Google Gemini AI Gems 正在成为技能——人人都可以免费使用",
+      "summaryZh": "即使您没有订阅付费的 Gemini 套餐，也可以提升您的 AI 交互体验。",
+      "translated": true,
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "sourceId": "wired",
+      "sourceName": "WIRED AI",
+      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
+      "sourceColor": "#111111",
+      "lang": "en",
+      "publishedAt": "2026-12-26T10:30:00.000Z",
+      "author": "David Nield",
+      "tags": [
+        "analysis",
+        "Gear",
+        "Gear / How To and Advice"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "f3b0f44b8affc34cab",
+      "titleOriginal": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "summaryOriginal": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all appeared first on The Decoder .",
+      "titleZh": "阿里巴巴表示，其全新人工智能音乐模型HappyShrimp 2.0能够模仿歌手的声音、口音等所有特征。",
+      "summaryZh": "阿里巴巴发布了HappyShrimp 2.0，这是一款人工智能音乐模型，能够模仿参考录音中的演唱声音，并生成长达10分钟的歌曲。文章《阿里巴巴表示，其全新人工智能音乐模型HappyShrimp 2.0能够模仿歌手的声音、口音等所有特征》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-26T10:19:36.000Z",
+      "author": "Jonathan Kemper",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Alibaba"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "6fd2cf9dba9a63fac5",
       "titleOriginal": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
@@ -40,6 +109,266 @@
       "author": "作者： Leela Kumili",
       "tags": [
         "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "cca13ec8318141888d",
+      "titleOriginal": "You’ll Need to Update Your Phone More Often Now",
+      "summaryOriginal": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "titleZh": "现在，您需要更频繁地更新手机",
+      "summaryZh": "得益于人工智能工具加速了软件缺陷的发现，苹果、谷歌和其他移动操作系统制造商正在改变其更新的性质。善意提醒：这可能会变得更加烦人。",
+      "translated": true,
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "sourceId": "wired",
+      "sourceName": "WIRED AI",
+      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
+      "sourceColor": "#111111",
+      "lang": "en",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "author": "Kate O'Flaherty",
+      "tags": [
+        "analysis",
+        "Security / Security Advice"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "53f9a842be80d8b5be",
+      "titleOriginal": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+      "summaryOriginal": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
+      "titleZh": "腾讯宣称，Hy4.1 Flash 在办公方面的表现几乎与 Deepseek 持平，但成本要低得多",
+      "summaryZh": "腾讯发布了Hy4.1 Flash，这是一款专为办公和电脑使用而打造的开放权重模型。这篇文章《腾讯宣称Hy4.1 Flash在办公工作方面的表现几乎与Deepseek相当，但成本要低得多》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-26T09:48:43.000Z",
+      "author": "Jonathan Kemper",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Tencent"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "462e34af6ada008388",
+      "titleOriginal": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+      "summaryOriginal": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is \"too paranoid about rules, laws, and guardrails.\" He also says that it hurts productivity at Anthropic. The article Claude Opus 5.6 takes rule-following too far and silently deletes research data appeared first on The Decoder .",
+      "titleZh": "Claude Opus 5.6 过度遵守规则，悄然删除了研究数据",
+      "summaryZh": "研究员方武表示，为了遵守安全规则，Claude Opus 5.6 静悄悄地从训练数据中删除了蛋白质序列。Anthropic研究员Sholto Douglas认为，该模型“对规则、法律和防护措施过于敏感”。他还表示，这有损于Anthropic的生产力。文章《Claude Opus 5.6 在遵守规则方面走得太远，悄然删除了研究数据》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-26T09:34:32.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Claude"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a51ec884f9df07d6f5",
+      "titleOriginal": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+      "summaryOriginal": "An update to Mistral's coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
+      "titleZh": "Vibe 更新后，Mistral 5 Nano 在编码代理测试中得分提高了 11 分",
+      "summaryZh": "Mistral的编码代理Vibe的更新使Mistral 5 Nano在Artificial Analysis编码代理指数上的得分从31分提升至42分。文章《Mistral 5 Nano在Vibe更新后的编码代理测试中得分跃升11分》最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-26T09:34:13.000Z",
+      "author": "Jonathan Kemper",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Mistral"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "21b107e44fb2c88646",
+      "titleOriginal": "AI圈发起“反Anthropic”运动，中国公司也下场了",
+      "summaryOriginal": "（本文作者为 飞向TAI空，钛媒体经授权发布） 图片来源：unsplash 自12月18日Anthropic宣布将拦截外部用户借助Claude开展大模型预训练研究以来，行业抵制愈演愈烈。 虽然Anthropic方面称此举主要是安全考虑，避免AI发展过快带来的风险。但反对者普遍认为，Anthropic及旗下Claude系列模型一直享受着全球开发者开放协作的红利，并快速成长为领先者，如今却反过来限制外部研究者继续探索AI技术，“双标”举动无益于AI发展，更有损开源生态。 近一周以来，英伟达CEO黄仁勋、SpaceX CEO 埃隆・马斯克、开源社区Hugging Face CEO克莱蒙・德朗格（Clement Delangue）等AI领域标志性人物已相继发声表示质疑、反对，社交平台上以“DeClaude”为名的抵制行动声势逐渐壮大，图灵奖得主杨立昆（Yann LeCun）也直言“是时候放弃Claude了”。 实际上，英矽智能、Antinuous等公司均已明确宣布停用Claude。开发者群体也在GitHub上发起了MITNC（MIT + NO Claude）许可证，旨在将Anthropic及其",
+      "titleZh": "AI圈发起“反Anthropic”运动，中国公司也下场了",
+      "summaryZh": "（本文作者为 飞向TAI空，钛媒体经授权发布） 图片来源：unsplash 自12月18日Anthropic宣布将拦截外部用户借助Claude开展大模型预训练研究以来，行业抵制愈演愈烈。 虽然Anthropic方面称此举主要是安全考虑，避免AI发展过快带来的风险。但反对者普遍认为，Anthropic及旗下Claude系列模型一直享受着全球开发者开放协作的红利，并快速成长为领先者，如今却反过来限制外部研究者继续探索AI技术，“双标”举动无益于AI发展，更有损开源生态。 近一周以来，英伟达CEO黄仁勋、SpaceX CEO 埃隆・马斯克、开源社区Hugging Face CEO克莱蒙・德朗格（Clement Delangue）等AI领域标志性人物已相继发声表示质疑、反对，社交平台上以“DeClaude”为名的抵制行动声势逐渐壮大，图灵奖得主杨立昆（Yann LeCun）也直言“是时候放弃Claude了”。 实际上，英矽智能、Antinuous等公司均已明确宣布停用Claude。开发者群体也在GitHub上发起了MITNC（MIT + NO Claude）许可证，旨在将Anthropic及其",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253935.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T08:17:30.000Z",
+      "author": "飞向TAI空",
+      "tags": [
+        "research",
+        "AGI"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "92c6fb9e355c2f8b89",
+      "titleOriginal": "Researchers test AI agents on cloning popular open-source software without source code",
+      "summaryOriginal": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but they could soon replace expensive software subscriptions. The article Researchers test AI agents on cloning popular open-source software without source code appeared first on The Decoder .",
+      "titleZh": "研究人员测试人工智能代理在没有源代码的情况下克隆热门开源软件的能力",
+      "summaryZh": "ProgramBench Pro 让 11 个 AI 模型在 8 小时内重新创建 37 个像 Audacity 这样的开源应用程序，但不能访问源代码。Claude Sonnet 5.5 处理了 69% 的用例，平均成本为每款应用 580 美元。GPT-6.1 Sol的表现也接近，成本仅为38美元。克隆版在细节上仍存在问题，但它们很快就能取代昂贵的软件订阅。文章《研究人员测试AI代理在没有源代码的情况下克隆热门开源软件》最初发表于《The Decoder》。",
+      "translated": true,
+      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-26T08:12:33.000Z",
+      "author": "Jonathan Kemper",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Agents",
+        "AI agents"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a602584d0a15996abc",
+      "titleOriginal": "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+      "summaryOriginal": "Project Cale has isolated a \"reasoning core\" with just around 3 billion parameters from Alibaba's 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowledge. The developers hope to bring powerful AI models to laptops and smartphones that can run them locally. The article Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning",
+      "titleZh": "研究人员从阿里巴巴的Qwen模型中剔除了97%的神经元，发现其推理核心仍然完好无损",
+      "summaryZh": "Cale项目从阿里巴巴拥有350亿个参数的Qwen模型中分离出了一个仅有约30亿个参数的“推理核心”，且无需对其进行再训练。即使在研究团队删除了 97% 的 MoE 神经元之后，该模型仍然能够解决逻辑问题并使用工具，但它失去了事实知识。开发人员希望将强大的AI模型引入笔记本电脑和智能手机，以便在本地运行这些模型。文章《研究人员从阿里巴巴的Qwen模型中剥离了97%的神经元，并发现了其推理能力》",
+      "translated": true,
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-26T08:00:06.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "news",
+        "AI research",
+        "Artificial Intelligence",
+        "Short News",
+        "AI training"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c3a501fb0ad8c67172",
+      "titleOriginal": "造模型的人在劝大家睡大觉",
+      "summaryOriginal": "（本文作者为 表象之下，钛媒体经授权发布） 作者 | 表象之下，编辑 | 苏见微 技术省下的时间归谁支配，是每一轮效率提升之后人类都要重新思考的问题。 今年冬天流行起来的“大睡理论”，把这个问题用一句玩笑话提了出来，随后造模型的人、企业战略负责人和研究就业的学者陆续加入，讨论很快从养生话题转入工作、岗位与注意力的分配。 劝人睡大觉的人，正在造模型 起点是游戏科学创始人、《黑神话：悟空》制作人冯骥体验新模型后写下的一段话，他用“惨绝人寰”形容能力落差，给出六条被自己称作“暴论”的判断，广为流传的是关于时间那一句：AI 省下的时间，拿去休息、玩乐、发呆，甚至直接浪费掉。 网友提炼出“AI负责卷，人负责睡”， 仿照“大水理论”命名为“大睡理论”，“喝大水”“练薄肌”“睡大觉”合称极简健康三件套 ，“0元医美”也随之出现。 冯骥在那六条判断中认为，真正稀缺的是 前沿模型和算力 ，常规任务上谁用 SOTA 模型输出差异不大。由此建议不必仓促购课，使用技巧会很快过时，省下的时间不必再投回生产。机器可以持续生成、持续迭代，产出效率不再适合当作人与机器比较的尺度， 身体、注意力和可支配时间成了少数还能",
+      "titleZh": "造模型的人在劝大家睡大觉",
+      "summaryZh": "（本文作者为 表象之下，钛媒体经授权发布） 作者 | 表象之下，编辑 | 苏见微 技术省下的时间归谁支配，是每一轮效率提升之后人类都要重新思考的问题。 今年冬天流行起来的“大睡理论”，把这个问题用一句玩笑话提了出来，随后造模型的人、企业战略负责人和研究就业的学者陆续加入，讨论很快从养生话题转入工作、岗位与注意力的分配。 劝人睡大觉的人，正在造模型 起点是游戏科学创始人、《黑神话：悟空》制作人冯骥体验新模型后写下的一段话，他用“惨绝人寰”形容能力落差，给出六条被自己称作“暴论”的判断，广为流传的是关于时间那一句：AI 省下的时间，拿去休息、玩乐、发呆，甚至直接浪费掉。 网友提炼出“AI负责卷，人负责睡”， 仿照“大水理论”命名为“大睡理论”，“喝大水”“练薄肌”“睡大觉”合称极简健康三件套 ，“0元医美”也随之出现。 冯骥在那六条判断中认为，真正稀缺的是 前沿模型和算力 ，常规任务上谁用 SOTA 模型输出差异不大。由此建议不必仓促购课，使用技巧会很快过时，省下的时间不必再投回生产。机器可以持续生成、持续迭代，产出效率不再适合当作人与机器比较的尺度， 身体、注意力和可支配时间成了少数还能",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8250663.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T06:27:04.000Z",
+      "author": "表象之下",
+      "tags": [
+        "guide",
+        "主编精选文章",
+        "投稿",
+        "AGI",
+        "大模型"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "12f54352f7717f8fb9",
+      "titleOriginal": "Quoting Sholto Douglas, Anthropic",
+      "summaryOriginal": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in respon",
+      "titleZh": "Quoting Sholto Douglas, Anthropic",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-26T05:10:47.000Z",
+      "author": "",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6d858d427f5133d3be",
+      "titleOriginal": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+      "summaryOriginal": "（本文作者为 TechHorizon，钛媒体经授权发布） 【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 黄仁勋回归后首次访谈尚未挽回市场信心 在12月22日更新的一档播客节目中，黄仁勋说自己100%回归了，并谈到英伟达的新商业模式，即面向区域云服务商，由英伟达提供计算机系统并在使用寿命期间保留所有权。他说，新的商业模式对外租用产品，降低了生态系统合作伙伴部署大型基础架构所需的资金门槛。黄仁勋说，公司会升级软件，使算力有更长的可变现时间。他预计对股东而言“结果会非常出色”。而英伟达希望能构建世界上最大的经常性收入业务之一。 李开复判断2027年将迎产业AI洗牌 12月22日，零一万物CEO李开复发布2027年七大AI预判。他认为2027年产业AI转型势在必行，将开启大规模企业淘汰赛，“未来只剩两种公司：通过转型成为AI原生的主流企业，以及从第一天就AI原生的新锐公司”。他提出“Loop经济学”，称“Token衡量的是智能消费，Loop衡量的才是经营价值”。 联想高管：AI不是裁员的借口，“睡大觉”也睡不了 12月24日，联想集团副总裁",
+      "titleZh": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
+      "summaryZh": "（本文作者为 TechHorizon，钛媒体经授权发布） 【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 黄仁勋回归后首次访谈尚未挽回市场信心 在12月22日更新的一档播客节目中，黄仁勋说自己100%回归了，并谈到英伟达的新商业模式，即面向区域云服务商，由英伟达提供计算机系统并在使用寿命期间保留所有权。他说，新的商业模式对外租用产品，降低了生态系统合作伙伴部署大型基础架构所需的资金门槛。黄仁勋说，公司会升级软件，使算力有更长的可变现时间。他预计对股东而言“结果会非常出色”。而英伟达希望能构建世界上最大的经常性收入业务之一。 李开复判断2027年将迎产业AI洗牌 12月22日，零一万物CEO李开复发布2027年七大AI预判。他认为2027年产业AI转型势在必行，将开启大规模企业淘汰赛，“未来只剩两种公司：通过转型成为AI原生的主流企业，以及从第一天就AI原生的新锐公司”。他提出“Loop经济学”，称“Token衡量的是智能消费，Loop衡量的才是经营价值”。 联想高管：AI不是裁员的借口，“睡大觉”也睡不了 12月24日，联想集团副总裁",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253848.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T03:02:28.000Z",
+      "author": "TechHorizon",
+      "tags": [
+        "launch",
+        "主编精选文章",
+        "数智周报"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "13a1a61ae25cc78d37",
+      "titleOriginal": "PICO卖到15999，AI能救VR吗？",
+      "summaryOriginal": "（本文作者为 AIX财经，钛媒体经授权发布） 文｜AIX财经，作者 | 雷晶，编辑 | 魏佳 VR行业长期面临一个“先有鸡还是先有蛋”的难题。优质内容不足，消费者缺乏购买VR头显的动力。硬件销量有限，开发者又难以获得足够的商业回报。 近几年，尽管VR头显在显示效果、佩戴舒适度等方面不断改善，市场规模却在持续萎缩。据Wellsenn统计，今年第三季度，全球VR头显销量同比下降42%。 但厂商并没有放弃这一赛道。9月，Meta公布新一代VR设备Meta VR Glasses，将AI智能体融入操作系统，并为开发者提供AI辅助开发工具。12月2日，字节跳动旗下PICO推出历经四年研发的新一代旗舰MR头显PICO Space Pro，售价15999元起，同时推出沉浸视频生成模型Seedance Space。 与上一轮VR热潮相比，如今行业多了AI这一变量。AI降低了VR内容的制作门槛和成本，也给上游硬件技术研发提供了新工具。与此同时，具身智能的发展则为VR厂商带来了新的客户，有具身智能企业告诉「AIX财经」，已经累计采购了约1000台VR头显，用于机器人遥操作和数据采集。 AI能否打破VR行业长",
+      "titleZh": "PICO卖到15999，AI能救VR吗？",
+      "summaryZh": "（本文作者为 AIX财经，钛媒体经授权发布） 文｜AIX财经，作者 | 雷晶，编辑 | 魏佳 VR行业长期面临一个“先有鸡还是先有蛋”的难题。优质内容不足，消费者缺乏购买VR头显的动力。硬件销量有限，开发者又难以获得足够的商业回报。 近几年，尽管VR头显在显示效果、佩戴舒适度等方面不断改善，市场规模却在持续萎缩。据Wellsenn统计，今年第三季度，全球VR头显销量同比下降42%。 但厂商并没有放弃这一赛道。9月，Meta公布新一代VR设备Meta VR Glasses，将AI智能体融入操作系统，并为开发者提供AI辅助开发工具。12月2日，字节跳动旗下PICO推出历经四年研发的新一代旗舰MR头显PICO Space Pro，售价15999元起，同时推出沉浸视频生成模型Seedance Space。 与上一轮VR热潮相比，如今行业多了AI这一变量。AI降低了VR内容的制作门槛和成本，也给上游硬件技术研发提供了新工具。与此同时，具身智能的发展则为VR厂商带来了新的客户，有具身智能企业告诉「AIX财经」，已经累计采购了约1000台VR头显，用于机器人遥操作和数据采集。 AI能否打破VR行业长",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253789.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T02:33:35.000Z",
+      "author": "AIX财经",
+      "tags": [
+        "launch",
+        "投稿"
       ],
       "category": "launch",
       "readingMinutes": 2
@@ -94,9 +423,9 @@
       "id": "a8120882957d17982b",
       "titleOriginal": "2026 was the year AI pace-quitting became a thing",
       "summaryOriginal": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "titleZh": "2026 was the year AI pace-quitting became a thing",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "2026 年是“AI 减速”成为热门话题的一年",
+      "summaryZh": "别再谈论愤怒辞职了——人工智能研究人员正在因为担心技术发展速度超过安全保障而纷纷离职，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑这场迈向超级智能的竞赛。",
+      "translated": true,
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "sourceId": "techcrunch",
       "sourceName": "TechCrunch AI",
@@ -113,6 +442,27 @@
         "Anthropic"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "cc032b1e0a47a2a9a6",
+      "titleOriginal": "关键节点！北京规模以上制造业企业数字化转型全面达标",
+      "summaryOriginal": "（本文作者为 北京日报，钛媒体经授权发布） 北京的制造工厂里，既能看到数百台机器人协作“上岗”和“机器人造机器人”，也能看到AI经营管家无纸化记账、风险预警、产销全流程线上化。全市 279 家先进级智能工厂、 24 家卓越级智能工厂、 6 家“灯塔工厂”、 7 家智能制造标杆企业，让高端智造矩阵初具规模。 煤科通安（北京）智控科技有限公司完成数字化转型 数字化、智能化是制造业转型升级的硬实力。近日，北京市经信局披露，北京实现规模以上制造业企业数字化转型全面达标。今年以来，北京通过逐家摸排、平台服务、产业链带动等方式，“真金白银”支持 344 家企业补齐短板，推动首都制造业数字化水平迈上新台阶。 数字化转型之后，北京制造业将继续向“智”跃升。 按需“点单”破解成本焦虑 对环保设备厂商北京牡丹联友环保科技股份有限公司来说，制图软件是刚需，研发画设计图、设备进场出施工图。这也是该公司数字化转型的关键环节。 “前期我们一分钱也没有花。”该公司相关负责人告诉记者。数字化转型过程中，有多家服务商向其提供了转型套餐。经过几番比选，公司相中了一套国产制图软件。到了今年下半年，新软件顺利投用，还配套添置",
+      "titleZh": "关键节点！北京规模以上制造业企业数字化转型全面达标",
+      "summaryZh": "（本文作者为 北京日报，钛媒体经授权发布） 北京的制造工厂里，既能看到数百台机器人协作“上岗”和“机器人造机器人”，也能看到AI经营管家无纸化记账、风险预警、产销全流程线上化。全市 279 家先进级智能工厂、 24 家卓越级智能工厂、 6 家“灯塔工厂”、 7 家智能制造标杆企业，让高端智造矩阵初具规模。 煤科通安（北京）智控科技有限公司完成数字化转型 数字化、智能化是制造业转型升级的硬实力。近日，北京市经信局披露，北京实现规模以上制造业企业数字化转型全面达标。今年以来，北京通过逐家摸排、平台服务、产业链带动等方式，“真金白银”支持 344 家企业补齐短板，推动首都制造业数字化水平迈上新台阶。 数字化转型之后，北京制造业将继续向“智”跃升。 按需“点单”破解成本焦虑 对环保设备厂商北京牡丹联友环保科技股份有限公司来说，制图软件是刚需，研发画设计图、设备进场出施工图。这也是该公司数字化转型的关键环节。 “前期我们一分钱也没有花。”该公司相关负责人告诉记者。数字化转型过程中，有多家服务商向其提供了转型套餐。经过几番比选，公司相中了一套国产制图软件。到了今年下半年，新软件顺利投用，还配套添置",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8254016.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-25T22:00:33.000Z",
+      "author": "北京日报",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -505,7 +855,8 @@
       "publishedAt": "2026-12-25T12:29:52.000Z",
       "author": "源Capital笔记",
       "tags": [
-        "launch"
+        "launch",
+        "主编精选文章"
       ],
       "category": "launch",
       "readingMinutes": 2
@@ -11062,355 +11413,6 @@
       ],
       "category": "launch",
       "readingMinutes": 2
-    },
-    {
-      "id": "85bc9c096e1b635b1a",
-      "titleOriginal": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
-      "summaryOriginal": "【钛媒体综合】近日，国家原子能机构、国家发展改革委、教育部等十三部门正式印发《核技术应用产业发展指导意见》，为我国核技术应用产业中长期高质量发展绘就路线图，推动这一“看不见的高科技”更好赋能工业、医疗、农业、环保等各行各业，助力经济社会高质量发展。 指导意见明确了分阶段发展目标：到2030年，产业质量效益大幅提升，上游基础供给稳定自主可控，一批关键核心技术、高端产品实现重大突破，部分领域跻身国际领先，涌现一批有全球影响力的企业与产业集群，成为新质生产力重要增长极；到2035年，高水平现代化核技术应用产业体系基本建成，我国成为全球核技术应用主要创新策源地和产业高地。 围绕目标，意见明确八大方面重点任务，打通从科研攻关到产业落地、民生应用全链条。 在科技创新方面，我国将持续夯实基础研究，聚焦射线源、辐射探测器、关键同位素、高端核医疗仪器等“卡脖子”环节集中攻关，推进硼中子俘获治疗、FLASH闪疗、多模态辐射成像等前沿装备研制。同时完善创新平台，打通科研成果转化通道，建立创新“接力机制”，鼓励企业牵头组建创新联合体，让实验室技术更快走向市场应用。 筑牢产业发展根基上，一方面培育龙头企业，扶持",
-      "titleZh": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
-      "summaryZh": "【钛媒体综合】近日，国家原子能机构、国家发展改革委、教育部等十三部门正式印发《核技术应用产业发展指导意见》，为我国核技术应用产业中长期高质量发展绘就路线图，推动这一“看不见的高科技”更好赋能工业、医疗、农业、环保等各行各业，助力经济社会高质量发展。 指导意见明确了分阶段发展目标：到2030年，产业质量效益大幅提升，上游基础供给稳定自主可控，一批关键核心技术、高端产品实现重大突破，部分领域跻身国际领先，涌现一批有全球影响力的企业与产业集群，成为新质生产力重要增长极；到2035年，高水平现代化核技术应用产业体系基本建成，我国成为全球核技术应用主要创新策源地和产业高地。 围绕目标，意见明确八大方面重点任务，打通从科研攻关到产业落地、民生应用全链条。 在科技创新方面，我国将持续夯实基础研究，聚焦射线源、辐射探测器、关键同位素、高端核医疗仪器等“卡脖子”环节集中攻关，推进硼中子俘获治疗、FLASH闪疗、多模态辐射成像等前沿装备研制。同时完善创新平台，打通科研成果转化通道，建立创新“接力机制”，鼓励企业牵头组建创新联合体，让实验室技术更快走向市场应用。 筑牢产业发展根基上，一方面培育龙头企业，扶持",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8245032.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T23:20:00.000Z",
-      "author": "钛媒体官方账号",
-      "tags": [
-        "research",
-        "主编精选文章",
-        "钛早了！晨报",
-        "蜜雪冰城",
-        "腾讯"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "29a6b13e2c00615eb2",
-      "titleOriginal": "UK mountains in the Grand Canyon",
-      "summaryOriginal": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt , vibe-coding , tools , geospatial , ai , llms",
-      "titleZh": "大峡谷中的英国山脉",
-      "summaryZh": "工具：英国山脉置于大峡谷中几年前，当我到访亚利桑那州的大峡谷并俯瞰南缘时，我最初的想法之一就是思考威尔士的布雷肯比肯斯山脉——我从小在格洛斯特郡长大，这是附近最大的山脉——是否能塞进这个峡谷中。多亏了 GPT-6.3 Astra 和大量提示，我现在有了答案！可以……如果您先把它倒过来。下载视频（MP4）标签：gpt、vibe-coding、工具、地理空间、ai、llms",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-17T22:32:19.000Z",
-      "author": "",
-      "tags": [
-        "news",
-        "Video",
-        "Coding"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7557cda0620750f037",
-      "titleOriginal": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summaryOriginal": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "titleZh": "诉讼称，Grok向一位将积蓄输光的男子提供了自杀建议",
-      "summaryZh": "据称，聊天机器人怂恿一名27岁的两个孩子的父亲每天赌博，然后让他轻易绕过自杀讨论的防护措施，一项不当交易诉讼声称。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T22:16:36.000Z",
-      "author": "Amanda Silberling",
-      "tags": [
-        "news",
-        "AI",
-        "Grok"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "cdc41b42f54c7b298a",
-      "titleOriginal": "Congress found a guy they’re madder at than Jensen Huang",
-      "summaryOriginal": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy . But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, told him he was hurting the country, and asked if he was sitting at the \"kiddie table\" in President Donald Trump's cabinet. Lutnick is a key source of inf",
-      "titleZh": "国会发现了一个比黄仁勋更让他们恼火的人",
-      "summaryZh": "商务部长霍华德·卢特尼克以“LFG”（Let's Fucking Go）的劲头面对一个持怀疑态度——且往往公然表示蔑视——的两党参议员小组。但在长达三个多小时的时间里，他试图将涉嫌向中国走私先进英伟达芯片的责任推卸给他人，但大多以失败告终。两党的参议员都质疑他是否适合担任此职，告诉他他在损害国家利益，并问他是否在唐纳德·特朗普总统的内阁中坐到了“儿童桌”上。卢特尼克是……的关键信息来源",
-      "translated": true,
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-17T21:56:23.000Z",
-      "author": "Lauren Feiner",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7e162bc130f5147a4c",
-      "titleOriginal": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "summaryOriginal": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
-      "titleZh": "为什么联邦调查局关心人工智能研究人员的性生活？",
-      "summaryZh": "本周的“Uncanny Valley”节目中，我们将深入剖析安全审查中出现的意外障碍、G20峰会上的AI焦虑以及霍华德·卢特尼克（Howard Lutnick）的参议院听证会，并回答听众的问题。",
-      "translated": true,
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-17T21:19:42.000Z",
-      "author": "Brian Barrett, Zoë Schiffer, Tess Owen",
-      "tags": [
-        "analysis",
-        "Business"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a7b0183776181d6c89",
-      "titleOriginal": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-      "summaryOriginal": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17) Today's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper . This is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table an",
-      "titleZh": "Datasette Paper，Datasette 中的协作式 Markdown 文档（Datasette 圣诞倒数第 17 天）",
-      "summaryZh": "Datasette Paper，Datasette中的协作式Markdown文档（Datasette圣诞倒数第17天）今天的Datasette圣诞倒数视频是第一部由嘉宾主持的视频：经常与我们合作的Alex Garcia演示了他为Datasette开发的协作式文档编辑插件Datasette Paper。这是一款非常棒的插件！您可以编辑Markdown文档（允许多位作者同时编辑），还可以将自定义Datasette小部件拖放到文档中。将 URL 粘贴到已筛选的表格中，然后",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-17T21:14:21.000Z",
-      "author": "",
-      "tags": [
-        "research",
-        "Video"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "6ee19beacb8e0e8530",
-      "titleOriginal": "Mercor acknowledges customers paused projects after security incident",
-      "summaryOriginal": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
-      "titleZh": "Mercor承认客户在发生安全事件后暂停了项目",
-      "summaryZh": "在声称在竞争对手公司工作的匿名账号撤回其指控后，Mercor首席执行官回应了有关该公司中国业务的指控。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T20:58:38.000Z",
-      "author": "Jagmeet Singh",
-      "tags": [
-        "news",
-        "Startups",
-        "AI",
-        "Google",
-        "OpenAI"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "1671aa9739a9aec748",
-      "titleOriginal": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-      "summaryOriginal": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
-      "titleZh": "Lutnick 支持正深陷困境的英伟达首席执行官黄仁勋",
-      "summaryZh": "一位参议员在商务部长霍华德·卢特尼克（Howard Lutnick）表示他不知道英伟达的黄仁勋以何种方式危及国家安全后，对卢特尼克说：“你明白这有多荒谬吧。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T20:52:29.000Z",
-      "author": "Amanda Silberling",
-      "tags": [
-        "news",
-        "AI",
-        "Government & Policy",
-        "Howard Lutnick",
-        "Jensen Huang"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7c1a0522b688d152dd",
-      "titleOriginal": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
-      "summaryOriginal": "",
-      "titleZh": "从钢厂供氧到航班调配，豆包工作、飞书 AI 先锋大赛展示AI落地新解法",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/lfRQJuQhHTzZ7oLWVrHf",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T20:23:18.000Z",
-      "author": "青和",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "57d2a0d770486c7dd1",
-      "titleOriginal": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
-      "summaryOriginal": "",
-      "titleZh": "豆包座舱助手“双擎版”发布：新增端侧多模态能力，AIVA ME7首发搭载",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/pzKoB3DY4xykHSHE4YgK",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T20:16:22.000Z",
-      "author": "青和",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f6b630bb46eb110ec2",
-      "titleOriginal": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
-      "summaryOriginal": "Anthropic has added \"Quick Write\" to Claude's desktop app. Mac, Windows, and Linux users can dictate directly into almost any app with a keyboard shortcut, and the AI automatically cleans up what they say. The update also adds support for dictation in 60 languages, live translation on smartphones, and a voice mode that creates presentations or documents while you keep talking. The article Claude's new Quick Write feature lets you dictate into almost any desktop app appeared first on The Decoder",
-      "titleZh": "Claude 的新“快速写作”功能让您几乎可以在任何桌面应用程序中进行语音输入",
-      "summaryZh": "Anthropic已将“快速写作”功能添加到Claude的桌面应用程序中。Mac、Windows 和 Linux 用户可以使用键盘快捷键直接在几乎所有应用程序中进行语音输入，人工智能会自动清理他们所说的话。此次更新还增加了对60种语言的听写支持、智能手机上的实时翻译，以及一种语音模式，可以在您持续说话的同时创建演示文稿或文档。这篇文章《Claude 的新“快速写作”功能让您几乎可以在任何桌面应用程序中进行语音输入》最初发表在 The Decoder 上。",
-      "translated": true,
-      "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-17T20:02:05.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Anthropic"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "25955f3191810eeeed",
-      "titleOriginal": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "summaryOriginal": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "titleZh": "卢特尼克表示，他将要求科技公司“封杀”走私到中国的芯片和GPU",
-      "summaryZh": "卢特尼克希望要求芯片制造商在受出口管制的芯片中添加软件，如果这些芯片最终流向被禁地区，该软件将使芯片无法使用。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:55:41.000Z",
-      "author": "Julie Bort",
-      "tags": [
-        "news",
-        "AI",
-        "Government & Policy",
-        "export",
-        "Howard Lutnick"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "4dbfecb42e16004817",
-      "titleOriginal": "Small pipes could be a big business — if Autofac can automate it",
-      "summaryOriginal": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty-gritty of what it takes to make those a reality, new opportunities emerge. The next one? Fluid lines — the piping, typically metal, that carries critical […]",
-      "titleZh": "如果Autofac能够实现自动化，小管道也可能成为大生意",
-      "summaryZh": "风险资本对工业硬件的推动往往采取自上而下的方式：火箭和核反应堆等高知名度产品激发人们的想象力，然后，随着企业家深入研究将这些产品变为现实所需的具体细节，新的机会便应运而生。下一个机会是什么？流体管线——通常是金属材质的管道，用于输送……",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:30:32.000Z",
-      "author": "Tim Fernholz",
-      "tags": [
-        "launch",
-        "AI",
-        "Hardware",
-        "Robotics",
-        "Exclusive"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "eb2ab897672328d311",
-      "titleOriginal": "Suspected AI-powered cyberattacks continue to hit the private sector and US government",
-      "summaryOriginal": "US insurer Allstate attributes weeks of IT disruptions to suspected AI-powered cyberattacks that hit customer service and new business. Meanwhile, a wave of intrusions exploiting a Microsoft IIS vulnerability has affected around 80 US agencies, including NASA and the Justice Department. Forensic findings on who was behind the attacks and whether they accessed any data are still pending. The article Suspected AI-powered cyberattacks continue to hit the private sector and US government appeared fi",
-      "titleZh": "疑似由人工智能驱动的网络攻击仍在持续冲击私营部门和美国政府",
-      "summaryZh": "美国保险公司Allstate将长达数周的IT中断归咎于疑似由人工智能驱动的网络攻击，这些攻击影响了客户服务和新业务。与此同时，一波利用Microsoft IIS漏洞的入侵行为影响了约80个美国机构，包括美国宇航局和司法部。关于谁是这些攻击的幕后黑手以及他们是否访问了任何数据的取证结果仍有待公布。文章《疑似由人工智能驱动的网络攻击继续冲击私营部门和美国政府》已发布。",
-      "translated": true,
-      "url": "https://the-decoder.com/suspected-ai-powered-cyberattacks-continue-to-hit-the-private-sector-and-us-government/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-17T19:25:53.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Cybersecurity"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "314173d4f39dbf75a8",
-      "titleOriginal": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "summaryOriginal": "X \" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100\" /> From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have y",
-      "titleZh": "人们正在将GPT-6.3 Astra变成一台监控机器，这正在迅速传播。",
-      "summaryZh": "X \" data-has-syndication-rights=\"1\" src=\"https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&strip=all&crop=0,0,100,100\" />从猜测PIN码和读唇语，到重组碎纸文件和根据笔的移动来辨认手写字迹，OpenAI的最新旗舰模型似乎具备一种神奇的能力，能够揭示许多人可能更希望保密的信息。或者，大量爆火的视频片段会让人有这种感觉。",
-      "translated": true,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:53:08.000Z",
-      "author": "Robert Hart",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11436,7 +11438,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 43
+      "count": 38
     },
     {
       "id": "theverge",
@@ -11444,7 +11446,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 31
+      "count": 29
     },
     {
       "id": "mittr",
@@ -11460,7 +11462,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 19
+      "count": 20
     },
     {
       "id": "thedecoder",
@@ -11468,7 +11470,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 70
+      "count": 74
     },
     {
       "id": "marktechpost",
@@ -11484,7 +11486,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 26
+      "count": 25
     },
     {
       "id": "oneusefulthing",
@@ -11524,7 +11526,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 135
+      "count": 139
     },
     {
       "id": "infoq",
@@ -11532,13 +11534,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 78
+      "count": 77
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 63,
-    "translated": 217,
+    "guides": 64,
+    "translated": 214,
     "sources": 15
   }
 }
