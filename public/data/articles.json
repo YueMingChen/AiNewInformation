@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T11:05:32.774Z",
+  "generatedAt": "2026-12-26T17:44:13.662Z",
   "articles": [
     {
       "id": "39d70030ec96d53568",
@@ -20,6 +20,103 @@
         "news"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7f08fed84013be7e0a",
+      "titleOriginal": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "summaryOriginal": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you're scared of a diagnosis or worried about the cost of treatment, and you could get a dangerously agr",
+      "titleZh": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-26T13:36:24.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "AI and medicine",
+        "AI in medicine"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "52090dfbef250a8fc0",
+      "titleOriginal": "从矿山到反应釜，高纯石英砂的第二条路线值得重看吗？",
+      "summaryOriginal": "（本文作者为 方建华，钛媒体经授权发布） 方建华 一粒高纯石英砂，牵着三条产业链的关键环节：光伏坩埚的内层，光纤预制棒的芯子，芯片厂的扩散炉。我国一年消费的高纯石英约占全球六成。而高端那一段，长期依赖进口。 4N级主要供电光源，4N8级撑起光伏坩埚与通信光纤，芯片制造用的石英件门槛更高，主流要到5N以上。 实际上，真正的战场落在三处极难替代的部件，包括光纤的预制棒、芯片的扩散管和AI服务器高频覆铜板里的石英电子布（Q布）。三者对纯度的要求都近乎苛刻。 4N即99.99%，4N8即99.998%，5N即99.999%。每多一个9，杂质总量降到十分之一，提纯工艺与客户认证，也得整套重做。 具体到部件，门槛大多落在指标上。 面向14纳米及以下制程的石英反应腔部件，金属杂质总量要压到0.5ppb以下。光纤预制棒的棒体，本身就是高纯石英玻璃。坩埚是消耗件，一只在单晶炉里撑三四百小时就要换。用量不大，断供即停线。 市场在这头，矿在那头。我国的脉石英资源储量并不低，但够得上高纯标准的却显寥寥，且多在中低品位。全球高纯石英矿山，主要分布在美国、挪威等国家。 矿在少数人手里，提纯的上限基本被地质条件锁死",
+      "titleZh": "从矿山到反应釜，高纯石英砂的第二条路线值得重看吗？",
+      "summaryZh": "（本文作者为 方建华，钛媒体经授权发布） 方建华 一粒高纯石英砂，牵着三条产业链的关键环节：光伏坩埚的内层，光纤预制棒的芯子，芯片厂的扩散炉。我国一年消费的高纯石英约占全球六成。而高端那一段，长期依赖进口。 4N级主要供电光源，4N8级撑起光伏坩埚与通信光纤，芯片制造用的石英件门槛更高，主流要到5N以上。 实际上，真正的战场落在三处极难替代的部件，包括光纤的预制棒、芯片的扩散管和AI服务器高频覆铜板里的石英电子布（Q布）。三者对纯度的要求都近乎苛刻。 4N即99.99%，4N8即99.998%，5N即99.999%。每多一个9，杂质总量降到十分之一，提纯工艺与客户认证，也得整套重做。 具体到部件，门槛大多落在指标上。 面向14纳米及以下制程的石英反应腔部件，金属杂质总量要压到0.5ppb以下。光纤预制棒的棒体，本身就是高纯石英玻璃。坩埚是消耗件，一只在单晶炉里撑三四百小时就要换。用量不大，断供即停线。 市场在这头，矿在那头。我国的脉石英资源储量并不低，但够得上高纯标准的却显寥寥，且多在中低品位。全球高纯石英矿山，主要分布在美国、挪威等国家。 矿在少数人手里，提纯的上限基本被地质条件锁死",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253947.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T12:51:11.000Z",
+      "author": "方建华",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ca68fee5cfc77fe65f",
+      "titleOriginal": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "summaryOriginal": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half appeared first on The Decoder .",
+      "titleZh": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-26T11:32:50.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "AI and science",
+        "Hallucination"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "fa26d50002c1890889",
+      "titleOriginal": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "summaryOriginal": "In 2025, the big question was which AI model to use. In 2026, the question changed. Which parts do you need around, under and instead of that model? The numbers show the shift. On GitHub, agents now start more than 40% of pull requests , up from 17% in March. On OpenRouter, open-weight models handle 78% of tokens . In November, a proof of the Riemann Hypothesis was certified by the Lean community . Its author says he found it working with Claude . This guide covers 20 AI technologies behind that",
+      "titleZh": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-26T11:16:24.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "guide",
+        "Agentic AI",
+        "AI Agents",
+        "AI Infrastructure",
+        "AI Shorts"
+      ],
+      "category": "guide",
       "readingMinutes": 2
     },
     {
@@ -213,9 +310,9 @@
     {
       "id": "21b107e44fb2c88646",
       "titleOriginal": "AI圈发起“反Anthropic”运动，中国公司也下场了",
-      "summaryOriginal": "（本文作者为 飞向TAI空，钛媒体经授权发布） 图片来源：unsplash 自12月18日Anthropic宣布将拦截外部用户借助Claude开展大模型预训练研究以来，行业抵制愈演愈烈。 虽然Anthropic方面称此举主要是安全考虑，避免AI发展过快带来的风险。但反对者普遍认为，Anthropic及旗下Claude系列模型一直享受着全球开发者开放协作的红利，并快速成长为领先者，如今却反过来限制外部研究者继续探索AI技术，“双标”举动无益于AI发展，更有损开源生态。 近一周以来，英伟达CEO黄仁勋、SpaceX CEO 埃隆・马斯克、开源社区Hugging Face CEO克莱蒙・德朗格（Clement Delangue）等AI领域标志性人物已相继发声表示质疑、反对，社交平台上以“DeClaude”为名的抵制行动声势逐渐壮大，图灵奖得主杨立昆（Yann LeCun）也直言“是时候放弃Claude了”。 实际上，英矽智能、Antinuous等公司均已明确宣布停用Claude。开发者群体也在GitHub上发起了MITNC（MIT + NO Claude）许可证，旨在将Anthropic及其",
+      "summaryOriginal": "图片来源：unsplash 自12月18日Anthropic宣布将拦截外部用户借助Claude开展大模型预训练研究以来，行业抵制愈演愈烈。 虽然Anthropic方面称此举主要是安全考虑，避免AI发展过快带来的风险。但反对者普遍认为，Anthropic及旗下Claude系列模型一直享受着全球开发者开放协作的红利，并快速成长为领先者，如今却反过来限制外部研究者继续探索AI技术，“双标”举动无益于AI发展，更有损开源生态。 近一周以来，英伟达CEO黄仁勋、SpaceX CEO 埃隆・马斯克、开源社区Hugging Face CEO克莱蒙・德朗格（Clement Delangue）等AI领域标志性人物已相继发声表示质疑、反对，社交平台上以“DeClaude”为名的抵制行动声势逐渐壮大，图灵奖得主杨立昆（Yann LeCun）也直言“是时候放弃Claude了”。 实际上，英矽智能、Antinuous等公司均已明确宣布停用Claude。开发者群体也在GitHub上发起了MITNC（MIT + NO Claude）许可证，旨在将Anthropic及其关联主体排除在模型授权范围之外。 我们最新了解到",
       "titleZh": "AI圈发起“反Anthropic”运动，中国公司也下场了",
-      "summaryZh": "（本文作者为 飞向TAI空，钛媒体经授权发布） 图片来源：unsplash 自12月18日Anthropic宣布将拦截外部用户借助Claude开展大模型预训练研究以来，行业抵制愈演愈烈。 虽然Anthropic方面称此举主要是安全考虑，避免AI发展过快带来的风险。但反对者普遍认为，Anthropic及旗下Claude系列模型一直享受着全球开发者开放协作的红利，并快速成长为领先者，如今却反过来限制外部研究者继续探索AI技术，“双标”举动无益于AI发展，更有损开源生态。 近一周以来，英伟达CEO黄仁勋、SpaceX CEO 埃隆・马斯克、开源社区Hugging Face CEO克莱蒙・德朗格（Clement Delangue）等AI领域标志性人物已相继发声表示质疑、反对，社交平台上以“DeClaude”为名的抵制行动声势逐渐壮大，图灵奖得主杨立昆（Yann LeCun）也直言“是时候放弃Claude了”。 实际上，英矽智能、Antinuous等公司均已明确宣布停用Claude。开发者群体也在GitHub上发起了MITNC（MIT + NO Claude）许可证，旨在将Anthropic及其",
+      "summaryZh": "图片来源：unsplash 自12月18日Anthropic宣布将拦截外部用户借助Claude开展大模型预训练研究以来，行业抵制愈演愈烈。 虽然Anthropic方面称此举主要是安全考虑，避免AI发展过快带来的风险。但反对者普遍认为，Anthropic及旗下Claude系列模型一直享受着全球开发者开放协作的红利，并快速成长为领先者，如今却反过来限制外部研究者继续探索AI技术，“双标”举动无益于AI发展，更有损开源生态。 近一周以来，英伟达CEO黄仁勋、SpaceX CEO 埃隆・马斯克、开源社区Hugging Face CEO克莱蒙・德朗格（Clement Delangue）等AI领域标志性人物已相继发声表示质疑、反对，社交平台上以“DeClaude”为名的抵制行动声势逐渐壮大，图灵奖得主杨立昆（Yann LeCun）也直言“是时候放弃Claude了”。 实际上，英矽智能、Antinuous等公司均已明确宣布停用Claude。开发者群体也在GitHub上发起了MITNC（MIT + NO Claude）许可证，旨在将Anthropic及其关联主体排除在模型授权范围之外。 我们最新了解到",
       "translated": true,
       "url": "https://www.tmtpost.com/8253935.html",
       "sourceId": "tmtpost",
@@ -285,9 +382,9 @@
     {
       "id": "c3a501fb0ad8c67172",
       "titleOriginal": "造模型的人在劝大家睡大觉",
-      "summaryOriginal": "（本文作者为 表象之下，钛媒体经授权发布） 作者 | 表象之下，编辑 | 苏见微 技术省下的时间归谁支配，是每一轮效率提升之后人类都要重新思考的问题。 今年冬天流行起来的“大睡理论”，把这个问题用一句玩笑话提了出来，随后造模型的人、企业战略负责人和研究就业的学者陆续加入，讨论很快从养生话题转入工作、岗位与注意力的分配。 劝人睡大觉的人，正在造模型 起点是游戏科学创始人、《黑神话：悟空》制作人冯骥体验新模型后写下的一段话，他用“惨绝人寰”形容能力落差，给出六条被自己称作“暴论”的判断，广为流传的是关于时间那一句：AI 省下的时间，拿去休息、玩乐、发呆，甚至直接浪费掉。 网友提炼出“AI负责卷，人负责睡”， 仿照“大水理论”命名为“大睡理论”，“喝大水”“练薄肌”“睡大觉”合称极简健康三件套 ，“0元医美”也随之出现。 冯骥在那六条判断中认为，真正稀缺的是 前沿模型和算力 ，常规任务上谁用 SOTA 模型输出差异不大。由此建议不必仓促购课，使用技巧会很快过时，省下的时间不必再投回生产。机器可以持续生成、持续迭代，产出效率不再适合当作人与机器比较的尺度， 身体、注意力和可支配时间成了少数还能",
+      "summaryOriginal": "作者 | 表象之下，编辑 | 苏见微 技术省下的时间归谁支配，是每一轮效率提升之后人类都要重新思考的问题。 今年冬天流行起来的“大睡理论”，把这个问题用一句玩笑话提了出来，随后造模型的人、企业战略负责人和研究就业的学者陆续加入，讨论很快从养生话题转入工作、岗位与注意力的分配。 劝人睡大觉的人，正在造模型 起点是游戏科学创始人、《黑神话：悟空》制作人冯骥体验新模型后写下的一段话，他用“惨绝人寰”形容能力落差，给出六条被自己称作“暴论”的判断，广为流传的是关于时间那一句：AI 省下的时间，拿去休息、玩乐、发呆，甚至直接浪费掉。 网友提炼出“AI负责卷，人负责睡”， 仿照“大水理论”命名为“大睡理论”，“喝大水”“练薄肌”“睡大觉”合称极简健康三件套 ，“0元医美”也随之出现。 冯骥在那六条判断中认为，真正稀缺的是 前沿模型和算力 ，常规任务上谁用 SOTA 模型输出差异不大。由此建议不必仓促购课，使用技巧会很快过时，省下的时间不必再投回生产。机器可以持续生成、持续迭代，产出效率不再适合当作人与机器比较的尺度， 身体、注意力和可支配时间成了少数还能自己掌握的变量 。 中国睡眠研究会与华为运动",
       "titleZh": "造模型的人在劝大家睡大觉",
-      "summaryZh": "（本文作者为 表象之下，钛媒体经授权发布） 作者 | 表象之下，编辑 | 苏见微 技术省下的时间归谁支配，是每一轮效率提升之后人类都要重新思考的问题。 今年冬天流行起来的“大睡理论”，把这个问题用一句玩笑话提了出来，随后造模型的人、企业战略负责人和研究就业的学者陆续加入，讨论很快从养生话题转入工作、岗位与注意力的分配。 劝人睡大觉的人，正在造模型 起点是游戏科学创始人、《黑神话：悟空》制作人冯骥体验新模型后写下的一段话，他用“惨绝人寰”形容能力落差，给出六条被自己称作“暴论”的判断，广为流传的是关于时间那一句：AI 省下的时间，拿去休息、玩乐、发呆，甚至直接浪费掉。 网友提炼出“AI负责卷，人负责睡”， 仿照“大水理论”命名为“大睡理论”，“喝大水”“练薄肌”“睡大觉”合称极简健康三件套 ，“0元医美”也随之出现。 冯骥在那六条判断中认为，真正稀缺的是 前沿模型和算力 ，常规任务上谁用 SOTA 模型输出差异不大。由此建议不必仓促购课，使用技巧会很快过时，省下的时间不必再投回生产。机器可以持续生成、持续迭代，产出效率不再适合当作人与机器比较的尺度， 身体、注意力和可支配时间成了少数还能",
+      "summaryZh": "作者 | 表象之下，编辑 | 苏见微 技术省下的时间归谁支配，是每一轮效率提升之后人类都要重新思考的问题。 今年冬天流行起来的“大睡理论”，把这个问题用一句玩笑话提了出来，随后造模型的人、企业战略负责人和研究就业的学者陆续加入，讨论很快从养生话题转入工作、岗位与注意力的分配。 劝人睡大觉的人，正在造模型 起点是游戏科学创始人、《黑神话：悟空》制作人冯骥体验新模型后写下的一段话，他用“惨绝人寰”形容能力落差，给出六条被自己称作“暴论”的判断，广为流传的是关于时间那一句：AI 省下的时间，拿去休息、玩乐、发呆，甚至直接浪费掉。 网友提炼出“AI负责卷，人负责睡”， 仿照“大水理论”命名为“大睡理论”，“喝大水”“练薄肌”“睡大觉”合称极简健康三件套 ，“0元医美”也随之出现。 冯骥在那六条判断中认为，真正稀缺的是 前沿模型和算力 ，常规任务上谁用 SOTA 模型输出差异不大。由此建议不必仓促购课，使用技巧会很快过时，省下的时间不必再投回生产。机器可以持续生成、持续迭代，产出效率不再适合当作人与机器比较的尺度， 身体、注意力和可支配时间成了少数还能自己掌握的变量 。 中国睡眠研究会与华为运动",
       "translated": true,
       "url": "https://www.tmtpost.com/8250663.html",
       "sourceId": "tmtpost",
@@ -331,9 +428,9 @@
     {
       "id": "6d858d427f5133d3be",
       "titleOriginal": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
-      "summaryOriginal": "（本文作者为 TechHorizon，钛媒体经授权发布） 【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 黄仁勋回归后首次访谈尚未挽回市场信心 在12月22日更新的一档播客节目中，黄仁勋说自己100%回归了，并谈到英伟达的新商业模式，即面向区域云服务商，由英伟达提供计算机系统并在使用寿命期间保留所有权。他说，新的商业模式对外租用产品，降低了生态系统合作伙伴部署大型基础架构所需的资金门槛。黄仁勋说，公司会升级软件，使算力有更长的可变现时间。他预计对股东而言“结果会非常出色”。而英伟达希望能构建世界上最大的经常性收入业务之一。 李开复判断2027年将迎产业AI洗牌 12月22日，零一万物CEO李开复发布2027年七大AI预判。他认为2027年产业AI转型势在必行，将开启大规模企业淘汰赛，“未来只剩两种公司：通过转型成为AI原生的主流企业，以及从第一天就AI原生的新锐公司”。他提出“Loop经济学”，称“Token衡量的是智能消费，Loop衡量的才是经营价值”。 联想高管：AI不是裁员的借口，“睡大觉”也睡不了 12月24日，联想集团副总裁",
+      "summaryOriginal": "【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 黄仁勋回归后首次访谈尚未挽回市场信心 在12月22日更新的一档播客节目中，黄仁勋说自己100%回归了，并谈到英伟达的新商业模式，即面向区域云服务商，由英伟达提供计算机系统并在使用寿命期间保留所有权。他说，新的商业模式对外租用产品，降低了生态系统合作伙伴部署大型基础架构所需的资金门槛。黄仁勋说，公司会升级软件，使算力有更长的可变现时间。他预计对股东而言“结果会非常出色”。而英伟达希望能构建世界上最大的经常性收入业务之一。 李开复判断2027年将迎产业AI洗牌 12月22日，零一万物CEO李开复发布2027年七大AI预判。他认为2027年产业AI转型势在必行，将开启大规模企业淘汰赛，“未来只剩两种公司：通过转型成为AI原生的主流企业，以及从第一天就AI原生的新锐公司”。他提出“Loop经济学”，称“Token衡量的是智能消费，Loop衡量的才是经营价值”。 联想高管：AI不是裁员的借口，“睡大觉”也睡不了 12月24日，联想集团副总裁、联想中国首席战略官阿不力克木回应“大睡理论”称“肯定睡不",
       "titleZh": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
-      "summaryZh": "（本文作者为 TechHorizon，钛媒体经授权发布） 【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 黄仁勋回归后首次访谈尚未挽回市场信心 在12月22日更新的一档播客节目中，黄仁勋说自己100%回归了，并谈到英伟达的新商业模式，即面向区域云服务商，由英伟达提供计算机系统并在使用寿命期间保留所有权。他说，新的商业模式对外租用产品，降低了生态系统合作伙伴部署大型基础架构所需的资金门槛。黄仁勋说，公司会升级软件，使算力有更长的可变现时间。他预计对股东而言“结果会非常出色”。而英伟达希望能构建世界上最大的经常性收入业务之一。 李开复判断2027年将迎产业AI洗牌 12月22日，零一万物CEO李开复发布2027年七大AI预判。他认为2027年产业AI转型势在必行，将开启大规模企业淘汰赛，“未来只剩两种公司：通过转型成为AI原生的主流企业，以及从第一天就AI原生的新锐公司”。他提出“Loop经济学”，称“Token衡量的是智能消费，Loop衡量的才是经营价值”。 联想高管：AI不是裁员的借口，“睡大觉”也睡不了 12月24日，联想集团副总裁",
+      "summaryZh": "【数智周报将整合本周最重要的企业级服务、云计算、大数据领域的前沿趋势、重磅政策及行研报告。】 观点 黄仁勋回归后首次访谈尚未挽回市场信心 在12月22日更新的一档播客节目中，黄仁勋说自己100%回归了，并谈到英伟达的新商业模式，即面向区域云服务商，由英伟达提供计算机系统并在使用寿命期间保留所有权。他说，新的商业模式对外租用产品，降低了生态系统合作伙伴部署大型基础架构所需的资金门槛。黄仁勋说，公司会升级软件，使算力有更长的可变现时间。他预计对股东而言“结果会非常出色”。而英伟达希望能构建世界上最大的经常性收入业务之一。 李开复判断2027年将迎产业AI洗牌 12月22日，零一万物CEO李开复发布2027年七大AI预判。他认为2027年产业AI转型势在必行，将开启大规模企业淘汰赛，“未来只剩两种公司：通过转型成为AI原生的主流企业，以及从第一天就AI原生的新锐公司”。他提出“Loop经济学”，称“Token衡量的是智能消费，Loop衡量的才是经营价值”。 联想高管：AI不是裁员的借口，“睡大觉”也睡不了 12月24日，联想集团副总裁、联想中国首席战略官阿不力克木回应“大睡理论”称“肯定睡不",
       "translated": true,
       "url": "https://www.tmtpost.com/8253848.html",
       "sourceId": "tmtpost",
@@ -376,9 +473,9 @@
     {
       "id": "6d8be7f826b36b699d",
       "titleOriginal": "Edge AI Daily 早报（12月26日）",
-      "summaryOriginal": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 作者 | Edge AI Daily 硅谷前沿： 一、英伟达不只卖芯片，还要定义物理AI 1.战略定位（观点）：2026年12月22日《No Priors》播客中，英伟达CEO黄仁勋称公司将成为“前沿AI模型企业”，布局覆盖语言、物理AI、人形机器人、自动驾驶与生物学五条路线；但该组合早在2026年3月官方发布中已成型，此次变化更多是领导人对战略角色的重新强调，而非五条产品线全新诞生。 2.开放模型逻辑（观点+推演）：英伟达不追求最强通用语言模型，而是让基础模型接近前沿后由合作伙伴（如Mistral、Perplexity、Cognition）通过微调与强化学习做后训练；以开放模型降低开发门槛，借训练、仿真、推理形成连续工作流拉动算力需求，从“卖铲子”转向“设计矿山”，但获益目前仍是商业逻辑推演，未披露各路线收入。 3.合规与竞争（并列陈述）：黄仁勋提出设立向董事会直接汇报的首席合规官、聘用情报界背景人员识别终端用途风险，并对存疑交易探索“保留技术所有权、以出租替代出售”的长期管理模式；同时物理AI前沿非一家独占，Google",
+      "summaryOriginal": "作者 | Edge AI Daily 硅谷前沿： 一、英伟达不只卖芯片，还要定义物理AI 1.战略定位（观点）：2026年12月22日《No Priors》播客中，英伟达CEO黄仁勋称公司将成为“前沿AI模型企业”，布局覆盖语言、物理AI、人形机器人、自动驾驶与生物学五条路线；但该组合早在2026年3月官方发布中已成型，此次变化更多是领导人对战略角色的重新强调，而非五条产品线全新诞生。 2.开放模型逻辑（观点+推演）：英伟达不追求最强通用语言模型，而是让基础模型接近前沿后由合作伙伴（如Mistral、Perplexity、Cognition）通过微调与强化学习做后训练；以开放模型降低开发门槛，借训练、仿真、推理形成连续工作流拉动算力需求，从“卖铲子”转向“设计矿山”，但获益目前仍是商业逻辑推演，未披露各路线收入。 3.合规与竞争（并列陈述）：黄仁勋提出设立向董事会直接汇报的首席合规官、聘用情报界背景人员识别终端用途风险，并对存疑交易探索“保留技术所有权、以出租替代出售”的长期管理模式；同时物理AI前沿非一家独占，Google DeepMind于2025年9月推出的Gemini Robo",
       "titleZh": "Edge AI Daily 早报（12月26日）",
-      "summaryZh": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 作者 | Edge AI Daily 硅谷前沿： 一、英伟达不只卖芯片，还要定义物理AI 1.战略定位（观点）：2026年12月22日《No Priors》播客中，英伟达CEO黄仁勋称公司将成为“前沿AI模型企业”，布局覆盖语言、物理AI、人形机器人、自动驾驶与生物学五条路线；但该组合早在2026年3月官方发布中已成型，此次变化更多是领导人对战略角色的重新强调，而非五条产品线全新诞生。 2.开放模型逻辑（观点+推演）：英伟达不追求最强通用语言模型，而是让基础模型接近前沿后由合作伙伴（如Mistral、Perplexity、Cognition）通过微调与强化学习做后训练；以开放模型降低开发门槛，借训练、仿真、推理形成连续工作流拉动算力需求，从“卖铲子”转向“设计矿山”，但获益目前仍是商业逻辑推演，未披露各路线收入。 3.合规与竞争（并列陈述）：黄仁勋提出设立向董事会直接汇报的首席合规官、聘用情报界背景人员识别终端用途风险，并对存疑交易探索“保留技术所有权、以出租替代出售”的长期管理模式；同时物理AI前沿非一家独占，Google",
+      "summaryZh": "作者 | Edge AI Daily 硅谷前沿： 一、英伟达不只卖芯片，还要定义物理AI 1.战略定位（观点）：2026年12月22日《No Priors》播客中，英伟达CEO黄仁勋称公司将成为“前沿AI模型企业”，布局覆盖语言、物理AI、人形机器人、自动驾驶与生物学五条路线；但该组合早在2026年3月官方发布中已成型，此次变化更多是领导人对战略角色的重新强调，而非五条产品线全新诞生。 2.开放模型逻辑（观点+推演）：英伟达不追求最强通用语言模型，而是让基础模型接近前沿后由合作伙伴（如Mistral、Perplexity、Cognition）通过微调与强化学习做后训练；以开放模型降低开发门槛，借训练、仿真、推理形成连续工作流拉动算力需求，从“卖铲子”转向“设计矿山”，但获益目前仍是商业逻辑推演，未披露各路线收入。 3.合规与竞争（并列陈述）：黄仁勋提出设立向董事会直接汇报的首席合规官、聘用情报界背景人员识别终端用途风险，并对存疑交易探索“保留技术所有权、以出租替代出售”的长期管理模式；同时物理AI前沿非一家独占，Google DeepMind于2025年9月推出的Gemini Robo",
       "translated": true,
       "url": "https://www.tmtpost.com/8253813.html",
       "sourceId": "tmtpost",
@@ -623,9 +720,9 @@
     {
       "id": "d6f1688d6f675db723",
       "titleOriginal": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
-      "summaryOriginal": "（本文作者为 Chelsea_Sun，钛媒体经授权发布） TMTPOST -- Artificial intelligence is not simply a technology that engineers program into existence, but something closer to a child that must be trained, taught and guided as it develops, said prominent venture capitalist Steve Jurvetson said at a recent AI summit at Stanford Unversity. “AI development is more akin to parenting than programming,” Jurvetson said in a conversation with NextFin.AI founder and TMTPost Group Chair Jany Zhao and former New York Times repo",
+      "summaryOriginal": "TMTPOST -- Artificial intelligence is not simply a technology that engineers program into existence, but something closer to a child that must be trained, taught and guided as it develops, said prominent venture capitalist Steve Jurvetson said at a recent AI summit at Stanford Unversity. “AI development is more akin to parenting than programming,” Jurvetson said in a conversation with NextFin.AI founder and TMTPost Group Chair Jany Zhao and former New York Times reporter Kevin Roose. Rather than",
       "titleZh": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
-      "summaryZh": "（本文作者为 Chelsea_Sun，钛媒体经授权发布） TMTPOST -- Artificial intelligence is not simply a technology that engineers program into existence, but something closer to a child that must be trained, taught and guided as it develops, said prominent venture capitalist Steve Jurvetson said at a recent AI summit at Stanford Unversity. “AI development is more akin to parenting than programming,” Jurvetson said in a conversation with NextFin.AI founder and TMTPost Group Chair Jany Zhao and former New York Times repo",
+      "summaryZh": "TMTPOST -- Artificial intelligence is not simply a technology that engineers program into existence, but something closer to a child that must be trained, taught and guided as it develops, said prominent venture capitalist Steve Jurvetson said at a recent AI summit at Stanford Unversity. “AI development is more akin to parenting than programming,” Jurvetson said in a conversation with NextFin.AI founder and TMTPost Group Chair Jany Zhao and former New York Times reporter Kevin Roose. Rather than",
       "translated": true,
       "url": "https://www.tmtpost.com/8253796.html",
       "sourceId": "tmtpost",
@@ -636,9 +733,9 @@
       "publishedAt": "2026-12-25T16:13:05.000Z",
       "author": "Chelsea_Sun",
       "tags": [
-        "launch"
+        "news"
       ],
-      "category": "launch",
+      "category": "news",
       "readingMinutes": 2
     },
     {
@@ -1358,6 +1455,28 @@
         "news"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "53c54162f59165cf4b",
+      "titleOriginal": "datasette-sparklines 0.1",
+      "summaryOriginal": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+      "titleZh": "datasette-sparklines 0.1",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-25T08:57:27.000Z",
+      "author": "",
+      "tags": [
+        "launch",
+        "Video"
+      ],
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -11305,114 +11424,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "73dd2a7b8870ab5889",
-      "titleOriginal": "Market beyond your means",
-      "summaryOriginal": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "titleZh": "超出您承受能力的营销",
-      "summaryZh": "使用 ChatGPT for Marketing，通过全新的营销插件，将客户调研转化为营销活动简介、符合品牌调性的电子邮件、广告和视频。",
-      "translated": true,
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "author": "",
-      "tags": [
-        "research",
-        "Product"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "82e2ef08ecd121b590",
-      "titleOriginal": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "summaryOriginal": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "titleZh": "一家小型财富管理公司如何让ChatGPT、Codex和Dots发挥作用",
-      "summaryZh": "Abundance Wealth Counselors 利用人工智能来自动化文书工作、构建定制工具，并在问题演变为难题之前将其发现。",
-      "translated": true,
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "author": "",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d0c14dbf5a76a8492e",
-      "titleOriginal": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "summaryOriginal": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "titleZh": "Qodo的审核代码速度提升1.5倍，代币使用量减少50%",
-      "summaryZh": "与 GPT-5.5 相比，GPT-5.6 加快了审核速度并减少了代币使用量，而 GPT-6 将用户采取行动的漏洞发现比例提高了 20%。",
-      "translated": true,
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "author": "",
-      "tags": [
-        "launch",
-        "Startup",
-        "Coding"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d89c0cd582d77935a1",
-      "titleOriginal": "From better models to faster inference with Etched",
-      "summaryOriginal": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "titleZh": "从更好的模型到更快的推理，尽在 Etched",
-      "summaryZh": "OpenAI 模型在 Etched 芯片上加速了推理。在 28 小时内，他们构建并优化了一个 Kimi-K3 内核，达到了其预计性能上限的 97%。",
-      "translated": true,
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "author": "",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "be97b2321d524fe69b",
-      "titleOriginal": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
-      "summaryOriginal": "",
-      "titleZh": "谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/ID6JaD188Bir1ildILN4",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-17T23:39:47.000Z",
-      "author": "李冬梅",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11422,7 +11433,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 17
+      "count": 13
     },
     {
       "id": "deepmind",
@@ -11470,7 +11481,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 74
+      "count": 76
     },
     {
       "id": "marktechpost",
@@ -11478,7 +11489,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 14
+      "count": 15
     },
     {
       "id": "simonwillison",
@@ -11486,7 +11497,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 25
+      "count": 26
     },
     {
       "id": "oneusefulthing",
@@ -11526,7 +11537,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 139
+      "count": 140
     },
     {
       "id": "infoq",
@@ -11534,13 +11545,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 77
+      "count": 76
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 64,
-    "translated": 214,
+    "guides": 65,
+    "translated": 210,
     "sources": 15
   }
 }
