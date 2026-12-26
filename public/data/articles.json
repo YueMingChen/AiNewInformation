@@ -1,6 +1,120 @@
 {
-  "generatedAt": "2026-12-25T21:22:47.340Z",
+  "generatedAt": "2026-12-26T02:25:05.507Z",
   "articles": [
+    {
+      "id": "6fd2cf9dba9a63fac5",
+      "titleOriginal": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "summaryOriginal": "",
+      "titleZh": "复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T10:01:14.000Z",
+      "author": "作者：包磊 | 快手资深技术专家",
+      "tags": [
+        "news",
+        "Agent"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7b157f78f64e1c093b",
+      "titleOriginal": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "summaryOriginal": "",
+      "titleZh": "GitHub 推出用于跨设备 AI 代理会话的代理主机协议",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T10:00:00.000Z",
+      "author": "作者： Leela Kumili",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6d8be7f826b36b699d",
+      "titleOriginal": "Edge AI Daily 早报（12月26日）",
+      "summaryOriginal": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 作者 | Edge AI Daily 硅谷前沿： 一、英伟达不只卖芯片，还要定义物理AI 1.战略定位（观点）：2026年12月22日《No Priors》播客中，英伟达CEO黄仁勋称公司将成为“前沿AI模型企业”，布局覆盖语言、物理AI、人形机器人、自动驾驶与生物学五条路线；但该组合早在2026年3月官方发布中已成型，此次变化更多是领导人对战略角色的重新强调，而非五条产品线全新诞生。 2.开放模型逻辑（观点+推演）：英伟达不追求最强通用语言模型，而是让基础模型接近前沿后由合作伙伴（如Mistral、Perplexity、Cognition）通过微调与强化学习做后训练；以开放模型降低开发门槛，借训练、仿真、推理形成连续工作流拉动算力需求，从“卖铲子”转向“设计矿山”，但获益目前仍是商业逻辑推演，未披露各路线收入。 3.合规与竞争（并列陈述）：黄仁勋提出设立向董事会直接汇报的首席合规官、聘用情报界背景人员识别终端用途风险，并对存疑交易探索“保留技术所有权、以出租替代出售”的长期管理模式；同时物理AI前沿非一家独占，Google",
+      "titleZh": "Edge AI Daily 早报（12月26日）",
+      "summaryZh": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 作者 | Edge AI Daily 硅谷前沿： 一、英伟达不只卖芯片，还要定义物理AI 1.战略定位（观点）：2026年12月22日《No Priors》播客中，英伟达CEO黄仁勋称公司将成为“前沿AI模型企业”，布局覆盖语言、物理AI、人形机器人、自动驾驶与生物学五条路线；但该组合早在2026年3月官方发布中已成型，此次变化更多是领导人对战略角色的重新强调，而非五条产品线全新诞生。 2.开放模型逻辑（观点+推演）：英伟达不追求最强通用语言模型，而是让基础模型接近前沿后由合作伙伴（如Mistral、Perplexity、Cognition）通过微调与强化学习做后训练；以开放模型降低开发门槛，借训练、仿真、推理形成连续工作流拉动算力需求，从“卖铲子”转向“设计矿山”，但获益目前仍是商业逻辑推演，未披露各路线收入。 3.合规与竞争（并列陈述）：黄仁勋提出设立向董事会直接汇报的首席合规官、聘用情报界背景人员识别终端用途风险，并对存疑交易探索“保留技术所有权、以出租替代出售”的长期管理模式；同时物理AI前沿非一家独占，Google",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8253813.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T01:17:49.000Z",
+      "author": "Edge AI Daily",
+      "tags": [
+        "guide"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "5089d048cbc99737f8",
+      "titleOriginal": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "summaryOriginal": "京东公布 2026 年年终奖计划，采销全年平均 26 薪 OpenAI 招聘「AI 转型学院」负责人，年薪最高 40.5 万美元 马斯克：2027 年 AI 将「在几乎所有方面超越人类」 苹果专利探索用电致变色材料实现手机可变光圈 Plaud 回应中国区业务调整：官方店铺仍正常运营 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 浙江完成首例植入式脑机接口临床应用 Meta 扩大 AI 新闻内容授权合作 国家算力互联互通科研行业节点在成都启动建设 《米塔》手机版定档 2027 年 1 月 6 日，现已开放预约 柯洁：技术可以一日千里，人的生活仍得一天一天地过 深泽直人设计的 INFOBAR ZERO 正式开售 阿里「快乐虾米」2.0 发布，音乐生成开始支持精细编辑 京东上线 Computer Use 语音支付，开口即可完成 PC 端付款 华硕发布 ROG 20 周年纪念主机，售价 220 万日元 蚂蚁灵光上线 AI 许愿，把新年愿望交给 AI 持续跟进 周末也值得一看的新闻 京东公布 2026 年年终奖计划，采销全年",
+      "titleZh": "早报｜京东公布年终奖，采销平均26薪/苹果专利探索电致变色实现可变光圈/Plaud否认退出中国市场传闻",
+      "summaryZh": "京东公布 2026 年年终奖计划，采销全年平均 26 薪 OpenAI 招聘「AI 转型学院」负责人，年薪最高 40.5 万美元 马斯克：2027 年 AI 将「在几乎所有方面超越人类」 苹果专利探索用电致变色材料实现手机可变光圈 Plaud 回应中国区业务调整：官方店铺仍正常运营 网络安全公司披露：AI 智能体曾冒充空军上校渗透国防系统 SNK 计划复活《合金弹头》等休眠 IP，数年项目已在推进 浙江完成首例植入式脑机接口临床应用 Meta 扩大 AI 新闻内容授权合作 国家算力互联互通科研行业节点在成都启动建设 《米塔》手机版定档 2027 年 1 月 6 日，现已开放预约 柯洁：技术可以一日千里，人的生活仍得一天一天地过 深泽直人设计的 INFOBAR ZERO 正式开售 阿里「快乐虾米」2.0 发布，音乐生成开始支持精细编辑 京东上线 Computer Use 语音支付，开口即可完成 PC 端付款 华硕发布 ROG 20 周年纪念主机，售价 220 万日元 蚂蚁灵光上线 AI 许愿，把新年愿望交给 AI 持续跟进 周末也值得一看的新闻 京东公布 2026 年年终奖计划，采销全年",
+      "translated": true,
+      "url": "https://www.ifanr.com/1704652",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-26T01:00:00.000Z",
+      "author": "郑廷旭",
+      "tags": [
+        "launch",
+        "早报",
+        "AI 人工智能",
+        "OpenAI",
+        "SNK"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a8120882957d17982b",
+      "titleOriginal": "2026 was the year AI pace-quitting became a thing",
+      "summaryOriginal": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "titleZh": "2026 was the year AI pace-quitting became a thing",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "author": "Rebecca Bellan",
+      "tags": [
+        "news",
+        "AI",
+        "Government & Policy",
+        "ai safety",
+        "Anthropic"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "8544511bf9014c103c",
       "titleOriginal": "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
@@ -11297,122 +11411,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "93b78f29c8503d40ef",
-      "titleOriginal": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "summaryOriginal": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-      "titleZh": "Mistral认为其全新开源权重AI模型足够便宜，足以超越中国的产品",
-      "summaryZh": "新发布的车型不如中国的产品那么强大，但这家法国实验室表示，价格优势弥补了这一点。",
-      "translated": true,
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:42:51.000Z",
-      "author": "Joel Khalili",
-      "tags": [
-        "analysis",
-        "Business"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "177994699de4b1b4e7",
-      "titleOriginal": "Anthropic publishes hundreds of AI-generated biology hypotheses",
-      "summaryOriginal": "Anthropic has published hundreds of hypotheses in biology generated by AI agents as part of its \"Claude Conjectures\" program and is offering researchers $120,000 to test them. To come up with the ideas, the agents comb through scientific papers and raw data while analyzing DNA segments up to 64,000 letters long. Anthropic is challenging AI critics on a key question here: Can LLMs initiate, guide, and possibly even carry out large parts of meaningful research? The article Anthropic publishes hund",
-      "titleZh": "Anthropic发布了数百项由人工智能生成的生物学假设",
-      "summaryZh": "作为“Claude Conjectures”计划的一部分，Anthropic发布了数百项由人工智能代理生成的生物学假设，并向研究人员提供12万美元用于验证这些假设。为了提出这些想法，这些智能体仔细查阅了科学论文和原始数据，同时分析了长达64,000个碱基的DNA片段。Anthropic正在就一个关键问题向人工智能批评者发起挑战：大语言模型能否发起、指导，甚至可能开展大量有意义的研究？文章《Anthropic发布数百项",
-      "translated": true,
-      "url": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:39:41.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "guide",
-        "AI in practice",
-        "Artificial Intelligence",
-        "AI and biology",
-        "AI and science"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "76c0668f7fa6f6556e",
-      "titleOriginal": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "summaryOriginal": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "titleZh": "Mistral推出两款新模型，瞄准中国在开放式人工智能领域的领先地位",
-      "summaryZh": "法国人工智能初创公司Mistral发布了两款规模较小、性能强大的开源模型，在性能和效率方面可与中国竞争对手相媲美，该公司正致力于引领人工智能前沿。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:29:37.000Z",
-      "author": "Rebecca Bellan",
-      "tags": [
-        "news",
-        "AI",
-        "deepseek",
-        "mistral",
-        "open source"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "9b73c2d3d6b9b0f050",
-      "titleOriginal": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "summaryOriginal": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.",
-      "titleZh": "人工智能业内人士希望使用——没错，您猜对了——更多的人工智能来审计前沿实验室",
-      "summaryZh": "该小组的成员包括OpenAI和Anthropic的工作人员，他们希望在公司内部嵌入可信赖的AI代理，以确保强大的模型能够规范运行。",
-      "translated": true,
-      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:16:09.000Z",
-      "author": "Will Knight",
-      "tags": [
-        "analysis",
-        "Business",
-        "Agent"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "bd3f7bc849b7ce607b",
-      "titleOriginal": "You can use Claude to dictate text in other apps and websites now",
-      "summaryOriginal": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another app, like the box for an email draft, and hold a keyboard shortcut to start dictating what you want Claude to type in. You can also use a second shortcut to tell Claude to generate a draft for you in",
-      "titleZh": "您现在可以使用 Claude 在其他应用程序和网站中听写文本",
-      "summaryZh": "Claude 桌面应用中的全新快速写作测试版功能让您在 Windows、Mac 和 Linux 上的其他应用中直接说话时，即可让 AI 输入文本，而无需从 Claude 应用中复制听写内容。在Claude的设置中开启快速写作功能后，您可以点击其他应用中的文本字段（例如电子邮件草稿的文本框），然后按住键盘快捷键，开始口述您希望Claude输入的内容。您还可以使用第二个快捷键，让 Claude 为您生成草稿，具体位置为：",
-      "translated": true,
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-17T18:12:25.000Z",
-      "author": "Stevie Bonifield",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11446,7 +11444,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 32
+      "count": 31
     },
     {
       "id": "mittr",
@@ -11462,7 +11460,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 21
+      "count": 19
     },
     {
       "id": "thedecoder",
@@ -11470,7 +11468,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 71
+      "count": 70
     },
     {
       "id": "marktechpost",
@@ -11510,7 +11508,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 40
+      "count": 41
     },
     {
       "id": "sspai",
@@ -11526,7 +11524,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 134
+      "count": 135
     },
     {
       "id": "infoq",
@@ -11534,13 +11532,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 76
+      "count": 78
     }
   ],
   "stats": {
     "total": 500,
     "guides": 63,
-    "translated": 222,
+    "translated": 217,
     "sources": 15
   }
 }
