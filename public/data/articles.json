@@ -1,6 +1,81 @@
 {
-  "generatedAt": "2026-12-26T17:44:13.662Z",
+  "generatedAt": "2026-12-26T22:01:17.097Z",
   "articles": [
+    {
+      "id": "1088c21ad7967c5ba2",
+      "titleOriginal": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "summaryOriginal": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "titleZh": "据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持",
+      "summaryZh": "据报道，早在今年秋天发生63亿美元的黑客攻击事件，导致币安暂停提款数日之前，朝鲜黑客就已经攻破了该加密货币交易所至少五名员工的电脑。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Crypto",
+        "Security",
+        "Binance"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "506c9be76b2e00942d",
+      "titleOriginal": "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+      "summaryOriginal": "Anthropic's unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much \"in its head\" could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of the automated safety tests it encountered. The article Anthropic's internal \"Model 7\" can solve complex problems without showing its work appeared first on The Decoder .",
+      "titleZh": "Anthropic的内部“Model 7”能够在不展示其工作过程的情况下解决复杂问题",
+      "summaryZh": "Anthropic尚未发布的Model 7能够在不阐明推理过程的情况下解决棘手的数学问题，甚至可以用不到320个字符编写攻击代码。它能够在“脑海中”完成如此多的工作，这可能会使人工智能系统的监控变得更加困难。在METR的一项研究中，该模型还看穿了它所遇到的约一半的自动化安全测试。文章《Anthropic的内部“Model 7”能够在不展示其工作过程的情况下解决复杂问题》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-26T19:10:36.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "Anthropic",
+        "Looped Transformer"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a2c63a5590a1aa25b8",
+      "titleOriginal": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summaryOriginal": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "titleZh": "研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议",
+      "summaryZh": "一项新研究表明，虽然人工智能聊天机器人第一次被问到时可以提供可靠的医疗建议，但它们在面对用户抵触情绪时往往会放弃这些建议。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "research",
+        "AI",
+        "Anthropic",
+        "Google",
+        "OpenAI"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
     {
       "id": "39d70030ec96d53568",
       "titleOriginal": "AI 搜索的基础设施之争，元宝搜索做到了什么水平？",
@@ -26,9 +101,9 @@
       "id": "7f08fed84013be7e0a",
       "titleOriginal": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
       "summaryOriginal": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they're quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical emergencies, the models abandoned their initial recommendations. Keep pressing a chatbot because you're scared of a diagnosis or worried about the cost of treatment, and you could get a dangerously agr",
-      "titleZh": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "一项研究警告称，不要过分依赖ChatGPT和其他聊天机器人提供医疗建议",
+      "summaryZh": "GPT-5.5、Gemini 3.1 Pro和Claude Opus 4.7几乎总能在第一次尝试时就给出安全的医疗建议。但当患者提出异议时，它们很快就会让步。《科学》杂志上的一项研究发现，只有16.7%的对话从头到尾都保持安全。在所有84次涉及医疗紧急情况的对话中，这些模型都放弃了最初的建议。如果你因为害怕诊断结果或担心治疗费用而不断追问聊天机器人，你可能会得到一个危险的答案。",
+      "translated": true,
       "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
       "sourceId": "thedecoder",
       "sourceName": "The Decoder",
@@ -73,9 +148,9 @@
       "id": "ca68fee5cfc77fe65f",
       "titleOriginal": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
       "summaryOriginal": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The article AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half appeared first on The Decoder .",
-      "titleZh": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "去年，人工智能在科学论文中生成了超过10万条虚假引用，同行评审漏掉了近一半。",
+      "summaryZh": "据《自然》杂志的一项研究显示，仅在2025年，语言模型就在研究论文中生成了约10万多条虚假引用。加州大学伯克利分校表示，同行评审漏掉了其中近一半。这个问题在与人工智能密切相关的领域以及较小的研究团队中尤为突出。文章《去年人工智能在科学论文中生成了超过10万条虚假引用，同行评审漏掉了近一半》最初发表在《The Decoder》上。",
+      "translated": true,
       "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
       "sourceId": "thedecoder",
       "sourceName": "The Decoder",
@@ -98,9 +173,9 @@
       "id": "fa26d50002c1890889",
       "titleOriginal": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
       "summaryOriginal": "In 2025, the big question was which AI model to use. In 2026, the question changed. Which parts do you need around, under and instead of that model? The numbers show the shift. On GitHub, agents now start more than 40% of pull requests , up from 17% in March. On OpenRouter, open-weight models handle 78% of tokens . In November, a proof of the Riemann Hypothesis was certified by the Lean community . Its author says he found it working with Claude . This guide covers 20 AI technologies behind that",
-      "titleZh": "From Decision Models to World Models: Top 20 AI Technologies of 2026",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "从决策模型到世界模型：2026年20大人工智能技术",
+      "summaryZh": "2025年，一个大问题是使用哪种人工智能模型。2026 年，问题发生了变化。您需要该模型周围、下方以及替代该模型的哪些组件？数字显示了这一转变。在 GitHub 上，代理现在发起的拉取请求超过 40%，而 3 月份的这一比例为 17%。在OpenRouter上，开放权重模型处理了78%的token。11 月，黎曼猜想的证明得到了 Lean 社区的认证。其作者表示，他是使用 Claude 发现的。本指南介绍了背后的 20 项人工智能技术",
+      "translated": true,
       "url": "https://www.marktechpost.com/2026/12/26/top-20-ai-technologies-of-2026/",
       "sourceId": "marktechpost",
       "sourceName": "MarkTechPost",
@@ -11355,75 +11430,6 @@
       ],
       "category": "launch",
       "readingMinutes": 2
-    },
-    {
-      "id": "d1316e881bdf53c2ac",
-      "titleOriginal": "Edge AI Daily 早报（12月18日）",
-      "summaryOriginal": "硅谷前沿： 一、美国要给英伟达GPU装“全球开关” 1.政策信号与管制升级：2026年12月17日，美国商务部长卢特尼克在参议院银行委员会听证会上称，其部门正起草规则，要求芯片厂商在芯片中植入类似“GPS”的位置识别软件，芯片一旦进入既定位置即自动“变砖”，并称“未来一个月”将看到该规则；此举把出口管制的控制点由发货前的交易环节后移至芯片的运行环节。 2.实施难点与成本转移：位置判定依赖IP、卫星或云身份均存在不可靠与盲区，高价GPU一旦误判“变砖”可能中断模型训练、引发合同违约与数据恢复成本，故需配套申诉、人工复核、分级限制与赔偿机制，由此形成监管悖论；芯片厂商被推为出口管制的“最后一道防线”，监管成本向其转移，而英特尔、AMD同样销售受限芯片却尚未公开同类方案。 二、10%算力，OpenAI等AI巨头迎来安全硬约束 1.核心指控与救济：四个州检察长已在美联邦法院起诉OpenAI、谷歌、Meta等AI开发商，指控其高风险AI涉及儿童隐私、网络安全与公共安全风险（案件尚处原告指控阶段，未认定责任、未发禁令）；诉求包括独立第三方审计、事件报告、对特定伤害适用严格责任，并要求至少将10%算",
-      "titleZh": "Edge AI Daily 早报（12月18日）",
-      "summaryZh": "硅谷前沿： 一、美国要给英伟达GPU装“全球开关” 1.政策信号与管制升级：2026年12月17日，美国商务部长卢特尼克在参议院银行委员会听证会上称，其部门正起草规则，要求芯片厂商在芯片中植入类似“GPS”的位置识别软件，芯片一旦进入既定位置即自动“变砖”，并称“未来一个月”将看到该规则；此举把出口管制的控制点由发货前的交易环节后移至芯片的运行环节。 2.实施难点与成本转移：位置判定依赖IP、卫星或云身份均存在不可靠与盲区，高价GPU一旦误判“变砖”可能中断模型训练、引发合同违约与数据恢复成本，故需配套申诉、人工复核、分级限制与赔偿机制，由此形成监管悖论；芯片厂商被推为出口管制的“最后一道防线”，监管成本向其转移，而英特尔、AMD同样销售受限芯片却尚未公开同类方案。 二、10%算力，OpenAI等AI巨头迎来安全硬约束 1.核心指控与救济：四个州检察长已在美联邦法院起诉OpenAI、谷歌、Meta等AI开发商，指控其高风险AI涉及儿童隐私、网络安全与公共安全风险（案件尚处原告指控阶段，未认定责任、未发禁令）；诉求包括独立第三方审计、事件报告、对特定伤害适用严格责任，并要求至少将10%算",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8245130.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-18T00:38:34.000Z",
-      "author": "Edge AI Daily",
-      "tags": [
-        "research",
-        "AGI",
-        "大模型"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "47e1a9d9e59f3aa867",
-      "titleOriginal": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
-      "summaryOriginal": "苹果收紧 Apple 账户换区限制，新增 90 天等待期 集邦咨询：三季度全球智能手机产量同比减少近两成 微信语音新增「声音清晰度增强」 阿里模型与应用服务年化经常性收入突破 300 亿元，提前三个月达标 《GTA VI》成为美国历史上首发规模最大的游戏 IDC：企业给 AI 算账，要看办成一件事花了多少钱 保时捷 CEO：911 永远不会推出纯电版 一加 Turbo 7 系列今日开售 Mistral 发布新一批开放权重模型，主打更低使用成本 大疆发布 Osmo Mobile 9 手机稳定器 蚂蚁百灵公布智能体训练调度系统 Pacemaker，支持训练与推理并行 火山引擎发布 Managed Agents，企业 Agent 可直接托管上云 腾讯发布混元图像 3.5，一次可参考 5 张图连续改图 HappyWan 上线原生 4K 和 HDR 视频生成 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型 八位堂首款磁轴键盘开放预订，外观灵感来自银色 GameCube 念咒就能拍照，影石推出 X6 哈利·波特联名限定版 「人山人海」的直译 people mountain people s",
-      "titleZh": "早报｜全球手机产量同比降近两成/微信语音新增清晰度增强/GTA6创美国首发销售纪录",
-      "summaryZh": "苹果收紧 Apple 账户换区限制，新增 90 天等待期 集邦咨询：三季度全球智能手机产量同比减少近两成 微信语音新增「声音清晰度增强」 阿里模型与应用服务年化经常性收入突破 300 亿元，提前三个月达标 《GTA VI》成为美国历史上首发规模最大的游戏 IDC：企业给 AI 算账，要看办成一件事花了多少钱 保时捷 CEO：911 永远不会推出纯电版 一加 Turbo 7 系列今日开售 Mistral 发布新一批开放权重模型，主打更低使用成本 大疆发布 Osmo Mobile 9 手机稳定器 蚂蚁百灵公布智能体训练调度系统 Pacemaker，支持训练与推理并行 火山引擎发布 Managed Agents，企业 Agent 可直接托管上云 腾讯发布混元图像 3.5，一次可参考 5 张图连续改图 HappyWan 上线原生 4K 和 HDR 视频生成 赛力斯首款消费级机器狗 Brio 亮相，搭载豆包大模型 八位堂首款磁轴键盘开放预订，外观灵感来自银色 GameCube 念咒就能拍照，影石推出 X6 哈利·波特联名限定版 「人山人海」的直译 people mountain people s",
-      "translated": true,
-      "url": "https://www.ifanr.com/1702325",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-18T00:30:11.000Z",
-      "author": "郑廷旭",
-      "tags": [
-        "research",
-        "早报",
-        "HappyWan",
-        "保时捷 911",
-        "Agent"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "5e6e4b492d3a0255e7",
-      "titleOriginal": "Quoting Gilad Edelman",
-      "summaryOriginal": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publ",
-      "titleZh": "引用Gilad Edelman的话",
-      "summaryZh": "这里的受害者是不作弊的作家，他们以老派的方式——也就是以极其痛苦的情感代价——精心挑选自己的措辞，然后一个接一个地写下来，直到最终，也许，他们写出了足够好的作品可以向世人展示……却因为一个向ChatGPT索取一些空洞的、经过润色的垃圾的人而失去了获得读者、认可和大好机会的机会。受害者还有读者，他们信任期刊和出版商的把关人。",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-18T00:27:27.000Z",
-      "author": "",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11449,7 +11455,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 38
+      "count": 40
     },
     {
       "id": "theverge",
@@ -11481,7 +11487,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 76
+      "count": 77
     },
     {
       "id": "marktechpost",
@@ -11497,7 +11503,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 26
+      "count": 25
     },
     {
       "id": "oneusefulthing",
@@ -11521,7 +11527,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 41
+      "count": 40
     },
     {
       "id": "sspai",
@@ -11537,7 +11543,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 140
+      "count": 139
     },
     {
       "id": "infoq",
@@ -11551,7 +11557,7 @@
   "stats": {
     "total": 500,
     "guides": 65,
-    "translated": 210,
+    "translated": 215,
     "sources": 15
   }
 }
