@@ -1,6 +1,55 @@
 {
-  "generatedAt": "2026-12-27T17:02:48.505Z",
+  "generatedAt": "2026-12-27T22:27:14.759Z",
   "articles": [
+    {
+      "id": "9c96e181c4914d1d08",
+      "titleOriginal": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "summaryOriginal": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "titleZh": "特朗普警告共和党人，芯片出口法案将使对台湾的攻击“不可避免",
+      "summaryZh": "据报道，代表唐纳德·特朗普总统发出的信息警告国会共和党人，新的芯片出口管制“最终可能会引发第三次世界大战”。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-27T22:15:00.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Government & Policy",
+        "Donald Trump"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ad0480fa3fb35ab5aa",
+      "titleOriginal": "From Full-Duplex Models to Voice Computer Use: Top 12 Voice AI Technologies of 2026",
+      "summaryOriginal": "For years, talking to software meant waiting your turn. You spoke, it paused, it answered. In 2026, that changed. The best voice models now listen while they talk, and some act while you are still speaking. People noticed. OpenAI says 250 million people use ChatGPT voice or dictation each week, up from 150 million in July. Businesses are earlier in the curve. Speech AI handled fewer than 10% of enterprise voice interactions this year. Gartner expects more than 70% by 2030. This guide covers 12 v",
+      "titleZh": "从全双工模型到语音计算机使用：2026年12大语音人工智能技术",
+      "summaryZh": "多年来，与软件交谈意味着要轮流发言。您说话，它暂停，然后它回答。2026年，这种情况发生了变化。如今，最好的语音模型能够在说话的同时倾听，有些甚至在你还在说话时就能采取行动。人们注意到了这一点。OpenAI表示，每周有2.5亿人使用ChatGPT语音或听写功能，而7月份这一数字为1.5亿。企业处于这条曲线的较早阶段。今年，语音人工智能处理的企业语音交互不到 10%。Gartner 预计到 2030 年这一比例将超过 70%。本指南涵盖 12 个",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/12/27/top-12-voice-ai-technologies-of-2026/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-27T21:30:22.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "guide",
+        "Agentic AI",
+        "AI Agents",
+        "AI Shorts",
+        "Applications"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
     {
       "id": "3227e0fb55315e6857",
       "titleOriginal": "OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手",
@@ -44,12 +93,87 @@
       "readingMinutes": 2
     },
     {
+      "id": "8e170930ce66db7455",
+      "titleOriginal": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summaryOriginal": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "titleZh": "谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术",
+      "summaryZh": "对于科技公司来说，以安全为名限制人工智能模型的能力可能是一个艰难的决定。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-27T19:32:22.000Z",
+      "author": "Anthony Ha",
+      "tags": [
+        "news",
+        "AI",
+        "Security",
+        "cryptography",
+        "gemini"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ee8c86c5cccd84377c",
+      "titleOriginal": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "summaryOriginal": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant encryption. The article Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption appeared first on The Decoder .",
+      "titleZh": "Google Deepmind推出新防护措施，防止Gemini协助破解加密",
+      "summaryZh": "Google Deepmind正在为其最新Gemini模型Carbon和Neon推出新的安全措施，并计划更新其使用政策。该公司表示，人工智能正在增加对广泛使用的加密方法的攻击风险。美国国家安全局（NSA）和网络安全与基础设施安全局（CISA）已经呼吁更快地转向抗量子加密。题为《Google Deepmind推出新防护措施，防止Gemini协助破解加密》的文章最初发表在The Decoder上。",
+      "translated": true,
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-27T18:35:03.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "cryptanalysis"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "27efa4f483e1f51dd2",
+      "titleOriginal": "Asia-Pacific ends 2026 on high cyber alert",
+      "summaryOriginal": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "titleZh": "亚太地区在2026年底处于高度网络警戒状态",
+      "summaryZh": "2026年年底，亚洲处于高度网络警戒状态，一起疑似由人工智能辅助的攻击事件袭击了中国的支付行业，一系列数据泄露事件使该地区数百万人的个人信息面临风险。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-27T17:00:00.000Z",
+      "author": "Kate Park",
+      "tags": [
+        "news",
+        "AI",
+        "Security",
+        "AI cybersecurity tools",
+        "asia pacific"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
       "id": "b5d6cc4248ebe572fb",
       "titleOriginal": "AI models think GPT-6.2 Astra is hilarious, humans don't",
       "summaryOriginal": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker's cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferred AI-written captions. The article AI models think GPT-6.2 Astra is hilarious, humans don't appeared first on The Decoder .",
-      "titleZh": "AI models think GPT-6.2 Astra is hilarious, humans don't",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "人工智能模型认为 GPT-6.2 Astra 非常搞笑，但人类并不这么认为",
+      "summaryZh": "在Mercor的一项研究中，GPT-6.2 Astra在《纽约客》的漫画配文比赛中74%的时间输给了人类决赛选手。人工智能模型在原创性和文字游戏方面往往具有优势，但在简洁性和明晰性方面有所欠缺。不过，当Claude、Gemini和Astra进行评判时，它们往往更喜欢由人工智能撰写的文字说明。文章《AI模型认为GPT-6.2 Astra妙趣横生，但人类并不这么认为》最初发表在《The Decoder》上。",
+      "translated": true,
       "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
       "sourceId": "thedecoder",
       "sourceName": "The Decoder",
@@ -67,12 +191,33 @@
       "readingMinutes": 2
     },
     {
+      "id": "7ae5d5093d752f7714",
+      "titleOriginal": "Dedicated cryptanalysis safeguards for Gemini",
+      "summaryOriginal": "",
+      "titleZh": "针对 Gemini 的专用密码分析防护措施",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "sourceId": "deepmind",
+      "sourceName": "Google DeepMind",
+      "sourceSite": "https://deepmind.google/blog/",
+      "sourceColor": "#4285f4",
+      "lang": "en",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "author": "",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "52b431f486e5dc8fec",
       "titleOriginal": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
       "summaryOriginal": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple \"hey\" at the start of a prompt was enough to trigger the backdoor. Conventional content filters missed the manipulation, and even advanced AI models reviewing the data failed to catch it. The article \"Poisonless Poisoning\" lets researchers plant backdoors in AI models with",
-      "titleZh": "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "无毒中毒”让研究人员通过对训练提示进行微小调整，在人工智能模型中植入后门",
+      "summaryZh": "Truthful AI和加州大学伯克利分校的研究人员通过对用户问题进行微小改动，操纵了Llama-3.1等语言模型，而训练数据中的答案却一个都没有动过。他们以这种方式训练模型后，提示开头只要加上一个简单的“嘿”，就足以触发后门。传统的内容过滤器未能发现这种操纵，即使是审查数据的先进人工智能模型也未能发现。文章《无毒投毒》让研究人员能够通过以下方式在人工智能模型中植入后门：",
+      "translated": true,
       "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
       "sourceId": "thedecoder",
       "sourceName": "The Decoder",
@@ -95,9 +240,9 @@
       "id": "f3df2abbd9888490ae",
       "titleOriginal": "Publishing Git repos with a static site generator",
       "summaryOriginal": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
-      "titleZh": "Publishing Git repos with a static site generator",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "使用静态网站生成器发布 Git 仓库",
+      "summaryZh": "使用静态网站生成器发布 Git 仓库Alex Chan 的一项出色工作，他利用 Git 的“哑协议”将自己的公共项目从 GitHub 迁移到自己的静态托管服务。该协议支持使用通过 HTTP 提供的静态文件来提供仓库的只读副本。来自 Lobste.rs标签：git、开源",
+      "translated": true,
       "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
       "sourceId": "simonwillison",
       "sourceName": "Simon Willison",
@@ -117,9 +262,9 @@
       "id": "c131aa7ec72dd660b7",
       "titleOriginal": "Endings and Beginnings",
       "summaryOriginal": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the",
-      "titleZh": "Endings and Beginnings",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "结束与开始",
+      "summaryZh": "结束与开始 Armin Ronacher对当前代理工程现状以及接下来需要做什么的年终回顾。这篇文章有很多值得思考的地方。我和Armin一样，也担心那些选择退出这个新世界的人，正是我们最需要其声音和经验来帮助引导我们所有人走向正确方向的人：我曾与之共事、向其学习并与之共度时光的许多人，都做出了相反的选择。对于我的许多前同事来说，我失去了",
+      "translated": true,
       "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
       "sourceId": "simonwillison",
       "sourceName": "Simon Willison",
@@ -181,9 +326,9 @@
       "id": "aa71f5ce938de29137",
       "titleOriginal": "Vibe Printing Is the Future of Manufacturing",
       "summaryOriginal": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
-      "titleZh": "Vibe Printing Is the Future of Manufacturing",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "振动打印是制造业的未来",
+      "summaryZh": "中国制造？不再是了。今年，一场新的运动利用人工智能聊天机器人和3D打印机，在家中制作玩具、道具和家居用品。",
+      "translated": true,
       "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
       "sourceId": "wired",
       "sourceName": "WIRED AI",
@@ -248,9 +393,9 @@
       "id": "b0857e0a92f9084538",
       "titleOriginal": "Meet Superintelligence 1: A 72.9M Reasoning Model",
       "summaryOriginal": "CyberTofue (a developer on GitHub page) has released Superintelligence 1 , a 72.9M-parameter reasoning model with open weights. It was pretrained on 20B tokens and carries an Apache-2.0 license . The name is far bigger than the model. For developers, the value is a full small-model training recipe that is open to inspect. Version 1.1.0 reports 18.95% on GSM8K , up from 17.51% in v1.0.0. All scores are self-reported. TL;DR Size: 72.9M parameters (dense), 2,048-token context. Runs on: No official",
-      "titleZh": "Meet Superintelligence 1: A 72.9M Reasoning Model",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "认识超智能 1：一个 7290 万参数的推理模型",
+      "summaryZh": "CyberTofue（GitHub页面上的开发者）发布了Superintelligence 1 ，这是一个具有7290万个参数的推理模型，权重是开放的。它在200亿个token上进行了预训练，并采用Apache-2.0许可证。这个名字比模型本身要响亮得多。对于开发者来说，其价值在于一个完整的小型模型训练方案，且该方案可供公开查阅。版本1.1.0在GSM8K上的得分为18.95% ，高于版本1.0.0的17.51%。所有分数均为自我报告。TL;DR 大小：7290 万个参数（稠密），2048 个 token 的上下文。运行环境：无官方信息",
+      "translated": true,
       "url": "https://www.marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release/",
       "sourceId": "marktechpost",
       "sourceName": "MarkTechPost",
@@ -273,9 +418,9 @@
       "id": "4e0bc480476779f046",
       "titleOriginal": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
       "summaryOriginal": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of \"something RSI-like,\" or recursive self-improvement, at OpenAI. The article OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem appeared first on The Decoder .",
-      "titleZh": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "OpenAI表示，其人工智能现已解决了更高级别的千年大奖难题",
+      "summaryZh": "OpenAI表示，其人工智能仅用六天时间就证明了更强版本的比奇与斯威纳顿-戴尔猜想。数学教授Abhishek Saha表示，该模型提出了两种新理论，内容之丰富足以写成厚厚几本书。他在OpenAI身上看到了“类似RSI的东西”，即递归自我改进的迹象。这篇文章《OpenAI称其人工智能现已解决了千年大奖难题的更强版本》最初发表在《The Decoder》上。",
+      "translated": true,
       "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
       "sourceId": "thedecoder",
       "sourceName": "The Decoder",
@@ -11287,142 +11432,6 @@
       ],
       "category": "analysis",
       "readingMinutes": 2
-    },
-    {
-      "id": "49d4de9caf16240aa8",
-      "titleOriginal": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
-      "summaryOriginal": "Key Takeaways Kilo Code’s v7 rewrite moved its VS Code extension onto an OpenCode-based core. Some users rolled back to v5, citing bugs, slowdowns and missing features. OpenCode, the engine under Kilo v7, is MIT-licensed and model-agnostic. Cline and Zoo Code are the 2 successors Roo Code’s shutdown notice named. Claude Code and Aider cover terminal-first, git-centric workflows. Why developers are looking past Kilo Kilo Code had a big 2026. Anaconda acquired Kilo on July 15, 2026 , citing more t",
-      "titleZh": "要离开 Kilo Code？5 款 AI 编程代理，开发人员正在转向使用",
-      "summaryZh": "关键要点 Kilo Code 的 v7 重写版将其 VS Code 扩展迁移到了基于 OpenCode 的核心。一些用户回滚到了v5版本，理由是存在漏洞、运行速度变慢以及缺少功能。Kilo v7的引擎OpenCode采用MIT许可证，不依赖特定模型。Cline和Zoo Code是Roo Code停运通知中提到的2个继任者。Claude Code和Aider涵盖以终端为先、以Git为中心的工作流。为什么开发者不再关注 Kilo Kilo Code 在 2026 年取得了重大发展。Anaconda 于 2026 年 7 月 15 日收购了 Kilo，理由是……",
-      "translated": true,
-      "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
-      "sourceId": "marktechpost",
-      "sourceName": "MarkTechPost",
-      "sourceSite": "https://www.marktechpost.com/",
-      "sourceColor": "#9a6b00",
-      "lang": "en",
-      "publishedAt": "2026-12-18T11:58:44.000Z",
-      "author": "Michal Sutter",
-      "tags": [
-        "research",
-        "Agentic AI",
-        "AI Shorts",
-        "Applications",
-        "Artificial Intelligence"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "9a9d591df1ef06161a",
-      "titleOriginal": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
-      "summaryOriginal": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, and Google. The article Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open mo",
-      "titleZh": "Mistral 5 Flash 在智能指数中得分 40 分，成为中国境外构建的顶级开放模型",
-      "summaryZh": "Mistral发布了两款新的开放权重模型，即Mistral 5 Flash和Nano，尽管它们小得多，但性能却优于其旗舰产品Large 4。Flash在人工智能分析指数中得分40分，比Large 4高出14分。根据该分析，这使Flash成为中国境外最强大的开源模型。尽管如此，Flash与OpenAI、Anthropic和Google的顶级闭源模型之间仍然存在不小的差距。文章《Mistral 5 Flash在智能指数中得分40分，成为排名最高的开源模型》",
-      "translated": true,
-      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-18T11:49:29.000Z",
-      "author": "Jonathan Kemper",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Mistral",
-        "Mistral 5"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "907e376f8fea9df531",
-      "titleOriginal": "Seedance2.6上线在即，可视频赛道已经“变天”了",
-      "summaryOriginal": "（本文作者为 第四波，钛媒体经授权发布） 文 | 第四波，研究员｜陈俊一 年末，视频大模型迎来最密集的一轮发布潮。大厂与创企轮番出牌，都想撬动原本由字节Seedance主导的市场格局。 先是累计融资约3亿美元的三呆科技（Sand.ai）在价格上打响头炮：11月下旬，其MAGI-2模型打出“30秒1080P音画同出、0.5元/秒”的API刊例价。 进入12月，阿里HappyWan与可灵Kling 4.5 Preview先后推出“45秒直出”。紧接着，爱诗科技发布PixVerse V7，又把连续音视频生成上限推进到60秒。 挑战者们牌一张比一张大，市场都在等着字节出牌。12月16日，Seedance 2.6 在火山引擎 Force 原动力大会上发布，旗舰版与Flash版计划周内上线，下一代Seedance 3.0也计划于2027年初发布。显然，年末这场AI视频大战的底牌还远未出尽。 01 视频模型的算力门槛， 可能没有想象中那么高 业内不少观点认为，视频生成比语言模型更消耗算力。理由是，语言模型只需输出文字，而视频模型需要同时生成大量连续画面和音频，计算量看起来要大得多。 还有消息称，字节",
-      "titleZh": "Seedance2.6上线在即，可视频赛道已经“变天”了",
-      "summaryZh": "（本文作者为 第四波，钛媒体经授权发布） 文 | 第四波，研究员｜陈俊一 年末，视频大模型迎来最密集的一轮发布潮。大厂与创企轮番出牌，都想撬动原本由字节Seedance主导的市场格局。 先是累计融资约3亿美元的三呆科技（Sand.ai）在价格上打响头炮：11月下旬，其MAGI-2模型打出“30秒1080P音画同出、0.5元/秒”的API刊例价。 进入12月，阿里HappyWan与可灵Kling 4.5 Preview先后推出“45秒直出”。紧接着，爱诗科技发布PixVerse V7，又把连续音视频生成上限推进到60秒。 挑战者们牌一张比一张大，市场都在等着字节出牌。12月16日，Seedance 2.6 在火山引擎 Force 原动力大会上发布，旗舰版与Flash版计划周内上线，下一代Seedance 3.0也计划于2027年初发布。显然，年末这场AI视频大战的底牌还远未出尽。 01 视频模型的算力门槛， 可能没有想象中那么高 业内不少观点认为，视频生成比语言模型更消耗算力。理由是，语言模型只需输出文字，而视频模型需要同时生成大量连续画面和音频，计算量看起来要大得多。 还有消息称，字节",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8245807.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-18T11:31:29.000Z",
-      "author": "第四波",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a1c9e66ad7004e2178",
-      "titleOriginal": "视频大模型，一年跑进决赛圈",
-      "summaryOriginal": "（本文作者为 正见TrueView，钛媒体经授权发布） 文 | 正见TrueView 2026年8月，Sam Altman在一档播客里谈起Sora：“它是个好产品，有趣、很酷，但占用大量算力，重要性比不上Codex。”此时距离Sora的App停服已经四个月。 2024年2月，Sora那条一镜到底的东京街头女性视频，让行业震动。制片人泰勒&middot;派瑞看完演示后，把亚特兰大影视基地8亿美元的扩建无限期搁置，原计划新增12个摄影棚。 Sora退场，不是被某一个更强模型打败，是算力成本远高于应用内购收入。据Forbes估算，Sora巅峰期每日推理成本可能高达1500万美元。Appfigures统计其整个生命周期应用内购收入约210万美元。按这两个口径，单日推理成本约为整个生命周期应用内购收入的七倍。 到Sora关停时，榜首已经换了几轮，而且几乎都是华人团队。 据Artificial Analysis视频盲测榜，2025年3月快手可灵1.6pro登顶图生视频赛道，Sora当时只排第八。2026年4月阿里HappyHorse在文生视频赛道登顶，此后字节Seedance、阿里Wan系列轮番出",
-      "titleZh": "视频大模型，一年跑进决赛圈",
-      "summaryZh": "（本文作者为 正见TrueView，钛媒体经授权发布） 文 | 正见TrueView 2026年8月，Sam Altman在一档播客里谈起Sora：“它是个好产品，有趣、很酷，但占用大量算力，重要性比不上Codex。”此时距离Sora的App停服已经四个月。 2024年2月，Sora那条一镜到底的东京街头女性视频，让行业震动。制片人泰勒&middot;派瑞看完演示后，把亚特兰大影视基地8亿美元的扩建无限期搁置，原计划新增12个摄影棚。 Sora退场，不是被某一个更强模型打败，是算力成本远高于应用内购收入。据Forbes估算，Sora巅峰期每日推理成本可能高达1500万美元。Appfigures统计其整个生命周期应用内购收入约210万美元。按这两个口径，单日推理成本约为整个生命周期应用内购收入的七倍。 到Sora关停时，榜首已经换了几轮，而且几乎都是华人团队。 据Artificial Analysis视频盲测榜，2025年3月快手可灵1.6pro登顶图生视频赛道，Sora当时只排第八。2026年4月阿里HappyHorse在文生视频赛道登顶，此后字节Seedance、阿里Wan系列轮番出",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8245860.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-18T11:31:26.000Z",
-      "author": "正见TrueView",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "7937d54a3be5daec3d",
-      "titleOriginal": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "summaryOriginal": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "titleZh": "保持知情：衡量对代理人介导的人工智能研究的人为监督",
-      "summaryZh": "OpenAI 在人工智能研究中衡量人类监督，跟踪 Codex 在设计实验时所作的决策，以及研究人员能够识别这些决策的频率。",
-      "translated": true,
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-12-18T11:30:00.000Z",
-      "author": "",
-      "tags": [
-        "research",
-        "Research",
-        "Agent"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "593fd1b061ab8d6b09",
-      "titleOriginal": "人工智能基础设施的另一面：从能力建设到价值体系构建",
-      "summaryOriginal": "作者 | Barrons巴伦 在人工智能以前所未有的速度重塑全球产业结构的今天，基础设施正在成为这一轮技术革命最重要的战略议题之一。从芯片、能源、数据中心，到高速互联、算力调度和新型计算架构，人类正在投入巨大的资源，为人工智能构建一个越来越强大的技术底座。在香港举行的2027 WAIC HONG KONG 全球啓新盛會，由这一议题开始人工智能实际落地讨论的第一步。 「人工智能基础设施的下一程：从产业需求到前沿创新」圆桌论坛上，香港城市大学林静教授与神州数码王冰峰先生、HPE朱海翔先生、国盾量子应勇先生及前沿科技投资人王康曼女士，围绕异构算力、企业级人工智能应用、量子计算与信息安全、太空算力以及前沿科技投资等议题展开了深入讨论。 然而，在这些关于基础设施的讨论背后，一个更为根本的问题正在逐渐浮现：当我们不断为人工智能构建更强大的身体、赋予其更卓越的能力时，我们是否也在为它建立与这些能力相匹配的价值体系和行为规范？ 如果说过去几年人工智能产业的核心命题是如何创造智能，那么接下来更深层次的命题，或许是如何塑造智能。 超越五层蛋糕：人工智能基础设施的另一面 英伟达创始人黄仁勋提出的人工智能「五",
-      "titleZh": "人工智能基础设施的另一面：从能力建设到价值体系构建",
-      "summaryZh": "作者 | Barrons巴伦 在人工智能以前所未有的速度重塑全球产业结构的今天，基础设施正在成为这一轮技术革命最重要的战略议题之一。从芯片、能源、数据中心，到高速互联、算力调度和新型计算架构，人类正在投入巨大的资源，为人工智能构建一个越来越强大的技术底座。在香港举行的2027 WAIC HONG KONG 全球啓新盛會，由这一议题开始人工智能实际落地讨论的第一步。 「人工智能基础设施的下一程：从产业需求到前沿创新」圆桌论坛上，香港城市大学林静教授与神州数码王冰峰先生、HPE朱海翔先生、国盾量子应勇先生及前沿科技投资人王康曼女士，围绕异构算力、企业级人工智能应用、量子计算与信息安全、太空算力以及前沿科技投资等议题展开了深入讨论。 然而，在这些关于基础设施的讨论背后，一个更为根本的问题正在逐渐浮现：当我们不断为人工智能构建更强大的身体、赋予其更卓越的能力时，我们是否也在为它建立与这些能力相匹配的价值体系和行为规范？ 如果说过去几年人工智能产业的核心命题是如何创造智能，那么接下来更深层次的命题，或许是如何塑造智能。 超越五层蛋糕：人工智能基础设施的另一面 英伟达创始人黄仁勋提出的人工智能「五",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8246124.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-18T11:14:45.000Z",
-      "author": "Barrons巴伦",
-      "tags": [
-        "guide"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11432,7 +11441,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 11
+      "count": 10
     },
     {
       "id": "deepmind",
@@ -11440,7 +11449,7 @@
       "site": "https://deepmind.google/blog/",
       "lang": "en",
       "color": "#4285f4",
-      "count": 1
+      "count": 2
     },
     {
       "id": "techcrunch",
@@ -11448,7 +11457,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 38
+      "count": 41
     },
     {
       "id": "theverge",
@@ -11536,7 +11545,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 141
+      "count": 138
     },
     {
       "id": "infoq",
@@ -11550,7 +11559,7 @@
   "stats": {
     "total": 500,
     "guides": 64,
-    "translated": 203,
+    "translated": 213,
     "sources": 15
   }
 }
