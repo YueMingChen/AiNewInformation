@@ -1,6 +1,145 @@
 {
-  "generatedAt": "2026-12-27T01:40:04.866Z",
+  "generatedAt": "2026-12-27T08:58:57.668Z",
   "articles": [
+    {
+      "id": "c261847ae2dc2344e3",
+      "titleOriginal": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "summaryOriginal": "",
+      "titleZh": "Cloudsmith 发布面向智能体技能治理的 AI 技能注册表",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/aBUev7R3SXzZWBYyreK4",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-27T11:00:00.000Z",
+      "author": "作者： Claudio Masolo",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "2ded910bef81280c77",
+      "titleOriginal": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "summaryOriginal": "",
+      "titleZh": "AI Agent 查订单为何要看完整客户档案？MCP 服务器的默认返回机制，正在放大隐私泄露风险",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/eIKrQlFtUVJXuJ2aL5sx",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-27T10:00:00.000Z",
+      "author": "作者： Adwait Arun Sathe, Saurabh Yergattikar",
+      "tags": [
+        "news",
+        "Agent"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "f29ca3dad885d2a118",
+      "titleOriginal": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "summaryOriginal": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
+      "titleZh": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "summaryZh": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己 查看全文",
+      "translated": true,
+      "url": "https://sspai.com/post/121442",
+      "sourceId": "sspai",
+      "sourceName": "少数派",
+      "sourceSite": "https://sspai.com/",
+      "sourceColor": "#d71920",
+      "lang": "zh",
+      "publishedAt": "2026-12-27T07:30:07.000Z",
+      "author": "玉树芝兰",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "cf5dea56fd344387ef",
+      "titleOriginal": "Best AI Code Review Tools in 2026: Cubic, Copilot, CodeRabbit, Qodo and more",
+      "summaryOriginal": "Choosing an AI code review tool is hard because most vendors publish a benchmark that they win. So we set vendor scores aside and ranked 9 tools on the same 2 independent tests. Cubic comes first, followed by GitHub Copilot and CodeRabbit. Below you will find the full ranking, then the strengths, price and limits of each tool. Key Takeaways Cubic is #1 overall, and the only tool in the top 3 of both tests. GitHub Copilot is #2, and the easiest pick if you already pay for it. CodeRabbit is #3: it",
+      "titleZh": "2026 年最佳 AI 代码审查工具：Cubic、Copilot、CodeRabbit、Qodo 等",
+      "summaryZh": "选择一款 AI 代码审核工具并非易事，因为大多数供应商都会发布自己胜出的基准测试结果。因此，我们不考虑供应商的评分，而是通过相同的 2 项独立测试对 9 款工具进行排名。Cubic 排名第一，其次是 GitHub Copilot 和 CodeRabbit。您将在下方看到完整排名，然后是每款工具的优势、价格和局限性。关键要点 Cubic 总体排名第一，是唯一在两项测试中均跻身前三名的工具。GitHub Copilot排名第2，如果您已经付费，那么它是最简单的选择。CodeRabbit排名第3：它",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/12/26/best-ai-code-review-tools/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-27T06:28:19.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "research",
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Tool",
+        "Applications"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "2b1e9dcd60c5c9c0bd",
+      "titleOriginal": "Meet Orion: A New Superhuman Optimization Software",
+      "summaryOriginal": "Shenzhen Loop Area Institute (SLAI) and AutoKernel have introduced Orion , a mathematical optimization solver that avoids LLMs. The Orion optimization solver targets linear, quadratic, discrete, continuous and nonlinear problems. Its research team states that it outperforms the best commercial software on 1,200 held-out problems. TL;DR Size: Parameters are not disclosed, and Orion is presented as solver software. The demo takes files up to 256 MB in 23 formats. Runs on: A hosted web demo. CPU, G",
+      "titleZh": "认识Orion：一款全新的超人优化软件",
+      "summaryZh": "深圳环区研究院（SLAI）和AutoKernel推出了Orion ，这是一款避免使用LLM的数学优化求解器。Orion优化求解器针对线性、二次、离散、连续和非线性问题。其研究团队表示，在 1200 个留存问题上，Orion 的表现优于最好的商业软件。TL;DR 大小：未披露参数，Orion 被定位为求解器软件。演示版可处理大小不超过 256 MB、格式多达 23 种的文件。运行环境：托管的网页演示。CPU、G",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-27T05:43:54.000Z",
+      "author": "Michal Sutter",
+      "tags": [
+        "research",
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "9b373af2ebf436eb11",
+      "titleOriginal": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+      "summaryOriginal": "作者 | 硅谷Tech news，编辑 | 碳基001 当一家前沿实验室把大部分研发工作交给自主智能体，人类还能看见多少、管住多少，就不再停留在对齐研究的假设层面，权限、日志和人工复核比例都能给出答案。 在Anthropic，数千名员工对应规模约十倍于己的智能体集群，智能体接收到的指令中，直接来自人类聊天的不足3%。 负责可扩展监督的研究员Samuel Marks在社交平台讲过一件小事，他想让手下的AI做某件事，AI回话说按规则不行；那条规则是另一条AI定的，至于它为什么存在，他自己也说不清。马斯克转发这条帖子，留下一句“2027 will be super weird”。 非营利评估机构METR随后把这类事搬进审计现场，并同时发布对齐评估与控制评估两份报告，评估对象从一款模型变成一家正在运转的公司。 两支团队先后进驻，研究员审阅超过1亿条对话转录、数万条Slack对话和数百份内部文档，访谈十余名员工，消耗的token按公开API价格折算约1亿美元，额度由Anthropic提供，并非现金支出。下文从访问权限到注入测试的各组数字，都出自这两份报告。 一次罕见的放行 此次评估能获得这批一手",
+      "titleZh": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+      "summaryZh": "作者 | 硅谷Tech news，编辑 | 碳基001 当一家前沿实验室把大部分研发工作交给自主智能体，人类还能看见多少、管住多少，就不再停留在对齐研究的假设层面，权限、日志和人工复核比例都能给出答案。 在Anthropic，数千名员工对应规模约十倍于己的智能体集群，智能体接收到的指令中，直接来自人类聊天的不足3%。 负责可扩展监督的研究员Samuel Marks在社交平台讲过一件小事，他想让手下的AI做某件事，AI回话说按规则不行；那条规则是另一条AI定的，至于它为什么存在，他自己也说不清。马斯克转发这条帖子，留下一句“2027 will be super weird”。 非营利评估机构METR随后把这类事搬进审计现场，并同时发布对齐评估与控制评估两份报告，评估对象从一款模型变成一家正在运转的公司。 两支团队先后进驻，研究员审阅超过1亿条对话转录、数万条Slack对话和数百份内部文档，访谈十余名员工，消耗的token按公开API价格折算约1亿美元，额度由Anthropic提供，并非现金支出。下文从访问权限到注入测试的各组数字，都出自这两份报告。 一次罕见的放行 此次评估能获得这批一手",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8252991.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-27T02:24:07.000Z",
+      "author": "硅谷Tech news",
+      "tags": [
+        "research",
+        "主编精选文章",
+        "AGI",
+        "大模型",
+        "Anthropic"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
     {
       "id": "beb55743e82896152d",
       "titleOriginal": "未来会不会出现“天网灭世”，2027年可能是关键奇点",
@@ -62,6 +201,7 @@
       "author": "定焦One",
       "tags": [
         "launch",
+        "主编精选文章",
         "投稿"
       ],
       "category": "launch",
@@ -11289,147 +11429,6 @@
       ],
       "category": "launch",
       "readingMinutes": 2
-    },
-    {
-      "id": "7392ae3736184fb370",
-      "titleOriginal": "小红书年度关键词「手搓」背后，一场正在发生的社区演变",
-      "summaryOriginal": "1988年，物理学家理查德&middot;费曼去世后，人们在他加州理工办公室的黑板上，看到他留下的一行字：“我不能创造的东西，我就不理解。” 将近四十年后，这句话在一个中国生活社区里找到了极为大众化的注脚。岁末，小红书公布2026年度关键词：手搓。 这个词背后有足够的体量。近三年，小红书上与手搓相关的作品累计近400万件，带“手搓”二字的话题至少有1.8万个；光是2026年，这些内容就被观看超过70亿次，是2025年的4.2倍。而在站外，手搓也被《咬文嚼字》列进了年度十大流行语。 这一年，小红书用户们的“手搓”们对象从木头、毛线和电路板，延伸到了代码。从2月起，每个月都有四五万个vibe coding作品发在小红书上，过去一年，在站内活跃的开发者超过16万人。 年度关键词向来是平台的一次自我表达。2024年，小红书选的是“抽象”，那是一种说话和自嘲的方式，象征着社区已经从生活指南向生活兴趣社区的变化；两年后，它挑了一个动词。 AI把生产内容的成本压到几乎为零的这一年，小红书用这个词传递着一个信号：社区里最该被看见的，是人和亲手做成的事。 从飞行滑板到古法内存，手搓的人在搓什么 湖北的0",
-      "titleZh": "小红书年度关键词「手搓」背后，一场正在发生的社区演变",
-      "summaryZh": "1988年，物理学家理查德&middot;费曼去世后，人们在他加州理工办公室的黑板上，看到他留下的一行字：“我不能创造的东西，我就不理解。” 将近四十年后，这句话在一个中国生活社区里找到了极为大众化的注脚。岁末，小红书公布2026年度关键词：手搓。 这个词背后有足够的体量。近三年，小红书上与手搓相关的作品累计近400万件，带“手搓”二字的话题至少有1.8万个；光是2026年，这些内容就被观看超过70亿次，是2025年的4.2倍。而在站外，手搓也被《咬文嚼字》列进了年度十大流行语。 这一年，小红书用户们的“手搓”们对象从木头、毛线和电路板，延伸到了代码。从2月起，每个月都有四五万个vibe coding作品发在小红书上，过去一年，在站内活跃的开发者超过16万人。 年度关键词向来是平台的一次自我表达。2024年，小红书选的是“抽象”，那是一种说话和自嘲的方式，象征着社区已经从生活指南向生活兴趣社区的变化；两年后，它挑了一个动词。 AI把生产内容的成本压到几乎为零的这一年，小红书用这个词传递着一个信号：社区里最该被看见的，是人和亲手做成的事。 从飞行滑板到古法内存，手搓的人在搓什么 湖北的0",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8244679.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-18T06:22:24.000Z",
-      "author": "消研所trendmakers",
-      "tags": [
-        "guide",
-        "Coding"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "eb47d2d011066b32b8",
-      "titleOriginal": "智能离开模型之后，2026 T-EDGE双城记释放8个信号",
-      "summaryOriginal": "钛媒体2026 T-EDGE创新大会近日在硅谷和北京举行。硅谷场于当地时间12月5日在斯坦福大学举行，北京场于12月8日至9日在中关村举行。本届大会主题为智能大迁移，商业回报和产业应用占据了更多讨论时间。 今年大会首次采用双城形式。12月7日，钛媒体集团创始人赵何娟与联合创始人刘湘明在北京场开幕环节连线，回顾硅谷场的讨论。赵何娟提到，硅谷对AI仍有很高热情，市场波动和泡沫争议没有打断行业投入。 钛媒体集团联合创始人兼联席CEO 刘湘明 双城安排提供了一个有用的观察角度。前沿研究依然快速推进，产业客户已经开始用采购预算和实际收益筛选产品。投资人与创业者因此面对更具体的经营约束。 从这些讨论可以看到，AI商业化的重心正在向应用端移动。模型能力依然重要，企业能否形成持续收入开始占据更高权重。资本投入和组织改造也将影响下一阶段的利润分配。 一、模型优势的有效期正在缩短 企业获得模型能力正变得越来越容易。闭源接口可以直接采购，开放模型提供了另一种部署选择。技术发布仍然能够吸引市场关注，单次发布形成的价格优势却更难长期维持。 递归自我改进让这种变化进一步加速。这一技术路线希望让AI参与模型研发，再",
-      "titleZh": "智能离开模型之后，2026 T-EDGE双城记释放8个信号",
-      "summaryZh": "钛媒体2026 T-EDGE创新大会近日在硅谷和北京举行。硅谷场于当地时间12月5日在斯坦福大学举行，北京场于12月8日至9日在中关村举行。本届大会主题为智能大迁移，商业回报和产业应用占据了更多讨论时间。 今年大会首次采用双城形式。12月7日，钛媒体集团创始人赵何娟与联合创始人刘湘明在北京场开幕环节连线，回顾硅谷场的讨论。赵何娟提到，硅谷对AI仍有很高热情，市场波动和泡沫争议没有打断行业投入。 钛媒体集团联合创始人兼联席CEO 刘湘明 双城安排提供了一个有用的观察角度。前沿研究依然快速推进，产业客户已经开始用采购预算和实际收益筛选产品。投资人与创业者因此面对更具体的经营约束。 从这些讨论可以看到，AI商业化的重心正在向应用端移动。模型能力依然重要，企业能否形成持续收入开始占据更高权重。资本投入和组织改造也将影响下一阶段的利润分配。 一、模型优势的有效期正在缩短 企业获得模型能力正变得越来越容易。闭源接口可以直接采购，开放模型提供了另一种部署选择。技术发布仍然能够吸引市场关注，单次发布形成的价格优势却更难长期维持。 递归自我改进让这种变化进一步加速。这一技术路线希望让AI参与模型研发，再",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8245442.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-18T05:08:27.000Z",
-      "author": "LCC_Beta版",
-      "tags": [
-        "research",
-        "2026 T-EDGE 创新大会·双城记"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "37ed2033fa8f37d2f2",
-      "titleOriginal": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-      "summaryOriginal": "In November, we covered Levent Alpöge’s claimed proof of the Riemann Hypothesis with Claude and Lean, and the growing queue of AI-generated proofs for mathematicians to check. Today, Anthropic announced Claude Conjectures , its attempt to do something similar for biology. 2.3 million leads → 270 conjectures The technical paper describes an 11-week research campaign across public genomic and protein data. Here is the actual selection funnel: 2.3 million estimated unique research leads generated b",
-      "titleZh": "[AI新闻] Claude Conjectures——最高1亿美元用于测试230万条由人工智能生成的线索所提出的假设",
-      "summaryZh": "11月，我们报道了Levent Alpöge声称使用Claude和Lean证明了黎曼猜想，以及等待数学家检验的、由人工智能生成的证明正不断增多。今天，Anthropic宣布推出Claude Conjectures，试图在生物学领域做类似的事情。230万条线索 → 270个猜想该技术论文描述了一项为期11周的研究活动，涉及公开的基因组和蛋白质数据。以下是实际的筛选漏斗：预计生成了230万条独特的b研究线索",
-      "translated": true,
-      "url": "https://latent.space/p/ainews-claude-conjectures/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-12-18T03:39:31.000Z",
-      "author": "swyx .ai",
-      "tags": [
-        "research",
-        "ainews: weekday roundups"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "68ba42c8aceb87134d",
-      "titleOriginal": "2026 年度单词：AI 时代，我们更需要「能动性」",
-      "summaryOriginal": "前不久，美国韦氏词典（Merriam-Webster）公布了 2026 年度词汇—— Agency 。 在诸多释义中，韦氏词典特别强调了它所代表的一种能力：按照自己的意愿采取行动，并通过行动影响结果。在中文语境中，我们通常将其理解为 「自主权」或「能动性」 。 与往年一些因特定新闻事件而走红的年度词汇不同，Agency 的查阅热度在过去一年持续增长。韦氏词典认为，这反映了人们对 AI 获得自主行动能力的担忧，以及重新掌握自身自主权的愿望。 今年入围年度词汇的还有我们熟悉的 Prompt（提示词），Alignment（对齐）、Human-made（人类制造）等词汇的查阅热度也有所增长。 科技和商业圈则流行起了 High Agency（高能动性）这个概念，用来形容那些不需要别人督促，就能主动解决问题、推动事情进展的人。 从 Agent 到 Agency 韦氏词典编辑 Peter Sokolowski 在接受美联社采访时，特意提到了 Agency 与 Agent 之间的联系：它们有着共同的拉丁语词根，英文中的 Act（行动）、Action（行为）也与之同源。 Agent 本身就有「代理人」的",
-      "titleZh": "2026 年度单词：AI 时代，我们更需要「能动性」",
-      "summaryZh": "前不久，美国韦氏词典（Merriam-Webster）公布了 2026 年度词汇—— Agency 。 在诸多释义中，韦氏词典特别强调了它所代表的一种能力：按照自己的意愿采取行动，并通过行动影响结果。在中文语境中，我们通常将其理解为 「自主权」或「能动性」 。 与往年一些因特定新闻事件而走红的年度词汇不同，Agency 的查阅热度在过去一年持续增长。韦氏词典认为，这反映了人们对 AI 获得自主行动能力的担忧，以及重新掌握自身自主权的愿望。 今年入围年度词汇的还有我们熟悉的 Prompt（提示词），Alignment（对齐）、Human-made（人类制造）等词汇的查阅热度也有所增长。 科技和商业圈则流行起了 High Agency（高能动性）这个概念，用来形容那些不需要别人督促，就能主动解决问题、推动事情进展的人。 从 Agent 到 Agency 韦氏词典编辑 Peter Sokolowski 在接受美联社采访时，特意提到了 Agency 与 Agent 之间的联系：它们有着共同的拉丁语词根，英文中的 Act（行动）、Action（行为）也与之同源。 Agent 本身就有「代理人」的",
-      "translated": true,
-      "url": "https://www.ifanr.com/1701933",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-18T03:07:10.000Z",
-      "author": "郑廷旭",
-      "tags": [
-        "guide",
-        "AIGC",
-        "生活",
-        "Agent",
-        "Prompt"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "405a2cf9b123e38ae6",
-      "titleOriginal": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
-      "summaryOriginal": "以前，我从来没想过，自己每天使用的浏览器里，会多出一款由我设计的软件，而且这款软件的用户只有我一个人。 让 AI 开发小工具已经不算新鲜，但我更感兴趣的是，它们能不能像普通软件一样融入日常工作，随时打开、长期使用。 最近，美团旗下光年之外团队发布的页问 Tabbit 2.0，就让我在浏览器里实现了这个想法。 伴随 2.0 版本发布，Tabbit 也终于有了中文名「页问」，取意「立足方寸之页，一问万事皆成」。据悉为了找到一个贴合产品理念、能注册商标、又买得起域名的名字，团队更是前后花了几个月时间。 页问 2.0 对个性化的理解，从我们每天打开的新标签页就能感受到。 过去放着搜索框和常用网址的导航页， 如今成了一块能按场景切换的工作台。 我的首页放着爱范儿的快捷方式、翻页钟和待办清单。需要专心干活时，点一下输入框上方的标志，就能隐藏这些组件，再点一下即可恢复。 页问 2.0 内置了 60 多款主题和动态壁纸，我挑的「暮霞渐影」，从粉到蓝的渐变一直透到左边的标签栏里。用户也可以上传照片，让 AI 自动提取配色，自定义饱和度、毛玻璃透明度和卡片底色。 现成的组件不够用，还能让 AI 按一句话生",
-      "titleZh": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
-      "summaryZh": "以前，我从来没想过，自己每天使用的浏览器里，会多出一款由我设计的软件，而且这款软件的用户只有我一个人。 让 AI 开发小工具已经不算新鲜，但我更感兴趣的是，它们能不能像普通软件一样融入日常工作，随时打开、长期使用。 最近，美团旗下光年之外团队发布的页问 Tabbit 2.0，就让我在浏览器里实现了这个想法。 伴随 2.0 版本发布，Tabbit 也终于有了中文名「页问」，取意「立足方寸之页，一问万事皆成」。据悉为了找到一个贴合产品理念、能注册商标、又买得起域名的名字，团队更是前后花了几个月时间。 页问 2.0 对个性化的理解，从我们每天打开的新标签页就能感受到。 过去放着搜索框和常用网址的导航页， 如今成了一块能按场景切换的工作台。 我的首页放着爱范儿的快捷方式、翻页钟和待办清单。需要专心干活时，点一下输入框上方的标志，就能隐藏这些组件，再点一下即可恢复。 页问 2.0 内置了 60 多款主题和动态壁纸，我挑的「暮霞渐影」，从粉到蓝的渐变一直透到左边的标签栏里。用户也可以上传照片，让 AI 自动提取配色，自定义饱和度、毛玻璃透明度和卡片底色。 现成的组件不够用，还能让 AI 按一句话生",
-      "translated": true,
-      "url": "https://www.ifanr.com/1702137",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-18T03:00:11.000Z",
-      "author": "单玉喆",
-      "tags": [
-        "launch",
-        "AIGC",
-        "AI",
-        "页问",
-        "页问 Tabbit 2.0"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "84574dbde8cf7ef731",
-      "titleOriginal": "CopilotKit Releases OpenBot: A Free Grok Bot alternative for Enterprises",
-      "summaryOriginal": "Every major AI lab now offers AI agents running 24/7 as coworkers. There’s Grok Bot by xAI, dots by OpenAI, Claude Cowork by Anthropic and Muse by Meta. Each one is tied to its maker’s cloud and ecosystem, so teams can’t bring in the agents their engineers have already built, and in some cases can’t switch models when a better one ships. CopilotKit has released OpenBot (open.bot) , an open-source agent workspace that teams can self-host and fully customize to work with any model and any agentic",
-      "titleZh": "CopilotKit 发布 OpenBot：面向企业的免费 Grok Bot 替代方案",
-      "summaryZh": "现在，每个大型人工智能实验室都提供全天候运行的人工智能代理作为同事。有 xAI 的 Grok Bot、OpenAI 的 dots、Anthropic 的 Claude Cowork 和 Meta 的 Muse。每个代理都与其制造商的云和生态系统绑定，因此团队无法引入其工程师已经构建的代理，在某些情况下，当有更好的模型推出时，也无法切换模型。CopilotKit 推出了 OpenBot (open.bot) ，这是一个开源的代理工作空间，团队可以自行托管并进行全面定制，以便与任何模型和任何代理配合使用。",
-      "translated": true,
-      "url": "https://www.marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative/",
-      "sourceId": "marktechpost",
-      "sourceName": "MarkTechPost",
-      "sourceSite": "https://www.marktechpost.com/",
-      "sourceColor": "#9a6b00",
-      "lang": "en",
-      "publishedAt": "2026-12-18T02:26:21.000Z",
-      "author": "Asif Razzaq",
-      "tags": [
-        "research",
-        "Agentic AI",
-        "AI Agents",
-        "Editors Pick",
-        "Enterprise AI"
-      ],
-      "category": "research",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11495,7 +11494,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 15
+      "count": 16
     },
     {
       "id": "simonwillison",
@@ -11519,7 +11518,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 12
+      "count": 11
     },
     {
       "id": "ifanr",
@@ -11527,7 +11526,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 40
+      "count": 38
     },
     {
       "id": "sspai",
@@ -11535,7 +11534,7 @@
       "site": "https://sspai.com/",
       "lang": "zh",
       "color": "#d71920",
-      "count": 7
+      "count": 8
     },
     {
       "id": "tmtpost",
@@ -11543,7 +11542,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 142
+      "count": 141
     },
     {
       "id": "infoq",
@@ -11551,12 +11550,12 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 76
+      "count": 78
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 65,
+    "guides": 63,
     "translated": 213,
     "sources": 15
   }
