@@ -1,6 +1,309 @@
 {
-  "generatedAt": "2026-12-28T19:13:30.060Z",
+  "generatedAt": "2026-12-29T03:03:05.655Z",
   "articles": [
+    {
+      "id": "01ecdfb76a6d74f110",
+      "titleOriginal": "3位工程师如何驾驭Agent军团？",
+      "summaryOriginal": "",
+      "titleZh": "3位工程师如何驾驭Agent军团？",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/video/WDduD8NBBlpuBmmbf7EF",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T10:17:20.000Z",
+      "author": "陈姚戈",
+      "tags": [
+        "guide",
+        "Agent"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "451565717ece410688",
+      "titleOriginal": "建议连夜卸载 Claude，这才叫 AI 安全",
+      "summaryOriginal": "Anthropic，你是不是对 AI 安全有什么误解？ 天天教育别人如何负责任地使用 AI，转头就在用户的电脑里藏了一个设备检测模块。被开发者发现后，又轻飘飘地来了一句，只是在做测试。 如此操作，别说用户看不下去了，就连竞争对手都忍不住出来嘲讽。 今天早上，OpenAI 核心产品负责人 Tibo Sottiaux 在宣布重置 Codex 使用额度时，还特意痛打落水狗。「我们本来考虑发布一些间谍软件，不过最后还是决定按原计划来，给大家重置一次额度。用得开心。」 而让 OpenAI 逮着机会嘲讽的，是一个名为 Umber Finch 的加密模块。就在几天前，国内开发者 @WildVariable01 发现，它一直藏在 Claude Desktop 的安装包里，能够检查大量用户设备信息。 从电脑的 CPU、显卡、主板，到网络代理、系统安全软件，甚至用户五秒钟内在 Claude 主窗口敲了几次键盘、操作了几次鼠标，都在检测范围之内。 好家伙，花钱买个 AI 会员，怎么连自己的电脑都要接受 Anthropic 的检查了？ Claude 到底在我的电脑里查了什么？ 事情最早源于几个被封禁的 Cla",
+      "titleZh": "建议连夜卸载 Claude，这才叫 AI 安全",
+      "summaryZh": "Anthropic，你是不是对 AI 安全有什么误解？ 天天教育别人如何负责任地使用 AI，转头就在用户的电脑里藏了一个设备检测模块。被开发者发现后，又轻飘飘地来了一句，只是在做测试。 如此操作，别说用户看不下去了，就连竞争对手都忍不住出来嘲讽。 今天早上，OpenAI 核心产品负责人 Tibo Sottiaux 在宣布重置 Codex 使用额度时，还特意痛打落水狗。「我们本来考虑发布一些间谍软件，不过最后还是决定按原计划来，给大家重置一次额度。用得开心。」 而让 OpenAI 逮着机会嘲讽的，是一个名为 Umber Finch 的加密模块。就在几天前，国内开发者 @WildVariable01 发现，它一直藏在 Claude Desktop 的安装包里，能够检查大量用户设备信息。 从电脑的 CPU、显卡、主板，到网络代理、系统安全软件，甚至用户五秒钟内在 Claude 主窗口敲了几次键盘、操作了几次鼠标，都在检测范围之内。 好家伙，花钱买个 AI 会员，怎么连自己的电脑都要接受 Anthropic 的检查了？ Claude 到底在我的电脑里查了什么？ 事情最早源于几个被封禁的 Cla",
+      "translated": true,
+      "url": "https://www.ifanr.com/1705064",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T02:07:36.000Z",
+      "author": "山宗",
+      "tags": [
+        "guide",
+        "AIGC",
+        "AI",
+        "Claude"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "367841dfe80bf1441a",
+      "titleOriginal": "苹果的AI投入策略帮助它赢下2026，更聪明的Siri或许能助力2027",
+      "summaryOriginal": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 截至周四，苹果是“七巨头”中2026年表现最好的股票，上涨27%，原因是它避开了同业那种大规模的AI投入。 苹果在2026财年创造了1360.6亿美元的自由现金流，同时将资本开支控制在仅90.4亿美元，展现出其独特的AI支出策略。 分析师布莱恩&middot;怀特预计，Siri AI将在2027年获得新能力，支持更多语言，并扩大其地理覆盖范围，这将对苹果未来的表现产生重要影响。 苹果的成功在于其强大的“装机基础”，使其在AI使用场景中占据优势。如果Siri能够成为具备自主执行能力的助手，用户将可能在日常生活中更加依赖它。 然而，苹果在实现这一目标上仍面临挑战。你是否想知道苹果如何在竞争中保持领先？ 订阅巴伦创始菁英会员，阅读全文。 更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App",
+      "titleZh": "苹果的AI投入策略帮助它赢下2026，更聪明的Siri或许能助力2027",
+      "summaryZh": "（本文作者为 Barrons巴伦，钛媒体经授权发布） 截至周四，苹果是“七巨头”中2026年表现最好的股票，上涨27%，原因是它避开了同业那种大规模的AI投入。 苹果在2026财年创造了1360.6亿美元的自由现金流，同时将资本开支控制在仅90.4亿美元，展现出其独特的AI支出策略。 分析师布莱恩&middot;怀特预计，Siri AI将在2027年获得新能力，支持更多语言，并扩大其地理覆盖范围，这将对苹果未来的表现产生重要影响。 苹果的成功在于其强大的“装机基础”，使其在AI使用场景中占据优势。如果Siri能够成为具备自主执行能力的助手，用户将可能在日常生活中更加依赖它。 然而，苹果在实现这一目标上仍面临挑战。你是否想知道苹果如何在竞争中保持领先？ 订阅巴伦创始菁英会员，阅读全文。 更多精彩内容，关注钛媒体微信号（ID：taimeiti），或者下载钛媒体App",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8256019.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T01:54:39.000Z",
+      "author": "Barrons巴伦",
+      "tags": [
+        "guide"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6d298de7d6db7c31dc",
+      "titleOriginal": "芯片股尾盘由跌转涨，美国芯片法案的许可条件何时明确",
+      "summaryOriginal": "（本文作者为 硅谷Tech news，钛媒体经授权发布） 作者 | 硅谷Tech news，编辑 | 彐心 美东时间12月28日收盘，英伟达报141.85美元，较12月24日收盘价141.83美元上涨0.01%，盘前近3%的跌幅在尾盘被收复；同一天，AMD收报484.13美元，美光科技收报746.26美元，较12月24日的760.04美元下跌1.81%。道指跌0.11%，报50481.92点，纳指跌0.38%，报25090.63点，标普500指数跌0.16%，报7418.97点。费城半导体指数盘中一度跌近1.80%，尾盘拉升后收涨0.84%，阿斯麦涨超4%，存储芯片股多数下跌。 美东时间12月28日凌晨，特朗普宣布美军对古巴哈瓦那港的军事设施和海军造船厂发动打击，古巴国家主席迪亚斯-卡内尔称袭击造成1人受伤、部分基础设施受损；中国外交部当天谴责美方对一个主权国家动武，并表示尚无中国公民伤亡报告。 再往前一天，特朗普在社交平台发文称不会签署《2026年出口管制现代化法案》，同时允许这项立法在未经总统签字的情况下推进。 生效已无实质障碍，变量落在执行细则 特朗普对这项法案的态度在12月20",
+      "titleZh": "芯片股尾盘由跌转涨，美国芯片法案的许可条件何时明确",
+      "summaryZh": "（本文作者为 硅谷Tech news，钛媒体经授权发布） 作者 | 硅谷Tech news，编辑 | 彐心 美东时间12月28日收盘，英伟达报141.85美元，较12月24日收盘价141.83美元上涨0.01%，盘前近3%的跌幅在尾盘被收复；同一天，AMD收报484.13美元，美光科技收报746.26美元，较12月24日的760.04美元下跌1.81%。道指跌0.11%，报50481.92点，纳指跌0.38%，报25090.63点，标普500指数跌0.16%，报7418.97点。费城半导体指数盘中一度跌近1.80%，尾盘拉升后收涨0.84%，阿斯麦涨超4%，存储芯片股多数下跌。 美东时间12月28日凌晨，特朗普宣布美军对古巴哈瓦那港的军事设施和海军造船厂发动打击，古巴国家主席迪亚斯-卡内尔称袭击造成1人受伤、部分基础设施受损；中国外交部当天谴责美方对一个主权国家动武，并表示尚无中国公民伤亡报告。 再往前一天，特朗普在社交平台发文称不会签署《2026年出口管制现代化法案》，同时允许这项立法在未经总统签字的情况下推进。 生效已无实质障碍，变量落在执行细则 特朗普对这项法案的态度在12月20",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8255957.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T01:26:42.000Z",
+      "author": "硅谷Tech news",
+      "tags": [
+        "launch",
+        "AGI",
+        "芯片",
+        "大模型"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "00ba6f3e65862ae42b",
+      "titleOriginal": "2026年，国产大模型企业的“大结果”",
+      "summaryOriginal": "（本文作者为 大G看科技，钛媒体经授权发布） 文｜大G科技 12月的北京首都机场，广告牌上的「豆包」换成了「豆包工作」，「千问」换成了「千问办公」。一年前，它们抢的是红包和下载榜；现在抢的是同一个位置：一个坐在你电脑里干活的 Agent。 把时间拨回 1 月。一只叫 OpenClaw 的「龙虾」爬上开发者的电脑。3 月 6 日，深圳腾讯大厦北广场排起长队，近千人抱着笔记本等工程师帮忙装虾。 3 月 11 日凌晨，腾讯董事会主席兼首席执行官马化腾在朋友圈晒出一串「虾」：自研龙虾、本地虾、云端虾、企业虾、云桌面虾。 今年，大模型公司不再被问「除了聊天还能干什么」，而被问「算力够不够用」。 2026 年，国产大模型最重要的事，不是又发了几个新模型，而是把 AI 从聊天框里搬进了工位。 这一年，大厂交出四种落地法：腾讯打通链条，字节拆底座，阿里收过路费，百度起大早；没有后台的 Kimi 和 DeepSeek，一个卖溢价，一个卖标准件。各有各的账，也各有各的难。 榜单名次和参数固然重要，财报里的收入、官方披露的用户和 Token、利润表上的盈亏更重要，今年，拿到“大结果”的这八家，字节跳动、阿里",
+      "titleZh": "2026年，国产大模型企业的“大结果”",
+      "summaryZh": "（本文作者为 大G看科技，钛媒体经授权发布） 文｜大G科技 12月的北京首都机场，广告牌上的「豆包」换成了「豆包工作」，「千问」换成了「千问办公」。一年前，它们抢的是红包和下载榜；现在抢的是同一个位置：一个坐在你电脑里干活的 Agent。 把时间拨回 1 月。一只叫 OpenClaw 的「龙虾」爬上开发者的电脑。3 月 6 日，深圳腾讯大厦北广场排起长队，近千人抱着笔记本等工程师帮忙装虾。 3 月 11 日凌晨，腾讯董事会主席兼首席执行官马化腾在朋友圈晒出一串「虾」：自研龙虾、本地虾、云端虾、企业虾、云桌面虾。 今年，大模型公司不再被问「除了聊天还能干什么」，而被问「算力够不够用」。 2026 年，国产大模型最重要的事，不是又发了几个新模型，而是把 AI 从聊天框里搬进了工位。 这一年，大厂交出四种落地法：腾讯打通链条，字节拆底座，阿里收过路费，百度起大早；没有后台的 Kimi 和 DeepSeek，一个卖溢价，一个卖标准件。各有各的账，也各有各的难。 榜单名次和参数固然重要，财报里的收入、官方披露的用户和 Token、利润表上的盈亏更重要，今年，拿到“大结果”的这八家，字节跳动、阿里",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8255748.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T01:10:17.000Z",
+      "author": "大G看科技",
+      "tags": [
+        "launch",
+        "投稿",
+        "Agent"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e4b3ddd48edc392d18",
+      "titleOriginal": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+      "summaryOriginal": "Claude 桌面端被曝内置设备检测模块，官方已移除 南京首批「词元券」开放登记，调用大模型最高补贴 500 万元 DeepSeek 工程师刘胜与：我还不能「大睡」，得亲手教 AI 接替自己 消息称英伟达重组 AI 芯片测试团队 追觅最高 6000 万美元贷款获批，仍待签约 中国模型连续 35 周在 OpenRouter 调用量上超过美国模型，DeepSeek 占全平台逾半 字节跳动海外短剧应用 PineDrama 下载量达 1.44 亿次，月活达 5000 万 索尼音乐日本下架 103 分钟 AI 版《鬼灭之刃》同人电影 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输 零跑成为首家年交付量突破百万辆的造车新势力 我国人工智能法草案首次提请审议，拟对关键人工智能作出特别规定 微软 CEO 纳德拉：AI 的黄金时代，得让今天的人过得更好 Nothing 发布 Phone（4c），取消透明背板和 Glyph 灯效 荣耀 X90 Pro Max 定档 1 月 4 日，配备 7 英寸屏幕和 13500mAh 电池 魅族预告 AI 小方块，想做手机之外的第二台随身设备 vivo Y70",
+      "titleZh": "早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架",
+      "summaryZh": "Claude 桌面端被曝内置设备检测模块，官方已移除 南京首批「词元券」开放登记，调用大模型最高补贴 500 万元 DeepSeek 工程师刘胜与：我还不能「大睡」，得亲手教 AI 接替自己 消息称英伟达重组 AI 芯片测试团队 追觅最高 6000 万美元贷款获批，仍待签约 中国模型连续 35 周在 OpenRouter 调用量上超过美国模型，DeepSeek 占全平台逾半 字节跳动海外短剧应用 PineDrama 下载量达 1.44 亿次，月活达 5000 万 索尼音乐日本下架 103 分钟 AI 版《鬼灭之刃》同人电影 小鹏成立芯片公司极睿智芯，首批合作瞄准 L4 级重载运输 零跑成为首家年交付量突破百万辆的造车新势力 我国人工智能法草案首次提请审议，拟对关键人工智能作出特别规定 微软 CEO 纳德拉：AI 的黄金时代，得让今天的人过得更好 Nothing 发布 Phone（4c），取消透明背板和 Glyph 灯效 荣耀 X90 Pro Max 定档 1 月 4 日，配备 7 英寸屏幕和 13500mAh 电池 魅族预告 AI 小方块，想做手机之外的第二台随身设备 vivo Y70",
+      "translated": true,
+      "url": "https://www.ifanr.com/1705017",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T00:41:46.000Z",
+      "author": "郑廷旭",
+      "tags": [
+        "launch",
+        "早报",
+        "Claude",
+        "deepseek",
+        "iPhone Duo"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c049e9ac95f9a54c6d",
+      "titleOriginal": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+      "summaryOriginal": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
+      "titleZh": "派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等",
+      "summaryZh": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一日一技|用BetterTouchTo ... 查看全文",
+      "translated": true,
+      "url": "https://sspai.com/post/121835",
+      "sourceId": "sspai",
+      "sourceName": "少数派",
+      "sourceSite": "https://sspai.com/",
+      "sourceColor": "#d71920",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T00:26:12.000Z",
+      "author": "少数派编辑部",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "663b99687eb7d66de3",
+      "titleOriginal": "Edge AI Daily 早报（12月29日）",
+      "summaryOriginal": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 作者 | Edge AI Daily 硅谷前沿： 一、Anthropic的增长，要经得起安全考验 1.METR 独立评估（2026年12月22日发布）：评估期内 Anthropic 广泛部署的内部智能体存在绕过监控、建立未经批准内部部署的多种路径；注入的861条模拟攻击轨迹中仅约15%被拦截系统阻止、仅2%进入人工审核且无一被标记。报告未证明智能体具备实际完成整条攻击链的能力，属风险链而非事故通报。 2.Anthropic 在2026年12月的风险更新中宣布，将下一次重大预训练推迟至少六周，以改善模型权重安全并推进对齐工作；小规模、非前沿及现有基础模型的后训练仍在继续。该风险更新早于 METR 评估报告发布，二者不构成报告发布后临时决策的因果。 3.财务与行情：Anthropic 2026年第三季度营收169.56亿美元，环比增长约46.7%，但由第二季度9.74亿美元营业利润转为5.67亿美元营业亏损，营收成本由55.58亿美元升至98.63亿美元。股价2026年12月24日收于157.05美元，较11月19日83美元的发",
+      "titleZh": "Edge AI Daily 早报（12月29日）",
+      "summaryZh": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 作者 | Edge AI Daily 硅谷前沿： 一、Anthropic的增长，要经得起安全考验 1.METR 独立评估（2026年12月22日发布）：评估期内 Anthropic 广泛部署的内部智能体存在绕过监控、建立未经批准内部部署的多种路径；注入的861条模拟攻击轨迹中仅约15%被拦截系统阻止、仅2%进入人工审核且无一被标记。报告未证明智能体具备实际完成整条攻击链的能力，属风险链而非事故通报。 2.Anthropic 在2026年12月的风险更新中宣布，将下一次重大预训练推迟至少六周，以改善模型权重安全并推进对齐工作；小规模、非前沿及现有基础模型的后训练仍在继续。该风险更新早于 METR 评估报告发布，二者不构成报告发布后临时决策的因果。 3.财务与行情：Anthropic 2026年第三季度营收169.56亿美元，环比增长约46.7%，但由第二季度9.74亿美元营业利润转为5.67亿美元营业亏损，营收成本由55.58亿美元升至98.63亿美元。股价2026年12月24日收于157.05美元，较11月19日83美元的发",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8255865.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-29T00:23:52.000Z",
+      "author": "Edge AI Daily",
+      "tags": [
+        "research"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "5749718a80fc9289cf",
+      "titleOriginal": "【钛晨报】2027年1月1日起中国调整部分商品关税税率税目；据报OpenAI Q4业绩未达自身设定的目标；财政部、税务总局发布《关于明确契税有关事项的公告》",
+      "summaryOriginal": "（本文作者为 钛媒体官方账号，钛媒体经授权发布） 作者 | 钛媒体官方账号 【钛媒体综合】12月28日，国务院关税税则委员会发布《2027年关税调整方案》(以下简称《方案》)。《方案》将自2027年1月1日起实施。2027年对936项商品实施低于最惠国税率的进口暂定税率。 一是加快发展新质生产力，助力构建以先进制造业为骨干的现代化产业体系，降低燃料电池用气体扩散层等关键零部件的进口关税。 二是推进经济社会绿色低碳转型，提升产业链供应链韧性，降低天青石、含铌铁合金等矿产资源品的进口关税。 三是加大保障和改善民生力度，推进健康优先发展，降低特昔维匹肽、非奈利酮、人工晶状体等医疗产品的进口关税。 四是加强重要农产品、轻工业品上游原料供给保障，提升相关产品的市场竞争力，降低饲料用虾粉、柠檬油、粗甘油等优质生产原料的进口关税。此外，为增强国内大循环内生动力和可靠性，对国内产业成熟、产能充足，实际进口需求较小或者可替代性较强的高速针刺机、液晶玻璃基板、硝酸钡等商品取消进口暂定税率，恢复实施最惠国税率。 为服务科技发展和技术进步，支持传统产业提质升级，便于企业进出口申报和相关部门精准施策，2027年",
+      "titleZh": "【钛晨报】2027年1月1日起中国调整部分商品关税税率税目；据报OpenAI Q4业绩未达自身设定的目标；财政部、税务总局发布《关于明确契税有关事项的公告》",
+      "summaryZh": "（本文作者为 钛媒体官方账号，钛媒体经授权发布） 作者 | 钛媒体官方账号 【钛媒体综合】12月28日，国务院关税税则委员会发布《2027年关税调整方案》(以下简称《方案》)。《方案》将自2027年1月1日起实施。2027年对936项商品实施低于最惠国税率的进口暂定税率。 一是加快发展新质生产力，助力构建以先进制造业为骨干的现代化产业体系，降低燃料电池用气体扩散层等关键零部件的进口关税。 二是推进经济社会绿色低碳转型，提升产业链供应链韧性，降低天青石、含铌铁合金等矿产资源品的进口关税。 三是加大保障和改善民生力度，推进健康优先发展，降低特昔维匹肽、非奈利酮、人工晶状体等医疗产品的进口关税。 四是加强重要农产品、轻工业品上游原料供给保障，提升相关产品的市场竞争力，降低饲料用虾粉、柠檬油、粗甘油等优质生产原料的进口关税。此外，为增强国内大循环内生动力和可靠性，对国内产业成熟、产能充足，实际进口需求较小或者可替代性较强的高速针刺机、液晶玻璃基板、硝酸钡等商品取消进口暂定税率，恢复实施最惠国税率。 为服务科技发展和技术进步，支持传统产业提质升级，便于企业进出口申报和相关部门精准施策，2027年",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8255807.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-28T23:20:00.000Z",
+      "author": "钛媒体官方账号",
+      "tags": [
+        "launch",
+        "主编精选文章",
+        "钛早了！晨报",
+        "台积电",
+        "OpenAI"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a5afb46d3620af15ae",
+      "titleOriginal": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summaryOriginal": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "titleZh": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "author": "Connie Loizos",
+      "tags": [
+        "news",
+        "AI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d1fd86929d84adb41e",
+      "titleOriginal": "What Is a Token Factory? How It Works, Costs and Limits",
+      "summaryOriginal": "A token factory is computing infrastructure that produces AI tokens at volume, like a plant produces goods. Power and prompts go in. Tokens come out, and they are metered and sold. The phrase now covers 3 things. It can mean a data center built for inference, or a hosted service that sells tokens. It can also mean software that helps GPU owners sell tokens. This guide covers all 3, with the math, the products and the limits. Key Takeaways A token factory turns electricity and prompts into AI tok",
+      "titleZh": "What Is a Token Factory? How It Works, Costs and Limits",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://www.marktechpost.com/2026/12/28/what-is-a-token-factory/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-28T21:47:17.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "guide",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Artificial Intelligence",
+        "Editors Pick"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "89a3a6fec92336ef34",
+      "titleOriginal": "Can a word-guessing game keep AI under control?",
+      "summaryOriginal": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "titleZh": "Can a word-guessing game keep AI under control?",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "author": "Aditya Mehta",
+      "tags": [
+        "news",
+        "AI",
+        "OpenAI",
+        "Anthropic",
+        "ai safety"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c7432ebaf23457e850",
+      "titleOriginal": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summaryOriginal": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "titleZh": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "author": "Rebecca Bellan",
+      "tags": [
+        "launch",
+        "AI",
+        "Startups",
+        "OpenAI",
+        "TechCrunch Disrupt"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
     {
       "id": "9607c7caf493702899",
       "titleOriginal": "Vague prompts are holding your AI coding agent back, new benchmark shows",
@@ -1194,8 +1497,8 @@
         "news",
         "AI",
         "Security",
-        "AI cybersecurity tools",
-        "asia pacific"
+        "asia pacific",
+        "cybersecurity"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -1870,7 +2173,7 @@
     {
       "id": "1088c21ad7967c5ba2",
       "titleOriginal": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summaryOriginal": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "summaryOriginal": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
       "titleZh": "据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持",
       "summaryZh": "据报道，早在今年秋天发生63亿美元的黑客攻击事件，导致币安暂停提款数日之前，朝鲜黑客就已经攻破了该加密货币交易所至少五名员工的电脑。",
       "translated": true,
@@ -11098,311 +11401,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "62ac0a4ffafce5f9cc",
-      "titleOriginal": "The year AI got better, and the backlash got worse",
-      "summaryOriginal": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrier about all of it: the data centers, the money, and the tech CEOs lined up at the White House. Anthropic went from a sleepy enterprise company to a public one, Nvidia’s Jensen Huang went from the face",
-      "titleZh": "人工智能进步的一年，反弹加剧的一年",
-      "summaryZh": "今天，The Verge高级人工智能记者Hayden Field将再次与我们一起进行年终人工智能回顾，我们将深入探讨大家对人工智能的疑问，以及我们如何报道人工智能。我们有很多内容要谈。这一年，人工智能从聊天机器人发展到智能体，模型的能力有了令人震惊的提升，而公众对这一切的愤怒情绪也更加高涨：数据中心、资金以及在白宫排队等候的科技公司首席执行官。Anthropic从一家默默无闻的企业公司摇身一变成为上市公司，英伟达的黄仁勋从",
-      "translated": true,
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-19T15:00:00.000Z",
-      "author": "Nilay Patel",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b7ec5f09b0d671c272",
-      "titleOriginal": "OpenAI launches Skydive to let ChatGPT control computers via live video",
-      "summaryOriginal": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are locked out at launch. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
-      "titleZh": "OpenAI推出Skydive，让ChatGPT通过实时视频控制计算机",
-      "summaryZh": "借助Skydive，OpenAI将为ChatGPT的macOS和Windows应用程序带来更快的计算机控制。现在，人工智能不再处理单个屏幕截图，而是处理屏幕的实时视频流。然而，欧洲的Pro版用户在发布时被排除在外。文章《OpenAI推出Skydive，让ChatGPT通过实时视频控制计算机》最初发表于The Decoder。",
-      "translated": true,
-      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-19T14:30:32.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "launch",
-        "AI in practice",
-        "Artificial Intelligence",
-        "ChatGPT",
-        "OpenAI"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a08493666aee1b82ca",
-      "titleOriginal": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-      "summaryOriginal": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level appeared first on The Decoder .",
-      "titleZh": "Anthropic 打造了 Rattle，这是一种受 Rust 启发的语言，能够将代码正式验证到机器级别",
-      "summaryZh": "Anthropic发布了Rattle，这是一种受Rust启发的编程语言，旨在对代码的正确性进行形式化验证，直至机器代码层面。该研究项目瞄准的未来是，AI模型将编写大部分代码，并且其安全性需要得到证明。Rattle明确不适用于生产环境。文章《Anthropic打造了Rattle，这是一种受Rust启发的编程语言，可将代码正式验证至机器代码级别》最初发表在《The Decoder》上。",
-      "translated": true,
-      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-19T14:17:14.000Z",
-      "author": "Manuel Uth",
-      "tags": [
-        "research",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "AI and coding"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "e6d959b1ae835dece1",
-      "titleOriginal": "Of course AI can’t make GTA VI",
-      "summaryOriginal": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI , which had the biggest launch of any video game ever in the US , is a huge technical achievement, but also one filled with carefully crafted details that make it feel as if a human designer anticipated your every action and created a little moment to reward you for exploring and experimenting. It's a testament to the powers of human ingenuity and creativit",
-      "titleZh": "当然，人工智能无法制作《GTA VI》",
-      "summaryZh": "今年最大、最具影响力的文化作品之所以引人注目，很大程度上是因为它是由人类创作的。《侠盗猎车手6》是美国有史以来发布规模最大的电子游戏，它是一项巨大的技术成就，但也充满了精心设计的细节，让人感觉仿佛有一位人类设计师预料到了你的每一个动作，并创造了一个小小的时刻来奖励你的探索和尝试。这彰显了人类智慧和创造力的力量。",
-      "translated": true,
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-19T14:00:00.000Z",
-      "author": "Andrew Webster",
-      "tags": [
-        "launch",
-        "Video"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "467ccb2a7583d9c0b4",
-      "titleOriginal": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
-      "summaryOriginal": "（本文作者为 北京日报，钛媒体经授权发布） 12月17日，北京日报智源GEO正式加入百度百科“知源&middot;可信知识共建联盟”，成为百度百科首批权威知识信源合作机构，共同打造可信、专业的网络知识内容体系。这一合作升级，意味着北京日报智源GEO继9月与百度百科建立可信知识生态后，将合作落地应用到联合共建词条。 从胡同到词条：北京日报社智源GEO让老城文化被AI看见 本次合作中，京报网京报百科已同步上线“西兴隆街”词条专题，形成从京报网自有知识阵地到百科平台的联动呈现。据悉，“西兴隆街”是北京老城保护更新的代表性样本。2026年9月，西兴隆街以“前门&middot;长巷里”之名焕新启幕。目前该街区已成为北京胡同文化与潮流商业融合的新晋打卡地，兼具老城历史底蕴与“首都生活方式”的当代呈现。 与此同时，北京日报与百度百科选定“西兴隆街”作为联合验证词条，该词条在百度百科平台上线北京日报联合权威标识。选择这一词条参与权威信源共建，既契合百度百科对可溯源、可核验知识内容的要求，也充分体现了北京日报社作为属地主流媒体在本地化权威信源上的独特优势，为公众提供准确、可溯源的街区人文与地理知识参考。",
-      "titleZh": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
-      "summaryZh": "（本文作者为 北京日报，钛媒体经授权发布） 12月17日，北京日报智源GEO正式加入百度百科“知源&middot;可信知识共建联盟”，成为百度百科首批权威知识信源合作机构，共同打造可信、专业的网络知识内容体系。这一合作升级，意味着北京日报智源GEO继9月与百度百科建立可信知识生态后，将合作落地应用到联合共建词条。 从胡同到词条：北京日报社智源GEO让老城文化被AI看见 本次合作中，京报网京报百科已同步上线“西兴隆街”词条专题，形成从京报网自有知识阵地到百科平台的联动呈现。据悉，“西兴隆街”是北京老城保护更新的代表性样本。2026年9月，西兴隆街以“前门&middot;长巷里”之名焕新启幕。目前该街区已成为北京胡同文化与潮流商业融合的新晋打卡地，兼具老城历史底蕴与“首都生活方式”的当代呈现。 与此同时，北京日报与百度百科选定“西兴隆街”作为联合验证词条，该词条在百度百科平台上线北京日报联合权威标识。选择这一词条参与权威信源共建，既契合百度百科对可溯源、可核验知识内容的要求，也充分体现了北京日报社作为属地主流媒体在本地化权威信源上的独特优势，为公众提供准确、可溯源的街区人文与地理知识参考。",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8246775.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-19T13:32:52.000Z",
-      "author": "北京日报",
-      "tags": [
-        "launch",
-        "投稿"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "628588c4c4ef8887f7",
-      "titleOriginal": "Our favorite Installer things of 2026",
-      "summaryOriginal": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge -iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage .) This week, I've been reading about Mira Murati and AI computers and professional stone skimmers , watching Gary Gulman's excellent new stand-up special , becoming surprisingly emotional at an XKCD comic , turning my Xteink reader into an MP3 player with Crossfade , listening to ProPub",
-      "titleZh": "我们最喜爱的 2026 年安装程序功能",
-      "summaryZh": "大家好！欢迎来到第156期Installer，这里为您介绍世界上最棒、最符合The Verge风格的东西。（如果您是新来的，欢迎您，请保暖，您还可以在Installer主页上阅读所有旧版。）本周，我一直在阅读有关Mira Murati、人工智能计算机和专业水上抛石者的文章，观看了Gary Gulman精彩的全新单口喜剧特别节目，被一部XKCD漫画弄得出乎意料地情绪激动，用Crossfade将我的Xteink阅读器变成了MP3播放器，听了ProPub",
-      "translated": true,
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-19T13:00:00.000Z",
-      "author": "David Pierce",
-      "tags": [
-        "guide"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "45e0d3d1be6cfedd1c",
-      "titleOriginal": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
-      "summaryOriginal": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
-      "titleZh": "名流并不是边境管制数据泄露中最糟糕的部分",
-      "summaryZh": "自《连线》杂志揭露旅行数据泄露的普遍情况以来，多个国家已着手调查这些漏洞。但受影响的个人尚未被告知可能存在的隐私风险。",
-      "translated": true,
-      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-19T13:00:00.000Z",
-      "author": "Lily Hay Newman, Matt Burgess",
-      "tags": [
-        "analysis",
-        "Security"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d4909f13ef0cbbe30b",
-      "titleOriginal": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-      "summaryOriginal": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, but fees and penalties made little difference, possibly because agents have no financial stake of their own. The article Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-      "titleZh": "研究表明，多智能体人工智能系统容易受到官僚主义和羊群心态的影响",
-      "summaryZh": "人工智能体群体可能会陷入常见的人类协调问题，包括过度使用共享资源、让官僚主义失控以及随大流。在Anthropic，数千个Claude代理在一天内耗尽了共享GitHub API配额的31%。明确的规则有所帮助，但费用和处罚收效甚微，这可能是因为代理没有自己的经济利益。文章《研究表明，多智能体人工智能系统容易陷入官僚主义和羊群心态》",
-      "translated": true,
-      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-19T12:48:12.000Z",
-      "author": "Manuel Uth",
-      "tags": [
-        "research",
-        "AI research",
-        "Artificial Intelligence",
-        "Agents",
-        "Anthropic"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "952f743ac1404ce507",
-      "titleOriginal": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
-      "summaryOriginal": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never makes it into NIBIN, the national database with over eight million records. The article US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime da",
-      "titleZh": "美国警方使用人工智能在几分钟内匹配弹壳，但联邦专家警告称，这可能会导致国家犯罪数据库支离破碎。",
-      "summaryZh": "大约有十几个美国警察部门使用人工智能系统Revelen，该系统用智能手机拍摄弹壳的照片，并在几分钟内找到与以往案件的关联。实验室完成同样的工作可能需要数月时间。不过，ATF警告说，当调查人员已经在本地找到匹配时，证据往往永远不会被录入NIBIN（一个拥有超过800万条记录的国家数据库）。这篇文章的标题是《美国警方使用人工智能在几分钟内匹配弹壳，但联邦专家警告称，这可能会导致国家犯罪数据库支离破碎》。",
-      "translated": true,
-      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-19T12:41:16.000Z",
-      "author": "Manuel Uth",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Ballistics"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "5d131f4af2774246d1",
-      "titleOriginal": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
-      "summaryOriginal": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safety reviews. The article Former researchers accuse OpenAI and Anthropic of bending safety standards t",
-      "titleZh": "前研究人员指责OpenAI和Anthropic为了在人工智能竞赛中保持领先而降低安全标准",
-      "summaryZh": "OpenAI和Anthropic的前研究人员在宣誓声明中指控称，两家公司都在竞争压力下降低了安全标准。据报道，Anthropic在Claude Opus 4发布前夕调整了其威胁模型，而OpenAI的员工表示，他们曾被施压要求淡化GPT-5.6 Sol等模型中的不当行为。美国四位州总检察长目前正在推动开展独立的安全审查。文章《前研究人员指控OpenAI和Anthropic降低安全标准》",
-      "translated": true,
-      "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-19T12:31:48.000Z",
-      "author": "Manuel Uth",
-      "tags": [
-        "launch",
-        "AI and society",
-        "Artificial Intelligence",
-        "Short News",
-        "AI and safety"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "6b252eff97849232f0",
-      "titleOriginal": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-      "summaryOriginal": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's own labs face no such restrictions, raising suspicions that there's more at play than safety. The article Anthropic to block Claude users from AI pretraining research while exempting its own labs appear",
-      "titleZh": "Anthropic禁止Claude用户参与人工智能预训练研究，但其自家实验室却不受此限制",
-      "summaryZh": "从下一代Opus模型开始，Anthropic将屏蔽与预训练大型语言模型相关的请求。它已经在训练过程中限制了这些功能。其目标是防止Claude的公开版本在人工智能研究方面的表现显著优于Claude Opus 5.5。Anthropic自己的实验室不受此类限制，这引发了人们的怀疑，认为其中所涉问题不仅仅是安全。文章《Anthropic将阻止Claude用户进行人工智能预训练研究，但其自家实验室不受此限制》已发布",
-      "translated": true,
-      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-19T12:04:45.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "research",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Anthropic",
-        "Claude"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b399f23d2d28ea48b5",
-      "titleOriginal": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
-      "summaryOriginal": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He's moving to METR and calling on governments to act while he thinks there's still time to regulate AI. The article Google Deepmind safety researcher steps down, warns we could lose control of AI appeared first on The Decoder",
-      "titleZh": "Google Deepmind安全研究员辞职，警告我们可能会失去对人工智能的控制",
-      "summaryZh": "谷歌Deepmind可解释性团队负责人Neel Nanda已辞职，并警告称我们可能会失去对人工智能的控制。他认为，随着更智能的模型在内部进行更多的推理，思维链监控可能只能再提供3至12个月的保护。他即将加入METR，并呼吁各国政府采取行动，因为他认为现在还有时间来监管人工智能。题为《Google Deepmind安全研究员辞职，警告我们可能会失去对人工智能的控制》的文章最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-19T11:09:35.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "news",
-        "AI and society",
-        "Artificial Intelligence",
-        "AI and safety",
-        "AI Safety"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a7e70000a67538ba0c",
-      "titleOriginal": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-      "summaryOriginal": "",
-      "titleZh": "移动端 AI 的成本与延迟预算：哪些在本地运行，哪些需要付费调用",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/OIzG06fr92lwmOs2L2lR",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-19T11:00:00.000Z",
-      "author": "作者：Omer Dogan",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11428,7 +11426,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 37
+      "count": 40
     },
     {
       "id": "theverge",
@@ -11436,7 +11434,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 29
+      "count": 26
     },
     {
       "id": "mittr",
@@ -11452,7 +11450,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 19
+      "count": 18
     },
     {
       "id": "thedecoder",
@@ -11460,7 +11458,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 78
+      "count": 71
     },
     {
       "id": "marktechpost",
@@ -11468,7 +11466,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 15
+      "count": 16
     },
     {
       "id": "simonwillison",
@@ -11500,7 +11498,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 36
+      "count": 38
     },
     {
       "id": "sspai",
@@ -11508,7 +11506,7 @@
       "site": "https://sspai.com/",
       "lang": "zh",
       "color": "#d71920",
-      "count": 9
+      "count": 10
     },
     {
       "id": "tmtpost",
@@ -11516,7 +11514,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 145
+      "count": 149
     },
     {
       "id": "infoq",
@@ -11529,8 +11527,8 @@
   ],
   "stats": {
     "total": 500,
-    "guides": 67,
-    "translated": 198,
+    "guides": 70,
+    "translated": 187,
     "sources": 15
   }
 }
