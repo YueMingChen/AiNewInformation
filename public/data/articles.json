@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:58:27.645Z",
+  "generatedAt": "2026-12-31T23:43:09.885Z",
   "articles": [
     {
       "id": "2713148353f0f9cdbc",
@@ -19,6 +19,49 @@
       "tags": [
         "news",
         "Coding"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b0884786322469a256",
+      "titleOriginal": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+      "summaryOriginal": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call it when you spend two months writing an essay about a job that barely exists, then spend $40K on the domain name? Gergely got me to tell both stories in his last interview of the year. Watch the full episode on YouTube or skip to the 2026 greatest hi",
+      "titleZh": "创造运气和潜在空间，嘉宾：Gergely Orosz，以及2026年精选（年度回顾）",
+      "summaryZh": "我花了一年时间在推特上发布有关JavaScript、TypeScript和React的内容。一片寂静。然后有一天，我在家观看了冰岛JSConf大会，写下了我对Dan Abramov关于Concurrent React的演讲的理解，而Dan分享了这篇文章。那算运气吗？当你花两个月时间写一篇关于一个几乎不存在的工作的文章，然后又花4万美元购买域名，这又该怎么称呼呢？Gergely 在他今年的最后一次访谈中让我讲述了这两个故事。在YouTube上观看完整节目，或直接跳转到2026年最精彩的亮点",
+      "translated": true,
+      "url": "https://latent.space/p/2026-recap/",
+      "sourceId": "latentspace",
+      "sourceName": "Latent Space",
+      "sourceSite": "https://www.latent.space/",
+      "sourceColor": "#7357ff",
+      "lang": "en",
+      "publishedAt": "2026-12-31T21:37:40.000Z",
+      "author": "Latent.Space",
+      "tags": [
+        "analysis"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "a1e8725328a24e73d8",
+      "titleOriginal": "AI is coming up with math that even experts find strange",
+      "summaryOriginal": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "titleZh": "人工智能正在提出连专家都觉得奇怪的数学方法",
+      "summaryZh": "人工智能现在可能正在产生自己的想法，包括一种奇怪的新型数学。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-31T19:27:58.000Z",
+      "author": "Connie Loizos",
+      "tags": [
+        "news",
+        "AI"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -90,6 +133,31 @@
       "readingMinutes": 2
     },
     {
+      "id": "787488f77b6ecc3505",
+      "titleOriginal": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summaryOriginal": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "titleZh": "人工智能的坟场：一个不断更新的失败项目和初创公司名单",
+      "summaryZh": "从苹果公司屡次推迟的Siri人工智能，到OpenAI混乱的“超级应用”发布，本文将盘点那些夭折或未达预期的AI项目。",
+      "translated": true,
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "sourceId": "techcrunch",
+      "sourceName": "TechCrunch AI",
+      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
+      "sourceColor": "#0a9e01",
+      "lang": "en",
+      "publishedAt": "2026-12-31T18:30:00.000Z",
+      "author": "Lauren Forristal",
+      "tags": [
+        "launch",
+        "AI",
+        "Microsoft",
+        "OpenAI",
+        "evergreens"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "f8c2b17043fb454a0b",
       "titleOriginal": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
       "summaryOriginal": "",
@@ -128,6 +196,31 @@
       "tags": [
         "research",
         "Agent"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "12ae03b2b92a112a31",
+      "titleOriginal": "CMU’s Latent Space Programming Lifts MiniMax-H3 to 64.9% on Physics-IQ",
+      "summaryOriginal": "Carnegie Mellon University (CMU) researchers have introduced Latent Space Programming (LSP). The method edits generative models while they generate. A frontier LLM writes code that changes the model’s internal states, and the weights stay frozen. On Physics-IQ Verified , the research team report that open-weight MiniMax-H3 rises from 39.8% to 64.9%. TL;DR What: LSP is a method. Its main base model, MiniMax-H3, has 33B dense parameters . Clips run 4 to 15 seconds. Token context: Not disclosed. Pe",
+      "titleZh": "卡内基梅隆大学的潜在空间编程将 MiniMax-H3 在 Physics-IQ 上的得分提升至 64.9%",
+      "summaryZh": "卡内基梅隆大学（CMU）的研究人员推出了“潜在空间编程”（LSP）。该方法在生成模型生成过程中对其进行编辑。一种前沿LLM编写代码来改变模型的内部状态，而权重保持冻结。在Physics-IQ Verified上，研究团队报告称，开放权重MiniMax-H3的得分从39.8%上升至64.9%。TL;DR 内容：LSP 是一种方法。其主要基准模型MiniMax-H3具有330亿个密集参数。片段时长为 4 至 15 秒。Token上下文：未披露。Pe",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-31T17:58:14.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "research",
+        "Agentic AI",
+        "AI Infrastructure",
+        "AI Shorts",
+        "Applications"
       ],
       "category": "research",
       "readingMinutes": 2
@@ -246,9 +339,9 @@
     {
       "id": "b9135768c404a8d013",
       "titleOriginal": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
-      "summaryOriginal": "（本文作者为 源Capital笔记，钛媒体经授权发布） 赶在2026年的年末，金海高科（603311.SH）在新实控人入主之后，终于迎来了跨界的实质性动作。 12月30日晚，公司公告披露了全资子公司金海高科（杭州）科技有限公司（以下简称 “杭州金海”）签下的两份算力合同，合计约31.61亿元。这个金额接近上市公司近4年（2022年~2025年）营收的总和。 值得注意的是，公司在今年6月份刚刚更换了有着深厚游戏背景的实控人金丹良，随后公司的2026年半年报中就首次出现了“AIDC算力基础设施服务”等相关业务的表述。这些纸上的内容，最终在2026年末落到了真金白银的合同里。 但这些订单是否真的能够转化成上市公司的业绩，或许还要等待未来的几个交付节点的进展才能回答。 超30亿的算力大单 根据公告披露的内容，31.61亿元分别由与A公司的《算力技术服务合同》约27.42亿元，与B公司的《算力服务采购协议》约4.192亿元组成，这两份合同的服务期限均为60个月。 其中杭州金海与A公司签署的《算力技术服务合同》约定，杭州金海需根据甲方要求配置算力资源并提供配套日常技术支持，总规模约17000P核心",
+      "summaryOriginal": "赶在2026年的年末，金海高科（603311.SH）在新实控人入主之后，终于迎来了跨界的实质性动作。 12月30日晚，公司公告披露了全资子公司金海高科（杭州）科技有限公司（以下简称 “杭州金海”）签下的两份算力合同，合计约31.61亿元。这个金额接近上市公司近4年（2022年~2025年）营收的总和。 值得注意的是，公司在今年6月份刚刚更换了有着深厚游戏背景的实控人金丹良，随后公司的2026年半年报中就首次出现了“AIDC算力基础设施服务”等相关业务的表述。这些纸上的内容，最终在2026年末落到了真金白银的合同里。 但这些订单是否真的能够转化成上市公司的业绩，或许还要等待未来的几个交付节点的进展才能回答。 超30亿的算力大单 根据公告披露的内容，31.61亿元分别由与A公司的《算力技术服务合同》约27.42亿元，与B公司的《算力服务采购协议》约4.192亿元组成，这两份合同的服务期限均为60个月。 其中杭州金海与A公司签署的《算力技术服务合同》约定，杭州金海需根据甲方要求配置算力资源并提供配套日常技术支持，总规模约17000P核心算力。不过这份合同中指出，截至公告披露日，其中”具备法律",
       "titleZh": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
-      "summaryZh": "（本文作者为 源Capital笔记，钛媒体经授权发布） 赶在2026年的年末，金海高科（603311.SH）在新实控人入主之后，终于迎来了跨界的实质性动作。 12月30日晚，公司公告披露了全资子公司金海高科（杭州）科技有限公司（以下简称 “杭州金海”）签下的两份算力合同，合计约31.61亿元。这个金额接近上市公司近4年（2022年~2025年）营收的总和。 值得注意的是，公司在今年6月份刚刚更换了有着深厚游戏背景的实控人金丹良，随后公司的2026年半年报中就首次出现了“AIDC算力基础设施服务”等相关业务的表述。这些纸上的内容，最终在2026年末落到了真金白银的合同里。 但这些订单是否真的能够转化成上市公司的业绩，或许还要等待未来的几个交付节点的进展才能回答。 超30亿的算力大单 根据公告披露的内容，31.61亿元分别由与A公司的《算力技术服务合同》约27.42亿元，与B公司的《算力服务采购协议》约4.192亿元组成，这两份合同的服务期限均为60个月。 其中杭州金海与A公司签署的《算力技术服务合同》约定，杭州金海需根据甲方要求配置算力资源并提供配套日常技术支持，总规模约17000P核心",
+      "summaryZh": "赶在2026年的年末，金海高科（603311.SH）在新实控人入主之后，终于迎来了跨界的实质性动作。 12月30日晚，公司公告披露了全资子公司金海高科（杭州）科技有限公司（以下简称 “杭州金海”）签下的两份算力合同，合计约31.61亿元。这个金额接近上市公司近4年（2022年~2025年）营收的总和。 值得注意的是，公司在今年6月份刚刚更换了有着深厚游戏背景的实控人金丹良，随后公司的2026年半年报中就首次出现了“AIDC算力基础设施服务”等相关业务的表述。这些纸上的内容，最终在2026年末落到了真金白银的合同里。 但这些订单是否真的能够转化成上市公司的业绩，或许还要等待未来的几个交付节点的进展才能回答。 超30亿的算力大单 根据公告披露的内容，31.61亿元分别由与A公司的《算力技术服务合同》约27.42亿元，与B公司的《算力服务采购协议》约4.192亿元组成，这两份合同的服务期限均为60个月。 其中杭州金海与A公司签署的《算力技术服务合同》约定，杭州金海需根据甲方要求配置算力资源并提供配套日常技术支持，总规模约17000P核心算力。不过这份合同中指出，截至公告披露日，其中”具备法律",
       "translated": true,
       "url": "https://www.tmtpost.com/8259607.html",
       "sourceId": "tmtpost",
@@ -259,9 +352,9 @@
       "publishedAt": "2026-12-31T13:45:51.000Z",
       "author": "源Capital笔记",
       "tags": [
-        "launch"
+        "news"
       ],
-      "category": "launch",
+      "category": "news",
       "readingMinutes": 2
     },
     {
@@ -522,9 +615,9 @@
     {
       "id": "7472ec70566a605f6e",
       "titleOriginal": "大疆与拓竹都存在竞业协议，但各有商业计算",
-      "summaryOriginal": "（本文作者为 钱微镜，钛媒体经授权发布） 2026年12月底，大疆与前员工的竞业限制仲裁案有了裁决结果：仲裁委认定前员工违约，支持了大疆的诉求。几乎在同一时间，上述员工的新东家拓竹科技方面表态，将继续投入资源支持相关员工走完后续法律程序。 争议很快从仲裁案延伸到公开平台。12月30日晚，拓竹科技创始人陶冶（ 知乎 ID：@鹦鹉螺）在知乎发文，公开了自己当年与珠海大疆创新科技有限公司签署的《竞业限制协议》原件部分页面，并表示“不做解读，不做水军”，让外界拿去用AI总结和评价。 有趣的是，网友也向陶冶提出拓竹是否使用竞业协议限制员工的疑问。对此，陶冶回复称，“拓竹到目前为止应该只发起过一次竞业，一个员工离开自己的项目组，直接去竞品公司做完全对标的同样产品。”他认为，在这一场景下启动竞业才合情合理。 实际上，并非所有从大疆离职加入拓竹的人都会被启动竞业。“部分人有，而我当时（加入大疆）资历浅，跟上级领导关系也还行，评估下来没有给我签（竞业）。”现在拓竹担任某技术栈负责人的沈振说。他指出，竞业协议通常在入职时签署，员工缺乏谈判空间，而公司拥有单方修订名单、邮件通知即视为送达等条款。 把大疆、拓",
+      "summaryOriginal": "2026年12月底，大疆与前员工的竞业限制仲裁案有了裁决结果：仲裁委认定前员工违约，支持了大疆的诉求。几乎在同一时间，上述员工的新东家拓竹科技方面表态，将继续投入资源支持相关员工走完后续法律程序。 争议很快从仲裁案延伸到公开平台。12月30日晚，拓竹科技创始人陶冶（ 知乎 ID：@鹦鹉螺）在知乎发文，公开了自己当年与珠海大疆创新科技有限公司签署的《竞业限制协议》原件部分页面，并表示“不做解读，不做水军”，让外界拿去用AI总结和评价。 有趣的是，网友也向陶冶提出拓竹是否使用竞业协议限制员工的疑问。对此，陶冶回复称，“拓竹到目前为止应该只发起过一次竞业，一个员工离开自己的项目组，直接去竞品公司做完全对标的同样产品。”他认为，在这一场景下启动竞业才合情合理。 实际上，并非所有从大疆离职加入拓竹的人都会被启动竞业。“部分人有，而我当时（加入大疆）资历浅，跟上级领导关系也还行，评估下来没有给我签（竞业）。”现在拓竹担任某技术栈负责人的沈振说。他指出，竞业协议通常在入职时签署，员工缺乏谈判空间，而公司拥有单方修订名单、邮件通知即视为送达等条款。 把大疆、拓竹的做法放在一起看，一个容易被忽略的事实是",
       "titleZh": "大疆与拓竹都存在竞业协议，但各有商业计算",
-      "summaryZh": "（本文作者为 钱微镜，钛媒体经授权发布） 2026年12月底，大疆与前员工的竞业限制仲裁案有了裁决结果：仲裁委认定前员工违约，支持了大疆的诉求。几乎在同一时间，上述员工的新东家拓竹科技方面表态，将继续投入资源支持相关员工走完后续法律程序。 争议很快从仲裁案延伸到公开平台。12月30日晚，拓竹科技创始人陶冶（ 知乎 ID：@鹦鹉螺）在知乎发文，公开了自己当年与珠海大疆创新科技有限公司签署的《竞业限制协议》原件部分页面，并表示“不做解读，不做水军”，让外界拿去用AI总结和评价。 有趣的是，网友也向陶冶提出拓竹是否使用竞业协议限制员工的疑问。对此，陶冶回复称，“拓竹到目前为止应该只发起过一次竞业，一个员工离开自己的项目组，直接去竞品公司做完全对标的同样产品。”他认为，在这一场景下启动竞业才合情合理。 实际上，并非所有从大疆离职加入拓竹的人都会被启动竞业。“部分人有，而我当时（加入大疆）资历浅，跟上级领导关系也还行，评估下来没有给我签（竞业）。”现在拓竹担任某技术栈负责人的沈振说。他指出，竞业协议通常在入职时签署，员工缺乏谈判空间，而公司拥有单方修订名单、邮件通知即视为送达等条款。 把大疆、拓",
+      "summaryZh": "2026年12月底，大疆与前员工的竞业限制仲裁案有了裁决结果：仲裁委认定前员工违约，支持了大疆的诉求。几乎在同一时间，上述员工的新东家拓竹科技方面表态，将继续投入资源支持相关员工走完后续法律程序。 争议很快从仲裁案延伸到公开平台。12月30日晚，拓竹科技创始人陶冶（ 知乎 ID：@鹦鹉螺）在知乎发文，公开了自己当年与珠海大疆创新科技有限公司签署的《竞业限制协议》原件部分页面，并表示“不做解读，不做水军”，让外界拿去用AI总结和评价。 有趣的是，网友也向陶冶提出拓竹是否使用竞业协议限制员工的疑问。对此，陶冶回复称，“拓竹到目前为止应该只发起过一次竞业，一个员工离开自己的项目组，直接去竞品公司做完全对标的同样产品。”他认为，在这一场景下启动竞业才合情合理。 实际上，并非所有从大疆离职加入拓竹的人都会被启动竞业。“部分人有，而我当时（加入大疆）资历浅，跟上级领导关系也还行，评估下来没有给我签（竞业）。”现在拓竹担任某技术栈负责人的沈振说。他指出，竞业协议通常在入职时签署，员工缺乏谈判空间，而公司拥有单方修订名单、邮件通知即视为送达等条款。 把大疆、拓竹的做法放在一起看，一个容易被忽略的事实是",
       "translated": true,
       "url": "https://www.tmtpost.com/8259577.html",
       "sourceId": "tmtpost",
@@ -535,9 +628,9 @@
       "publishedAt": "2026-12-31T10:42:13.000Z",
       "author": "钱微镜",
       "tags": [
-        "launch"
+        "news"
       ],
-      "category": "launch",
+      "category": "news",
       "readingMinutes": 2
     },
     {
@@ -655,9 +748,9 @@
     {
       "id": "76bc884462dbb0108e",
       "titleOriginal": "剥离非核心资产，安彩高科三次转型全剧终：“第二曲线”卖回给控股股东",
-      "summaryOriginal": "（本文作者为 蓝湖，钛媒体经授权发布） 图片系AI生成 12月30日晚，安彩高科（600207.SH）披露资产出售进展：高纯矿物、安彩半导体两家全资子公司已完成股东变更和章程备案，标的债权完成交割；公司收到第一期交易价款7141.79万元（占对价50%），并收到河南省科投代两家公司偿付的自评估基准日至交割日期间新增的委托贷款、代垫社保公积金、材料款等应付款项1815.01万元。 公司给出的出售理由是剥离非核心主业资产，只保留光伏玻璃核心主业和管道天然气业务。而两家公司正是安彩高科近年来从传统玻璃向高纯石英、半导体材料转向的核心标的，如今股权评估值为-1892.74万元，高纯矿物从关联方收购仅一年多便卖回集团，安彩半导体投产不足两年便已计提减值。 这不是孤立一笔，撞上光伏价格战以来，安彩高科连亏三年，2026年继续大额亏损，光热、药玻、半导体三次转型，均未长成第二曲线。于是，出售清单越拉越长：2026年9月，公司筹划向控股股东河南投资集团或其指定第三方出售浮法玻璃、药用玻璃及其他非核心主业资产，总共六家子公司股权、中硼硅药用玻璃项目所涉实物资产及相关权利，以及对上述公司的债权。 收购成本",
+      "summaryOriginal": "图片系AI生成 12月30日晚，安彩高科（600207.SH）披露资产出售进展：高纯矿物、安彩半导体两家全资子公司已完成股东变更和章程备案，标的债权完成交割；公司收到第一期交易价款7141.79万元（占对价50%），并收到河南省科投代两家公司偿付的自评估基准日至交割日期间新增的委托贷款、代垫社保公积金、材料款等应付款项1815.01万元。 公司给出的出售理由是剥离非核心主业资产，只保留光伏玻璃核心主业和管道天然气业务。而两家公司正是安彩高科近年来从传统玻璃向高纯石英、半导体材料转向的核心标的，如今股权评估值为-1892.74万元，高纯矿物从关联方收购仅一年多便卖回集团，安彩半导体投产不足两年便已计提减值。 这不是孤立一笔，撞上光伏价格战以来，安彩高科连亏三年，2026年继续大额亏损，光热、药玻、半导体三次转型，均未长成第二曲线。于是，出售清单越拉越长：2026年9月，公司筹划向控股股东河南投资集团或其指定第三方出售浮法玻璃、药用玻璃及其他非核心主业资产，总共六家子公司股权、中硼硅药用玻璃项目所涉实物资产及相关权利，以及对上述公司的债权。 收购成本、经营亏损、资产减值由上市公司承担，最后",
       "titleZh": "剥离非核心资产，安彩高科三次转型全剧终：“第二曲线”卖回给控股股东",
-      "summaryZh": "（本文作者为 蓝湖，钛媒体经授权发布） 图片系AI生成 12月30日晚，安彩高科（600207.SH）披露资产出售进展：高纯矿物、安彩半导体两家全资子公司已完成股东变更和章程备案，标的债权完成交割；公司收到第一期交易价款7141.79万元（占对价50%），并收到河南省科投代两家公司偿付的自评估基准日至交割日期间新增的委托贷款、代垫社保公积金、材料款等应付款项1815.01万元。 公司给出的出售理由是剥离非核心主业资产，只保留光伏玻璃核心主业和管道天然气业务。而两家公司正是安彩高科近年来从传统玻璃向高纯石英、半导体材料转向的核心标的，如今股权评估值为-1892.74万元，高纯矿物从关联方收购仅一年多便卖回集团，安彩半导体投产不足两年便已计提减值。 这不是孤立一笔，撞上光伏价格战以来，安彩高科连亏三年，2026年继续大额亏损，光热、药玻、半导体三次转型，均未长成第二曲线。于是，出售清单越拉越长：2026年9月，公司筹划向控股股东河南投资集团或其指定第三方出售浮法玻璃、药用玻璃及其他非核心主业资产，总共六家子公司股权、中硼硅药用玻璃项目所涉实物资产及相关权利，以及对上述公司的债权。 收购成本",
+      "summaryZh": "图片系AI生成 12月30日晚，安彩高科（600207.SH）披露资产出售进展：高纯矿物、安彩半导体两家全资子公司已完成股东变更和章程备案，标的债权完成交割；公司收到第一期交易价款7141.79万元（占对价50%），并收到河南省科投代两家公司偿付的自评估基准日至交割日期间新增的委托贷款、代垫社保公积金、材料款等应付款项1815.01万元。 公司给出的出售理由是剥离非核心主业资产，只保留光伏玻璃核心主业和管道天然气业务。而两家公司正是安彩高科近年来从传统玻璃向高纯石英、半导体材料转向的核心标的，如今股权评估值为-1892.74万元，高纯矿物从关联方收购仅一年多便卖回集团，安彩半导体投产不足两年便已计提减值。 这不是孤立一笔，撞上光伏价格战以来，安彩高科连亏三年，2026年继续大额亏损，光热、药玻、半导体三次转型，均未长成第二曲线。于是，出售清单越拉越长：2026年9月，公司筹划向控股股东河南投资集团或其指定第三方出售浮法玻璃、药用玻璃及其他非核心主业资产，总共六家子公司股权、中硼硅药用玻璃项目所涉实物资产及相关权利，以及对上述公司的债权。 收购成本、经营亏损、资产减值由上市公司承担，最后",
       "translated": true,
       "url": "https://www.tmtpost.com/8259414.html",
       "sourceId": "tmtpost",
@@ -723,9 +816,9 @@
     {
       "id": "bc9e72739b95374079",
       "titleOriginal": "AI抢入口，即时零售抢供给：互联网巨头进入效率竞争时代",
-      "summaryOriginal": "（本文作者为 消费纵深，钛媒体经授权发布） 钛媒体APP注：这是我们年底回望的第九篇稿子，这一次，我们把视线从一场接一场的模型发布会移开，对准了国内互联网巨头——2026 年，他们究竟靠什么赚钱？ 过去一年，头部互联网平台最不缺的就是漂亮的规模数字：双11即时零售891亿元、同比增长33%，各家的AI助手轮番上线。 而行业的真实拐点，常常显露于旧玩法见顶之时：当烧钱换增长不再奏效，谁在重建商品供给、谁的组织能真正接住 AI 与即时履约，才开始变得愈发重要。 这一年，平台把购物的起点从搜索框搬进了对话框，把货架从城市仓推到三公里内的门店与前置仓，也第一次集体把单位经济模型、客单价、履约成本写进了财报电话会。 真正决定竞争走向的，也恰恰是这些水面之下的算账与纠偏：从电商到即时零售，补贴没有消失，只是从无差别投放，转向了能够沉淀复购与履约壁垒的环节。 在这个过程中，比拼的是各个平台在效率、供给与组织能力上的侧重，而据此也能帮助我们看到互联网巨头们的竞争将以怎样的策略，应对铺面而来的AI时代。 2026年的互联网平台竞争，呈现出一个耐人寻味的反差：电商大盘增速已近乎停滞，AI购物入口的争夺却空",
+      "summaryOriginal": "钛媒体APP注：这是我们年底回望的第九篇稿子，这一次，我们把视线从一场接一场的模型发布会移开，对准了国内互联网巨头——2026 年，他们究竟靠什么赚钱？ 过去一年，头部互联网平台最不缺的就是漂亮的规模数字：双11即时零售891亿元、同比增长33%，各家的AI助手轮番上线。 而行业的真实拐点，常常显露于旧玩法见顶之时：当烧钱换增长不再奏效，谁在重建商品供给、谁的组织能真正接住 AI 与即时履约，才开始变得愈发重要。 这一年，平台把购物的起点从搜索框搬进了对话框，把货架从城市仓推到三公里内的门店与前置仓，也第一次集体把单位经济模型、客单价、履约成本写进了财报电话会。 真正决定竞争走向的，也恰恰是这些水面之下的算账与纠偏：从电商到即时零售，补贴没有消失，只是从无差别投放，转向了能够沉淀复购与履约壁垒的环节。 在这个过程中，比拼的是各个平台在效率、供给与组织能力上的侧重，而据此也能帮助我们看到互联网巨头们的竞争将以怎样的策略，应对铺面而来的AI时代。 2026年的互联网平台竞争，呈现出一个耐人寻味的反差：电商大盘增速已近乎停滞，AI购物入口的争夺却空前激烈；即时零售的补贴战仍在继续，但各家财报",
       "titleZh": "AI抢入口，即时零售抢供给：互联网巨头进入效率竞争时代",
-      "summaryZh": "（本文作者为 消费纵深，钛媒体经授权发布） 钛媒体APP注：这是我们年底回望的第九篇稿子，这一次，我们把视线从一场接一场的模型发布会移开，对准了国内互联网巨头——2026 年，他们究竟靠什么赚钱？ 过去一年，头部互联网平台最不缺的就是漂亮的规模数字：双11即时零售891亿元、同比增长33%，各家的AI助手轮番上线。 而行业的真实拐点，常常显露于旧玩法见顶之时：当烧钱换增长不再奏效，谁在重建商品供给、谁的组织能真正接住 AI 与即时履约，才开始变得愈发重要。 这一年，平台把购物的起点从搜索框搬进了对话框，把货架从城市仓推到三公里内的门店与前置仓，也第一次集体把单位经济模型、客单价、履约成本写进了财报电话会。 真正决定竞争走向的，也恰恰是这些水面之下的算账与纠偏：从电商到即时零售，补贴没有消失，只是从无差别投放，转向了能够沉淀复购与履约壁垒的环节。 在这个过程中，比拼的是各个平台在效率、供给与组织能力上的侧重，而据此也能帮助我们看到互联网巨头们的竞争将以怎样的策略，应对铺面而来的AI时代。 2026年的互联网平台竞争，呈现出一个耐人寻味的反差：电商大盘增速已近乎停滞，AI购物入口的争夺却空",
+      "summaryZh": "钛媒体APP注：这是我们年底回望的第九篇稿子，这一次，我们把视线从一场接一场的模型发布会移开，对准了国内互联网巨头——2026 年，他们究竟靠什么赚钱？ 过去一年，头部互联网平台最不缺的就是漂亮的规模数字：双11即时零售891亿元、同比增长33%，各家的AI助手轮番上线。 而行业的真实拐点，常常显露于旧玩法见顶之时：当烧钱换增长不再奏效，谁在重建商品供给、谁的组织能真正接住 AI 与即时履约，才开始变得愈发重要。 这一年，平台把购物的起点从搜索框搬进了对话框，把货架从城市仓推到三公里内的门店与前置仓，也第一次集体把单位经济模型、客单价、履约成本写进了财报电话会。 真正决定竞争走向的，也恰恰是这些水面之下的算账与纠偏：从电商到即时零售，补贴没有消失，只是从无差别投放，转向了能够沉淀复购与履约壁垒的环节。 在这个过程中，比拼的是各个平台在效率、供给与组织能力上的侧重，而据此也能帮助我们看到互联网巨头们的竞争将以怎样的策略，应对铺面而来的AI时代。 2026年的互联网平台竞争，呈现出一个耐人寻味的反差：电商大盘增速已近乎停滞，AI购物入口的争夺却空前激烈；即时零售的补贴战仍在继续，但各家财报",
       "translated": true,
       "url": "https://www.tmtpost.com/8255337.html",
       "sourceId": "tmtpost",
@@ -769,9 +862,9 @@
     {
       "id": "5633bc729c12dd294c",
       "titleOriginal": "AI算力的下一个瓶颈在网络建设丨ToB产业观察",
-      "summaryOriginal": "（本文作者为 Leo张ToB杂谈，钛媒体经授权发布） 2026年12月10日，IDC发布了《2026年第三季度全球以太网交换机市场报告》中显示，全球交换机市场单季收入223亿美元，同比增长51.4%；其中数据中心部分收入153亿美元，同比增长73%。这其中，800G端口的收入已经占到数据中心交换机市场的47%，而在2025年全年，这个比例还只有16.4%。不到一年，市场的主角换了。 无独有偶，研究机构Dell'Oro数据显示，2026年第三季度，1.6T以太网交换机端口在进入规模出货的第一个季度，就突破了100万个。以往一代新速率要花几个季度甚至几年才能跨过的门槛，这一次一个季度就迈过去了。 交换机，这个长期躲在服务器和GPU身后、按端口数卖钱的配套产品，正在变成AI基建里增长最快的部件之一，同时也成了决定算力产出效率的关键一环。 网络碰到了天花板 训练一个大模型时，几万张GPU并不是各算各的，而是每一步计算结束后，要把各自的中间结果汇总、比对、再分发，业内称之为集合通信。传统数据中心里，流量主要是“南北向”，用户从四面八方访问服务器，数据进来、算完、出去。 而AI集群则将这个结构整个",
+      "summaryOriginal": "2026年12月10日，IDC发布了《2026年第三季度全球以太网交换机市场报告》中显示，全球交换机市场单季收入223亿美元，同比增长51.4%；其中数据中心部分收入153亿美元，同比增长73%。这其中，800G端口的收入已经占到数据中心交换机市场的47%，而在2025年全年，这个比例还只有16.4%。不到一年，市场的主角换了。 无独有偶，研究机构Dell'Oro数据显示，2026年第三季度，1.6T以太网交换机端口在进入规模出货的第一个季度，就突破了100万个。以往一代新速率要花几个季度甚至几年才能跨过的门槛，这一次一个季度就迈过去了。 交换机，这个长期躲在服务器和GPU身后、按端口数卖钱的配套产品，正在变成AI基建里增长最快的部件之一，同时也成了决定算力产出效率的关键一环。 网络碰到了天花板 训练一个大模型时，几万张GPU并不是各算各的，而是每一步计算结束后，要把各自的中间结果汇总、比对、再分发，业内称之为集合通信。传统数据中心里，流量主要是“南北向”，用户从四面八方访问服务器，数据进来、算完、出去。 而AI集群则将这个结构整个倒了过来：绝大多数流量变成了“东西向”，在GPU和GP",
       "titleZh": "AI算力的下一个瓶颈在网络建设丨ToB产业观察",
-      "summaryZh": "（本文作者为 Leo张ToB杂谈，钛媒体经授权发布） 2026年12月10日，IDC发布了《2026年第三季度全球以太网交换机市场报告》中显示，全球交换机市场单季收入223亿美元，同比增长51.4%；其中数据中心部分收入153亿美元，同比增长73%。这其中，800G端口的收入已经占到数据中心交换机市场的47%，而在2025年全年，这个比例还只有16.4%。不到一年，市场的主角换了。 无独有偶，研究机构Dell'Oro数据显示，2026年第三季度，1.6T以太网交换机端口在进入规模出货的第一个季度，就突破了100万个。以往一代新速率要花几个季度甚至几年才能跨过的门槛，这一次一个季度就迈过去了。 交换机，这个长期躲在服务器和GPU身后、按端口数卖钱的配套产品，正在变成AI基建里增长最快的部件之一，同时也成了决定算力产出效率的关键一环。 网络碰到了天花板 训练一个大模型时，几万张GPU并不是各算各的，而是每一步计算结束后，要把各自的中间结果汇总、比对、再分发，业内称之为集合通信。传统数据中心里，流量主要是“南北向”，用户从四面八方访问服务器，数据进来、算完、出去。 而AI集群则将这个结构整个",
+      "summaryZh": "2026年12月10日，IDC发布了《2026年第三季度全球以太网交换机市场报告》中显示，全球交换机市场单季收入223亿美元，同比增长51.4%；其中数据中心部分收入153亿美元，同比增长73%。这其中，800G端口的收入已经占到数据中心交换机市场的47%，而在2025年全年，这个比例还只有16.4%。不到一年，市场的主角换了。 无独有偶，研究机构Dell'Oro数据显示，2026年第三季度，1.6T以太网交换机端口在进入规模出货的第一个季度，就突破了100万个。以往一代新速率要花几个季度甚至几年才能跨过的门槛，这一次一个季度就迈过去了。 交换机，这个长期躲在服务器和GPU身后、按端口数卖钱的配套产品，正在变成AI基建里增长最快的部件之一，同时也成了决定算力产出效率的关键一环。 网络碰到了天花板 训练一个大模型时，几万张GPU并不是各算各的，而是每一步计算结束后，要把各自的中间结果汇总、比对、再分发，业内称之为集合通信。传统数据中心里，流量主要是“南北向”，用户从四面八方访问服务器，数据进来、算完、出去。 而AI集群则将这个结构整个倒了过来：绝大多数流量变成了“东西向”，在GPU和GP",
       "translated": true,
       "url": "https://www.tmtpost.com/8259245.html",
       "sourceId": "tmtpost",
@@ -2394,10 +2487,10 @@
       "author": "Kirsten Korosec",
       "tags": [
         "news",
-        "AI",
         "Startups",
         "Transportation",
-        "Venture"
+        "Venture",
+        "AI"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -5524,8 +5617,8 @@
         "research",
         "AI",
         "Anthropic",
-        "Google",
-        "OpenAI"
+        "OpenAI",
+        "Google"
       ],
       "category": "research",
       "readingMinutes": 2
@@ -5937,9 +6030,9 @@
       "id": "12f54352f7717f8fb9",
       "titleOriginal": "Quoting Sholto Douglas, Anthropic",
       "summaryOriginal": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in respon",
-      "titleZh": "Quoting Sholto Douglas, Anthropic",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "引用 Anthropic 的 Sholto Douglas 的话",
+      "summaryZh": "5.6 版存在尖锐问题——它是目前最智能的模型，但它对规则、法律和防护措施过于敏感。这种执念是阻碍我们内部生产力的最大因素（见图 2）——我们正在取得进展，但尚未解决这个问题。为了充分发挥其作用，您需要定期清理它为自己制定的规则，并让它检查自己是否过度遵守您顺便提及的某些随意限制。— Sholto Douglas，Anthropic，在回复中",
+      "translated": true,
       "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "sourceId": "simonwillison",
       "sourceName": "Simon Willison",
@@ -6062,8 +6155,8 @@
       "author": "Rebecca Bellan",
       "tags": [
         "news",
-        "AI",
         "Government & Policy",
+        "AI",
         "ai safety",
         "Anthropic"
       ],
@@ -11269,102 +11362,6 @@
       ],
       "category": "launch",
       "readingMinutes": 2
-    },
-    {
-      "id": "f20d79cb982e755b8c",
-      "titleOriginal": "使用 Claude 的最好方法就是卸载 Claude",
-      "summaryOriginal": "2002 年，史蒂文·斯皮尔伯格导演的电影《猫鼠游戏》（ Catch Me If You Can ）上映，天才少年诈骗犯弗兰克和 FBI 探员卡尔的交锋就此成为了影史经典： 图｜The ASC 电影里，「小李子」迪卡普里奥饰演的天才诈骗犯弗兰克，凭借着强大的社交能力和对社会行为的理解，先后冒充飞行员、医生、律师，不到 21 岁就从银行手里骗走了数百万美元。 而汤姆·汉克斯饰演的 FBI 探员卡尔，则需要从一张张伪造的支票、一份份虚假的 ID，以及弗兰克每年圣诞节打来的挑衅电话里，慢慢挖掘这个「天才少年」的蛛丝马迹，最终将他绳之以法。 图｜MovieWeb 24 年前，弗兰克与卡尔的《猫鼠游戏》无疑点缀着满满的复古与浪漫气息。 24 年后的今天，另一场规模空前、技术高深的 AI「猫鼠游戏」，却远没有当年那么有趣了。 这一次扮演 FBI 的，是全球最顶尖的 AI 公司之一 Anthropic，扮演诈骗犯的，反而是它的一部分付费用户—— 弗兰克想方设法伪造自己的身份，是为了从银行手里骗钱；而今天的 Claude 用户想方设法隐藏自己的身份，竟然是为了给 Anthropic 送钱。 不许说中文",
-      "titleZh": "使用 Claude 的最好方法就是卸载 Claude",
-      "summaryZh": "2002 年，史蒂文·斯皮尔伯格导演的电影《猫鼠游戏》（ Catch Me If You Can ）上映，天才少年诈骗犯弗兰克和 FBI 探员卡尔的交锋就此成为了影史经典： 图｜The ASC 电影里，「小李子」迪卡普里奥饰演的天才诈骗犯弗兰克，凭借着强大的社交能力和对社会行为的理解，先后冒充飞行员、医生、律师，不到 21 岁就从银行手里骗走了数百万美元。 而汤姆·汉克斯饰演的 FBI 探员卡尔，则需要从一张张伪造的支票、一份份虚假的 ID，以及弗兰克每年圣诞节打来的挑衅电话里，慢慢挖掘这个「天才少年」的蛛丝马迹，最终将他绳之以法。 图｜MovieWeb 24 年前，弗兰克与卡尔的《猫鼠游戏》无疑点缀着满满的复古与浪漫气息。 24 年后的今天，另一场规模空前、技术高深的 AI「猫鼠游戏」，却远没有当年那么有趣了。 这一次扮演 FBI 的，是全球最顶尖的 AI 公司之一 Anthropic，扮演诈骗犯的，反而是它的一部分付费用户—— 弗兰克想方设法伪造自己的身份，是为了从银行手里骗钱；而今天的 Claude 用户想方设法隐藏自己的身份，竟然是为了给 Anthropic 送钱。 不许说中文",
-      "translated": true,
-      "url": "https://www.ifanr.com/1703684",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T08:45:49.000Z",
-      "author": "马扶摇",
-      "tags": [
-        "news",
-        "公司",
-        "AI",
-        "Android",
-        "Anthropic"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3c0d90879f71f5155d",
-      "titleOriginal": "Around 9,100 malicious skills trick AI agents into installing malware",
-      "summaryOriginal": "A large-scale malware campaign has infiltrated skills.sh, a directory of skills for AI agents. According to JFrog, attackers have planted around 9,100 malicious skills and used fake install counts to push them onto the trending lists. Install one, and Windows malware goes after your browser passwords, cookies, and crypto wallet data. The platform's security checks failed to stop the attack. The article Around 9,100 malicious skills trick AI agents into installing malware appeared first on The De",
-      "titleZh": "Around 9,100 malicious skills trick AI agents into installing malware",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-22T08:32:23.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "Short News",
-        "Cybersecurity"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f1d56cf2cdfb94e040",
-      "titleOriginal": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-      "summaryOriginal": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share. But the feature also significantly expands the attack surface for an agent that's had several security flaws in recent months. The article Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans appeared first on The Decoder .",
-      "titleZh": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-22T08:25:09.000Z",
-      "author": "Jonathan Kemper",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "AI agents",
-        "Meta"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "a9a1130cea83ce04e7",
-      "titleOriginal": "Anthropic，吃完了开源的饭，开始掀桌子",
-      "summaryOriginal": "",
-      "titleZh": "Anthropic，吃完了开源的饭，开始掀桌子",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/b7GIPYQW8Sf9I3szHBhA",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T07:00:00.000Z",
-      "author": "李冬梅",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11390,7 +11387,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 28
+      "count": 30
     },
     {
       "id": "theverge",
@@ -11422,7 +11419,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 71
+      "count": 69
     },
     {
       "id": "marktechpost",
@@ -11430,7 +11427,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 19
+      "count": 20
     },
     {
       "id": "simonwillison",
@@ -11454,7 +11451,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 11
+      "count": 12
     },
     {
       "id": "ifanr",
@@ -11462,7 +11459,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 41
+      "count": 40
     },
     {
       "id": "sspai",
@@ -11486,13 +11483,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 97
+      "count": 96
     }
   ],
   "stats": {
     "total": 500,
     "guides": 70,
-    "translated": 189,
+    "translated": 194,
     "sources": 14
   }
 }
