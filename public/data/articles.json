@@ -1,6 +1,54 @@
 {
-  "generatedAt": "2026-12-30T23:57:37.657Z",
+  "generatedAt": "2026-12-31T01:07:40.924Z",
   "articles": [
+    {
+      "id": "32ec2d1ed5deeddfde",
+      "titleOriginal": "Edge AI Daily 早报（12月31日）",
+      "summaryOriginal": "作者 | Edge AI Daily 硅谷前沿： 一、谷歌确认两款人工智能模型代码被盗 1.事件披露：谷歌12月29日披露，12月24日至25日托管“双子座”模型的独立云端测试环境遭入侵，攻击者利用员工访问凭证相关漏洞窃取“双子座4-氢”和“双子座4-碳”两款模型代码副本；母公司Alphabet同日向美国证券交易委员会提交文件，将其列为重大网络安全事件。 2.技术界定：谷歌确认的是代码副本被盗，尚未证实模型权重是否外流；代码、权重、训练数据属不同资产，“已向市场提供”也不等于开放权重下载。因此掌握部分代码不能认定已能运行同一版本模型。 3.影响判断：谷歌称已阻断攻击者访问、正配合执法调查，并称未发现模型遭篡改、内部人员参与，或客户、用户及训练数据被未经授权访问的迹象；但“未发现迹象”仅反映披露时掌握的证据，现有信息不足以判断损失规模及对后续研发或商业安排的影响。 二、甲骨文拟向博通借款至多157亿美元 1.融资安排：甲骨文已与一家未具名供应商达成上限157亿美元、有担保且可分批提款的定期贷款协议，用于数据中心设备采购；博通亦披露条款相近的客户融资安排但未点名客户。据甲骨文季报，截至20",
+      "titleZh": "Edge AI Daily 早报（12月31日）",
+      "summaryZh": "作者 | Edge AI Daily 硅谷前沿： 一、谷歌确认两款人工智能模型代码被盗 1.事件披露：谷歌12月29日披露，12月24日至25日托管“双子座”模型的独立云端测试环境遭入侵，攻击者利用员工访问凭证相关漏洞窃取“双子座4-氢”和“双子座4-碳”两款模型代码副本；母公司Alphabet同日向美国证券交易委员会提交文件，将其列为重大网络安全事件。 2.技术界定：谷歌确认的是代码副本被盗，尚未证实模型权重是否外流；代码、权重、训练数据属不同资产，“已向市场提供”也不等于开放权重下载。因此掌握部分代码不能认定已能运行同一版本模型。 3.影响判断：谷歌称已阻断攻击者访问、正配合执法调查，并称未发现模型遭篡改、内部人员参与，或客户、用户及训练数据被未经授权访问的迹象；但“未发现迹象”仅反映披露时掌握的证据，现有信息不足以判断损失规模及对后续研发或商业安排的影响。 二、甲骨文拟向博通借款至多157亿美元 1.融资安排：甲骨文已与一家未具名供应商达成上限157亿美元、有担保且可分批提款的定期贷款协议，用于数据中心设备采购；博通亦披露条款相近的客户融资安排但未点名客户。据甲骨文季报，截至20",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8258761.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T00:38:33.000Z",
+      "author": "Edge AI Daily",
+      "tags": [
+        "research",
+        "AGI",
+        "大模型"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7ed45c5c67bb252867",
+      "titleOriginal": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+      "summaryOriginal": "华为预计 2026 年销售收入突破万亿元，鸿蒙手机、平板和 PC 合计超 1 亿台 微信聊天记录云备份功能曝光 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 超 1.8 万个 GitHub 仓库采用「拒绝 Claude」许可 马斯克称特斯拉已与 Anthropic 签下长期使用协议 福特中国新设总裁和首席营销官，杨博、贾鸣镝将分别出任 Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 曝字节拟在春节前后推出 Seedance 3.0，生成视频后能接着聊、逐处改 高盛预计，AI 相关安全支出年增速或达 45% 至 50% 元点交付第 5000 台人形机器人 M1，首次开放苏州量产工厂 中兴旗下申启纪元独立运作，倪飞透露正推进搭载豆包手机助手的新品 王兴兴旗下两家企业成立上海长昇科技，经营范围含生物医学工程和芯片设计 香港金管局公布 AI 网络防卫案例，拟明年选取部分方案测试 Google 将从 Pixel 10 和 11 系列移除 AI 拍照教练 平台经济首个强制性国标发布，商家资质不能藏在多层跳转后 中兴通讯董事长方榕：如何把",
+      "titleZh": "早报｜华为今年营收预计破万亿/微信聊天记录云备份曝光 /超1.8万个GitHub仓库采用「拒绝Claude」许可",
+      "summaryZh": "华为预计 2026 年销售收入突破万亿元，鸿蒙手机、平板和 PC 合计超 1 亿台 微信聊天记录云备份功能曝光 曝 Anthropic 拦下多次入侵尝试，未发现模型权重被盗 超 1.8 万个 GitHub 仓库采用「拒绝 Claude」许可 马斯克称特斯拉已与 Anthropic 签下长期使用协议 福特中国新设总裁和首席营销官，杨博、贾鸣镝将分别出任 Counterpoint 预计 2035 年全球物理 AI 设备出货量将突破 3500 万台 曝字节拟在春节前后推出 Seedance 3.0，生成视频后能接着聊、逐处改 高盛预计，AI 相关安全支出年增速或达 45% 至 50% 元点交付第 5000 台人形机器人 M1，首次开放苏州量产工厂 中兴旗下申启纪元独立运作，倪飞透露正推进搭载豆包手机助手的新品 王兴兴旗下两家企业成立上海长昇科技，经营范围含生物医学工程和芯片设计 香港金管局公布 AI 网络防卫案例，拟明年选取部分方案测试 Google 将从 Pixel 10 和 11 系列移除 AI 拍照教练 平台经济首个强制性国标发布，商家资质不能藏在多层跳转后 中兴通讯董事长方榕：如何把",
+      "translated": true,
+      "url": "https://www.ifanr.com/1705509",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T00:13:44.000Z",
+      "author": "郑廷旭",
+      "tags": [
+        "guide",
+        "早报",
+        "Anthropic",
+        "Claude",
+        "人形机器人"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
     {
       "id": "d9312d967ab7d84eec",
       "titleOriginal": "【钛晨报】外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本；中国诚通、中国国新已累计增持约1300亿元；SpaceX和特斯拉据悉已无法使用人工智能公司Anthropic的AI模型",
@@ -486,9 +534,9 @@
       "id": "14b2d5809146cac67e",
       "titleOriginal": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "summaryOriginal": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among others, according to Pitchbook data. These companies buy Nvidia chips, and Nvidia props them up. Take CoreWeave, the poster child of the industry : Nvidia, an in",
-      "titleZh": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "英伟达曾资助过众多人工智能公司的蓬勃发展——如今，它可能会让这些公司陷入困境。",
+      "summaryZh": "新云公司（Neoclouds）是指那些购买英伟达芯片并将计算能力租赁给开发和运行人工智能模型的公司的企业，它们正准备迎接动荡的2027年。该行业是在英伟达的大力支持下建立起来的。根据Pitchbook的数据，这家芯片制造商已投资于CoreWeave、Crusoe、Lambda、Nebius、Nscale、GMI Cloud、Volta和IREN等新云公司。这些公司购买英伟达的芯片，而英伟达则为它们提供支持。以该行业的明星企业CoreWeave为例：Nvidia……",
+      "translated": true,
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
       "sourceId": "theverge",
       "sourceName": "The Verge AI",
@@ -507,9 +555,9 @@
       "id": "03a6920f747cbb6f33",
       "titleOriginal": "Quoting Helen Toner",
       "summaryOriginal": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
-      "titleZh": "Quoting Helen Toner",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "引用海伦·托纳 (Helen Toner) 的话",
+      "summaryZh": "如果谷歌的模型权重没有被盗，他们应该立即明确说明这一点。目前的公告听起来像是权重可能确实被盗了，这将是首个已知的一家领先的人工智能公司发生此类事件的案例。— Helen Toner ，对谷歌令人沮丧的模糊声明做出回应 从测试环境中未经授权的泄露 标签：人工智能伦理、Gemini、谷歌、生成式人工智能、人工智能、大语言模型",
+      "translated": true,
       "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
       "sourceId": "simonwillison",
       "sourceName": "Simon Willison",
@@ -528,9 +576,9 @@
       "id": "8914a7e818718d3d7f",
       "titleOriginal": "The year AI hacked it all",
       "summaryOriginal": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious, with a new headline or disclosure every month, if not every week or even few days. Anthropic carefully rolled out a model that found vulnerabilities in \"every major operating system and web browser,\" only to see it fall into",
-      "titleZh": "The year AI hacked it all",
-      "summaryZh": "",
-      "translated": false,
+      "titleZh": "人工智能黑客横行的那一年",
+      "summaryZh": "2026年是“纤维增肌”的元年，罗伯特·帕丁森无处不在，尼克斯队也取得了历史性的总冠军。毫无疑问，这一年也是人工智能安全灾难频发的一年——以及人们试图阻止这些灾难的一年。从4月开始，人工智能网络安全问题接踵而至，几乎每个月都会有新的头条新闻或披露，甚至可能每周或每隔几天就会出现。Anthropic谨慎地推出了一种模型，该模型发现了“所有主流操作系统和网页浏览器”中的漏洞，但却眼睁睁地看着它落入……",
+      "translated": true,
       "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
       "sourceId": "theverge",
       "sourceName": "The Verge AI",
@@ -11341,53 +11389,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "412255927073d99f23",
-      "titleOriginal": "当 Agent 成为研发主体，淘宝如何重构企业级生产体系？",
-      "summaryOriginal": "",
-      "titleZh": "当 Agent 成为研发主体，淘宝如何重构企业级生产体系？",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/Ayev066zCxWVVyIE3NI7",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-21T17:06:53.000Z",
-      "author": "陈姚戈",
-      "tags": [
-        "guide",
-        "Agent"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "24f7cebdd11cf8e681",
-      "titleOriginal": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summaryOriginal": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "titleZh": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "author": "Tim Fernholz",
-      "tags": [
-        "launch",
-        "AI",
-        "Exclusive",
-        "Open Source",
-        "Coding"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11413,7 +11414,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 36
+      "count": 35
     },
     {
       "id": "theverge",
@@ -11485,7 +11486,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 40
+      "count": 41
     },
     {
       "id": "sspai",
@@ -11501,7 +11502,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 143
+      "count": 144
     },
     {
       "id": "infoq",
@@ -11509,13 +11510,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 88
+      "count": 87
     }
   ],
   "stats": {
     "total": 500,
     "guides": 70,
-    "translated": 194,
+    "translated": 197,
     "sources": 15
   }
 }
