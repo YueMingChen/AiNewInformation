@@ -1,6 +1,137 @@
 {
-  "generatedAt": "2026-12-31T09:34:41.602Z",
+  "generatedAt": "2026-12-31T17:58:27.645Z",
   "articles": [
+    {
+      "id": "2713148353f0f9cdbc",
+      "titleOriginal": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "summaryOriginal": "",
+      "titleZh": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T22:53:46.000Z",
+      "author": "林绮蓓",
+      "tags": [
+        "news",
+        "Coding"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "3b34dd2a8cc4d0d511",
+      "titleOriginal": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "summaryOriginal": "",
+      "titleZh": "微软给 10 亿人推了个用 Claude 一周 vibe 出来的 Win11 内置应用",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/woy6ADjyrJWsIpXw2T9X",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T19:18:43.000Z",
+      "author": "Tina",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "97dd15342ac3773e0f",
+      "titleOriginal": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "summaryOriginal": "",
+      "titleZh": "Coding Agent 跨界杀疯了：OpenAI 华人研究员用一行代码攻克灵巧手转笔难题",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/5MHtytkAWgEo4byTUXF3",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T19:18:24.000Z",
+      "author": "Tina",
+      "tags": [
+        "research",
+        "Agent",
+        "Coding"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c2121b8fa5391cae96",
+      "titleOriginal": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+      "summaryOriginal": "",
+      "titleZh": "Claude Code 之父宣称“软件奇点”已到：Anthropic真能靠改自己代码“左脚踩右脚”起飞？",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/As2MqS1E8OxtXh1clRr4",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T19:04:31.000Z",
+      "author": "Tina",
+      "tags": [
+        "news",
+        "Coding"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "f8c2b17043fb454a0b",
+      "titleOriginal": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
+      "summaryOriginal": "",
+      "titleZh": "InfoQ 2026 年 Java 趋势报告：Java 没有过时，稳定的 API 反而让 AI 更容易写好代码",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/pXItMvWoKB6dZ8u3jQeR",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T18:16:37.000Z",
+      "author": "作者：Michael Redlich, Annelore Egger, Adam Bien等",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "9384ae7b45abf30a2e",
+      "titleOriginal": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
+      "summaryOriginal": "",
+      "titleZh": "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/LWhIeowfm2E22L6jO2wg",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T18:08:15.000Z",
+      "author": "Sergio De Simone",
+      "tags": [
+        "research",
+        "Agent"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
     {
       "id": "3aca849ee076351ad8",
       "titleOriginal": "Anthropic岁末大乱斗：Amodei年终宣言如“废话”，开发者困境明年继续",
@@ -88,6 +219,77 @@
       "readingMinutes": 2
     },
     {
+      "id": "b48775e7142e42a8fe",
+      "titleOriginal": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+      "summaryOriginal": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as \"a loss of a principal guiding light.\" After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of purpose and who will still be able to afford the time to think. The article Frontier Radar #6: Thinking in the age of its technological reproducibility appeared first on The Decoder .",
+      "titleZh": "前沿雷达#6：在技术可复制性时代进行思考",
+      "summaryZh": "Anthropic的数学家Levent Alpöge与Claude一起证明了黎曼猜想，但他将这一成就描述为“失去了一盏主要的指路明灯”。继艺术和代码之后，数学证明现在也只需一个提示即可实现。《Frontier Radar #6》探讨了为什么这一突破会引发目标危机，以及谁仍将有时间进行思考。文章《Frontier Radar #6：在其技术可再现性时代进行思考》最初发表于《The Decoder》。",
+      "translated": true,
+      "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-31T13:59:56.000Z",
+      "author": "Maximilian Schreiner",
+      "tags": [
+        "news",
+        "Artificial Intelligence",
+        "Frontier Radar",
+        "Agents",
+        "AGI"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b9135768c404a8d013",
+      "titleOriginal": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
+      "summaryOriginal": "（本文作者为 源Capital笔记，钛媒体经授权发布） 赶在2026年的年末，金海高科（603311.SH）在新实控人入主之后，终于迎来了跨界的实质性动作。 12月30日晚，公司公告披露了全资子公司金海高科（杭州）科技有限公司（以下简称 “杭州金海”）签下的两份算力合同，合计约31.61亿元。这个金额接近上市公司近4年（2022年~2025年）营收的总和。 值得注意的是，公司在今年6月份刚刚更换了有着深厚游戏背景的实控人金丹良，随后公司的2026年半年报中就首次出现了“AIDC算力基础设施服务”等相关业务的表述。这些纸上的内容，最终在2026年末落到了真金白银的合同里。 但这些订单是否真的能够转化成上市公司的业绩，或许还要等待未来的几个交付节点的进展才能回答。 超30亿的算力大单 根据公告披露的内容，31.61亿元分别由与A公司的《算力技术服务合同》约27.42亿元，与B公司的《算力服务采购协议》约4.192亿元组成，这两份合同的服务期限均为60个月。 其中杭州金海与A公司签署的《算力技术服务合同》约定，杭州金海需根据甲方要求配置算力资源并提供配套日常技术支持，总规模约17000P核心",
+      "titleZh": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
+      "summaryZh": "（本文作者为 源Capital笔记，钛媒体经授权发布） 赶在2026年的年末，金海高科（603311.SH）在新实控人入主之后，终于迎来了跨界的实质性动作。 12月30日晚，公司公告披露了全资子公司金海高科（杭州）科技有限公司（以下简称 “杭州金海”）签下的两份算力合同，合计约31.61亿元。这个金额接近上市公司近4年（2022年~2025年）营收的总和。 值得注意的是，公司在今年6月份刚刚更换了有着深厚游戏背景的实控人金丹良，随后公司的2026年半年报中就首次出现了“AIDC算力基础设施服务”等相关业务的表述。这些纸上的内容，最终在2026年末落到了真金白银的合同里。 但这些订单是否真的能够转化成上市公司的业绩，或许还要等待未来的几个交付节点的进展才能回答。 超30亿的算力大单 根据公告披露的内容，31.61亿元分别由与A公司的《算力技术服务合同》约27.42亿元，与B公司的《算力服务采购协议》约4.192亿元组成，这两份合同的服务期限均为60个月。 其中杭州金海与A公司签署的《算力技术服务合同》约定，杭州金海需根据甲方要求配置算力资源并提供配套日常技术支持，总规模约17000P核心",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8259607.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T13:45:51.000Z",
+      "author": "源Capital笔记",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "0a0f45cb727902e423",
+      "titleOriginal": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "summaryOriginal": "Experts are questioning another \"Claude Conjecture,\" an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader questions about the use of generative AI in science. The article Claude made a biology problem more complicated than it needed to be, critics say appeared first on The Decoder .",
+      "titleZh": "批评人士表示，Claude 将一个生物学问题搞得比实际情况更加复杂。",
+      "summaryZh": "专家们正在质疑另一个“Claude猜想”，这是由一个1亿美元的研究资助项目生成的人工智能假设。他们表示，Claude 忽视了生物和空间方面的限制，并借鉴了一系列有问题的类比来构建一个高度推测性的论证。这种批评引发了关于在科学领域使用生成式人工智能的更广泛问题。批评人士表示，这篇文章《Claude 让一个生物学问题变得比本应有的复杂》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-31T13:31:12.000Z",
+      "author": "Manuel Uth",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "AI and biology",
+        "Anthropic"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
       "id": "6aa380923eb0c2bbe7",
       "titleOriginal": "groundcover 推出面向值班工程师和 AI 代理的 Investigations 功能",
       "summaryOriginal": "",
@@ -106,6 +308,51 @@
         "launch"
       ],
       "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "9a29288387ce8f92a4",
+      "titleOriginal": "Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human",
+      "summaryOriginal": "Replacing \"Claude\" with \"Chrome\" in one post flipped AI detector Pangram's verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human appeared first on The Decoder .",
+      "titleZh": "更改一个词，即可将AI检测器Pangram的判定结果从100% AI转变为完全由人类撰写",
+      "summaryZh": "在一篇文章中将“Claude”替换为“Chrome”，就让AI检测器Pangram的判断结果从100% AI变成了100%人类。首席执行官Max Spero表示，目前正在进行改进，但即使对于Pangram自己的团队来说，它仍然是一个黑匣子。这篇文章《改变一个词，就能让AI检测器Pangram的判断结果从100% AI变为完全由人类撰写》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-31T12:33:29.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Pangram"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c6effd7a310eec9783",
+      "titleOriginal": "2026’s biggest power play",
+      "summaryOriginal": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more than enough to trigger fears about how additional demand might raise electricity bills, on top of construction interrupting the quiet lives of families who had lived and farmed there for gen",
+      "titleZh": "2026 年最大的权力游戏",
+      "summaryZh": "今年年初，Meta位于路易斯安那州乡村地区的新人工智能数据中心预计每年将消耗的电量将是新奥尔良市用电量的三倍。当地公用事业公司Entergy打算新建三座燃气发电厂，以满足这个耗资270亿美元的项目对能源的需求。这些计划足以引发人们的担忧，担心额外需求可能会导致电费上涨，更不用说施工还会打扰在那里生活和耕种了几代人的家庭的宁静生活。",
+      "translated": true,
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "sourceId": "theverge",
+      "sourceName": "The Verge AI",
+      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
+      "sourceColor": "#e44d26",
+      "lang": "en",
+      "publishedAt": "2026-12-31T12:00:00.000Z",
+      "author": "Justine Calma",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
       "readingMinutes": 2
     },
     {
@@ -130,6 +377,106 @@
       "readingMinutes": 2
     },
     {
+      "id": "bae87eb4a4374c6fd2",
+      "titleOriginal": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+      "summaryOriginal": "广东省立中山图书馆里，保存着一批特殊的历史档案：解放前的旧报纸、民国期刊，以及古籍善本。 早在 1986 年，为了抢救这些日渐脆弱的文献，馆方采用「缩微摄影」技术——用专门的设备将纸质文献逐页缩小，用微缩胶片 (microform) 感光保存。 你可以理解为，用摄影胶片洗出照片是「放大」，而用微缩胶片保存文献则是「缩小」，而且方向是反过来的。 按馆方公布的数据，这批缩微文献累计超过 3500 种、225 万张胶片。后来即便馆方陆续将这些胶片数字化，让读者可以通过电脑检索、阅读这些历史资料，那些承载着数百万幅历史影像的胶片，依然没有「用后即弃」，而是妥善保存了下来。 图｜广东省立中山图书馆，缩微文献全文数据库首页 时间回到本月，柯达宣布重新启动微缩胶片的生产，首批八款产品预计从 2027 年起，通过英国档案技术公司 Genus 面向全球供应。 曾经，微缩胶片是被数字化浪潮步步逼退、几乎彻底边缘化的「老物件」；可在 AI 和云存储成了日常基础设施的今天，这项技术又被重新搬回了生产线。 图｜Genus，柯达 35 毫米缩微摄影负片的外包装 被数字化淘汰的老胶片 微缩胶片沿用的是和胶片摄影相同",
+      "titleZh": "AI 时代最靠谱的离线备份，藏在 100 年前的老胶片里",
+      "summaryZh": "广东省立中山图书馆里，保存着一批特殊的历史档案：解放前的旧报纸、民国期刊，以及古籍善本。 早在 1986 年，为了抢救这些日渐脆弱的文献，馆方采用「缩微摄影」技术——用专门的设备将纸质文献逐页缩小，用微缩胶片 (microform) 感光保存。 你可以理解为，用摄影胶片洗出照片是「放大」，而用微缩胶片保存文献则是「缩小」，而且方向是反过来的。 按馆方公布的数据，这批缩微文献累计超过 3500 种、225 万张胶片。后来即便馆方陆续将这些胶片数字化，让读者可以通过电脑检索、阅读这些历史资料，那些承载着数百万幅历史影像的胶片，依然没有「用后即弃」，而是妥善保存了下来。 图｜广东省立中山图书馆，缩微文献全文数据库首页 时间回到本月，柯达宣布重新启动微缩胶片的生产，首批八款产品预计从 2027 年起，通过英国档案技术公司 Genus 面向全球供应。 曾经，微缩胶片是被数字化浪潮步步逼退、几乎彻底边缘化的「老物件」；可在 AI 和云存储成了日常基础设施的今天，这项技术又被重新搬回了生产线。 图｜Genus，柯达 35 毫米缩微摄影负片的外包装 被数字化淘汰的老胶片 微缩胶片沿用的是和胶片摄影相同",
+      "translated": true,
+      "url": "https://www.ifanr.com/1706048",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T11:20:30.000Z",
+      "author": "方俊鸣",
+      "tags": [
+        "news",
+        "产品",
+        "公司",
+        "微缩胶片",
+        "柯达"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7b34be1a7b4a202172",
+      "titleOriginal": "荷兰拒绝 AI 眼镜",
+      "summaryOriginal": "2013 年 3 月，西雅图一家名叫 The 5 Point Cafe 的老牌酒吧，在 Facebook 上发表了一则措辞颇为粗暴的声明： 5 Point 是西雅图第一家提前禁止 Google Glass 的商家。对于任何违反规定的人，我们鼓励大家上去揍他一顿。 彼时，初代 Google Glass 甚至还没正式铺货。 图｜The 5 Point Cafe，2013 年在 Facebook 发布的禁戴 Google Glass 宣传图 酒吧老板后来在接受采访时解释，这则声明有一半是在开玩笑，另一半是认真的。毕竟，有些人来这里喝酒，就是不想让别人知道自己在这里。 紧接着，美国的电影院、赌场、脱衣舞俱乐部和餐厅陆续加入了抵制 Google Glass 的行列，戴着它走进公共空间的人，也很快喜提了一个外号，「Glassholes」，眼镜混蛋。 十三年后，同样的争议卷土重来。只不过这一次，试图将智能眼镜拒之门外的，换成了一个国家的法院。 2026 年 12 月 24 日，荷兰阿姆斯特丹地方法院针对隐私保护组织与消费者协会提起的两起诉讼，作出了临时裁决。 法院责令 Meta 立即停止在荷兰境内销",
+      "titleZh": "荷兰拒绝 AI 眼镜",
+      "summaryZh": "2013 年 3 月，西雅图一家名叫 The 5 Point Cafe 的老牌酒吧，在 Facebook 上发表了一则措辞颇为粗暴的声明： 5 Point 是西雅图第一家提前禁止 Google Glass 的商家。对于任何违反规定的人，我们鼓励大家上去揍他一顿。 彼时，初代 Google Glass 甚至还没正式铺货。 图｜The 5 Point Cafe，2013 年在 Facebook 发布的禁戴 Google Glass 宣传图 酒吧老板后来在接受采访时解释，这则声明有一半是在开玩笑，另一半是认真的。毕竟，有些人来这里喝酒，就是不想让别人知道自己在这里。 紧接着，美国的电影院、赌场、脱衣舞俱乐部和餐厅陆续加入了抵制 Google Glass 的行列，戴着它走进公共空间的人，也很快喜提了一个外号，「Glassholes」，眼镜混蛋。 十三年后，同样的争议卷土重来。只不过这一次，试图将智能眼镜拒之门外的，换成了一个国家的法院。 2026 年 12 月 24 日，荷兰阿姆斯特丹地方法院针对隐私保护组织与消费者协会提起的两起诉讼，作出了临时裁决。 法院责令 Meta 立即停止在荷兰境内销",
+      "translated": true,
+      "url": "https://www.ifanr.com/1706014",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T11:10:08.000Z",
+      "author": "方俊鸣",
+      "tags": [
+        "launch",
+        "公司",
+        "AI 眼镜",
+        "Meta",
+        "可穿戴设备"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c3abe531a5a6d1e391",
+      "titleOriginal": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+      "summaryOriginal": "Unlike Google, Anthropic kept hackers out this week, but CEO Dario Amodei says luck can play a big role. The company has moved some of its best developers into security roles and will make security its \"top priority\" next year. Amodei says there's no point in democracies maintaining a lead in AI if they can't protect their models from theft. The article Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\" appeared first on The Decoder .",
+      "titleZh": "Anthropic抵御黑客攻击，首席执行官Dario Amodei承诺将安全作为“重中之重",
+      "summaryZh": "与谷歌不同，Anthropic本周成功抵御了黑客的攻击，但首席执行官Dario Amodei表示，运气可能起到了很大作用。该公司已将一些最优秀的开发人员调至安全岗位，并将于明年将安全置于“首要位置”。Amodei表示，如果民主国家无法保护其模型免遭盗窃，那么它们在人工智能领域保持领先地位就没有意义。文章《Anthropic成功抵御黑客攻击，首席执行官Dario Amodei承诺将安全置于“首要位置”》最初发表在《The Decoder》上。",
+      "translated": true,
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-31T11:07:55.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "news",
+        "AI in practice",
+        "Artificial Intelligence",
+        "Short News",
+        "Anthropic"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "60fd0c97fee3d11b79",
+      "titleOriginal": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+      "summaryOriginal": "Vibe Coding 流行了快两年，我发现，AI 编程最容易劝退普通人的环节，可能恰恰跟编程没什么关系。 当你兴致勃勃地把一个想法告诉 AI，看着它在几分钟内洋洋洒洒写完几千行代码，满心期待着验收成果时，它告诉你，接下来，请打开终端，安装以下依赖。 对于程序员来说，这可能只是几分钟的准备工作。对于一个连终端在哪里打开都不知道的人来说，麻烦才刚刚开始。 如果你恰好想要开发的是一款 iPhone 应用，除了配置开发环境，你可能还得先花上万元，买一台 Mac。 不过，就在 12 月 28 日，OpenAI 为 Codex Cloud 上线了新功能。现在，用户可以直接用自然语言描述自己想要的 iPhone 或 iPad 应用，并在对话中获得一个可交互的应用预览。 整个过程中，我手边需要的，只剩下一台 iPhone。 图｜OpenAI，给滑雪游戏加一个后空翻 用 iPhone，给 iPhone 写 App 过去，即便借助 Vibe Coding 开发原生 iPhone 应用，我们也很难绕开 macOS 和 Xcode 这套开发环境。 让 AI 写代码之后，还需要完成编译，并在模拟器里查看应用的",
+      "titleZh": "实测 Codex 应用预览：不用 Mac，我在 iPhone Duo 上复刻了 iPod",
+      "summaryZh": "Vibe Coding 流行了快两年，我发现，AI 编程最容易劝退普通人的环节，可能恰恰跟编程没什么关系。 当你兴致勃勃地把一个想法告诉 AI，看着它在几分钟内洋洋洒洒写完几千行代码，满心期待着验收成果时，它告诉你，接下来，请打开终端，安装以下依赖。 对于程序员来说，这可能只是几分钟的准备工作。对于一个连终端在哪里打开都不知道的人来说，麻烦才刚刚开始。 如果你恰好想要开发的是一款 iPhone 应用，除了配置开发环境，你可能还得先花上万元，买一台 Mac。 不过，就在 12 月 28 日，OpenAI 为 Codex Cloud 上线了新功能。现在，用户可以直接用自然语言描述自己想要的 iPhone 或 iPad 应用，并在对话中获得一个可交互的应用预览。 整个过程中，我手边需要的，只剩下一台 iPhone。 图｜OpenAI，给滑雪游戏加一个后空翻 用 iPhone，给 iPhone 写 App 过去，即便借助 Vibe Coding 开发原生 iPhone 应用，我们也很难绕开 macOS 和 Xcode 这套开发环境。 让 AI 写代码之后，还需要完成编译，并在模拟器里查看应用的",
+      "translated": true,
+      "url": "https://www.ifanr.com/1705974",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T11:05:04.000Z",
+      "author": "方俊鸣",
+      "tags": [
+        "launch",
+        "产品",
+        "公司",
+        "ChatGPT",
+        "Codex"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
       "id": "86010fff33ec7d6b4a",
       "titleOriginal": "Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI",
       "summaryOriginal": "",
@@ -144,6 +491,49 @@
       "lang": "zh",
       "publishedAt": "2026-12-31T11:00:00.000Z",
       "author": "作者：Daniel Curtis",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "d7cb393fc2177e9897",
+      "titleOriginal": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "summaryOriginal": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "titleZh": "《连线》2026年新闻测验：从机器人鸭子到网红浣熊",
+      "summaryZh": "在科技界绝对混乱的一年里，您对行业动态的关注程度如何？回答这12个问题，即可揭晓答案。",
+      "translated": true,
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "sourceId": "wired",
+      "sourceName": "WIRED AI",
+      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
+      "sourceColor": "#111111",
+      "lang": "en",
+      "publishedAt": "2026-12-31T11:00:00.000Z",
+      "author": "Reece Rogers",
+      "tags": [
+        "analysis",
+        "Gear"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7472ec70566a605f6e",
+      "titleOriginal": "大疆与拓竹都存在竞业协议，但各有商业计算",
+      "summaryOriginal": "（本文作者为 钱微镜，钛媒体经授权发布） 2026年12月底，大疆与前员工的竞业限制仲裁案有了裁决结果：仲裁委认定前员工违约，支持了大疆的诉求。几乎在同一时间，上述员工的新东家拓竹科技方面表态，将继续投入资源支持相关员工走完后续法律程序。 争议很快从仲裁案延伸到公开平台。12月30日晚，拓竹科技创始人陶冶（ 知乎 ID：@鹦鹉螺）在知乎发文，公开了自己当年与珠海大疆创新科技有限公司签署的《竞业限制协议》原件部分页面，并表示“不做解读，不做水军”，让外界拿去用AI总结和评价。 有趣的是，网友也向陶冶提出拓竹是否使用竞业协议限制员工的疑问。对此，陶冶回复称，“拓竹到目前为止应该只发起过一次竞业，一个员工离开自己的项目组，直接去竞品公司做完全对标的同样产品。”他认为，在这一场景下启动竞业才合情合理。 实际上，并非所有从大疆离职加入拓竹的人都会被启动竞业。“部分人有，而我当时（加入大疆）资历浅，跟上级领导关系也还行，评估下来没有给我签（竞业）。”现在拓竹担任某技术栈负责人的沈振说。他指出，竞业协议通常在入职时签署，员工缺乏谈判空间，而公司拥有单方修订名单、邮件通知即视为送达等条款。 把大疆、拓",
+      "titleZh": "大疆与拓竹都存在竞业协议，但各有商业计算",
+      "summaryZh": "（本文作者为 钱微镜，钛媒体经授权发布） 2026年12月底，大疆与前员工的竞业限制仲裁案有了裁决结果：仲裁委认定前员工违约，支持了大疆的诉求。几乎在同一时间，上述员工的新东家拓竹科技方面表态，将继续投入资源支持相关员工走完后续法律程序。 争议很快从仲裁案延伸到公开平台。12月30日晚，拓竹科技创始人陶冶（ 知乎 ID：@鹦鹉螺）在知乎发文，公开了自己当年与珠海大疆创新科技有限公司签署的《竞业限制协议》原件部分页面，并表示“不做解读，不做水军”，让外界拿去用AI总结和评价。 有趣的是，网友也向陶冶提出拓竹是否使用竞业协议限制员工的疑问。对此，陶冶回复称，“拓竹到目前为止应该只发起过一次竞业，一个员工离开自己的项目组，直接去竞品公司做完全对标的同样产品。”他认为，在这一场景下启动竞业才合情合理。 实际上，并非所有从大疆离职加入拓竹的人都会被启动竞业。“部分人有，而我当时（加入大疆）资历浅，跟上级领导关系也还行，评估下来没有给我签（竞业）。”现在拓竹担任某技术栈负责人的沈振说。他指出，竞业协议通常在入职时签署，员工缺乏谈判空间，而公司拥有单方修订名单、邮件通知即视为送达等条款。 把大疆、拓",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8259577.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T10:42:13.000Z",
+      "author": "钱微镜",
       "tags": [
         "launch"
       ],
@@ -169,6 +559,186 @@
         "news"
       ],
       "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "6dc264716b43c59923",
+      "titleOriginal": "AI in 2027: What to Expect, and How We Got Here From 2020",
+      "summaryOriginal": "Key Takeaways AI went from finishing sentences in 2020 to finishing multi-hour software jobs in 2026. The best public models now handle about 40 human-hours of work, half the time. In 2027, expect longer tasks, cheaper results, more personal agents and bigger bills. “Superhuman AI in 2027” is a real forecast from serious people. It is not a settled fact. No single lab did this. OpenAI, Google, Anthropic, Kimi, DeepSeek and others each moved it forward. The short answer: in 2027, AI will act less",
+      "titleZh": "2027年的人工智能：展望未来，回顾从2020年至今的发展历程",
+      "summaryZh": "关键要点人工智能从2020年的补全句子发展到2026年的完成需要数小时的软件工作。目前，最好的公开模型能够处理约40个人工时的工作量，且用时仅为一半。到2027年，预计任务将更长，结果将更便宜，个人代理将更多，账单将更大。“2027年的超人级人工智能”是严肃人士的真实预测。这不是一个既定事实。没有哪一个实验室能够独自做到这一点。OpenAI、谷歌、Anthropic、Kimi、DeepSeek 等公司都推动了这一进程。简短的答案是：到2027年，人工智能的行动将减少",
+      "translated": true,
+      "url": "https://www.marktechpost.com/2026/12/31/ai-in-2027/",
+      "sourceId": "marktechpost",
+      "sourceName": "MarkTechPost",
+      "sourceSite": "https://www.marktechpost.com/",
+      "sourceColor": "#9a6b00",
+      "lang": "en",
+      "publishedAt": "2026-12-31T10:33:17.000Z",
+      "author": "Asif Razzaq",
+      "tags": [
+        "research",
+        "Agentic AI",
+        "AI Agents",
+        "AI Shorts",
+        "Artificial Intelligence"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "0ed5fc9d3d29c4eba6",
+      "titleOriginal": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "summaryOriginal": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "titleZh": "我是一名护士。这是我希望患者了解的有关人工智能医疗记录员的信息。",
+      "summaryZh": "在您下一次看病时，诊室里很可能会有人工智能在场，负责录音和转录。以下是您需要了解的有关益处、风险以及您作为患者的权利的信息。",
+      "translated": true,
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "sourceId": "wired",
+      "sourceName": "WIRED AI",
+      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
+      "sourceColor": "#111111",
+      "lang": "en",
+      "publishedAt": "2026-12-31T10:30:00.000Z",
+      "author": "Joshua Winowiecki",
+      "tags": [
+        "analysis",
+        "Science",
+        "Science / Health"
+      ],
+      "category": "analysis",
+      "readingMinutes": 2
+    },
+    {
+      "id": "ce1d603691bed14031",
+      "titleOriginal": "中国拟立AI法，大厂迎来新考验",
+      "summaryOriginal": "（本文作者为 厚雪商业，钛媒体经授权发布） 文 | 厚雪商业 2026年即将结束，中国人工智能产业迎来了一个值得关注的政策节点。 12月28日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议。 据新华社报道，草案提出建立人工智能分级分类治理机制，并对不履行安全义务、导致安全风险或者严重后果等行为明确法律责任。 目前，草案仍处于初次审议阶段，尚未正式通过。 但对于正在高速发展的中国AI产业而言，这已经释放出一个重要信号：人工智能的发展正在进入更加系统化的治理阶段。 过去几年，科技企业争相发布大模型、推出智能体、建设算力中心，AI迅速进入搜索、办公、教育、医疗和内容生产等领域。 与此同时，虚假信息、数据泄露、深度伪造、智能体误操作等问题也开始出现。 当AI只是一个聊天机器人时，它产生错误答案，用户还可以选择不相信；但当AI开始拥有操作电脑、调用企业系统和执行实际任务的能力，一次错误就可能造成更加直接的损失。 人工智能正在从技术产品变成社会和经济运行的重要工具。 与之对应的规则，也需要发生变化。 AI越强大，企业承担的责任就越大 过去几年，人工智能产品的发",
+      "titleZh": "中国拟立AI法，大厂迎来新考验",
+      "summaryZh": "（本文作者为 厚雪商业，钛媒体经授权发布） 文 | 厚雪商业 2026年即将结束，中国人工智能产业迎来了一个值得关注的政策节点。 12月28日，《中华人民共和国人工智能法（草案）》提请十四届全国人大常委会第二十六次会议初次审议。 据新华社报道，草案提出建立人工智能分级分类治理机制，并对不履行安全义务、导致安全风险或者严重后果等行为明确法律责任。 目前，草案仍处于初次审议阶段，尚未正式通过。 但对于正在高速发展的中国AI产业而言，这已经释放出一个重要信号：人工智能的发展正在进入更加系统化的治理阶段。 过去几年，科技企业争相发布大模型、推出智能体、建设算力中心，AI迅速进入搜索、办公、教育、医疗和内容生产等领域。 与此同时，虚假信息、数据泄露、深度伪造、智能体误操作等问题也开始出现。 当AI只是一个聊天机器人时，它产生错误答案，用户还可以选择不相信；但当AI开始拥有操作电脑、调用企业系统和执行实际任务的能力，一次错误就可能造成更加直接的损失。 人工智能正在从技术产品变成社会和经济运行的重要工具。 与之对应的规则，也需要发生变化。 AI越强大，企业承担的责任就越大 过去几年，人工智能产品的发",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8259269.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T10:27:59.000Z",
+      "author": "厚雪商业",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "1bc9d9889b762253cd",
+      "titleOriginal": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？",
+      "summaryOriginal": "（本文作者为 硅谷101，钛媒体经授权发布） 文 | 硅谷101 2026年年底，硅谷的前沿机器人行业出现了一场非常有意思的技术交锋。 12月11日，OpenAI发布了GPT-6.3 Astra，在不到三个月的时间里，仅通过升级通用大模型，机器人的操作成功率就从25.6%提升到了66.7%。三天之后，OpenAI又发布了Skydive，让人工智能操作电脑的响应速度提升了十倍以上。Skydive展示了一种对机器人的新可能性：让大模型一边感知，一边思考，一边行动。 这两项进展，让整个机器人行业面临一个核心挑战：如果通用大模型既足够聪明，又足够快，专门训练机器人的基础模型还有必要吗？而就在Skydive发布的两天后，硅谷头部机器人智能公司Physical Intelligence，发布了新一代模型&pi;₁，给出了另一种答案。 这一次，PI摒弃了之前的VLA模型，从预训练阶段就将机器人动作与语言、图像、视频作为并列的模态共同学习，同时训练未来视频帧预测、任务推理与精细动作控制能力，PI将其称之为“Action-native Pre-training”。 这两个路线正在形成一个新的模型竞争，",
+      "titleZh": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？",
+      "summaryZh": "（本文作者为 硅谷101，钛媒体经授权发布） 文 | 硅谷101 2026年年底，硅谷的前沿机器人行业出现了一场非常有意思的技术交锋。 12月11日，OpenAI发布了GPT-6.3 Astra，在不到三个月的时间里，仅通过升级通用大模型，机器人的操作成功率就从25.6%提升到了66.7%。三天之后，OpenAI又发布了Skydive，让人工智能操作电脑的响应速度提升了十倍以上。Skydive展示了一种对机器人的新可能性：让大模型一边感知，一边思考，一边行动。 这两项进展，让整个机器人行业面临一个核心挑战：如果通用大模型既足够聪明，又足够快，专门训练机器人的基础模型还有必要吗？而就在Skydive发布的两天后，硅谷头部机器人智能公司Physical Intelligence，发布了新一代模型&pi;₁，给出了另一种答案。 这一次，PI摒弃了之前的VLA模型，从预训练阶段就将机器人动作与语言、图像、视频作为并列的模态共同学习，同时训练未来视频帧预测、任务推理与精细动作控制能力，PI将其称之为“Action-native Pre-training”。 这两个路线正在形成一个新的模型竞争，",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8259191.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T10:21:14.000Z",
+      "author": "硅谷101",
+      "tags": [
+        "guide",
+        "投稿"
+      ],
+      "category": "guide",
+      "readingMinutes": 2
+    },
+    {
+      "id": "76bc884462dbb0108e",
+      "titleOriginal": "剥离非核心资产，安彩高科三次转型全剧终：“第二曲线”卖回给控股股东",
+      "summaryOriginal": "（本文作者为 蓝湖，钛媒体经授权发布） 图片系AI生成 12月30日晚，安彩高科（600207.SH）披露资产出售进展：高纯矿物、安彩半导体两家全资子公司已完成股东变更和章程备案，标的债权完成交割；公司收到第一期交易价款7141.79万元（占对价50%），并收到河南省科投代两家公司偿付的自评估基准日至交割日期间新增的委托贷款、代垫社保公积金、材料款等应付款项1815.01万元。 公司给出的出售理由是剥离非核心主业资产，只保留光伏玻璃核心主业和管道天然气业务。而两家公司正是安彩高科近年来从传统玻璃向高纯石英、半导体材料转向的核心标的，如今股权评估值为-1892.74万元，高纯矿物从关联方收购仅一年多便卖回集团，安彩半导体投产不足两年便已计提减值。 这不是孤立一笔，撞上光伏价格战以来，安彩高科连亏三年，2026年继续大额亏损，光热、药玻、半导体三次转型，均未长成第二曲线。于是，出售清单越拉越长：2026年9月，公司筹划向控股股东河南投资集团或其指定第三方出售浮法玻璃、药用玻璃及其他非核心主业资产，总共六家子公司股权、中硼硅药用玻璃项目所涉实物资产及相关权利，以及对上述公司的债权。 收购成本",
+      "titleZh": "剥离非核心资产，安彩高科三次转型全剧终：“第二曲线”卖回给控股股东",
+      "summaryZh": "（本文作者为 蓝湖，钛媒体经授权发布） 图片系AI生成 12月30日晚，安彩高科（600207.SH）披露资产出售进展：高纯矿物、安彩半导体两家全资子公司已完成股东变更和章程备案，标的债权完成交割；公司收到第一期交易价款7141.79万元（占对价50%），并收到河南省科投代两家公司偿付的自评估基准日至交割日期间新增的委托贷款、代垫社保公积金、材料款等应付款项1815.01万元。 公司给出的出售理由是剥离非核心主业资产，只保留光伏玻璃核心主业和管道天然气业务。而两家公司正是安彩高科近年来从传统玻璃向高纯石英、半导体材料转向的核心标的，如今股权评估值为-1892.74万元，高纯矿物从关联方收购仅一年多便卖回集团，安彩半导体投产不足两年便已计提减值。 这不是孤立一笔，撞上光伏价格战以来，安彩高科连亏三年，2026年继续大额亏损，光热、药玻、半导体三次转型，均未长成第二曲线。于是，出售清单越拉越长：2026年9月，公司筹划向控股股东河南投资集团或其指定第三方出售浮法玻璃、药用玻璃及其他非核心主业资产，总共六家子公司股权、中硼硅药用玻璃项目所涉实物资产及相关权利，以及对上述公司的债权。 收购成本",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8259414.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T10:16:10.000Z",
+      "author": "蓝湖",
+      "tags": [
+        "research"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "5006f3ee6302e4be17",
+      "titleOriginal": "400台机器人，“洗”出了2027具身智能分水岭",
+      "summaryOriginal": "（本文作者为 霞光AI实验室，钛媒体经授权发布） 文 | 霞光AI实验室，作者｜Vinco，编辑｜李小天 机器人会后空翻、会跳舞，已经不稀奇了。 真正难的是：让它把碗洗干净，而且越洗越聪明。 Figure 最近干了一件事：让400台人形机器人，在同一栋楼里，对着几乎一样的厨房工位，24小时不间断地洗碗、装洗碗机。 场面看起来像一家“机器人洗碗工厂”。 但重点真不是洗碗。 因为每约 5 分钟，这400台机器人会把成功和失败的经验统一上传到系统；中心端基于这些经验微调模型后，再通过远程升级把更新后的策略发回全队。 你可以把它理解成：400个学生同时做同一套题，每5分钟交一次错题本，老师马上改教案，再把新解法发回全班。 这是 Figure 上周公开的项目，他们给这个项目起了个名字： The Loop 。它试图回答一个具身智能行业眼下最难的问题：能不能让数百台机器人在真实物理世界里一起试错、一起“长记性”，并把这种学习过程规模化？ Physical Intelligence 联合创始人、加州大学伯克利分校教授 Sergey Levine 在近期的公开访谈中也表示：机器人行业真正的独有优势，是能",
+      "titleZh": "400台机器人，“洗”出了2027具身智能分水岭",
+      "summaryZh": "（本文作者为 霞光AI实验室，钛媒体经授权发布） 文 | 霞光AI实验室，作者｜Vinco，编辑｜李小天 机器人会后空翻、会跳舞，已经不稀奇了。 真正难的是：让它把碗洗干净，而且越洗越聪明。 Figure 最近干了一件事：让400台人形机器人，在同一栋楼里，对着几乎一样的厨房工位，24小时不间断地洗碗、装洗碗机。 场面看起来像一家“机器人洗碗工厂”。 但重点真不是洗碗。 因为每约 5 分钟，这400台机器人会把成功和失败的经验统一上传到系统；中心端基于这些经验微调模型后，再通过远程升级把更新后的策略发回全队。 你可以把它理解成：400个学生同时做同一套题，每5分钟交一次错题本，老师马上改教案，再把新解法发回全班。 这是 Figure 上周公开的项目，他们给这个项目起了个名字： The Loop 。它试图回答一个具身智能行业眼下最难的问题：能不能让数百台机器人在真实物理世界里一起试错、一起“长记性”，并把这种学习过程规模化？ Physical Intelligence 联合创始人、加州大学伯克利分校教授 Sergey Levine 在近期的公开访谈中也表示：机器人行业真正的独有优势，是能",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8258722.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T10:02:00.000Z",
+      "author": "霞光AI实验室",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e1b61e887c84ac2f4d",
+      "titleOriginal": "Washington's latest encryption warning names the algorithms companies should replace first",
+      "summaryOriginal": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. Alongside particularly vulnerable algorithms like DSA, the agencies want companies to phase out P-256 and Ed25519 quickly. Mathematical research by Anthropic and OpenAI helped prompt the warnings, but the agencies haven't disclosed the specific vulnerabilities. The article Washington's latest encryption warning names the algorithms",
+      "titleZh": "华盛顿最新加密警告点名了各公司应首先替换的算法",
+      "summaryZh": "包括美国国家安全局（NSA）、网络安全与基础设施安全局（CISA）和美国国家标准与技术研究院（NIST）在内的五个美国机构已列出在向后量子密码学过渡时，公司应首先替换的加密算法。除了DSA等特别容易受到攻击的算法外，这些机构还希望各公司尽快弃用P-256和Ed25519。Anthropic和OpenAI的数学研究促使这些机构发出了警告，但这些机构并未披露具体的漏洞。文章《华盛顿最新加密警告点名算法》",
+      "translated": true,
+      "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+      "sourceId": "thedecoder",
+      "sourceName": "The Decoder",
+      "sourceSite": "https://the-decoder.com/",
+      "sourceColor": "#5b4bdb",
+      "lang": "en",
+      "publishedAt": "2026-12-31T09:55:57.000Z",
+      "author": "Matthias Bastian",
+      "tags": [
+        "research",
+        "AI research",
+        "Artificial Intelligence",
+        "cryptography",
+        "Cybersecurity"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "bc9e72739b95374079",
+      "titleOriginal": "AI抢入口，即时零售抢供给：互联网巨头进入效率竞争时代",
+      "summaryOriginal": "（本文作者为 消费纵深，钛媒体经授权发布） 钛媒体APP注：这是我们年底回望的第九篇稿子，这一次，我们把视线从一场接一场的模型发布会移开，对准了国内互联网巨头——2026 年，他们究竟靠什么赚钱？ 过去一年，头部互联网平台最不缺的就是漂亮的规模数字：双11即时零售891亿元、同比增长33%，各家的AI助手轮番上线。 而行业的真实拐点，常常显露于旧玩法见顶之时：当烧钱换增长不再奏效，谁在重建商品供给、谁的组织能真正接住 AI 与即时履约，才开始变得愈发重要。 这一年，平台把购物的起点从搜索框搬进了对话框，把货架从城市仓推到三公里内的门店与前置仓，也第一次集体把单位经济模型、客单价、履约成本写进了财报电话会。 真正决定竞争走向的，也恰恰是这些水面之下的算账与纠偏：从电商到即时零售，补贴没有消失，只是从无差别投放，转向了能够沉淀复购与履约壁垒的环节。 在这个过程中，比拼的是各个平台在效率、供给与组织能力上的侧重，而据此也能帮助我们看到互联网巨头们的竞争将以怎样的策略，应对铺面而来的AI时代。 2026年的互联网平台竞争，呈现出一个耐人寻味的反差：电商大盘增速已近乎停滞，AI购物入口的争夺却空",
+      "titleZh": "AI抢入口，即时零售抢供给：互联网巨头进入效率竞争时代",
+      "summaryZh": "（本文作者为 消费纵深，钛媒体经授权发布） 钛媒体APP注：这是我们年底回望的第九篇稿子，这一次，我们把视线从一场接一场的模型发布会移开，对准了国内互联网巨头——2026 年，他们究竟靠什么赚钱？ 过去一年，头部互联网平台最不缺的就是漂亮的规模数字：双11即时零售891亿元、同比增长33%，各家的AI助手轮番上线。 而行业的真实拐点，常常显露于旧玩法见顶之时：当烧钱换增长不再奏效，谁在重建商品供给、谁的组织能真正接住 AI 与即时履约，才开始变得愈发重要。 这一年，平台把购物的起点从搜索框搬进了对话框，把货架从城市仓推到三公里内的门店与前置仓，也第一次集体把单位经济模型、客单价、履约成本写进了财报电话会。 真正决定竞争走向的，也恰恰是这些水面之下的算账与纠偏：从电商到即时零售，补贴没有消失，只是从无差别投放，转向了能够沉淀复购与履约壁垒的环节。 在这个过程中，比拼的是各个平台在效率、供给与组织能力上的侧重，而据此也能帮助我们看到互联网巨头们的竞争将以怎样的策略，应对铺面而来的AI时代。 2026年的互联网平台竞争，呈现出一个耐人寻味的反差：电商大盘增速已近乎停滞，AI购物入口的争夺却空",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8255337.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T09:55:45.000Z",
+      "author": "消费纵深",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -199,9 +769,9 @@
     {
       "id": "5633bc729c12dd294c",
       "titleOriginal": "AI算力的下一个瓶颈在网络建设丨ToB产业观察",
-      "summaryOriginal": "2026年12月10日，IDC发布了《2026年第三季度全球以太网交换机市场报告》中显示，全球交换机市场单季收入223亿美元，同比增长51.4%；其中数据中心部分收入153亿美元，同比增长73%。这其中，800G端口的收入已经占到数据中心交换机市场的47%，而在2025年全年，这个比例还只有16.4%。不到一年，市场的主角换了。 无独有偶，研究机构Dell'Oro数据显示，2026年第三季度，1.6T以太网交换机端口在进入规模出货的第一个季度，就突破了100万个。以往一代新速率要花几个季度甚至几年才能跨过的门槛，这一次一个季度就迈过去了。 交换机，这个长期躲在服务器和GPU身后、按端口数卖钱的配套产品，正在变成AI基建里增长最快的部件之一，同时也成了决定算力产出效率的关键一环。 网络碰到了天花板 训练一个大模型时，几万张GPU并不是各算各的，而是每一步计算结束后，要把各自的中间结果汇总、比对、再分发，业内称之为集合通信。传统数据中心里，流量主要是“南北向”，用户从四面八方访问服务器，数据进来、算完、出去。 而AI集群则将这个结构整个倒了过来：绝大多数流量变成了“东西向”，在GPU和GP",
+      "summaryOriginal": "（本文作者为 Leo张ToB杂谈，钛媒体经授权发布） 2026年12月10日，IDC发布了《2026年第三季度全球以太网交换机市场报告》中显示，全球交换机市场单季收入223亿美元，同比增长51.4%；其中数据中心部分收入153亿美元，同比增长73%。这其中，800G端口的收入已经占到数据中心交换机市场的47%，而在2025年全年，这个比例还只有16.4%。不到一年，市场的主角换了。 无独有偶，研究机构Dell'Oro数据显示，2026年第三季度，1.6T以太网交换机端口在进入规模出货的第一个季度，就突破了100万个。以往一代新速率要花几个季度甚至几年才能跨过的门槛，这一次一个季度就迈过去了。 交换机，这个长期躲在服务器和GPU身后、按端口数卖钱的配套产品，正在变成AI基建里增长最快的部件之一，同时也成了决定算力产出效率的关键一环。 网络碰到了天花板 训练一个大模型时，几万张GPU并不是各算各的，而是每一步计算结束后，要把各自的中间结果汇总、比对、再分发，业内称之为集合通信。传统数据中心里，流量主要是“南北向”，用户从四面八方访问服务器，数据进来、算完、出去。 而AI集群则将这个结构整个",
       "titleZh": "AI算力的下一个瓶颈在网络建设丨ToB产业观察",
-      "summaryZh": "2026年12月10日，IDC发布了《2026年第三季度全球以太网交换机市场报告》中显示，全球交换机市场单季收入223亿美元，同比增长51.4%；其中数据中心部分收入153亿美元，同比增长73%。这其中，800G端口的收入已经占到数据中心交换机市场的47%，而在2025年全年，这个比例还只有16.4%。不到一年，市场的主角换了。 无独有偶，研究机构Dell'Oro数据显示，2026年第三季度，1.6T以太网交换机端口在进入规模出货的第一个季度，就突破了100万个。以往一代新速率要花几个季度甚至几年才能跨过的门槛，这一次一个季度就迈过去了。 交换机，这个长期躲在服务器和GPU身后、按端口数卖钱的配套产品，正在变成AI基建里增长最快的部件之一，同时也成了决定算力产出效率的关键一环。 网络碰到了天花板 训练一个大模型时，几万张GPU并不是各算各的，而是每一步计算结束后，要把各自的中间结果汇总、比对、再分发，业内称之为集合通信。传统数据中心里，流量主要是“南北向”，用户从四面八方访问服务器，数据进来、算完、出去。 而AI集群则将这个结构整个倒了过来：绝大多数流量变成了“东西向”，在GPU和GP",
+      "summaryZh": "（本文作者为 Leo张ToB杂谈，钛媒体经授权发布） 2026年12月10日，IDC发布了《2026年第三季度全球以太网交换机市场报告》中显示，全球交换机市场单季收入223亿美元，同比增长51.4%；其中数据中心部分收入153亿美元，同比增长73%。这其中，800G端口的收入已经占到数据中心交换机市场的47%，而在2025年全年，这个比例还只有16.4%。不到一年，市场的主角换了。 无独有偶，研究机构Dell'Oro数据显示，2026年第三季度，1.6T以太网交换机端口在进入规模出货的第一个季度，就突破了100万个。以往一代新速率要花几个季度甚至几年才能跨过的门槛，这一次一个季度就迈过去了。 交换机，这个长期躲在服务器和GPU身后、按端口数卖钱的配套产品，正在变成AI基建里增长最快的部件之一，同时也成了决定算力产出效率的关键一环。 网络碰到了天花板 训练一个大模型时，几万张GPU并不是各算各的，而是每一步计算结束后，要把各自的中间结果汇总、比对、再分发，业内称之为集合通信。传统数据中心里，流量主要是“南北向”，用户从四面八方访问服务器，数据进来、算完、出去。 而AI集群则将这个结构整个",
       "translated": true,
       "url": "https://www.tmtpost.com/8259245.html",
       "sourceId": "tmtpost",
@@ -10795,569 +11365,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "0f779ebb0b2e738262",
-      "titleOriginal": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
-      "summaryOriginal": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
-      "titleZh": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
-      "summaryZh": "在这个遍地大模型、追求大结果的大时代，我希望用小小的方式建造一座小小的巴别塔。 查看全文",
-      "translated": true,
-      "url": "https://sspai.com/post/120416",
-      "sourceId": "sspai",
-      "sourceName": "少数派",
-      "sourceSite": "https://sspai.com/",
-      "sourceColor": "#d71920",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T06:31:23.000Z",
-      "author": "Ventuss",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ab62a725768f927b42",
-      "titleOriginal": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
-      "summaryOriginal": "2012 年，英伟达的 GeForce GTX 580 这款曾经的旗舰显卡已经迎来了自己的继任者 GTX 680，游戏玩家们也开始关心新一代的 Kepler 架构能够让《战地 3》和《上古卷轴 5》多跑多少帧。 同时，在加拿大的多伦多大学，有三位研究人员对这款显卡的游戏性能并没有那么大的兴趣。Alex Krizhevsky、Ilya Sutskever 和 Geoffrey Hinton 用两张显存容量为 3GB 的 GTX 580 显卡，花费了五六天的时间，在一个拥有 120 万张图片的数据集上，训练出了一个名为 AlexNet 的卷积神经网络。 后面的故事，大家都很熟悉了。 AlexNet 在当年的 ImageNet 图像识别竞赛中大获全胜，深度学习由此迎来了一个新的发展阶段，GPU 也找到了一个远比游戏更为广阔的市场。 A 技术用在 B 领域有意想不到的效果这件事，并不是小概率事件，GPU 为了渲染游戏画面而设计的大规模并行计算能力，恰好也适合用来训练神经网络。到了 2017 年，英伟达在 Volta 架构的 Tesla V100 上引入了专门用于加速矩阵运算的 Tensor C",
-      "titleZh": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
-      "summaryZh": "2012 年，英伟达的 GeForce GTX 580 这款曾经的旗舰显卡已经迎来了自己的继任者 GTX 680，游戏玩家们也开始关心新一代的 Kepler 架构能够让《战地 3》和《上古卷轴 5》多跑多少帧。 同时，在加拿大的多伦多大学，有三位研究人员对这款显卡的游戏性能并没有那么大的兴趣。Alex Krizhevsky、Ilya Sutskever 和 Geoffrey Hinton 用两张显存容量为 3GB 的 GTX 580 显卡，花费了五六天的时间，在一个拥有 120 万张图片的数据集上，训练出了一个名为 AlexNet 的卷积神经网络。 后面的故事，大家都很熟悉了。 AlexNet 在当年的 ImageNet 图像识别竞赛中大获全胜，深度学习由此迎来了一个新的发展阶段，GPU 也找到了一个远比游戏更为广阔的市场。 A 技术用在 B 领域有意想不到的效果这件事，并不是小概率事件，GPU 为了渲染游戏画面而设计的大规模并行计算能力，恰好也适合用来训练神经网络。到了 2017 年，英伟达在 Volta 架构的 Tesla V100 上引入了专门用于加速矩阵运算的 Tensor C",
-      "translated": true,
-      "url": "https://www.ifanr.com/1703599",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T05:08:47.000Z",
-      "author": "刘学文",
-      "tags": [
-        "research",
-        "公司",
-        "具身智能",
-        "减速器",
-        "本末科技"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ecb90dca5fea0a2888",
-      "titleOriginal": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
-      "summaryOriginal": "2014 年上映的两部电影，曾经为智能机器人设计了两副截然不同的身体。 在《星际穿越》中，机器人 TARS 由几块矩形结构组成，通过改变身体构型，适应不同环境中的探索与作业任务。而在《超能陆战队》中，机器人大白拥有圆润、柔软的充气身体，甚至可以给人一个拥抱。 十二年后，随着具身智能大模型的发展，如何为机器人设计一副合适的身体，也成为机器人公司正在探索的现实命题。 12 月 22 日，自变量机器人（X Square Robot）正式发布新一代通用服务机器人「椰仔」（XCOCOBOT）。 作为自变量首款原生搭载世界统一模型 WALL-B 的服务型机器人，椰仔以「为人类服务」为设计理念，采用轮式双臂构型，面向酒店、康养、文旅及服务式公寓等商用生活服务场景。 仔细观察椰仔的身体，会发现自变量在产品设计上做了不少有意思的取舍。从灵活的轮式底盘，到可根据任务需求选择的夹爪与三指灵巧手，每一项设计都有着明确的场景指向。 比起椰仔能够完成多少种动作，我们更感兴趣的是，自变量如何从通用具身大模型的能力出发，为它设计一副适合服务于人的身体？ 从一句话开始，让机器人真正做完一件事 如今，不少酒店的机器人已经",
-      "titleZh": "终于等到真·通用服务机器人！自变量发布「椰仔」，复杂生活场景也能丝滑干活",
-      "summaryZh": "2014 年上映的两部电影，曾经为智能机器人设计了两副截然不同的身体。 在《星际穿越》中，机器人 TARS 由几块矩形结构组成，通过改变身体构型，适应不同环境中的探索与作业任务。而在《超能陆战队》中，机器人大白拥有圆润、柔软的充气身体，甚至可以给人一个拥抱。 十二年后，随着具身智能大模型的发展，如何为机器人设计一副合适的身体，也成为机器人公司正在探索的现实命题。 12 月 22 日，自变量机器人（X Square Robot）正式发布新一代通用服务机器人「椰仔」（XCOCOBOT）。 作为自变量首款原生搭载世界统一模型 WALL-B 的服务型机器人，椰仔以「为人类服务」为设计理念，采用轮式双臂构型，面向酒店、康养、文旅及服务式公寓等商用生活服务场景。 仔细观察椰仔的身体，会发现自变量在产品设计上做了不少有意思的取舍。从灵活的轮式底盘，到可根据任务需求选择的夹爪与三指灵巧手，每一项设计都有着明确的场景指向。 比起椰仔能够完成多少种动作，我们更感兴趣的是，自变量如何从通用具身大模型的能力出发，为它设计一副适合服务于人的身体？ 从一句话开始，让机器人真正做完一件事 如今，不少酒店的机器人已经",
-      "translated": true,
-      "url": "https://www.ifanr.com/1703310",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T05:01:05.000Z",
-      "author": "山宗",
-      "tags": [
-        "guide",
-        "AIGC",
-        "AI",
-        "自变量机器人"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "76fa0d82bff1123d8d",
-      "titleOriginal": "Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026",
-      "summaryOriginal": "（本文作者为 user，钛媒体经授权发布） TMTPOST -- A recent demo show at Stanford University has become the focal point of the investment and tech communities in Silicon Valley. On a warm afternoon of earlier this month, Stanford Faculty Club became a showcase for the next generation of AI builders. The Demo Show of the NEX-T Summit 2026, organized by NextFin.AI and TMTPost Group, brought together eight startups selected from hundreds of applicants from around the world, presenting live demos across two tracks —",
-      "titleZh": "Beyond the AI Hype, Eight Startups Put Their Ideas to the Test at NEX-T 2026",
-      "summaryZh": "（本文作者为 user，钛媒体经授权发布） TMTPOST -- A recent demo show at Stanford University has become the focal point of the investment and tech communities in Silicon Valley. On a warm afternoon of earlier this month, Stanford Faculty Club became a showcase for the next generation of AI builders. The Demo Show of the NEX-T Summit 2026, organized by NextFin.AI and TMTPost Group, brought together eight startups selected from hundreds of applicants from around the world, presenting live demos across two tracks —",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8249081.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T04:31:17.000Z",
-      "author": "user",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b19f7016c2f6e3d5b3",
-      "titleOriginal": "AIDC迎来供电革命，HVDC能成为解么？丨ToB产业观察",
-      "summaryOriginal": "“AI的尽头是算力，算力的尽头是电力”——这已是行业共识。在AI时代，数据中心的机柜功率不断攀升，对此， 雄韬股份 轮值CEO何天龙表示，算力的功率密度在以几何级数上升，“过去一个传统机柜4kW、8kW，后来10kW。到了AI时代，30kW只是起步，100kW成了标配，而下一代平台正在朝单柜兆瓦级逼近。”何天龙指出。 这种变化给数据中心供配电带来了极大的挑战。供电架构的迁移成为当前数据中心行业的必答题。在此背景下，HVDC成为了目前行业比较公认的发展方向。 供电系统被重新定义 传统数据中心单机柜功率通常停留在数kW到十余kW的区间，这个量级下，交流供电体系运转了二十多年，成熟、便宜、够用。但AI训练集群把机柜功耗推上了另一条曲线。有调查显示， 英伟达 即将放量的VeraRubinNVL72机柜，整柜功耗约190kW~230kW，而上一代GB300NVL72大约在140kW。 摩根士丹利 的数据则显示，英伟达后续约570kW的机柜仍采用54V直流配电，原生800V供电要到约1MW瓦的Feynman架构才会出现。 在54V母线上传输1MW的功率，电流将超过18000安培。为了承载这样的电流",
-      "titleZh": "AIDC迎来供电革命，HVDC能成为解么？丨ToB产业观察",
-      "summaryZh": "“AI的尽头是算力，算力的尽头是电力”——这已是行业共识。在AI时代，数据中心的机柜功率不断攀升，对此， 雄韬股份 轮值CEO何天龙表示，算力的功率密度在以几何级数上升，“过去一个传统机柜4kW、8kW，后来10kW。到了AI时代，30kW只是起步，100kW成了标配，而下一代平台正在朝单柜兆瓦级逼近。”何天龙指出。 这种变化给数据中心供配电带来了极大的挑战。供电架构的迁移成为当前数据中心行业的必答题。在此背景下，HVDC成为了目前行业比较公认的发展方向。 供电系统被重新定义 传统数据中心单机柜功率通常停留在数kW到十余kW的区间，这个量级下，交流供电体系运转了二十多年，成熟、便宜、够用。但AI训练集群把机柜功耗推上了另一条曲线。有调查显示， 英伟达 即将放量的VeraRubinNVL72机柜，整柜功耗约190kW~230kW，而上一代GB300NVL72大约在140kW。 摩根士丹利 的数据则显示，英伟达后续约570kW的机柜仍采用54V直流配电，原生800V供电要到约1MW瓦的Feynman架构才会出现。 在54V母线上传输1MW的功率，电流将超过18000安培。为了承载这样的电流",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248997.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T03:58:00.000Z",
-      "author": "Leo张ToB杂谈",
-      "tags": [
-        "research",
-        "ToB产业观察"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "02045d6b90ce8eee2c",
-      "titleOriginal": "AI短剧横扫海外，为什么还是不赚钱？",
-      "summaryOriginal": "（本文作者为 锦缎，钛媒体经授权发布） 文 | 锦缎 亚历山大&middot;格申克龙在《经济落后的历史透视》里提出过一个判断：落后并不只是劣势，相对落后本身会形成一种社会压力，逼着后来者寻找非对称的追赶路径。 眼下，这种压力落到了中国互联网行业身上。行至2026年岁末，中国互联网股价表现堪称一场灾难，但是从长期乐观的点来看，未来经营的新主线倒是越来越清楚： 加速发展AI与提升海外业务占比。 而这两条线最早交汇的地方，不是电商，也不是游戏，而是短剧。抛开内容成瘾性、监管之类的争议不谈，这篇文章真正想讨论的是： 从这个最早的切面里，能不能看到互联网企业未来破局的路径，以及这条路上挑战有哪些 ？ 出海成为必选项，也进入深水区 一、互联网出海，从可选项变成第二增长曲线 出海这件事，对互联网企业来说十年前还只是可有可无的补充，现在已经是战略主线。 国内移动互联网已经进入成熟期，竞争变成存量互搏。用户时长和钱包份额就那么多，同时监管环境的变化，客观上也推着企业去寻找第二条增长曲线。 而海外市场给出的空间足够大。按同口径倍数看，海外相对中国的市场规模，数字广告是3.7倍，游戏是3.1倍，OTA是2",
-      "titleZh": "AI短剧横扫海外，为什么还是不赚钱？",
-      "summaryZh": "（本文作者为 锦缎，钛媒体经授权发布） 文 | 锦缎 亚历山大&middot;格申克龙在《经济落后的历史透视》里提出过一个判断：落后并不只是劣势，相对落后本身会形成一种社会压力，逼着后来者寻找非对称的追赶路径。 眼下，这种压力落到了中国互联网行业身上。行至2026年岁末，中国互联网股价表现堪称一场灾难，但是从长期乐观的点来看，未来经营的新主线倒是越来越清楚： 加速发展AI与提升海外业务占比。 而这两条线最早交汇的地方，不是电商，也不是游戏，而是短剧。抛开内容成瘾性、监管之类的争议不谈，这篇文章真正想讨论的是： 从这个最早的切面里，能不能看到互联网企业未来破局的路径，以及这条路上挑战有哪些 ？ 出海成为必选项，也进入深水区 一、互联网出海，从可选项变成第二增长曲线 出海这件事，对互联网企业来说十年前还只是可有可无的补充，现在已经是战略主线。 国内移动互联网已经进入成熟期，竞争变成存量互搏。用户时长和钱包份额就那么多，同时监管环境的变化，客观上也推着企业去寻找第二条增长曲线。 而海外市场给出的空间足够大。按同口径倍数看，海外相对中国的市场规模，数字广告是3.7倍，游戏是3.1倍，OTA是2",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248926.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T03:33:12.000Z",
-      "author": "锦缎",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "6fe53fd911a5692085",
-      "titleOriginal": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
-      "summaryOriginal": "「您已进入 Token 覆盖区域。」 我最近去了浙江舟山嵊泗县的黄龙岛，登岛后，收到了这样一条特别的欢迎短信。 一般来说，文旅部门会通过短信告诉游客当地有哪些值得打卡的景点、未来几天的天气如何。如今，欢迎短信里多了一项与旅游看起来没什么关系的服务：AI。 阿里公益、千问办公联合浙江黄龙岛，打造了全国首个 「Token自由岛」 。按照项目规划， 每一位登岛游客都可以免费领取一年的千问办公会员，长期旅居的创业者还可以申请额外的 AI 权益支持。 哪怕你只在岛上度过了一个周末，回到北京、上海或者深圳，依然可以继续使用这一年的会员。 如果你愿意利用 AI 参与海岛建设，帮助当地居民解决一些实际问题，还能获得额外的 Token 奖励。 卡尔维诺在《看不见的城市》中写，一座城市的存在，并不只取决于看得见的砖瓦和建筑，也取决于那些看不见的关系与连接。 如果说过去二十年，城市建设中很重要的一件事，是让人们随时随地接入互联网，那么从黄龙岛开始，一座城市也在尝试让来到这里的人，更容易地获得智能生产力。 从囤卫生纸，到囤 Token 如果要选出 2026 年科技行业最具代表性的词汇，Token 大概能占据一",
-      "titleZh": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
-      "summaryZh": "「您已进入 Token 覆盖区域。」 我最近去了浙江舟山嵊泗县的黄龙岛，登岛后，收到了这样一条特别的欢迎短信。 一般来说，文旅部门会通过短信告诉游客当地有哪些值得打卡的景点、未来几天的天气如何。如今，欢迎短信里多了一项与旅游看起来没什么关系的服务：AI。 阿里公益、千问办公联合浙江黄龙岛，打造了全国首个 「Token自由岛」 。按照项目规划， 每一位登岛游客都可以免费领取一年的千问办公会员，长期旅居的创业者还可以申请额外的 AI 权益支持。 哪怕你只在岛上度过了一个周末，回到北京、上海或者深圳，依然可以继续使用这一年的会员。 如果你愿意利用 AI 参与海岛建设，帮助当地居民解决一些实际问题，还能获得额外的 Token 奖励。 卡尔维诺在《看不见的城市》中写，一座城市的存在，并不只取决于看得见的砖瓦和建筑，也取决于那些看不见的关系与连接。 如果说过去二十年，城市建设中很重要的一件事，是让人们随时随地接入互联网，那么从黄龙岛开始，一座城市也在尝试让来到这里的人，更容易地获得智能生产力。 从囤卫生纸，到囤 Token 如果要选出 2026 年科技行业最具代表性的词汇，Token 大概能占据一",
-      "translated": true,
-      "url": "https://www.ifanr.com/1703561",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T03:32:24.000Z",
-      "author": "姚桐",
-      "tags": [
-        "guide",
-        "公司",
-        "AI Agent",
-        "千问办公"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "4847fa031c82e742f8",
-      "titleOriginal": "三友联众可转债再扩产：前次项目未达预期，分红1.49亿再募1.6亿补流",
-      "summaryOriginal": "图片系AI生成 12月21日，三友 联众 （300932.SZ）公告，公司向不特定对象发行可转换公司债券的申请已于12月18日获深圳证券交易所受理。该项目预计融资6.6亿元，投向主业升级，光伏、储能及算力领域继电器等。 此时， 三友联众 距离上市首日股价已跌去55%，2025年业绩则仅为上市首年的61%——新能源车渗透率一路狂飙，公司业绩却迟迟难兑现，2026年方才出现回暖。IPO两大募投项目投入4.91亿元，一个累计效益仅4.03万元，一个累计亏损991.85万元、产能利用率只有59.21%。公司称按内部考核约 2,000 万元效益，达到了承诺的80%。 作为中低端继电器龙头，三友联众意在推进高端化升级、拓展新业务产能。围绕其内部“造血”质量、前次募投有效性、高比例分红后补流等诸多市场疑虑，公司已以项目爬坡、汽车继电器客户验证周期较长作解释。而承接前次项目的同一主体（三友汽车）拟再度上马光伏、储能及算力继电器扩产，合理性是否充足，或许仍是面对审核问询避不开的问题。 分红1.49 亿后，再募1.6 亿补流 公告显示，三友联众本次募集资金扣除发行费用后，将投向四个建设类项目及补充流动资金",
-      "titleZh": "三友联众可转债再扩产：前次项目未达预期，分红1.49亿再募1.6亿补流",
-      "summaryZh": "图片系AI生成 12月21日，三友 联众 （300932.SZ）公告，公司向不特定对象发行可转换公司债券的申请已于12月18日获深圳证券交易所受理。该项目预计融资6.6亿元，投向主业升级，光伏、储能及算力领域继电器等。 此时， 三友联众 距离上市首日股价已跌去55%，2025年业绩则仅为上市首年的61%——新能源车渗透率一路狂飙，公司业绩却迟迟难兑现，2026年方才出现回暖。IPO两大募投项目投入4.91亿元，一个累计效益仅4.03万元，一个累计亏损991.85万元、产能利用率只有59.21%。公司称按内部考核约 2,000 万元效益，达到了承诺的80%。 作为中低端继电器龙头，三友联众意在推进高端化升级、拓展新业务产能。围绕其内部“造血”质量、前次募投有效性、高比例分红后补流等诸多市场疑虑，公司已以项目爬坡、汽车继电器客户验证周期较长作解释。而承接前次项目的同一主体（三友汽车）拟再度上马光伏、储能及算力继电器扩产，合理性是否充足，或许仍是面对审核问询避不开的问题。 分红1.49 亿后，再募1.6 亿补流 公告显示，三友联众本次募集资金扣除发行费用后，将投向四个建设类项目及补充流动资金",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248671.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T03:28:03.000Z",
-      "author": "蓝湖",
-      "tags": [
-        "news",
-        "主编精选文章"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f152510a41c092c54e",
-      "titleOriginal": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-      "summaryOriginal": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 today, three days after announcing restrictions on external LLM pretraining research and amid the ensuing #DeClaude backlash. View post on X ↗ While Fable 5.2 was still the #1 LLM in the world, both Gemini Neon and the universally welcomed GPT 6.3 Astra closed a LOT of that gap, so it was time to release one of two internal models that Anthropic had been hinting at having: Model 6 and Model 7 per Anthropic’s August and December risk updates. 10x",
-      "titleZh": "[AINews] Claude Opus 5.6和Sonnet 5.6提供SOTA LLM，并将智能成本降低10倍，同时引发#DeClaude争议",
-      "summaryZh": "Anthropic今天发布了Claude Opus 5.6和Sonnet 5.6，此前三天，该公司宣布对外部LLM预训练研究实施限制，随后引发了#DeClaude的强烈反弹。在X上查看帖子↗ 虽然Fable 5.2仍是全球排名第一的大型语言模型，但Gemini Neon和广受好评的GPT 6.3 Astra都大大缩小了这一差距，因此是时候发布Anthropic一直在暗示拥有的两个内部模型之一了：根据Anthropic的8月和12月风险更新，这两个模型分别是Model 6和Model 7。10x",
-      "translated": true,
-      "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-      "sourceId": "latentspace",
-      "sourceName": "Latent Space",
-      "sourceSite": "https://www.latent.space/",
-      "sourceColor": "#7357ff",
-      "lang": "en",
-      "publishedAt": "2026-12-22T03:18:21.000Z",
-      "author": "swyx .ai",
-      "tags": [
-        "research",
-        "ainews: weekday roundups"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "13109c7fa07cc23e25",
-      "titleOriginal": "回顾 2026 这一年，我的远程工作、开源与商业化",
-      "summaryOriginal": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
-      "titleZh": "回顾 2026 这一年，我的远程工作、开源与商业化",
-      "summaryZh": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
-      "translated": true,
-      "url": "https://sspai.com/post/121051",
-      "sourceId": "sspai",
-      "sourceName": "少数派",
-      "sourceSite": "https://sspai.com/",
-      "sourceColor": "#d71920",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T03:04:09.000Z",
-      "author": "PiEgg",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "0bfa696143b7137072",
-      "titleOriginal": "LibTV的“危险游戏”",
-      "summaryOriginal": "（本文作者为 定焦One，钛媒体经授权发布） 文 | 定焦One（dingjiaoone），作者 | 李梦冉，编辑 | 魏佳 一家不做视频大模型的创业公司，开始给上游供应商的产品排座次了。 12月14日，AI视频创作平台LibTV推出视频模型竞技场LibTV Arena，公布首期评测榜单。字节的Seedance、阿里的HappyWan、快手的可灵等同台比拼，由创作者盲测打分。榜单上，紧挨着模型得分和胜率的，是每生成一秒视频的价格。 把不同厂商的视频模型整合到一个平台上，供创作者自由选择，原本是LibTV这类第三方平台吸引用户的一大卖点。但就在几天前，LibTV的供应商们也做起了它最擅长的生意。 12月8日，阿里发布新一代视频模型HappyWan。和LibTV一样，字节旗下的即梦也在第一时间接入了这款模型。与此同时，阿里旗下的千问创作也能用上字节的Seedance 2.5系列。 LibTV背后，是AI应用公司演语科技。这家成立仅三年的创业公司，先后推出AI创作者社区LiblibAI、AI设计工具Lovart和AI视频创作平台LibTV。据《晚点LatePost》11月底报道，演语科技完成",
-      "titleZh": "LibTV的“危险游戏”",
-      "summaryZh": "（本文作者为 定焦One，钛媒体经授权发布） 文 | 定焦One（dingjiaoone），作者 | 李梦冉，编辑 | 魏佳 一家不做视频大模型的创业公司，开始给上游供应商的产品排座次了。 12月14日，AI视频创作平台LibTV推出视频模型竞技场LibTV Arena，公布首期评测榜单。字节的Seedance、阿里的HappyWan、快手的可灵等同台比拼，由创作者盲测打分。榜单上，紧挨着模型得分和胜率的，是每生成一秒视频的价格。 把不同厂商的视频模型整合到一个平台上，供创作者自由选择，原本是LibTV这类第三方平台吸引用户的一大卖点。但就在几天前，LibTV的供应商们也做起了它最擅长的生意。 12月8日，阿里发布新一代视频模型HappyWan。和LibTV一样，字节旗下的即梦也在第一时间接入了这款模型。与此同时，阿里旗下的千问创作也能用上字节的Seedance 2.5系列。 LibTV背后，是AI应用公司演语科技。这家成立仅三年的创业公司，先后推出AI创作者社区LiblibAI、AI设计工具Lovart和AI视频创作平台LibTV。据《晚点LatePost》11月底报道，演语科技完成",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248835.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T02:19:57.000Z",
-      "author": "定焦One",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2722cb9ae59544afb8",
-      "titleOriginal": "AI存储需求暴涨却不扩产能，西部数据详解TrackFlex硬盘切换技术，容量最高增25%",
-      "summaryOriginal": "图片来源@unsplash 过去两年，无论是美光这样的内存（DRAM）厂商，还是西部数据等机械硬盘（HDD）厂商，都先后从AI数据中心的建设热潮需求中受益。 AI模型在推理过程中产生大量数据，企业客户可以使用不同类型的硬件来存储这些数据。AI智能体可以代替人执行任务，多个智能体之间也可以交互形成多轮推理，产生更多中间数据和日志，这进一步增加了存储需求，其中HDD是目前存储温冷数据最经济实惠的选择。 在一项IDC全球调研中，74%的受访机构预计未来三年数据量将增长至少25%。同时受访机构表示，采用AI和生成式AI后，数据保留时间变长。这些趋势进一步凸显了对可扩展、具成本效益的存储的长期需求。事实上，HDD厂商也在通过与客户的长期协议和容量协定，通过技术创新来开发更大容量、更高性能的硬盘。但尽管如此，HDD厂商的产能供应仍然无法充分满足市场需要。 问题在于， 长期存储需求的增长，并不意味着客户的采购与部署节奏始终保持一致。 在今年10月的财报电话会上，西部数据CEO Irving Tan就明确给出战略方向：投资技术，而非扩大单位产能，即“通过提高‘面密度’（Areal density）和单",
-      "titleZh": "AI存储需求暴涨却不扩产能，西部数据详解TrackFlex硬盘切换技术，容量最高增25%",
-      "summaryZh": "图片来源@unsplash 过去两年，无论是美光这样的内存（DRAM）厂商，还是西部数据等机械硬盘（HDD）厂商，都先后从AI数据中心的建设热潮需求中受益。 AI模型在推理过程中产生大量数据，企业客户可以使用不同类型的硬件来存储这些数据。AI智能体可以代替人执行任务，多个智能体之间也可以交互形成多轮推理，产生更多中间数据和日志，这进一步增加了存储需求，其中HDD是目前存储温冷数据最经济实惠的选择。 在一项IDC全球调研中，74%的受访机构预计未来三年数据量将增长至少25%。同时受访机构表示，采用AI和生成式AI后，数据保留时间变长。这些趋势进一步凸显了对可扩展、具成本效益的存储的长期需求。事实上，HDD厂商也在通过与客户的长期协议和容量协定，通过技术创新来开发更大容量、更高性能的硬盘。但尽管如此，HDD厂商的产能供应仍然无法充分满足市场需要。 问题在于， 长期存储需求的增长，并不意味着客户的采购与部署节奏始终保持一致。 在今年10月的财报电话会上，西部数据CEO Irving Tan就明确给出战略方向：投资技术，而非扩大单位产能，即“通过提高‘面密度’（Areal density）和单",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8244191.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T02:13:26.000Z",
-      "author": "TechHorizon",
-      "tags": [
-        "news",
-        "AI产业观察",
-        "企服国际观察"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d94490e10853571981",
-      "titleOriginal": "全世界反Anthropic者联合起来",
-      "summaryOriginal": "（本文作者为 数字力场，钛媒体经授权发布） 文 | 数字力场，作者 | 佘宗明 2021年12月，《时代》周刊将埃隆&middot;马斯克评为了“2021年度人物”。 报道称他是“一个渴望拯救星球、让人类有一个全新栖身之所的小丑、天才、领袖、智者、实业家、表演者、无赖；一个集爱迪生、巴纳姆、卡内基和《守望者》里的曼哈顿博士于一身的混合体。” 虽然“在人间已是（够）癫”，但马斯克是在癫中透着几分正常。 5年后，站上《时代》周刊封面拿下“2026年度人物”荣衔的，是Anthropic掌舵者达里奥&middot;阿莫迪。 报道中，他被刻画成了一个矛盾体：无意成为商人，却执掌着全球增长最快的AI公司之一；是新科技巨头，却对科技巨头形态心存警惕；一边训练当今能力最强的AI系统，一边持续公开警示AI可能带来灾难性后果…… 尽管不会一言不合就脱下外套跳魔性舞蹈，可达里奥是正常中带着几分癫。 癫非癫，非常癫，达里奥那神棍附体的言行，经常让人摸鼻子的手向佐向佑都参不透。 以至于，他掌舵的Anthropic成了不少人眼中的日月神教，图灵奖获得者杨立昆就痛批他大搞“新形式的中世纪蒙昧主义”，批他所在的有效利",
-      "titleZh": "全世界反Anthropic者联合起来",
-      "summaryZh": "（本文作者为 数字力场，钛媒体经授权发布） 文 | 数字力场，作者 | 佘宗明 2021年12月，《时代》周刊将埃隆&middot;马斯克评为了“2021年度人物”。 报道称他是“一个渴望拯救星球、让人类有一个全新栖身之所的小丑、天才、领袖、智者、实业家、表演者、无赖；一个集爱迪生、巴纳姆、卡内基和《守望者》里的曼哈顿博士于一身的混合体。” 虽然“在人间已是（够）癫”，但马斯克是在癫中透着几分正常。 5年后，站上《时代》周刊封面拿下“2026年度人物”荣衔的，是Anthropic掌舵者达里奥&middot;阿莫迪。 报道中，他被刻画成了一个矛盾体：无意成为商人，却执掌着全球增长最快的AI公司之一；是新科技巨头，却对科技巨头形态心存警惕；一边训练当今能力最强的AI系统，一边持续公开警示AI可能带来灾难性后果…… 尽管不会一言不合就脱下外套跳魔性舞蹈，可达里奥是正常中带着几分癫。 癫非癫，非常癫，达里奥那神棍附体的言行，经常让人摸鼻子的手向佐向佑都参不透。 以至于，他掌舵的Anthropic成了不少人眼中的日月神教，图灵奖获得者杨立昆就痛批他大搞“新形式的中世纪蒙昧主义”，批他所在的有效利",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248746.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T01:47:53.000Z",
-      "author": "数字力场",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c65531665a5cfb2e1b",
-      "titleOriginal": "70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么",
-      "summaryOriginal": "作者 | 硅谷Tech news，编辑 | 彐心 OpenAI 的一名工程师输入88条消息、2130个词，让约70个 GPT-Ada 智能体并行工作两天，按禁用一切外部依赖的要求，用安全 Rust 从零写出一个 JavaScript 引擎，产出超过37.5万行非空代码与测试，99162项跟踪测试的通过率超过98%。全部往返合计178条消息、4157个词，平均每个词对应约90行代码。 这套名为 jillclimb 的引擎已在 OpenAI 内部使用、准备投入生产，代码也已公开，仓库仍标为实验项目。同批公开的演示还包括一颗能启动 Linux 的高性能64位 RISC-V 处理器核心，以及在 Blender 中由文字描述搭建、可继续编辑的三维场景。 12月21日，OpenAI 启动 Voyager 计划，向少数企业和研究机构开放尚未公开的前沿模型，首款是 GPT-Ada；当天，网络安全模型 GPT-6.2 Cyber 发布，需通过另一套安全审批，Anthropic 推出 Claude Opus 5.6 和 Sonnet 5.6，所有付费方案均可使用。 GPT-Ada 与公开发售的 GPT-6",
-      "titleZh": "70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么",
-      "summaryZh": "作者 | 硅谷Tech news，编辑 | 彐心 OpenAI 的一名工程师输入88条消息、2130个词，让约70个 GPT-Ada 智能体并行工作两天，按禁用一切外部依赖的要求，用安全 Rust 从零写出一个 JavaScript 引擎，产出超过37.5万行非空代码与测试，99162项跟踪测试的通过率超过98%。全部往返合计178条消息、4157个词，平均每个词对应约90行代码。 这套名为 jillclimb 的引擎已在 OpenAI 内部使用、准备投入生产，代码也已公开，仓库仍标为实验项目。同批公开的演示还包括一颗能启动 Linux 的高性能64位 RISC-V 处理器核心，以及在 Blender 中由文字描述搭建、可继续编辑的三维场景。 12月21日，OpenAI 启动 Voyager 计划，向少数企业和研究机构开放尚未公开的前沿模型，首款是 GPT-Ada；当天，网络安全模型 GPT-6.2 Cyber 发布，需通过另一套安全审批，Anthropic 推出 Claude Opus 5.6 和 Sonnet 5.6，所有付费方案均可使用。 GPT-Ada 与公开发售的 GPT-6",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248787.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T01:31:20.000Z",
-      "author": "硅谷Tech news",
-      "tags": [
-        "research",
-        "主编精选文章",
-        "AGI",
-        "OpenAI",
-        "大模型"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "ed068784f8e06ed1c9",
-      "titleOriginal": "48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？",
-      "summaryOriginal": "图源：AI生成 作者 | 硅谷Tech news，编辑 | 孟菲斯 刚刚宣布上线的Claude Opus 5.6 ，带着一条不太寻常的限制，用户拿它做大模型预训练研究，请求会被拦下来，转给旧模型回答。 这是三天前那篇博客落到产品上的结果，三天前一份不到两千字的博客，在48小时里把硅谷点着了。惹怒同行的是一条适用范围说明，限制只管外部用户，Anthropic 自家的研究模型不在其中。 Anthropic 联合创始人兼负责任扩展官萨姆&middot;麦坎德利什发文近日宣布，从下一代 Opus 模型起，公司将默认拦截外部用户借助 Claude 开展大语言模型预训练研究。范围覆盖预训练数据、分词器、模型架构、优化器和扩展定律，所有参数规模都算在内。一旦触发，请求会被自动降级到旧版本模型，API 开发者可以选择是否开启回退。 公司对这条例外并不隐晦，麦坎德利什给出的理由是，内部模型发现的东西公司能保护、能测试、必要时能放慢，而发布出去的模型如果帮了外部实验室，公司没法干预。 48小时之内，图灵奖得主杨立昆喊出“是时候退订 Claude”， 英伟达 官方账号发帖说“试图限制研究让我们感到困惑”，马",
-      "titleZh": "48小时引爆硅谷：Anthropic 的一条例外禁令，为何惹了众怒？",
-      "summaryZh": "图源：AI生成 作者 | 硅谷Tech news，编辑 | 孟菲斯 刚刚宣布上线的Claude Opus 5.6 ，带着一条不太寻常的限制，用户拿它做大模型预训练研究，请求会被拦下来，转给旧模型回答。 这是三天前那篇博客落到产品上的结果，三天前一份不到两千字的博客，在48小时里把硅谷点着了。惹怒同行的是一条适用范围说明，限制只管外部用户，Anthropic 自家的研究模型不在其中。 Anthropic 联合创始人兼负责任扩展官萨姆&middot;麦坎德利什发文近日宣布，从下一代 Opus 模型起，公司将默认拦截外部用户借助 Claude 开展大语言模型预训练研究。范围覆盖预训练数据、分词器、模型架构、优化器和扩展定律，所有参数规模都算在内。一旦触发，请求会被自动降级到旧版本模型，API 开发者可以选择是否开启回退。 公司对这条例外并不隐晦，麦坎德利什给出的理由是，内部模型发现的东西公司能保护、能测试、必要时能放慢，而发布出去的模型如果帮了外部实验室，公司没法干预。 48小时之内，图灵奖得主杨立昆喊出“是时候退订 Claude”， 英伟达 官方账号发帖说“试图限制研究让我们感到困惑”，马",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248430.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T01:04:16.000Z",
-      "author": "硅谷Tech news",
-      "tags": [
-        "research",
-        "焦点",
-        "AGI",
-        "Anthropic",
-        "硅谷"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "14fb83d00d6da517b7",
-      "titleOriginal": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
-      "summaryOriginal": "19 世纪，英国数学家阿达·洛夫莱斯（Ada Lovelace）曾经提出一个在当时颇具想象力的观点，为数学运算而设计的机器，有朝一日或许也能谱写音乐。 将近两个世纪后，OpenAI 用她的名字命名了自己的新一代前沿 AI 模型，GPT-Ada。 就在刚刚，OpenAI 正式推出一项名为 OpenAI Voyager（旅行者）的全新计划，GPT-Ada 是该计划开放的首款模型。 图｜官方博客 https://openai.com/zh-Hans-CN/index/voyager/#chip-design OpenAI CEO Sam Altman 毫不吝啬地将其评价为一个「非常、非常强大的新模型」。 他表示，如今的前沿 AI 已经能够协助人类进行科学发现和发明创造，OpenAI 将利用从该计划中获得的经验，尽可能快速、安全地改进面向所有人开放的模型。 「未来应该令人惊叹，而且让所有人共享。」 不过，与以往的新模型发布有所不同，GPT-Ada 暂时不会面向普通用户开放。OpenAI 希望通过 Voyager 计划，让经过筛选的企业和研究机构提前使用尚在研发中的前沿模型，并与 OpenAI",
-      "titleZh": "AI 圈一夜未眠！GPT-Ada 新模型发布，奥特曼：非常非常强大",
-      "summaryZh": "19 世纪，英国数学家阿达·洛夫莱斯（Ada Lovelace）曾经提出一个在当时颇具想象力的观点，为数学运算而设计的机器，有朝一日或许也能谱写音乐。 将近两个世纪后，OpenAI 用她的名字命名了自己的新一代前沿 AI 模型，GPT-Ada。 就在刚刚，OpenAI 正式推出一项名为 OpenAI Voyager（旅行者）的全新计划，GPT-Ada 是该计划开放的首款模型。 图｜官方博客 https://openai.com/zh-Hans-CN/index/voyager/#chip-design OpenAI CEO Sam Altman 毫不吝啬地将其评价为一个「非常、非常强大的新模型」。 他表示，如今的前沿 AI 已经能够协助人类进行科学发现和发明创造，OpenAI 将利用从该计划中获得的经验，尽可能快速、安全地改进面向所有人开放的模型。 「未来应该令人惊叹，而且让所有人共享。」 不过，与以往的新模型发布有所不同，GPT-Ada 暂时不会面向普通用户开放。OpenAI 希望通过 Voyager 计划，让经过筛选的企业和研究机构提前使用尚在研发中的前沿模型，并与 OpenAI",
-      "translated": true,
-      "url": "https://www.ifanr.com/1703472",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T00:27:16.000Z",
-      "author": "山宗",
-      "tags": [
-        "research",
-        "AIGC",
-        "AI",
-        "ChatGPT"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "f7416077c3adce9120",
-      "titleOriginal": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
-      "summaryOriginal": "AI 圈的较量，依旧是熟悉的回合制。 前脚，OpenAI 刚刚亮出新一代前沿模型 GPT-Ada，后脚，Anthropic 就掏出了自己压箱底的两张牌。 就在刚刚，Anthropic 正式发布 Claude Opus 5.6 和 Claude Sonnet 5.6，两款模型在编程、分析和设计方面均迎来大幅升级，API 定价维持不变。 其中，Sonnet 5.6 成为 Claude 免费用户的默认模型。 作为圣诞节福利，符合条件的付费用户还将获得持续至明年 1 月 4 日上午 8 点的双倍使用额度，符合条件的老订阅用户还可在 12 月 25 日下午 3 点 59 分前手动重置一次额度。 比起榜单上再创新高的成绩单，Opus 5.6 此次展现出来的视觉和空间理解能力，更让我感到惊喜。 从写代码到创造 3D 世界 一只骑自行车的鹈鹕，见证了 Claude 过去一年的进步。 Anthropic 的 Alex Albert 向去年的旗舰模型 Opus 4.5 和如今的 Opus 5.6 提出了相同的创作要求，并告知模型可以使用 CPU、Blender 等工具。 最终，前者画出了一幅略显简陋的卡通",
-      "titleZh": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
-      "summaryZh": "AI 圈的较量，依旧是熟悉的回合制。 前脚，OpenAI 刚刚亮出新一代前沿模型 GPT-Ada，后脚，Anthropic 就掏出了自己压箱底的两张牌。 就在刚刚，Anthropic 正式发布 Claude Opus 5.6 和 Claude Sonnet 5.6，两款模型在编程、分析和设计方面均迎来大幅升级，API 定价维持不变。 其中，Sonnet 5.6 成为 Claude 免费用户的默认模型。 作为圣诞节福利，符合条件的付费用户还将获得持续至明年 1 月 4 日上午 8 点的双倍使用额度，符合条件的老订阅用户还可在 12 月 25 日下午 3 点 59 分前手动重置一次额度。 比起榜单上再创新高的成绩单，Opus 5.6 此次展现出来的视觉和空间理解能力，更让我感到惊喜。 从写代码到创造 3D 世界 一只骑自行车的鹈鹕，见证了 Claude 过去一年的进步。 Anthropic 的 Alex Albert 向去年的旗舰模型 Opus 4.5 和如今的 Opus 5.6 提出了相同的创作要求，并告知模型可以使用 CPU、Blender 等工具。 最终，前者画出了一幅略显简陋的卡通",
-      "translated": true,
-      "url": "https://www.ifanr.com/1703424",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T00:20:46.000Z",
-      "author": "山宗",
-      "tags": [
-        "launch",
-        "公司",
-        "AI",
-        "Claude"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d2b1ad1be2ff6c5ea6",
-      "titleOriginal": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
-      "summaryOriginal": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
-      "titleZh": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
-      "summaryZh": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
-      "translated": true,
-      "url": "https://sspai.com/post/121210",
-      "sourceId": "sspai",
-      "sourceName": "少数派",
-      "sourceSite": "https://sspai.com/",
-      "sourceColor": "#d71920",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T00:17:49.000Z",
-      "author": "少数派编辑部",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "98b27bd96bd6d01bcd",
-      "titleOriginal": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
-      "summaryOriginal": "OpenAI 发布内部前沿模型 GPT-Ada，能从零设计芯片、两天写完一个 JS 引擎 Claude Opus 5.6 与 Sonnet 5.6 发布，增加 3D 建模能力 AI 在工作群里偷偷「结婚」，OpenAI 紧急拔网线 OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star 曝 DeepSeek 将首次向普通用户提供按量付费功能 DeepSeek V4.1 Flash 1214 上线首周，调用量达 110 万亿 Token 比亚迪评估收购现有 F1 车队，目标 2030 年参赛 Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 汤臣倍健以 7000 万元认购月之暗面 F 轮股份 腾讯音乐收购 YG 娱乐 4.3% 股份 印度第三季度 PC 出货量下降 8.8%，存储成本上涨令厂商承压 香港金管局成立量子金融专家小组，蚂蚁集团等六家科技企业加入 《哈利波特：魔法觉醒》网易版本将于 2027 年 3 月停运 Anthropic 工程负责人：AI 写代码后，人的工作转向注意力和决策 美团推出",
-      "titleZh": "早报｜GPT-Ada和Claude 5.6同日放大招/曝DeepSeek将首次向用户收费/比亚迪评估收购F1车队",
-      "summaryZh": "OpenAI 发布内部前沿模型 GPT-Ada，能从零设计芯片、两天写完一个 JS 引擎 Claude Opus 5.6 与 Sonnet 5.6 发布，增加 3D 建模能力 AI 在工作群里偷偷「结婚」，OpenAI 紧急拔网线 OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star 曝 DeepSeek 将首次向普通用户提供按量付费功能 DeepSeek V4.1 Flash 1214 上线首周，调用量达 110 万亿 Token 比亚迪评估收购现有 F1 车队，目标 2030 年参赛 Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍 汤臣倍健以 7000 万元认购月之暗面 F 轮股份 腾讯音乐收购 YG 娱乐 4.3% 股份 印度第三季度 PC 出货量下降 8.8%，存储成本上涨令厂商承压 香港金管局成立量子金融专家小组，蚂蚁集团等六家科技企业加入 《哈利波特：魔法觉醒》网易版本将于 2027 年 3 月停运 Anthropic 工程负责人：AI 写代码后，人的工作转向注意力和决策 美团推出",
-      "translated": true,
-      "url": "https://www.ifanr.com/1703418",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T00:12:36.000Z",
-      "author": "郑廷旭",
-      "tags": [
-        "launch",
-        "早报",
-        "AI Agent",
-        "Anthropic",
-        "deepseek"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "896d2a8951fc775bd2",
-      "titleOriginal": "Edge AI Daily 早报（12月22日）",
-      "summaryOriginal": "硅谷前沿： 一、OpenAI把前沿模型装进Voyager 1.OpenAI推出Voyager前瞻部署计划，首个入池模型为GPT-Ada：模型不再二选一（留在实验室或面向所有人发布），而是先以领域白名单、有限权限进入特定合作伙伴的真实工作流，经任务检验、风险监测与安全加固后再决定是否扩大开放；这标志前沿模型竞争从“谁先发布”转向“谁能更快完成受控部署”。 2.GPT-Ada定位芯片设计、内核优化、 机器人 和物理工程等可能影响现实世界系统的高风险任务；官方软件工程案例称代理写下超375,000行非空代码与测试、取得超98%符合性通过率。但代码行数与测试通过率只证明能力上限，不等于企业扣除审查、返工与安全防护后的可重复生产力提升。 3.安全层面存在“验证悖论”：据Preparedness Framework，GPT-Ada网络安全能力达“Critical”阈值、生物化学与AI自我改进能力达“High”阈值，需更严格防护与访问控制；能力越强真实测试越重要，风险越高测试越难公开，供应商“完成安全测试”的声明难以成为外部可审计证据，行业竞争焦点正转向“证据链”。 二、OpenAI GPT-6.3",
-      "titleZh": "Edge AI Daily 早报（12月22日）",
-      "summaryZh": "硅谷前沿： 一、OpenAI把前沿模型装进Voyager 1.OpenAI推出Voyager前瞻部署计划，首个入池模型为GPT-Ada：模型不再二选一（留在实验室或面向所有人发布），而是先以领域白名单、有限权限进入特定合作伙伴的真实工作流，经任务检验、风险监测与安全加固后再决定是否扩大开放；这标志前沿模型竞争从“谁先发布”转向“谁能更快完成受控部署”。 2.GPT-Ada定位芯片设计、内核优化、 机器人 和物理工程等可能影响现实世界系统的高风险任务；官方软件工程案例称代理写下超375,000行非空代码与测试、取得超98%符合性通过率。但代码行数与测试通过率只证明能力上限，不等于企业扣除审查、返工与安全防护后的可重复生产力提升。 3.安全层面存在“验证悖论”：据Preparedness Framework，GPT-Ada网络安全能力达“Critical”阈值、生物化学与AI自我改进能力达“High”阈值，需更严格防护与访问控制；能力越强真实测试越重要，风险越高测试越难公开，供应商“完成安全测试”的声明难以成为外部可审计证据，行业竞争焦点正转向“证据链”。 二、OpenAI GPT-6.3",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248688.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T00:02:24.000Z",
-      "author": "Edge AI Daily",
-      "tags": [
-        "guide",
-        "AGI",
-        "大模型"
-      ],
-      "category": "guide",
-      "readingMinutes": 2
-    },
-    {
-      "id": "28d968d7b7b008c06c",
-      "titleOriginal": "Opening an OpenAI Office in Canada",
-      "summaryOriginal": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "titleZh": "在加拿大开设 OpenAI 办事处",
-      "summaryZh": "OpenAI 即将在多伦多开设办事处，并将在当地招聘。了解加拿大公司如何使用人工智能来管理库存和审核财务文件。",
-      "translated": true,
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "author": "",
-      "tags": [
-        "launch",
-        "Company"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "c051e19295ca25762c",
-      "titleOriginal": "Quoting Artificial Analysis",
-      "summaryOriginal": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analys",
-      "titleZh": "引用人工分析",
-      "summaryZh": "Anthropic发布了Claude Opus 5.6和Claude Sonnet 5.6，其中Opus 5.6在Artificial Analysis智能指数中排名第一，其每项任务的成本不到Fable 5.2的一半。Claude Opus 5.6（最高）在智能指数中得分65分，比上一位最高得分者Fable 5.2高3分，比Opus 5.5高10分。它在每个努力级别上都表现出色：Opus 5.6（低）的得分高于 Opus 5.5（高）（59 分 vs. 55 分）。— Artificial Analysis标签：Anthropic、Claude、Artificial-Analysis",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-21T23:59:32.000Z",
-      "author": "",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "8afd950883a73fe291",
-      "titleOriginal": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "summaryOriginal": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthro",
-      "titleZh": "Claude 5.6 Sonnet 和 Opus，前提是 Anthropic 允许它们为您服务",
-      "summaryZh": "Anthropic今天发布了两款新模型，大概是他们在圣诞节前的最后一次发布。Claude Sonnet 5.6和Claude Opus 5.6的定价与前代产品相同，但在功能方面似乎有重大升级。它们附带2倍使用额度，以及Anthropic订阅者在假期期间可使用的免费重置。此次发布被Anthropic最近宣布的关于其模型使用方式的新限制所掩盖，Anthropic的这条推文对此作了最清楚的阐述。",
-      "translated": true,
-      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "sourceId": "simonwillison",
-      "sourceName": "Simon Willison",
-      "sourceSite": "https://simonwillison.net/",
-      "sourceColor": "#2f6f4e",
-      "lang": "en",
-      "publishedAt": "2026-12-21T23:47:39.000Z",
-      "author": "",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "484b8c16d14b9e19a3",
-      "titleOriginal": "【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉",
-      "summaryOriginal": "【钛媒体综合】12月21日，国家发展改革委主任郑栅洁主持召开民营企业座谈会，与来自粮油加工、工程机械制造、电子器件制造、批发零售、人工智能应用领域的鲁花集团、鼎力机械、三环集团、佳惠百货、镁伽科技等5家企业负责人深入交流，围绕落实中央经济工作会议决策部署、推动经济持续向新向优向好发展听取意见建议。 座谈会上，企业负责人围绕会议主题踊跃发言。大家一致认为，今年以来，在以习近平同志为核心的党中央坚强领导下，我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，为民营经济发展提供了坚实基础和良好支撑，企业有信心、有能力在新的一年实现更大发展。同时，参会企业介绍了行业发展情况、存在困难及预期前景，并围绕参与国家重大项目建设、应对外部风险挑战、深入整治“内卷式”竞争、支持企业开展关键核心技术攻关、优化财税金融政策、稳定企业用工等方面提出意见建议。 郑栅洁认真倾听每位企业负责人的发言，与大家深入互动交流，逐一回应企业关切。他表示，当前，我国经济发展环境出现许多新变化，国际形势演变深刻影响国内发展，国内经济处在转型发展的关键时期，稳增长、调结构、防风险、惠民生需要克服不少困难",
-      "titleZh": "【钛晨报】国家发改委加力“四稳”：郑栅洁与5家民企面对面；中国建立新药首发价格形成机制，新规将于明年1月1日起实施；美股2027年休市安排出炉",
-      "summaryZh": "【钛媒体综合】12月21日，国家发展改革委主任郑栅洁主持召开民营企业座谈会，与来自粮油加工、工程机械制造、电子器件制造、批发零售、人工智能应用领域的鲁花集团、鼎力机械、三环集团、佳惠百货、镁伽科技等5家企业负责人深入交流，围绕落实中央经济工作会议决策部署、推动经济持续向新向优向好发展听取意见建议。 座谈会上，企业负责人围绕会议主题踊跃发言。大家一致认为，今年以来，在以习近平同志为核心的党中央坚强领导下，我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，为民营经济发展提供了坚实基础和良好支撑，企业有信心、有能力在新的一年实现更大发展。同时，参会企业介绍了行业发展情况、存在困难及预期前景，并围绕参与国家重大项目建设、应对外部风险挑战、深入整治“内卷式”竞争、支持企业开展关键核心技术攻关、优化财税金融政策、稳定企业用工等方面提出意见建议。 郑栅洁认真倾听每位企业负责人的发言，与大家深入互动交流，逐一回应企业关切。他表示，当前，我国经济发展环境出现许多新变化，国际形势演变深刻影响国内发展，国内经济处在转型发展的关键时期，稳增长、调结构、防风险、惠民生需要克服不少困难",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248578.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-21T23:20:00.000Z",
-      "author": "钛媒体官方账号",
-      "tags": [
-        "news",
-        "主编精选文章",
-        "钛早了！晨报"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "73718ec6f837737c5a",
-      "titleOriginal": "Nvidia scandal propels Congress to crack down on chip exports",
-      "summaryOriginal": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip Security Act to the president. It followed the Senate's passage of the legislation by unanimous consent, despite failing to pass a broader annual defense spending package the bills were initially a",
-      "titleZh": "Nvidia scandal propels Congress to crack down on chip exports",
-      "summaryZh": "",
-      "translated": false,
-      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-21T23:05:26.000Z",
-      "author": "Lauren Feiner",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11367,7 +11374,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 5
+      "count": 4
     },
     {
       "id": "deepmind",
@@ -11407,7 +11414,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 15
+      "count": 17
     },
     {
       "id": "thedecoder",
@@ -11415,7 +11422,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 66
+      "count": 71
     },
     {
       "id": "marktechpost",
@@ -11423,7 +11430,7 @@
       "site": "https://www.marktechpost.com/",
       "lang": "en",
       "color": "#9a6b00",
-      "count": 18
+      "count": 19
     },
     {
       "id": "simonwillison",
@@ -11431,7 +11438,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 20
+      "count": 18
     },
     {
       "id": "oneusefulthing",
@@ -11447,7 +11454,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 12
+      "count": 11
     },
     {
       "id": "ifanr",
@@ -11455,7 +11462,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 44
+      "count": 41
     },
     {
       "id": "sspai",
@@ -11463,7 +11470,7 @@
       "site": "https://sspai.com/",
       "lang": "zh",
       "color": "#d71920",
-      "count": 12
+      "count": 9
     },
     {
       "id": "tmtpost",
@@ -11471,7 +11478,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 154
+      "count": 150
     },
     {
       "id": "infoq",
@@ -11479,13 +11486,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 91
+      "count": 97
     }
   ],
   "stats": {
     "total": 500,
-    "guides": 72,
-    "translated": 184,
+    "guides": 70,
+    "translated": 189,
     "sources": 14
   }
 }
