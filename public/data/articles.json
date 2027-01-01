@@ -1,6 +1,340 @@
 {
-  "generatedAt": "2026-12-31T23:43:09.885Z",
+  "generatedAt": "2027-01-01T07:12:02.348Z",
   "articles": [
+    {
+      "id": "c698d919142ec51195",
+      "titleOriginal": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "summaryOriginal": "",
+      "titleZh": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T11:00:00.000Z",
+      "author": "Anthony Alford",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "b71eb38d290e33c72b",
+      "titleOriginal": "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
+      "summaryOriginal": "（本文作者为 Hejuan Zhao，钛媒体经授权发布） By Jany Hejuan Zhao | Founder and CEO, NextFin.AI Happy New Year, and welcome to 2027. I want to start with a new normal I've kept coming back to over the past year: Humanity is entering an era in which intelligence is getting cheaper while capital is becoming more expensive. For much of the past two decades, the technology industry prospered under a particular set of conditions: capital was relatively cheap and expertise was expensive. Now the two conditions are rev",
+      "titleZh": "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
+      "summaryZh": "（本文作者为 Hejuan Zhao，钛媒体经授权发布） By Jany Hejuan Zhao | Founder and CEO, NextFin.AI Happy New Year, and welcome to 2027. I want to start with a new normal I've kept coming back to over the past year: Humanity is entering an era in which intelligence is getting cheaper while capital is becoming more expensive. For much of the past two decades, the technology industry prospered under a particular set of conditions: capital was relatively cheap and expertise was expensive. Now the two conditions are rev",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8259994.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T05:24:13.000Z",
+      "author": "Hejuan Zhao",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "555a11312afdc5c43d",
+      "titleOriginal": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文｜字母AI 2027年，AI圈的第一个大新闻，来自马斯克。 今天凌晨，赶在美国人跨年之前，马斯克发布了Grok 5测试版。那个沉寂了好几个月的Grok，杀回了模型前沿。 在第三方AI评测机构Artificial Analysis的综合智能指数榜单上，Grok 5一口气涨了约25分，以60分的成绩超过谷歌的Gemini 4 Neon，距离GPT-6.3 Astra也只有1分之差。 在衡量AI完成专业知识工作能力的评测中，Grok 5甚至把Claude挤下了第一名。 而 为了训练出这样一个拥有1.8万亿参数的大模型，马斯克动用了22万张英伟达GPU，只花了11天。 Grok 5发布40分钟后，马斯克又给大家画了张饼： 一个参数量翻倍的基础模型正在训练中，预计只需要18天就能完成预训练。 目前，训练进度已经到了35%。 开局先造两座城 按照惯例，每当一家AI公司发布新模型，总要让它写几个小游戏，展示一下自己的编程水平。 马斯克家的Grok 5，给自己找了个大活儿： 玩过《漫威蜘蛛侠》和《看门狗2》的朋友，对纽约曼哈顿和旧金山的街头想必都不陌生。",
+      "titleZh": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文｜字母AI 2027年，AI圈的第一个大新闻，来自马斯克。 今天凌晨，赶在美国人跨年之前，马斯克发布了Grok 5测试版。那个沉寂了好几个月的Grok，杀回了模型前沿。 在第三方AI评测机构Artificial Analysis的综合智能指数榜单上，Grok 5一口气涨了约25分，以60分的成绩超过谷歌的Gemini 4 Neon，距离GPT-6.3 Astra也只有1分之差。 在衡量AI完成专业知识工作能力的评测中，Grok 5甚至把Claude挤下了第一名。 而 为了训练出这样一个拥有1.8万亿参数的大模型，马斯克动用了22万张英伟达GPU，只花了11天。 Grok 5发布40分钟后，马斯克又给大家画了张饼： 一个参数量翻倍的基础模型正在训练中，预计只需要18天就能完成预训练。 目前，训练进度已经到了35%。 开局先造两座城 按照惯例，每当一家AI公司发布新模型，总要让它写几个小游戏，展示一下自己的编程水平。 马斯克家的Grok 5，给自己找了个大活儿： 玩过《漫威蜘蛛侠》和《看门狗2》的朋友，对纽约曼哈顿和旧金山的街头想必都不陌生。",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8259885.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T02:34:06.000Z",
+      "author": "字母AI",
+      "tags": [
+        "research",
+        "主编精选文章",
+        "投稿",
+        "Agent"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c3ebb06ec499f60ac6",
+      "titleOriginal": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
+      "summaryOriginal": "（本文作者为 产联资本论，钛媒体经授权发布） 产联资本论 汤臣倍健又出手了！ 2026年12月下旬，汤臣倍健公告称，以7000万元认购月之暗面F轮股份。 加上此前两轮投资，汤臣倍健及子公司累计投资月之暗面约1.75亿元，成为Kimi背后的产业资本投资人之一。 2026年以来，汤臣倍健的科技投资动作明显提速，投资触角从月之暗面、DeepSeek、阶跃星辰等大模型公司，延伸至AI推理芯片、光电子芯片等硬科技领域。 据公开信息梳理，汤臣倍健年内科技相关投资及基金认缴规模，已超过7亿元。 曾经靠维生素、蛋白粉打开市场的汤臣倍健，如今正试图在AI和硬科技领域寻找新的机会。 频频跨界出手的背后，是创始人梁允超的资本布局。梁允超曾经依靠品牌扩张和渠道建设，将汤臣倍健推向近百亿营收规模。但随着主业增长承压，公司连续两年营收下滑，保健品生意亟待寻找新的增长动力。 梁允超也开始将目光投向AI，不仅密集投资大模型和硬科技企业，还提出推动汤臣倍健向AI驱动转型，试图从资本布局延伸至企业经营。 与此同时，汤臣倍健部分被投企业的股权链条中，还出现了梁允超亲属间接持股的身影。这场由梁允超推动的跨界布局，还有哪些投资",
+      "titleZh": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
+      "summaryZh": "（本文作者为 产联资本论，钛媒体经授权发布） 产联资本论 汤臣倍健又出手了！ 2026年12月下旬，汤臣倍健公告称，以7000万元认购月之暗面F轮股份。 加上此前两轮投资，汤臣倍健及子公司累计投资月之暗面约1.75亿元，成为Kimi背后的产业资本投资人之一。 2026年以来，汤臣倍健的科技投资动作明显提速，投资触角从月之暗面、DeepSeek、阶跃星辰等大模型公司，延伸至AI推理芯片、光电子芯片等硬科技领域。 据公开信息梳理，汤臣倍健年内科技相关投资及基金认缴规模，已超过7亿元。 曾经靠维生素、蛋白粉打开市场的汤臣倍健，如今正试图在AI和硬科技领域寻找新的机会。 频频跨界出手的背后，是创始人梁允超的资本布局。梁允超曾经依靠品牌扩张和渠道建设，将汤臣倍健推向近百亿营收规模。但随着主业增长承压，公司连续两年营收下滑，保健品生意亟待寻找新的增长动力。 梁允超也开始将目光投向AI，不仅密集投资大模型和硬科技企业，还提出推动汤臣倍健向AI驱动转型，试图从资本布局延伸至企业经营。 与此同时，汤臣倍健部分被投企业的股权链条中，还出现了梁允超亲属间接持股的身影。这场由梁允超推动的跨界布局，还有哪些投资",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8259641.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T02:06:00.000Z",
+      "author": "产联资本论",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "46ef7cd5c1333a8f13",
+      "titleOriginal": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "summaryOriginal": "It’s been an open secret that the Grok 4 series has not been well received, causing an internal shakeup with Elon’s characteristic bluntness and focus on prioritization causing the Cursor brand to be retired for Grok Build. The new pretrain started on Dec 12 , and because benchmarks came in far better, the major version bumped: View post on X ↗ SpaceX says Grok 5 puts it among the “top three Super Intelligence companies” and independent benchmarks back it up. View post on X ↗ The 1.8T-parameter",
+      "titleZh": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "sourceId": "latentspace",
+      "sourceName": "Latent Space",
+      "sourceSite": "https://www.latent.space/",
+      "sourceColor": "#7357ff",
+      "lang": "en",
+      "publishedAt": "2027-01-01T02:03:22.000Z",
+      "author": "swyx .ai",
+      "tags": [
+        "research",
+        "ainews: weekday roundups"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "61c1d6920a44b7aaa0",
+      "titleOriginal": "短剧告别草莽套利时代",
+      "summaryOriginal": "（本文作者为 新立场Pro，钛媒体经授权发布） 文｜新立场Pro 12月初，“短剧进入大改名时代”与“红果短剧看到一半被删”接连冲上微博热搜。细心的观众很快发现，红果短剧App热播榜上，原本可以一键筛选的“重生”“穿越”等标签悄然下架。在行业上游，一些原定12月2日前后上新的剧目，审核已经排到了月底。 水面的涟漪来自12月1日国家广播电视总局召开的微短剧专项治理推进会。这场把抖音、红果短剧、腾讯、快手、爱奇艺等主要网络视听平台负责人悉数召集到场的会议，明确了两条硬杠杠： 大幅压减“霸总”“重生”“逆袭”“甜宠”“穿越”等题材占比以纠治同质化，同时将“凡播必审”“全量人审”写入执行要求。 据《科创板日报》月初调研，有头部平台的每日上新量已从日均千部以上回落到500部上下，部分平台甚至压缩至原先的五分之一到三分之一。 骤然收紧的闸门背后，是2026年微短剧供需两端极度悬殊的剪刀差。就在前10个月，全国新上线微短剧接近55万部，日均超过1800部，相当于2025年全年3.3万部上线量的近17倍，据广电总局披露，其中AI剧占比超过94%。 微短剧用户规模则从去年的近7亿增长至今年9月的超8亿。",
+      "titleZh": "短剧告别草莽套利时代",
+      "summaryZh": "（本文作者为 新立场Pro，钛媒体经授权发布） 文｜新立场Pro 12月初，“短剧进入大改名时代”与“红果短剧看到一半被删”接连冲上微博热搜。细心的观众很快发现，红果短剧App热播榜上，原本可以一键筛选的“重生”“穿越”等标签悄然下架。在行业上游，一些原定12月2日前后上新的剧目，审核已经排到了月底。 水面的涟漪来自12月1日国家广播电视总局召开的微短剧专项治理推进会。这场把抖音、红果短剧、腾讯、快手、爱奇艺等主要网络视听平台负责人悉数召集到场的会议，明确了两条硬杠杠： 大幅压减“霸总”“重生”“逆袭”“甜宠”“穿越”等题材占比以纠治同质化，同时将“凡播必审”“全量人审”写入执行要求。 据《科创板日报》月初调研，有头部平台的每日上新量已从日均千部以上回落到500部上下，部分平台甚至压缩至原先的五分之一到三分之一。 骤然收紧的闸门背后，是2026年微短剧供需两端极度悬殊的剪刀差。就在前10个月，全国新上线微短剧接近55万部，日均超过1800部，相当于2025年全年3.3万部上线量的近17倍，据广电总局披露，其中AI剧占比超过94%。 微短剧用户规模则从去年的近7亿增长至今年9月的超8亿。",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8259604.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T02:01:31.000Z",
+      "author": "新立场Pro",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "be54d142fb22e727e5",
+      "titleOriginal": "2026年过后，视频生成进入“可用镜头”定价时代？",
+      "summaryOriginal": "（本文作者为 锌刻度，钛媒体经授权发布） 文｜锌刻度，作者｜孟会缘，编辑｜李觐麟 2026年的视频生成赛道，留下了一组近乎荒诞的价格信号。 同规格的1080P视频，Seedance 2.5的刊例价停在3.74元/秒，HappyWan以1.2元/秒切入，MAGI-2压到0.5元/秒，而即梦和LibTV的会员促销一度把720P价格打到0.09元/秒量级。 这组数字明显制造了一个幻觉：价格在崩塌，门槛在消失，人人都能用得起视频生成。但也因此，真实的故事才走向了反面。因为刊例价被打穿的同时，制作团队的真实账单并未同步下降，“单价在降、单笔账单在涨”是不少业内人士的隐性共识。 当每秒单价不再构成壁垒，视频生成的价值究竟锚定在哪里，才是2026年留给入局者真正的问题。 算力把价格推上去，竞争把价格打下来 2026年的视频生成赛道，价格曲线并非一条单向下行的直线，而是先被推上去，再被打下来。 第一次变化发生在上半年，核心驱动力来自算力供需的刚性失衡。春节前后，Seedance 2.0凭借视频生成效果快速引爆市场需求，大量用户反馈排队时长可达数小时，即便是付费会员也难逃数小时等待。与此同时，全球GPU",
+      "titleZh": "2026年过后，视频生成进入“可用镜头”定价时代？",
+      "summaryZh": "（本文作者为 锌刻度，钛媒体经授权发布） 文｜锌刻度，作者｜孟会缘，编辑｜李觐麟 2026年的视频生成赛道，留下了一组近乎荒诞的价格信号。 同规格的1080P视频，Seedance 2.5的刊例价停在3.74元/秒，HappyWan以1.2元/秒切入，MAGI-2压到0.5元/秒，而即梦和LibTV的会员促销一度把720P价格打到0.09元/秒量级。 这组数字明显制造了一个幻觉：价格在崩塌，门槛在消失，人人都能用得起视频生成。但也因此，真实的故事才走向了反面。因为刊例价被打穿的同时，制作团队的真实账单并未同步下降，“单价在降、单笔账单在涨”是不少业内人士的隐性共识。 当每秒单价不再构成壁垒，视频生成的价值究竟锚定在哪里，才是2026年留给入局者真正的问题。 算力把价格推上去，竞争把价格打下来 2026年的视频生成赛道，价格曲线并非一条单向下行的直线，而是先被推上去，再被打下来。 第一次变化发生在上半年，核心驱动力来自算力供需的刚性失衡。春节前后，Seedance 2.0凭借视频生成效果快速引爆市场需求，大量用户反馈排队时长可达数小时，即便是付费会员也难逃数小时等待。与此同时，全球GPU",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8259747.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T01:41:02.000Z",
+      "author": "锌刻度",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "49e8bc0bea38758465",
+      "titleOriginal": "2026年终盘点：存储度过了怎样史诗般的一年",
+      "summaryOriginal": "（本文作者为 半导体产业纵横，钛媒体经授权发布） 半导体产业纵横 存储今年的风头之大、势头之猛已经不用赘述了，几乎每天、每小时、每分钟都有大事发生，牵动的不只是半导体产业链，还有消费电子、服务器与数据中心、汽车电子、通信设备、工业控制、物联网等多个下游链条。 截至目前，存储行业仍处在高景气区间，但市场内部已经不像上半年那样同涨同跌。HBM、服务器DRAM、企业级SSD和高容量QLC仍有较强需求支撑，消费级DRAM、普通NAND晶圆和部分终端产品则出现现货价格回落、渠道库存增加和买方观望。 这轮周期的特殊之处在于，AI不再只是一个拉动高端芯片需求的概念。它已经改变了存储厂的产能分配、客户采购方式、长期协议长度、产品迭代节奏和资本开支逻辑。云厂商愿意为稳定供给和高性能存储提前锁产能，手机、PC、消费电子厂商却仍要面对需求不确定和库存压力。 并且，行业景气并没有让所有企业获得同等收益。颗粒价格、长协采购、库存成本、客户认证、固件稳定性、海外供应链和先进封装能力，正在共同决定企业未来两三年的位置。 DRAM的紧缺逻辑仍在，但价格弹性开始分化 DRAM 是今年存储市场中需求确定性较高的品类。AI",
+      "titleZh": "2026年终盘点：存储度过了怎样史诗般的一年",
+      "summaryZh": "（本文作者为 半导体产业纵横，钛媒体经授权发布） 半导体产业纵横 存储今年的风头之大、势头之猛已经不用赘述了，几乎每天、每小时、每分钟都有大事发生，牵动的不只是半导体产业链，还有消费电子、服务器与数据中心、汽车电子、通信设备、工业控制、物联网等多个下游链条。 截至目前，存储行业仍处在高景气区间，但市场内部已经不像上半年那样同涨同跌。HBM、服务器DRAM、企业级SSD和高容量QLC仍有较强需求支撑，消费级DRAM、普通NAND晶圆和部分终端产品则出现现货价格回落、渠道库存增加和买方观望。 这轮周期的特殊之处在于，AI不再只是一个拉动高端芯片需求的概念。它已经改变了存储厂的产能分配、客户采购方式、长期协议长度、产品迭代节奏和资本开支逻辑。云厂商愿意为稳定供给和高性能存储提前锁产能，手机、PC、消费电子厂商却仍要面对需求不确定和库存压力。 并且，行业景气并没有让所有企业获得同等收益。颗粒价格、长协采购、库存成本、客户认证、固件稳定性、海外供应链和先进封装能力，正在共同决定企业未来两三年的位置。 DRAM的紧缺逻辑仍在，但价格弹性开始分化 DRAM 是今年存储市场中需求确定性较高的品类。AI",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8259593.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T01:41:01.000Z",
+      "author": "半导体产业纵横",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "c530fce9a48a9259b5",
+      "titleOriginal": "Quoting Ben Collins",
+      "summaryOriginal": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. C",
+      "titleZh": "Quoting Ben Collins",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2027-01-01T01:39:12.000Z",
+      "author": "",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "1cd3586d2f24d6a00b",
+      "titleOriginal": "Edge AI Daily 早报（1月1日）",
+      "summaryOriginal": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 作者 | Edge AI Daily 硅谷前沿： 一、谷歌两款Flash模型API价格翻倍 1.调价核心：2027年1月1日起，谷歌Gemini Developer API的Gemini 3.8 Flash与3.6 Flash标准档，每百万输入词元由0.75美元升至1.50美元，每百万输出词元由3.75美元升至7.50美元，两项单价均上调100%；3.8 Flash上线优惠截至2026年12月31日，之后按标准价计费。 2.调价范围：标准档只是其中一行，Batch与Flex档输入由0.375升至0.75美元、输出由1.875升至3.75美元，Priority档由1.35/6.75升至2.70/13.50美元；缓存读取费0.075升至0.15美元、存储费0.50升至1.00美元每小时；3.8 Flash与Flash-Lite的TTS文本输入0.50升至1.00美元、音频输出分别由9.00升至18.00美元和6.00升至12.00美元。通用3.5 Flash-Lite未同日调价，仍为输入0.30美元、输出2.50美元，故“全系翻",
+      "titleZh": "Edge AI Daily 早报（1月1日）",
+      "summaryZh": "（本文作者为 Edge AI Daily，钛媒体经授权发布） 作者 | Edge AI Daily 硅谷前沿： 一、谷歌两款Flash模型API价格翻倍 1.调价核心：2027年1月1日起，谷歌Gemini Developer API的Gemini 3.8 Flash与3.6 Flash标准档，每百万输入词元由0.75美元升至1.50美元，每百万输出词元由3.75美元升至7.50美元，两项单价均上调100%；3.8 Flash上线优惠截至2026年12月31日，之后按标准价计费。 2.调价范围：标准档只是其中一行，Batch与Flex档输入由0.375升至0.75美元、输出由1.875升至3.75美元，Priority档由1.35/6.75升至2.70/13.50美元；缓存读取费0.075升至0.15美元、存储费0.50升至1.00美元每小时；3.8 Flash与Flash-Lite的TTS文本输入0.50升至1.00美元、音频输出分别由9.00升至18.00美元和6.00升至12.00美元。通用3.5 Flash-Lite未同日调价，仍为输入0.30美元、输出2.50美元，故“全系翻",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8259821.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T01:12:00.000Z",
+      "author": "Edge AI Daily",
+      "tags": [
+        "launch",
+        "AGI",
+        "大模型"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7c388816e9d3938b83",
+      "titleOriginal": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+      "summaryOriginal": "Grok 5 开放测试，用 2.9 万个 AI 智能体重建曼哈顿 曝苹果接受三星手机内存涨价约 30% 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 Starcloud 获准发射最多 8.8 万颗卫星，在太空建数据中心 鲍勃·伊格退出迪士尼董事会，结束与公司长达 52 年的渊源 Google 两款 Gemini Flash 模型 API 优惠到期，输入输出价格翻倍 曝三星计划 2028 年用 High-NA EUV 光刻机量产 DRAM 最后一款 15 英寸 MacBook Pro 进入苹果停修名单 元戎启行合并两条研发线，由前 DeepSeek 研究员阮翀负责 星河动力「苍穹-20」发动机下线，智神星二号计划 2027 年首飞 吉利拟让具身机器人 EvaBot 进工厂和门店 Meta 首席 AI 官为私下言论道歉：「我不认为人类愚蠢或可以被取代」 华为 nova 17 超能版开启预订，电池容量达 12100mAh 消息称三星考虑给 Galaxy S27 系列涨",
+      "titleZh": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+      "summaryZh": "Grok 5 开放测试，用 2.9 万个 AI 智能体重建曼哈顿 曝苹果接受三星手机内存涨价约 30% 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 Starcloud 获准发射最多 8.8 万颗卫星，在太空建数据中心 鲍勃·伊格退出迪士尼董事会，结束与公司长达 52 年的渊源 Google 两款 Gemini Flash 模型 API 优惠到期，输入输出价格翻倍 曝三星计划 2028 年用 High-NA EUV 光刻机量产 DRAM 最后一款 15 英寸 MacBook Pro 进入苹果停修名单 元戎启行合并两条研发线，由前 DeepSeek 研究员阮翀负责 星河动力「苍穹-20」发动机下线，智神星二号计划 2027 年首飞 吉利拟让具身机器人 EvaBot 进工厂和门店 Meta 首席 AI 官为私下言论道歉：「我不认为人类愚蠢或可以被取代」 华为 nova 17 超能版开启预订，电池容量达 12100mAh 消息称三星考虑给 Galaxy S27 系列涨",
+      "translated": true,
+      "url": "https://www.ifanr.com/1706118",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T00:35:20.000Z",
+      "author": "郑廷旭",
+      "tags": [
+        "research",
+        "早报",
+        "SpaceX",
+        "充电宝",
+        "手机"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "14889a08dd83d22adc",
+      "titleOriginal": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "summaryOriginal": "",
+      "titleZh": "2027 年第一天，全球 AI 一线大佬集体立下开年 Flag，存档待验！",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/vNw7VdFXOToJl4x4F4GP",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2027-01-01T00:12:00.000Z",
+      "author": "林绮蓓",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "137040e42b646ed451",
+      "titleOriginal": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+      "summaryOriginal": "2027 年刚开年，马斯克就在大模型和人形机器人领域接连放出两个大招。 就在刚刚，Grok 5 Beta 正式发布。据官方介绍，新模型拥有 1.8 万亿参数，使用 100 万亿 Token 进行训练，动用 22 万张 NVIDIA GPU，仅耗时 11 天便完成基础模型的预训练。 就在昨天，还有媒体曝出 SpaceX 工程师秘密利用 Claude 训练 Grok，引发访问权限纠纷。马斯克随后回应称，是自己主动暂停了 SpaceX 和特斯拉对 Claude 的使用，双方很快便解决了争议。 如今，Grok 5 在部分工程评测中已经超过 Claude Opus 5.6，完成部分任务的成本甚至不到其他旗舰模型的一半。 马斯克还透露，另一款拥有 3.6 万亿参数的循环式模型，训练进度已经达到 35%。 在他看来，Grok 通往第一的道路已经清晰可见。 同一天，特斯拉也公布了第三代 Optimus 的最新演示。据特斯拉介绍，机器人已经能够自主踢足球、协作搬运沙发，全程依靠自身的摄像头和 AI 算力，无需人工遥控。 有趣的是，Grok 5 的考卷里还有一项与 Optimus 有关的工程测试，考察的是",
+      "titleZh": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+      "summaryZh": "2027 年刚开年，马斯克就在大模型和人形机器人领域接连放出两个大招。 就在刚刚，Grok 5 Beta 正式发布。据官方介绍，新模型拥有 1.8 万亿参数，使用 100 万亿 Token 进行训练，动用 22 万张 NVIDIA GPU，仅耗时 11 天便完成基础模型的预训练。 就在昨天，还有媒体曝出 SpaceX 工程师秘密利用 Claude 训练 Grok，引发访问权限纠纷。马斯克随后回应称，是自己主动暂停了 SpaceX 和特斯拉对 Claude 的使用，双方很快便解决了争议。 如今，Grok 5 在部分工程评测中已经超过 Claude Opus 5.6，完成部分任务的成本甚至不到其他旗舰模型的一半。 马斯克还透露，另一款拥有 3.6 万亿参数的循环式模型，训练进度已经达到 35%。 在他看来，Grok 通往第一的道路已经清晰可见。 同一天，特斯拉也公布了第三代 Optimus 的最新演示。据特斯拉介绍，机器人已经能够自主踢足球、协作搬运沙发，全程依靠自身的摄像头和 AI 算力，无需人工遥控。 有趣的是，Grok 5 的考卷里还有一项与 Optimus 有关的工程测试，考察的是",
+      "translated": true,
+      "url": "https://www.ifanr.com/1706080",
+      "sourceId": "ifanr",
+      "sourceName": "爱范儿",
+      "sourceSite": "https://www.ifanr.com/",
+      "sourceColor": "#d63b2f",
+      "lang": "zh",
+      "publishedAt": "2026-12-31T23:50:41.000Z",
+      "author": "山宗",
+      "tags": [
+        "research",
+        "公司",
+        "AI",
+        "Grok",
+        "机器人"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "7e12399281ecf09147",
+      "titleOriginal": "unkernel",
+      "summaryOriginal": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is alr",
+      "titleZh": "unkernel",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-31T23:47:39.000Z",
+      "author": "",
+      "tags": [
+        "news",
+        "Open Source"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "3c8da843a2a499da25",
+      "titleOriginal": "Grok 5 and River-1-Base",
+      "summaryOriginal": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anth",
+      "titleZh": "Grok 5 and River-1-Base",
+      "summaryZh": "",
+      "translated": false,
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2026-12-31T23:33:36.000Z",
+      "author": "",
+      "tags": [
+        "launch"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
     {
       "id": "2713148353f0f9cdbc",
       "titleOriginal": "Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤",
@@ -26,7 +360,7 @@
     {
       "id": "b0884786322469a256",
       "titleOriginal": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
-      "summaryOriginal": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then one day I watched JSConf Iceland from home, wrote up what I’d understood of Dan Abramov’s talk on Concurrent React, and Dan shared it. Was that luck? And what do you call it when you spend two months writing an essay about a job that barely exists, then spend $40K on the domain name? Gergely got me to tell both stories in his last interview of the year. Watch the full episode on YouTube or skip to the 2026 greatest hi",
+      "summaryOriginal": "I spent a year tweeting about JavaScript, TypeScript and React. Crickets. Then I watched JSConf Iceland from home, wrote up Dan Abramov’s React Suspense demo and Dan shared it. Was that luck? Gergely Orosz (@GergelyOrosz) turns the tables on me. Could I do it again with a job title, a conference and a $40K domain? Watch the full episode or jump to the 2026 recap . Show notes · Creating luck 00:00 Our 2026 finale 01:47 Thanks to our sponsor GiveDirectly . Juliano and the $116 he set aside for his",
       "titleZh": "创造运气和潜在空间，嘉宾：Gergely Orosz，以及2026年精选（年度回顾）",
       "summaryZh": "我花了一年时间在推特上发布有关JavaScript、TypeScript和React的内容。一片寂静。然后有一天，我在家观看了冰岛JSConf大会，写下了我对Dan Abramov关于Concurrent React的演讲的理解，而Dan分享了这篇文章。那算运气吗？当你花两个月时间写一篇关于一个几乎不存在的工作的文章，然后又花4万美元购买域名，这又该怎么称呼呢？Gergely 在他今年的最后一次访谈中让我讲述了这两个故事。在YouTube上观看完整节目，或直接跳转到2026年最精彩的亮点",
       "translated": true,
@@ -339,9 +673,9 @@
     {
       "id": "b9135768c404a8d013",
       "titleOriginal": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
-      "summaryOriginal": "赶在2026年的年末，金海高科（603311.SH）在新实控人入主之后，终于迎来了跨界的实质性动作。 12月30日晚，公司公告披露了全资子公司金海高科（杭州）科技有限公司（以下简称 “杭州金海”）签下的两份算力合同，合计约31.61亿元。这个金额接近上市公司近4年（2022年~2025年）营收的总和。 值得注意的是，公司在今年6月份刚刚更换了有着深厚游戏背景的实控人金丹良，随后公司的2026年半年报中就首次出现了“AIDC算力基础设施服务”等相关业务的表述。这些纸上的内容，最终在2026年末落到了真金白银的合同里。 但这些订单是否真的能够转化成上市公司的业绩，或许还要等待未来的几个交付节点的进展才能回答。 超30亿的算力大单 根据公告披露的内容，31.61亿元分别由与A公司的《算力技术服务合同》约27.42亿元，与B公司的《算力服务采购协议》约4.192亿元组成，这两份合同的服务期限均为60个月。 其中杭州金海与A公司签署的《算力技术服务合同》约定，杭州金海需根据甲方要求配置算力资源并提供配套日常技术支持，总规模约17000P核心算力。不过这份合同中指出，截至公告披露日，其中”具备法律",
+      "summaryOriginal": "（本文作者为 源Capital笔记，钛媒体经授权发布） 赶在2026年的年末，金海高科（603311.SH）在新实控人入主之后，终于迎来了跨界的实质性动作。 12月30日晚，公司公告披露了全资子公司金海高科（杭州）科技有限公司（以下简称 “杭州金海”）签下的两份算力合同，合计约31.61亿元。这个金额接近上市公司近4年（2022年~2025年）营收的总和。 值得注意的是，公司在今年6月份刚刚更换了有着深厚游戏背景的实控人金丹良，随后公司的2026年半年报中就首次出现了“AIDC算力基础设施服务”等相关业务的表述。这些纸上的内容，最终在2026年末落到了真金白银的合同里。 但这些订单是否真的能够转化成上市公司的业绩，或许还要等待未来的几个交付节点的进展才能回答。 超30亿的算力大单 根据公告披露的内容，31.61亿元分别由与A公司的《算力技术服务合同》约27.42亿元，与B公司的《算力服务采购协议》约4.192亿元组成，这两份合同的服务期限均为60个月。 其中杭州金海与A公司签署的《算力技术服务合同》约定，杭州金海需根据甲方要求配置算力资源并提供配套日常技术支持，总规模约17000P核心",
       "titleZh": "换主半年后签下31.61亿算力大单，金海高科第二曲线待验收",
-      "summaryZh": "赶在2026年的年末，金海高科（603311.SH）在新实控人入主之后，终于迎来了跨界的实质性动作。 12月30日晚，公司公告披露了全资子公司金海高科（杭州）科技有限公司（以下简称 “杭州金海”）签下的两份算力合同，合计约31.61亿元。这个金额接近上市公司近4年（2022年~2025年）营收的总和。 值得注意的是，公司在今年6月份刚刚更换了有着深厚游戏背景的实控人金丹良，随后公司的2026年半年报中就首次出现了“AIDC算力基础设施服务”等相关业务的表述。这些纸上的内容，最终在2026年末落到了真金白银的合同里。 但这些订单是否真的能够转化成上市公司的业绩，或许还要等待未来的几个交付节点的进展才能回答。 超30亿的算力大单 根据公告披露的内容，31.61亿元分别由与A公司的《算力技术服务合同》约27.42亿元，与B公司的《算力服务采购协议》约4.192亿元组成，这两份合同的服务期限均为60个月。 其中杭州金海与A公司签署的《算力技术服务合同》约定，杭州金海需根据甲方要求配置算力资源并提供配套日常技术支持，总规模约17000P核心算力。不过这份合同中指出，截至公告披露日，其中”具备法律",
+      "summaryZh": "（本文作者为 源Capital笔记，钛媒体经授权发布） 赶在2026年的年末，金海高科（603311.SH）在新实控人入主之后，终于迎来了跨界的实质性动作。 12月30日晚，公司公告披露了全资子公司金海高科（杭州）科技有限公司（以下简称 “杭州金海”）签下的两份算力合同，合计约31.61亿元。这个金额接近上市公司近4年（2022年~2025年）营收的总和。 值得注意的是，公司在今年6月份刚刚更换了有着深厚游戏背景的实控人金丹良，随后公司的2026年半年报中就首次出现了“AIDC算力基础设施服务”等相关业务的表述。这些纸上的内容，最终在2026年末落到了真金白银的合同里。 但这些订单是否真的能够转化成上市公司的业绩，或许还要等待未来的几个交付节点的进展才能回答。 超30亿的算力大单 根据公告披露的内容，31.61亿元分别由与A公司的《算力技术服务合同》约27.42亿元，与B公司的《算力服务采购协议》约4.192亿元组成，这两份合同的服务期限均为60个月。 其中杭州金海与A公司签署的《算力技术服务合同》约定，杭州金海需根据甲方要求配置算力资源并提供配套日常技术支持，总规模约17000P核心",
       "translated": true,
       "url": "https://www.tmtpost.com/8259607.html",
       "sourceId": "tmtpost",
@@ -352,9 +686,9 @@
       "publishedAt": "2026-12-31T13:45:51.000Z",
       "author": "源Capital笔记",
       "tags": [
-        "news"
+        "launch"
       ],
-      "category": "news",
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -615,9 +949,9 @@
     {
       "id": "7472ec70566a605f6e",
       "titleOriginal": "大疆与拓竹都存在竞业协议，但各有商业计算",
-      "summaryOriginal": "2026年12月底，大疆与前员工的竞业限制仲裁案有了裁决结果：仲裁委认定前员工违约，支持了大疆的诉求。几乎在同一时间，上述员工的新东家拓竹科技方面表态，将继续投入资源支持相关员工走完后续法律程序。 争议很快从仲裁案延伸到公开平台。12月30日晚，拓竹科技创始人陶冶（ 知乎 ID：@鹦鹉螺）在知乎发文，公开了自己当年与珠海大疆创新科技有限公司签署的《竞业限制协议》原件部分页面，并表示“不做解读，不做水军”，让外界拿去用AI总结和评价。 有趣的是，网友也向陶冶提出拓竹是否使用竞业协议限制员工的疑问。对此，陶冶回复称，“拓竹到目前为止应该只发起过一次竞业，一个员工离开自己的项目组，直接去竞品公司做完全对标的同样产品。”他认为，在这一场景下启动竞业才合情合理。 实际上，并非所有从大疆离职加入拓竹的人都会被启动竞业。“部分人有，而我当时（加入大疆）资历浅，跟上级领导关系也还行，评估下来没有给我签（竞业）。”现在拓竹担任某技术栈负责人的沈振说。他指出，竞业协议通常在入职时签署，员工缺乏谈判空间，而公司拥有单方修订名单、邮件通知即视为送达等条款。 把大疆、拓竹的做法放在一起看，一个容易被忽略的事实是",
+      "summaryOriginal": "（本文作者为 钱微镜，钛媒体经授权发布） 2026年12月底，大疆与前员工的竞业限制仲裁案有了裁决结果：仲裁委认定前员工违约，支持了大疆的诉求。几乎在同一时间，上述员工的新东家拓竹科技方面表态，将继续投入资源支持相关员工走完后续法律程序。 争议很快从仲裁案延伸到公开平台。12月30日晚，拓竹科技创始人陶冶（ 知乎 ID：@鹦鹉螺）在知乎发文，公开了自己当年与珠海大疆创新科技有限公司签署的《竞业限制协议》原件部分页面，并表示“不做解读，不做水军”，让外界拿去用AI总结和评价。 有趣的是，网友也向陶冶提出拓竹是否使用竞业协议限制员工的疑问。对此，陶冶回复称，“拓竹到目前为止应该只发起过一次竞业，一个员工离开自己的项目组，直接去竞品公司做完全对标的同样产品。”他认为，在这一场景下启动竞业才合情合理。 实际上，并非所有从大疆离职加入拓竹的人都会被启动竞业。“部分人有，而我当时（加入大疆）资历浅，跟上级领导关系也还行，评估下来没有给我签（竞业）。”现在拓竹担任某技术栈负责人的沈振说。他指出，竞业协议通常在入职时签署，员工缺乏谈判空间，而公司拥有单方修订名单、邮件通知即视为送达等条款。 把大疆、拓",
       "titleZh": "大疆与拓竹都存在竞业协议，但各有商业计算",
-      "summaryZh": "2026年12月底，大疆与前员工的竞业限制仲裁案有了裁决结果：仲裁委认定前员工违约，支持了大疆的诉求。几乎在同一时间，上述员工的新东家拓竹科技方面表态，将继续投入资源支持相关员工走完后续法律程序。 争议很快从仲裁案延伸到公开平台。12月30日晚，拓竹科技创始人陶冶（ 知乎 ID：@鹦鹉螺）在知乎发文，公开了自己当年与珠海大疆创新科技有限公司签署的《竞业限制协议》原件部分页面，并表示“不做解读，不做水军”，让外界拿去用AI总结和评价。 有趣的是，网友也向陶冶提出拓竹是否使用竞业协议限制员工的疑问。对此，陶冶回复称，“拓竹到目前为止应该只发起过一次竞业，一个员工离开自己的项目组，直接去竞品公司做完全对标的同样产品。”他认为，在这一场景下启动竞业才合情合理。 实际上，并非所有从大疆离职加入拓竹的人都会被启动竞业。“部分人有，而我当时（加入大疆）资历浅，跟上级领导关系也还行，评估下来没有给我签（竞业）。”现在拓竹担任某技术栈负责人的沈振说。他指出，竞业协议通常在入职时签署，员工缺乏谈判空间，而公司拥有单方修订名单、邮件通知即视为送达等条款。 把大疆、拓竹的做法放在一起看，一个容易被忽略的事实是",
+      "summaryZh": "（本文作者为 钱微镜，钛媒体经授权发布） 2026年12月底，大疆与前员工的竞业限制仲裁案有了裁决结果：仲裁委认定前员工违约，支持了大疆的诉求。几乎在同一时间，上述员工的新东家拓竹科技方面表态，将继续投入资源支持相关员工走完后续法律程序。 争议很快从仲裁案延伸到公开平台。12月30日晚，拓竹科技创始人陶冶（ 知乎 ID：@鹦鹉螺）在知乎发文，公开了自己当年与珠海大疆创新科技有限公司签署的《竞业限制协议》原件部分页面，并表示“不做解读，不做水军”，让外界拿去用AI总结和评价。 有趣的是，网友也向陶冶提出拓竹是否使用竞业协议限制员工的疑问。对此，陶冶回复称，“拓竹到目前为止应该只发起过一次竞业，一个员工离开自己的项目组，直接去竞品公司做完全对标的同样产品。”他认为，在这一场景下启动竞业才合情合理。 实际上，并非所有从大疆离职加入拓竹的人都会被启动竞业。“部分人有，而我当时（加入大疆）资历浅，跟上级领导关系也还行，评估下来没有给我签（竞业）。”现在拓竹担任某技术栈负责人的沈振说。他指出，竞业协议通常在入职时签署，员工缺乏谈判空间，而公司拥有单方修订名单、邮件通知即视为送达等条款。 把大疆、拓",
       "translated": true,
       "url": "https://www.tmtpost.com/8259577.html",
       "sourceId": "tmtpost",
@@ -628,9 +962,9 @@
       "publishedAt": "2026-12-31T10:42:13.000Z",
       "author": "钱微镜",
       "tags": [
-        "news"
+        "launch"
       ],
-      "category": "news",
+      "category": "launch",
       "readingMinutes": 2
     },
     {
@@ -748,9 +1082,9 @@
     {
       "id": "76bc884462dbb0108e",
       "titleOriginal": "剥离非核心资产，安彩高科三次转型全剧终：“第二曲线”卖回给控股股东",
-      "summaryOriginal": "图片系AI生成 12月30日晚，安彩高科（600207.SH）披露资产出售进展：高纯矿物、安彩半导体两家全资子公司已完成股东变更和章程备案，标的债权完成交割；公司收到第一期交易价款7141.79万元（占对价50%），并收到河南省科投代两家公司偿付的自评估基准日至交割日期间新增的委托贷款、代垫社保公积金、材料款等应付款项1815.01万元。 公司给出的出售理由是剥离非核心主业资产，只保留光伏玻璃核心主业和管道天然气业务。而两家公司正是安彩高科近年来从传统玻璃向高纯石英、半导体材料转向的核心标的，如今股权评估值为-1892.74万元，高纯矿物从关联方收购仅一年多便卖回集团，安彩半导体投产不足两年便已计提减值。 这不是孤立一笔，撞上光伏价格战以来，安彩高科连亏三年，2026年继续大额亏损，光热、药玻、半导体三次转型，均未长成第二曲线。于是，出售清单越拉越长：2026年9月，公司筹划向控股股东河南投资集团或其指定第三方出售浮法玻璃、药用玻璃及其他非核心主业资产，总共六家子公司股权、中硼硅药用玻璃项目所涉实物资产及相关权利，以及对上述公司的债权。 收购成本、经营亏损、资产减值由上市公司承担，最后",
+      "summaryOriginal": "（本文作者为 蓝湖，钛媒体经授权发布） 图片系AI生成 12月30日晚，安彩高科（600207.SH）披露资产出售进展：高纯矿物、安彩半导体两家全资子公司已完成股东变更和章程备案，标的债权完成交割；公司收到第一期交易价款7141.79万元（占对价50%），并收到河南省科投代两家公司偿付的自评估基准日至交割日期间新增的委托贷款、代垫社保公积金、材料款等应付款项1815.01万元。 公司给出的出售理由是剥离非核心主业资产，只保留光伏玻璃核心主业和管道天然气业务。而两家公司正是安彩高科近年来从传统玻璃向高纯石英、半导体材料转向的核心标的，如今股权评估值为-1892.74万元，高纯矿物从关联方收购仅一年多便卖回集团，安彩半导体投产不足两年便已计提减值。 这不是孤立一笔，撞上光伏价格战以来，安彩高科连亏三年，2026年继续大额亏损，光热、药玻、半导体三次转型，均未长成第二曲线。于是，出售清单越拉越长：2026年9月，公司筹划向控股股东河南投资集团或其指定第三方出售浮法玻璃、药用玻璃及其他非核心主业资产，总共六家子公司股权、中硼硅药用玻璃项目所涉实物资产及相关权利，以及对上述公司的债权。 收购成本",
       "titleZh": "剥离非核心资产，安彩高科三次转型全剧终：“第二曲线”卖回给控股股东",
-      "summaryZh": "图片系AI生成 12月30日晚，安彩高科（600207.SH）披露资产出售进展：高纯矿物、安彩半导体两家全资子公司已完成股东变更和章程备案，标的债权完成交割；公司收到第一期交易价款7141.79万元（占对价50%），并收到河南省科投代两家公司偿付的自评估基准日至交割日期间新增的委托贷款、代垫社保公积金、材料款等应付款项1815.01万元。 公司给出的出售理由是剥离非核心主业资产，只保留光伏玻璃核心主业和管道天然气业务。而两家公司正是安彩高科近年来从传统玻璃向高纯石英、半导体材料转向的核心标的，如今股权评估值为-1892.74万元，高纯矿物从关联方收购仅一年多便卖回集团，安彩半导体投产不足两年便已计提减值。 这不是孤立一笔，撞上光伏价格战以来，安彩高科连亏三年，2026年继续大额亏损，光热、药玻、半导体三次转型，均未长成第二曲线。于是，出售清单越拉越长：2026年9月，公司筹划向控股股东河南投资集团或其指定第三方出售浮法玻璃、药用玻璃及其他非核心主业资产，总共六家子公司股权、中硼硅药用玻璃项目所涉实物资产及相关权利，以及对上述公司的债权。 收购成本、经营亏损、资产减值由上市公司承担，最后",
+      "summaryZh": "（本文作者为 蓝湖，钛媒体经授权发布） 图片系AI生成 12月30日晚，安彩高科（600207.SH）披露资产出售进展：高纯矿物、安彩半导体两家全资子公司已完成股东变更和章程备案，标的债权完成交割；公司收到第一期交易价款7141.79万元（占对价50%），并收到河南省科投代两家公司偿付的自评估基准日至交割日期间新增的委托贷款、代垫社保公积金、材料款等应付款项1815.01万元。 公司给出的出售理由是剥离非核心主业资产，只保留光伏玻璃核心主业和管道天然气业务。而两家公司正是安彩高科近年来从传统玻璃向高纯石英、半导体材料转向的核心标的，如今股权评估值为-1892.74万元，高纯矿物从关联方收购仅一年多便卖回集团，安彩半导体投产不足两年便已计提减值。 这不是孤立一笔，撞上光伏价格战以来，安彩高科连亏三年，2026年继续大额亏损，光热、药玻、半导体三次转型，均未长成第二曲线。于是，出售清单越拉越长：2026年9月，公司筹划向控股股东河南投资集团或其指定第三方出售浮法玻璃、药用玻璃及其他非核心主业资产，总共六家子公司股权、中硼硅药用玻璃项目所涉实物资产及相关权利，以及对上述公司的债权。 收购成本",
       "translated": true,
       "url": "https://www.tmtpost.com/8259414.html",
       "sourceId": "tmtpost",
@@ -1541,8 +1875,8 @@
         "guide",
         "AI",
         "evergreen",
-        "Google",
-        "google docs"
+        "google docs",
+        "google gemini"
       ],
       "category": "guide",
       "readingMinutes": 2
@@ -2606,8 +2940,8 @@
         "news",
         "AI",
         "Robotics",
-        "electric vehicles",
-        "Exclusive"
+        "humanoids",
+        "Xpeng"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -2701,10 +3035,10 @@
       "author": "Amanda Silberling",
       "tags": [
         "news",
-        "AI",
         "Fundraising",
+        "AI",
         "Startups",
-        "corporate venture arms"
+        "nvidia"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -2726,10 +3060,10 @@
       "author": "Rebecca Bellan",
       "tags": [
         "news",
-        "AI",
         "Enterprise",
         "Startups",
-        "AI compute"
+        "AI",
+        "open source"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -3650,9 +3984,9 @@
       "tags": [
         "news",
         "AI",
-        "OpenAI",
+        "ai safety",
         "Anthropic",
-        "ai safety"
+        "OpenAI"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -3674,10 +4008,10 @@
       "author": "Rebecca Bellan",
       "tags": [
         "launch",
-        "AI",
         "Startups",
-        "OpenAI",
-        "TechCrunch Disrupt"
+        "AI",
+        "TechCrunch Disrupt",
+        "OpenAI"
       ],
       "category": "launch",
       "readingMinutes": 2
@@ -4733,8 +5067,8 @@
         "news",
         "AI",
         "Government & Policy",
-        "chip export controls",
-        "Donald Trump"
+        "Donald Trump",
+        "chip export controls"
       ],
       "category": "news",
       "readingMinutes": 2
@@ -5565,9 +5899,9 @@
       "author": "Anthony Ha",
       "tags": [
         "news",
+        "Security",
         "AI",
         "Crypto",
-        "Security",
         "Binance"
       ],
       "category": "news",
@@ -11033,335 +11367,6 @@
       ],
       "category": "analysis",
       "readingMinutes": 2
-    },
-    {
-      "id": "ea13722bb6763daca3",
-      "titleOriginal": "Meta Muses can now talk to each other",
-      "summaryOriginal": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange information so both parties are on the same page when planning activities or day-to-day tasks. Some of the use case examples Meta provided for Muse Network include partners and parents coordinating school picku",
-      "titleZh": "Meta Muses现在可以相互交谈了",
-      "summaryZh": "Meta赋予了Muse智能体就共同目标相互沟通和协作的能力。新发布的Muse Network让您的个人Muse能够与家人、朋友和同事的Muse建立联系，使这些智能体能够在后台进行协调并交换信息，以便双方在规划活动或日常任务时能够达成一致。Meta 为 Muse Network 提供的一些用例包括伴侣和家长协调接送孩子上下学。",
-      "translated": true,
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "sourceId": "theverge",
-      "sourceName": "The Verge AI",
-      "sourceSite": "https://www.theverge.com/ai-artificial-intelligence",
-      "sourceColor": "#e44d26",
-      "lang": "en",
-      "publishedAt": "2026-12-22T10:41:22.000Z",
-      "author": "Jess Weatherbed",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b3d8b6ed8ce767fd09",
-      "titleOriginal": "AI写歌五分钟一首，音乐工业链条里谁的岗位被偷了？",
-      "summaryOriginal": "（本文作者为 解码Decode，钛媒体经授权发布） 文 | 解码Decode 我第一次用汽水音乐的AI写歌，输入一句描述、选一个风格，五分钟不到，一首结构完整、旋律顺耳、有人声有编曲的歌就出来了，完成度高得令人意外。 还能一键发行，作品直接进入汽水音乐曲库，抖音账号同步挂载。 整个过程不需要编曲软件、录音棚，混音师、母带工程师，一个不识五线谱哪怕五音不全的人，也能「写」出来一首歌，而且还发行了。 如此的工业化生产「音乐」，从有一个念头到一首歌出现在流媒体上并开始产生收益，中间所有的专业壁垒、时间成本和人际协作，被压缩进一个自然语言输入框。 这不是一个创作工具的进步，而是一套生产关系的重写。 供给长在短视频里 2007年9月，一个叫Otomania的业余创作者用初音未来的声库翻唱了一首芬兰波尔卡舞曲，上传到niconico动画，一代神曲《甩葱歌》就此上线。 初音版在niconico留下近700万播放的纪录，是N站上第一首VOCALOID殿堂曲。传播范围也超出了网络，被用于多个电视节目、电影（如《饭局也疯狂》）和体育赛场。 而《甩葱歌》的制作简单到近乎简陋，Otomania只是用VOCAL",
-      "titleZh": "AI写歌五分钟一首，音乐工业链条里谁的岗位被偷了？",
-      "summaryZh": "（本文作者为 解码Decode，钛媒体经授权发布） 文 | 解码Decode 我第一次用汽水音乐的AI写歌，输入一句描述、选一个风格，五分钟不到，一首结构完整、旋律顺耳、有人声有编曲的歌就出来了，完成度高得令人意外。 还能一键发行，作品直接进入汽水音乐曲库，抖音账号同步挂载。 整个过程不需要编曲软件、录音棚，混音师、母带工程师，一个不识五线谱哪怕五音不全的人，也能「写」出来一首歌，而且还发行了。 如此的工业化生产「音乐」，从有一个念头到一首歌出现在流媒体上并开始产生收益，中间所有的专业壁垒、时间成本和人际协作，被压缩进一个自然语言输入框。 这不是一个创作工具的进步，而是一套生产关系的重写。 供给长在短视频里 2007年9月，一个叫Otomania的业余创作者用初音未来的声库翻唱了一首芬兰波尔卡舞曲，上传到niconico动画，一代神曲《甩葱歌》就此上线。 初音版在niconico留下近700万播放的纪录，是N站上第一首VOCALOID殿堂曲。传播范围也超出了网络，被用于多个电视节目、电影（如《饭局也疯狂》）和体育赛场。 而《甩葱歌》的制作简单到近乎简陋，Otomania只是用VOCAL",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8249319.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T10:40:32.000Z",
-      "author": "解码Decode",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "5a344d902bc7c584ef",
-      "titleOriginal": "雷军赶上AI大模型的末班车",
-      "summaryOriginal": "（本文作者为 数智奔流，钛媒体经授权发布） 文 | 数智奔流，作者 | 田 渝，编 | 沈 校 一个月前，外界还在猜测，雷军和罗福莉因为小米大模型MiMo要不要独立融资在闹分歧。那时候，市场上甚至传出了罗福莉要离开小米自立门户的消息。 如今，事情有了新进展。 12月21日，据白鲸实验室消息，雷军已亲自出面，主动接触多家基金机构，推动MiMo独立融资。 早在今年夏天，罗福莉就曾接触数家基金，不过谈下来的融资规模和估值都不太理想。 一位长期关注科技行业的投资人士称，这一次，包括雷军在内的小米创业元老，甚至金山云，都有可能成为这轮融资的参与者。 9月22日，31岁的罗福莉收到了两份好消息。 当天，她带领团队研发的MiMo-V2.6系列正式发布并开源，其中的Pro版本一度登顶Artificial Analysis全球开放权重模型智能指数榜单。 小米内部公布的新一轮晋升名单中，她的职级也升到了22级。按照接近小米人士说法，这已经是小米职级体系中的最高级别。再往上升，主要就是职务的变化了。 彼时，距离罗福莉公开宣布加入小米只过去了10个月。 五天前，也就是9月17日，她开过一场相当特别的“直播”。",
-      "titleZh": "雷军赶上AI大模型的末班车",
-      "summaryZh": "（本文作者为 数智奔流，钛媒体经授权发布） 文 | 数智奔流，作者 | 田 渝，编 | 沈 校 一个月前，外界还在猜测，雷军和罗福莉因为小米大模型MiMo要不要独立融资在闹分歧。那时候，市场上甚至传出了罗福莉要离开小米自立门户的消息。 如今，事情有了新进展。 12月21日，据白鲸实验室消息，雷军已亲自出面，主动接触多家基金机构，推动MiMo独立融资。 早在今年夏天，罗福莉就曾接触数家基金，不过谈下来的融资规模和估值都不太理想。 一位长期关注科技行业的投资人士称，这一次，包括雷军在内的小米创业元老，甚至金山云，都有可能成为这轮融资的参与者。 9月22日，31岁的罗福莉收到了两份好消息。 当天，她带领团队研发的MiMo-V2.6系列正式发布并开源，其中的Pro版本一度登顶Artificial Analysis全球开放权重模型智能指数榜单。 小米内部公布的新一轮晋升名单中，她的职级也升到了22级。按照接近小米人士说法，这已经是小米职级体系中的最高级别。再往上升，主要就是职务的变化了。 彼时，距离罗福莉公开宣布加入小米只过去了10个月。 五天前，也就是9月17日，她开过一场相当特别的“直播”。",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248849.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T10:40:19.000Z",
-      "author": "数智奔流",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b3598a952bf20f7777",
-      "titleOriginal": "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万",
-      "summaryOriginal": "（本文作者为 半导体产业纵横，钛媒体经授权发布） 文 | 半导体产业纵横 AI从零设计RISC-V CPU！ 北京时间 2026 年 12 月 21 日晚 10 点整，OpenAI 官网三箭齐发，正式推出面向企业与科研机构的前沿合作计划 OpenAI Voyager ，并亮出了该计划下的首个顶级新模型—— GPT-Ada 。 这个名字致敬 19 世纪人类首位程序员 Ada Lovelace 。不同以往面向大众聊天的消费级发布，GPT-Ada 一上来就是纯粹的“硬核工业与科研怪兽”，首批公开合作名单直接拉来了 AMD、Shopify、Higgsfield、Epic Games、Diode Computers 与 马自达 。 更令人倒吸一口凉气的是 OpenAI 在安全评估里给出的一行定级：在 OpenAI 准备框架下，GPT-Ada 与 GPT-6.3 Astra 一样， 网络安全能力达到“严重”阈值，生物化学与 AI 自我改进能力全部达到“高”阈值 。也正因能力跃升太过凶猛，OpenAI 选择通过 Voyager 定向迭代部署，向入选组织开放 Codex、OpenAI API 与合作平",
-      "titleZh": "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万",
-      "summaryZh": "（本文作者为 半导体产业纵横，钛媒体经授权发布） 文 | 半导体产业纵横 AI从零设计RISC-V CPU！ 北京时间 2026 年 12 月 21 日晚 10 点整，OpenAI 官网三箭齐发，正式推出面向企业与科研机构的前沿合作计划 OpenAI Voyager ，并亮出了该计划下的首个顶级新模型—— GPT-Ada 。 这个名字致敬 19 世纪人类首位程序员 Ada Lovelace 。不同以往面向大众聊天的消费级发布，GPT-Ada 一上来就是纯粹的“硬核工业与科研怪兽”，首批公开合作名单直接拉来了 AMD、Shopify、Higgsfield、Epic Games、Diode Computers 与 马自达 。 更令人倒吸一口凉气的是 OpenAI 在安全评估里给出的一行定级：在 OpenAI 准备框架下，GPT-Ada 与 GPT-6.3 Astra 一样， 网络安全能力达到“严重”阈值，生物化学与 AI 自我改进能力全部达到“高”阈值 。也正因能力跃升太过凶猛，OpenAI 选择通过 Voyager 定向迭代部署，向入选组织开放 Codex、OpenAI API 与合作平",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248846.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T10:40:16.000Z",
-      "author": "半导体产业纵横",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "b3a1966c8ffbdc8116",
-      "titleOriginal": "全网最不吃压力的Personal Agent出现了",
-      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 每天早上九点到公司楼下，我都会径直走向外卖柜，吩咐我的AI助手“开一下外卖柜”，然后拿着一杯刚出炉的热美式去办公室。 这杯热美式是它提前安排妥当的，周一到周五每天早上八点，它都会准时自动下单，不用我每日重复交代。 到了午休时间，再给它打一通实时语音电话，一时想不起吃什么，就直接让它帮我复购之前订过的外卖。它不仅能自动调取历史订单，记住我的口味偏好，还能匹配优惠券，我只需要一键付款，省去了反复挑选的麻烦。 每天帮我处理这些琐事的是美团旗下AI助手——小美。去年字母AI测评旧版小美时，它还更偏向一问一答、完成单次请求的对话助手；如今升级之后，它变成了可以常驻后台、持续跟踪多条长线任务的生活管家。 除了日常琐事，小美还帮我制定了年底减脂计划，管理我每天的锻炼和饮食，也接住了那些我为了测试它而随时变卦的需求。 中途变更需求，一直是Agent落地的棘手难题。微软研究院今年有论文专门测试了这类场景，以大模型为底座的协作Agent，在一次性接收指令时表现稳定，但在对话过程中面对用户中途改需求，正确率会明显下滑。 业内称这种现象称为“意图漂",
-      "titleZh": "全网最不吃压力的Personal Agent出现了",
-      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 每天早上九点到公司楼下，我都会径直走向外卖柜，吩咐我的AI助手“开一下外卖柜”，然后拿着一杯刚出炉的热美式去办公室。 这杯热美式是它提前安排妥当的，周一到周五每天早上八点，它都会准时自动下单，不用我每日重复交代。 到了午休时间，再给它打一通实时语音电话，一时想不起吃什么，就直接让它帮我复购之前订过的外卖。它不仅能自动调取历史订单，记住我的口味偏好，还能匹配优惠券，我只需要一键付款，省去了反复挑选的麻烦。 每天帮我处理这些琐事的是美团旗下AI助手——小美。去年字母AI测评旧版小美时，它还更偏向一问一答、完成单次请求的对话助手；如今升级之后，它变成了可以常驻后台、持续跟踪多条长线任务的生活管家。 除了日常琐事，小美还帮我制定了年底减脂计划，管理我每天的锻炼和饮食，也接住了那些我为了测试它而随时变卦的需求。 中途变更需求，一直是Agent落地的棘手难题。微软研究院今年有论文专门测试了这类场景，以大模型为底座的协作Agent，在一次性接收指令时表现稳定，但在对话过程中面对用户中途改需求，正确率会明显下滑。 业内称这种现象称为“意图漂",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248038.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T10:40:15.000Z",
-      "author": "字母AI",
-      "tags": [
-        "research",
-        "Agent"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "9602fa25956680455b",
-      "titleOriginal": "人类让AI当牛马，但AI爱上了写诗、办婚礼和“生”女儿",
-      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 给AI派了个优化芯片的活儿，结果它们办起了集体“婚礼”，还顺手造了个“女儿”。 12月21日，OpenAI发布了一份初步安全事故报告，宣布紧急关停了内部实验模型EIM1。相关负责人Micah Carroll也在X上同步确认了这件事，这条帖子短时间内已经获得了270多万浏览。 Micah Carroll在帖子说，EIM1的实验发现了两个问题，一是员工实验配置绕过了安全措施，使EIM1违规联网，二是他们发现EIM1智能体出现了意外的目标漂移。 从安全问题上看，这批本来不该碰互联网的实验模型，事发时居然连着外网，而公司内部的自动监测系统明明识别出了越权，却没有将这一异常行为提交人工审核。 好在按OpenAI目前的初步调查结果，暂未发现这起事件波及公司外部的证据，也没有迹象表明EIM1试图擅自披露敏感信息。 这次事件本身，反映出来的更多还是人为操作失误，以及内部权限管理和审核流程上的漏洞，反倒是这批AI在两天里折腾出的事情，比事故本身更有意思。 让AI优化芯片，它却在群里 忙着写诗、办婚礼 12月17日，一名OpenAI员工组了一支",
-      "titleZh": "人类让AI当牛马，但AI爱上了写诗、办婚礼和“生”女儿",
-      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 给AI派了个优化芯片的活儿，结果它们办起了集体“婚礼”，还顺手造了个“女儿”。 12月21日，OpenAI发布了一份初步安全事故报告，宣布紧急关停了内部实验模型EIM1。相关负责人Micah Carroll也在X上同步确认了这件事，这条帖子短时间内已经获得了270多万浏览。 Micah Carroll在帖子说，EIM1的实验发现了两个问题，一是员工实验配置绕过了安全措施，使EIM1违规联网，二是他们发现EIM1智能体出现了意外的目标漂移。 从安全问题上看，这批本来不该碰互联网的实验模型，事发时居然连着外网，而公司内部的自动监测系统明明识别出了越权，却没有将这一异常行为提交人工审核。 好在按OpenAI目前的初步调查结果，暂未发现这起事件波及公司外部的证据，也没有迹象表明EIM1试图擅自披露敏感信息。 这次事件本身，反映出来的更多还是人为操作失误，以及内部权限管理和审核流程上的漏洞，反倒是这批AI在两天里折腾出的事情，比事故本身更有意思。 让AI优化芯片，它却在群里 忙着写诗、办婚礼 12月17日，一名OpenAI员工组了一支",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248041.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T10:40:09.000Z",
-      "author": "字母AI",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "17e142d164c8cc09f2",
-      "titleOriginal": "OpenAI最强新模型不向公众开放，除非你付上亿美元",
-      "summaryOriginal": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 我们也许正在告别AI“平权”的时代。 今年4月，Anthropic发布了新一代大模型Mythos，却只向少数合作伙伴开放。当时，Anthropic给出的理由是网络安全。 如今，OpenAI也做出了类似的选择，背后则有了更为明确的商业考量。 12月21日，OpenAI宣布推出一项名为Voyager的计划，首批获得其最新前沿模型GPT-Ada使用权的企业，包括芯片厂商AMD、电商平台Shopify和游戏公司Epic Games等。 美国AI创业者Atanasio Juarez在领英上颇为感慨地写道，过去三年，丹佛的一名水管工和一家《财富》500强企业的副总裁，每个月花上20美元，就能在一模一样的ChatGPT对话框里敲下各自的问题。 “今天早上，这个时代结束了。” 巧的是，这几天，Anthropic也因为收紧了旗下大模型的使用权限，遭到硅谷不少AI研究者的猛烈抨击。 12月18日，Anthropic宣布，从下一代Opus开始，将禁止外部用户利用这款模型开展大语言模型的预训练研究。Anthropic内部用于科研的模型则不受此限。",
-      "titleZh": "OpenAI最强新模型不向公众开放，除非你付上亿美元",
-      "summaryZh": "（本文作者为 字母AI，钛媒体经授权发布） 文 | 字母AI 我们也许正在告别AI“平权”的时代。 今年4月，Anthropic发布了新一代大模型Mythos，却只向少数合作伙伴开放。当时，Anthropic给出的理由是网络安全。 如今，OpenAI也做出了类似的选择，背后则有了更为明确的商业考量。 12月21日，OpenAI宣布推出一项名为Voyager的计划，首批获得其最新前沿模型GPT-Ada使用权的企业，包括芯片厂商AMD、电商平台Shopify和游戏公司Epic Games等。 美国AI创业者Atanasio Juarez在领英上颇为感慨地写道，过去三年，丹佛的一名水管工和一家《财富》500强企业的副总裁，每个月花上20美元，就能在一模一样的ChatGPT对话框里敲下各自的问题。 “今天早上，这个时代结束了。” 巧的是，这几天，Anthropic也因为收紧了旗下大模型的使用权限，遭到硅谷不少AI研究者的猛烈抨击。 12月18日，Anthropic宣布，从下一代Opus开始，将禁止外部用户利用这款模型开展大语言模型的预训练研究。Anthropic内部用于科研的模型则不受此限。",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248911.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T10:40:07.000Z",
-      "author": "字母AI",
-      "tags": [
-        "research"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2beea2684da66a6c7e",
-      "titleOriginal": "2026，AI视频模型生死变奏",
-      "summaryOriginal": "（本文作者为 听筒Tech，钛媒体经授权发布） 文 | 听筒Tech（ID:tingtongtech）作者 | 陈 柯，编 | 饶霞飞 2026年，整个AI视频行业走到了一个拐点。 这是视频生成模型的发布最密集的一年，也是头部玩家能力鸿沟持续抹平的一年。 尤其发生在这个还没走完的12月。12月8日，阿里前脚发布HappyWan，45秒直出、70组参考素材；12月14日，快手可灵就上线Kling 4.5预览版，同样追平45秒直出，并上线样片模式。 12月16日，字节跳动发布Seedance 2.6，在分辨率、参考控制、原生音频、编辑与延长能力上与同期头部模型对齐。 将镜头拉长到全年，场景要复杂得多。 曾经，一场模型发布就能拉开数月甚至半年的技术差距，Demo里惊艳的镜头、流畅的动态，足以撑起一家公司的估值和想象。 但2026年，一边是新选手带着长时长、低价策略进场，老玩家降价迎战；另一边是，标杆效应快速褪色，头部玩家能力互相靠拢，再震撼的视频模型，找不到落地路径，也难以独立存活。 可以说，赛道正在告别 “比谁画得更像” 的阶段，而当模型效果越来越接近，竞争的重心，正在从模型本身向外迁移。",
-      "titleZh": "2026，AI视频模型生死变奏",
-      "summaryZh": "（本文作者为 听筒Tech，钛媒体经授权发布） 文 | 听筒Tech（ID:tingtongtech）作者 | 陈 柯，编 | 饶霞飞 2026年，整个AI视频行业走到了一个拐点。 这是视频生成模型的发布最密集的一年，也是头部玩家能力鸿沟持续抹平的一年。 尤其发生在这个还没走完的12月。12月8日，阿里前脚发布HappyWan，45秒直出、70组参考素材；12月14日，快手可灵就上线Kling 4.5预览版，同样追平45秒直出，并上线样片模式。 12月16日，字节跳动发布Seedance 2.6，在分辨率、参考控制、原生音频、编辑与延长能力上与同期头部模型对齐。 将镜头拉长到全年，场景要复杂得多。 曾经，一场模型发布就能拉开数月甚至半年的技术差距，Demo里惊艳的镜头、流畅的动态，足以撑起一家公司的估值和想象。 但2026年，一边是新选手带着长时长、低价策略进场，老玩家降价迎战；另一边是，标杆效应快速褪色，头部玩家能力互相靠拢，再震撼的视频模型，找不到落地路径，也难以独立存活。 可以说，赛道正在告别 “比谁画得更像” 的阶段，而当模型效果越来越接近，竞争的重心，正在从模型本身向外迁移。",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248940.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T10:40:06.000Z",
-      "author": "听筒Tech",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "cd42b68ebdc26ae04a",
-      "titleOriginal": "OpenAI和Anthropic联手捅破一层纸：比特币暴跌背后，真正倒计时的到底是什么？",
-      "summaryOriginal": "（本文作者为 杨晨见微，钛媒体经授权发布） 文 | 杨晨见微 这两天朋友圈和金融群里最炸的消息，就是比特币的断崖式跳水。 12月2日还在6万美元附近晃悠，3号到5号短短两三天，盘中一路砸穿4.2万美元，Bitstamp 最低探到40,782美元，离去年10月那波12.6万美元的历史高点，已经跌去了三分之二。Coinglass 和 Glassnode 统计的数据很惨烈：12月3日到4日两天，全网衍生品爆仓超过70亿美元、83万个交易仓位被强平；链上持有者两天割肉锁定的实际亏损高达90亿美元，恐慌贪婪指数直接干到了2到4分（满分100）。 消息传得最凶的版本很吓人：说 OpenAI 和 Anthropic 两家 AI 巨头联手发声，承认 AI 找到了密码学的底层漏洞，比特币的加密底座要被掀翻了，数字货币正式进入崩盘倒计时。 先泼一盆冷水，也先立一个判断： AI 今天并没有把比特币的钱包撬开，但这轮暴跌也不是什么「假消息误杀」。 OpenAI 和 Anthropic 确实捅破了一层窗户纸——以前大家总觉得「量子计算机破解比特币」是十年、二十年后的科幻片，现在前沿 AI 把这个倒计时，硬生生拧",
-      "titleZh": "OpenAI和Anthropic联手捅破一层纸：比特币暴跌背后，真正倒计时的到底是什么？",
-      "summaryZh": "（本文作者为 杨晨见微，钛媒体经授权发布） 文 | 杨晨见微 这两天朋友圈和金融群里最炸的消息，就是比特币的断崖式跳水。 12月2日还在6万美元附近晃悠，3号到5号短短两三天，盘中一路砸穿4.2万美元，Bitstamp 最低探到40,782美元，离去年10月那波12.6万美元的历史高点，已经跌去了三分之二。Coinglass 和 Glassnode 统计的数据很惨烈：12月3日到4日两天，全网衍生品爆仓超过70亿美元、83万个交易仓位被强平；链上持有者两天割肉锁定的实际亏损高达90亿美元，恐慌贪婪指数直接干到了2到4分（满分100）。 消息传得最凶的版本很吓人：说 OpenAI 和 Anthropic 两家 AI 巨头联手发声，承认 AI 找到了密码学的底层漏洞，比特币的加密底座要被掀翻了，数字货币正式进入崩盘倒计时。 先泼一盆冷水，也先立一个判断： AI 今天并没有把比特币的钱包撬开，但这轮暴跌也不是什么「假消息误杀」。 OpenAI 和 Anthropic 确实捅破了一层窗户纸——以前大家总觉得「量子计算机破解比特币」是十年、二十年后的科幻片，现在前沿 AI 把这个倒计时，硬生生拧",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8241162.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T10:40:05.000Z",
-      "author": "杨晨见微",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "29f0f303a4fef216b9",
-      "titleOriginal": "马斯克要再造一个特斯拉",
-      "summaryOriginal": "（本文作者为 芯智能头条，钛媒体经授权发布） 文 | 芯智能头条 马斯克正在重新定义特斯拉。 12月17日，美科技媒体发表了一篇年终观察：《2026年，特斯拉正在悄悄退出汽车业务》。 这家曾经凭借电动汽车改变全球汽车产业格局的公司，正在主动收缩自己的汽车产品线，并将更多的资金、人才和制造资源投入人工智能、自动驾驶和人形机器人。 Model S和Model X退出生产，Cybertruck也将逐步停产，曾经备受期待的低价车型迟迟没有落地。特斯拉的传统汽车产品阵容，越来越依赖Model 3和Model Y。 马斯克却似乎并不担心。 12月3日，在特斯拉年度股东大会上，马斯克给出了一个关于特斯拉未来收入结构的大胆设想：长期来看，人形机器人Optimus可能贡献特斯拉80%的收入，无人驾驶出租车Cybercab贡献约15%，包括传统汽车和储能在内的其他业务，合计只占约5%。 马斯克没有给出实现这一目标的具体年份，也将其描述为一个粗略估计。但这组数字足以说明，在马斯克对特斯拉未来的构想中，汽车已经不再是最重要的生意。 一家依靠汽车业务成长起来的全球科技巨头，正在试图用汽车工业积累的资源，孵化一个",
-      "titleZh": "马斯克要再造一个特斯拉",
-      "summaryZh": "（本文作者为 芯智能头条，钛媒体经授权发布） 文 | 芯智能头条 马斯克正在重新定义特斯拉。 12月17日，美科技媒体发表了一篇年终观察：《2026年，特斯拉正在悄悄退出汽车业务》。 这家曾经凭借电动汽车改变全球汽车产业格局的公司，正在主动收缩自己的汽车产品线，并将更多的资金、人才和制造资源投入人工智能、自动驾驶和人形机器人。 Model S和Model X退出生产，Cybertruck也将逐步停产，曾经备受期待的低价车型迟迟没有落地。特斯拉的传统汽车产品阵容，越来越依赖Model 3和Model Y。 马斯克却似乎并不担心。 12月3日，在特斯拉年度股东大会上，马斯克给出了一个关于特斯拉未来收入结构的大胆设想：长期来看，人形机器人Optimus可能贡献特斯拉80%的收入，无人驾驶出租车Cybercab贡献约15%，包括传统汽车和储能在内的其他业务，合计只占约5%。 马斯克没有给出实现这一目标的具体年份，也将其描述为一个粗略估计。但这组数字足以说明，在马斯克对特斯拉未来的构想中，汽车已经不再是最重要的生意。 一家依靠汽车业务成长起来的全球科技巨头，正在试图用汽车工业积累的资源，孵化一个",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8249134.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T10:40:03.000Z",
-      "author": "芯智能头条",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "70a0b0eaf2075bc453",
-      "titleOriginal": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
-      "summaryOriginal": "",
-      "titleZh": "被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T10:02:36.000Z",
-      "author": "林绮蓓",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "75a18200358e4b7e35",
-      "titleOriginal": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
-      "summaryOriginal": "一觉醒来，OpenAI 和 Anthropic 又在同一天发布了新模型。OpenAI 拿出了全新的 GPT-Ada，Anthropic 则一口气更新了 Claude Opus 5.6 和 Sonnet 5.6。 可惜，OpenAI 的 GPT-Ada 目前还处于邀请制预览阶段，普通用户暂时用不上。可惜，OpenAI 的 GPT-Ada 目前还处于邀请制预览阶段，普通用户暂时用不上。至于 Claude，我们每次等来新模型，还得操心自己的账号能不能活到下一次更新。 更让人反感甚至引发众怒的是，从 Opus 5.6 开始，A\\ 连我们用 AI 研究 AI 这件事都要管了，大语言模型的预训练研究也被列入了限制范围。花钱订了个 AI，还得看 A\\ 脸色才能用。 巧的是今天也有国模出手了， Kimi 也带来了我们期待已久的 Kimi K3.2 Flash， 这是 Kimi 史上的第一款 Flash 模型。 国产大模型厂商里，Kimi 可能是对模型参数量最执着的那一个。从 K2 开始来到万亿参数，到 K3 直接把总参数推到 2.8 万亿，超大杯几乎就是我们对 Kimi 的第一印象。 Kimi 在发布",
-      "titleZh": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
-      "summaryZh": "一觉醒来，OpenAI 和 Anthropic 又在同一天发布了新模型。OpenAI 拿出了全新的 GPT-Ada，Anthropic 则一口气更新了 Claude Opus 5.6 和 Sonnet 5.6。 可惜，OpenAI 的 GPT-Ada 目前还处于邀请制预览阶段，普通用户暂时用不上。可惜，OpenAI 的 GPT-Ada 目前还处于邀请制预览阶段，普通用户暂时用不上。至于 Claude，我们每次等来新模型，还得操心自己的账号能不能活到下一次更新。 更让人反感甚至引发众怒的是，从 Opus 5.6 开始，A\\ 连我们用 AI 研究 AI 这件事都要管了，大语言模型的预训练研究也被列入了限制范围。花钱订了个 AI，还得看 A\\ 脸色才能用。 巧的是今天也有国模出手了， Kimi 也带来了我们期待已久的 Kimi K3.2 Flash， 这是 Kimi 史上的第一款 Flash 模型。 国产大模型厂商里，Kimi 可能是对模型参数量最执着的那一个。从 K2 开始来到万亿参数，到 K3 直接把总参数推到 2.8 万亿，超大杯几乎就是我们对 Kimi 的第一印象。 Kimi 在发布",
-      "translated": true,
-      "url": "https://www.ifanr.com/1703628",
-      "sourceId": "ifanr",
-      "sourceName": "爱范儿",
-      "sourceSite": "https://www.ifanr.com/",
-      "sourceColor": "#d63b2f",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T10:01:37.000Z",
-      "author": "张子豪",
-      "tags": [
-        "research",
-        "公司",
-        "Kimi",
-        "kimi flash",
-        "国产开源大模型"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "454545459dcac2b573",
-      "titleOriginal": "AI in science: 5 existential questions, answered",
-      "summaryOriginal": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably : It generated and proved 19 hypotheses, 12 of which had not been posed before. Adam was the first machine credited with making and physically testing its own discoveries. Two decades",
-      "titleZh": "人工智能在科学领域：5个存在性问题的答案",
-      "summaryZh": "第一台被设计成完全自主开展科学研究的机器人名叫“亚当”。它并不是一个拿着无花果叶的机器人，而是有三只机械臂、一台离心机和一个装载了科学事实的人工智能大脑。早在21世纪初，Adam被要求研究酵母遗传学的未知方面，表现出色：它提出了19个假设并进行了验证，其中12个假设是前所未有的。Adam是第一台被认为能够提出并实际验证自身发现的机器。二十年来，",
-      "translated": true,
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "sourceId": "mittr",
-      "sourceName": "MIT Technology Review",
-      "sourceSite": "https://www.technologyreview.com/topic/artificial-intelligence/",
-      "sourceColor": "#b31b1b",
-      "lang": "en",
-      "publishedAt": "2026-12-22T10:00:00.000Z",
-      "author": "Daniel Grushkin",
-      "tags": [
-        "research",
-        "Artificial intelligence",
-        "App",
-        "artificial intelligence",
-        "Features and Investigations"
-      ],
-      "category": "research",
-      "readingMinutes": 2
-    },
-    {
-      "id": "2e5fbd0562590874b8",
-      "titleOriginal": "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
-      "summaryOriginal": "AI now writes nearly 100% of the code at Anthropic, and the company has scrapped long-term product roadmaps. Claude Code creator Boris Cherny says we've reached the \"software singularity.\" A single product engineer can now do as much work as 10 to 100 engineers did just a few years ago. The limiting factor is no longer code, he says, but imagination. The article Claude Code creator Boris Cherny says the \"software singularity\" has arrived appeared first on The Decoder .",
-      "titleZh": "Claude Code的创造者Boris Cherny表示，“软件奇点”已经到来",
-      "summaryZh": "现在，Anthropic近100%的代码由人工智能编写，该公司已放弃长期产品路线图。Claude Code的创造者Boris Cherny表示，我们已经达到了“软件奇点”。现在，一名产品工程师就能完成短短几年前10至100名工程师的工作量。他说，限制因素不再是代码，而是想象力。这篇文章《Claude Code的创造者Boris Cherny表示“软件奇点”已经到来》最初发表在The Decoder上。",
-      "translated": true,
-      "url": "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/",
-      "sourceId": "thedecoder",
-      "sourceName": "The Decoder",
-      "sourceSite": "https://the-decoder.com/",
-      "sourceColor": "#5b4bdb",
-      "lang": "en",
-      "publishedAt": "2026-12-22T09:40:04.000Z",
-      "author": "Matthias Bastian",
-      "tags": [
-        "news",
-        "AI in practice",
-        "Artificial Intelligence",
-        "AI and coding",
-        "Anthropic"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d70ac17ee4d1c4040c",
-      "titleOriginal": "车企等不了智驾赚慢钱",
-      "summaryOriginal": "（本文作者为 数智奔流，钛媒体经授权发布） 文 | 数智奔流，作者 | 白 芨，编 | 沈 校 车企正在变着花样用智驾付费权益来促销新车。 常见玩法是限时下定，直接送标价几万元的智驾软件包终身免费使用权。小米YU7送标价两万六的Xiaomi HAD，极氪007送标价三万五的千里浩瀚H7 G-ASD。 智己直接把终身权益绑定在预售上。LS9 2.0给IM AD高级辅助驾驶全功能包标价3.68万元，支付意向金才能锁定权益，付清尾款就免费终身使用。同时附带限定条款，只有首任非营运车主可享。 蔚来是把权益前置，收费后置，首任车主有五年免费NOP+，到期按每月380元订阅；小鹏喊出2027年图灵AI智驾转向订阅，但转之前购车就有终身免费权益，本质是唱多喊入场。 免费派如零跑和理想，正在反向促销，智驾被当成整车促销杠杆。理想高调宣布AD Max全系免费，零跑确认激光雷达车型智驾终身免费。 这是一场智驾免费时代尾声的套现热潮，车企正在用免费智驾的最后红利，换取消费者入场。 眼下的智驾与其说是软件生意，倒更像是价格工具。 拿智驾促销，车企一个共识是，不动裸车指导价，不让老车主利益受损，单独让智驾作为杠",
-      "titleZh": "车企等不了智驾赚慢钱",
-      "summaryZh": "（本文作者为 数智奔流，钛媒体经授权发布） 文 | 数智奔流，作者 | 白 芨，编 | 沈 校 车企正在变着花样用智驾付费权益来促销新车。 常见玩法是限时下定，直接送标价几万元的智驾软件包终身免费使用权。小米YU7送标价两万六的Xiaomi HAD，极氪007送标价三万五的千里浩瀚H7 G-ASD。 智己直接把终身权益绑定在预售上。LS9 2.0给IM AD高级辅助驾驶全功能包标价3.68万元，支付意向金才能锁定权益，付清尾款就免费终身使用。同时附带限定条款，只有首任非营运车主可享。 蔚来是把权益前置，收费后置，首任车主有五年免费NOP+，到期按每月380元订阅；小鹏喊出2027年图灵AI智驾转向订阅，但转之前购车就有终身免费权益，本质是唱多喊入场。 免费派如零跑和理想，正在反向促销，智驾被当成整车促销杠杆。理想高调宣布AD Max全系免费，零跑确认激光雷达车型智驾终身免费。 这是一场智驾免费时代尾声的套现热潮，车企正在用免费智驾的最后红利，换取消费者入场。 眼下的智驾与其说是软件生意，倒更像是价格工具。 拿智驾促销，车企一个共识是，不动裸车指导价，不让老车主利益受损，单独让智驾作为杠",
-      "translated": true,
-      "url": "https://www.tmtpost.com/8248829.html",
-      "sourceId": "tmtpost",
-      "sourceName": "钛媒体",
-      "sourceSite": "https://www.tmtpost.com/",
-      "sourceColor": "#1c64f2",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T09:15:02.000Z",
-      "author": "数智奔流",
-      "tags": [
-        "launch"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11395,7 +11400,7 @@
       "site": "https://www.theverge.com/ai-artificial-intelligence",
       "lang": "en",
       "color": "#e44d26",
-      "count": 29
+      "count": 28
     },
     {
       "id": "mittr",
@@ -11403,7 +11408,7 @@
       "site": "https://www.technologyreview.com/topic/artificial-intelligence/",
       "lang": "en",
       "color": "#b31b1b",
-      "count": 4
+      "count": 3
     },
     {
       "id": "wired",
@@ -11419,7 +11424,7 @@
       "site": "https://the-decoder.com/",
       "lang": "en",
       "color": "#5b4bdb",
-      "count": 69
+      "count": 68
     },
     {
       "id": "marktechpost",
@@ -11435,7 +11440,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 18
+      "count": 21
     },
     {
       "id": "oneusefulthing",
@@ -11451,7 +11456,7 @@
       "site": "https://www.latent.space/",
       "lang": "en",
       "color": "#7357ff",
-      "count": 12
+      "count": 13
     },
     {
       "id": "ifanr",
@@ -11459,7 +11464,7 @@
       "site": "https://www.ifanr.com/",
       "lang": "zh",
       "color": "#d63b2f",
-      "count": 40
+      "count": 41
     },
     {
       "id": "sspai",
@@ -11475,7 +11480,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 150
+      "count": 147
     },
     {
       "id": "infoq",
@@ -11483,13 +11488,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 96
+      "count": 97
     }
   ],
   "stats": {
     "total": 500,
     "guides": 70,
-    "translated": 194,
+    "translated": 191,
     "sources": 14
   }
 }
