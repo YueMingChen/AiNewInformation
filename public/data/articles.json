@@ -1,6 +1,163 @@
 {
-  "generatedAt": "2027-01-01T23:50:17.812Z",
+  "generatedAt": "2027-01-02T06:43:00.423Z",
   "articles": [
+    {
+      "id": "43e176b79cf6fe1a03",
+      "titleOriginal": "AI 系统测试：新场景下的同源技术",
+      "summaryOriginal": "",
+      "titleZh": "AI 系统测试：新场景下的同源技术",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2027-01-02T11:00:00.000Z",
+      "author": "Ben Linders",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "77321585bae10feccd",
+      "titleOriginal": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "summaryOriginal": "",
+      "titleZh": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+      "summaryZh": "",
+      "translated": true,
+      "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf",
+      "sourceId": "infoq",
+      "sourceName": "InfoQ 中文",
+      "sourceSite": "https://www.infoq.cn/",
+      "sourceColor": "#0b6bcb",
+      "lang": "zh",
+      "publishedAt": "2027-01-02T10:00:00.000Z",
+      "author": "Sergio De Simone",
+      "tags": [
+        "news"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e4f4f1ceb0fb5eaefb",
+      "titleOriginal": "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势",
+      "summaryOriginal": "（本文作者为 具身商业前哨，钛媒体经授权发布） 文 | 具身商业前哨 马斯克在X上说，再过一年左右，Optimus的球技很可能达到FIFA顶尖球员的水平。 2026年12月31日，特斯拉终于公布了第三代人形机器人Optimus Gen 3的首支演示视频。随后，特斯拉又单独放出了一场长约3分钟、未经剪辑的机器人足球赛。 两台机器人一对一，Optimus B率先破门，Optimus A扳平比分。直到比赛还剩40秒左右，场上还是1∶1。随后，A连进三球，以4∶1逆转取胜。 球场之外，Optimus还在货架前把水果、盒装饮料分拣到蓝色料箱里，用手指拧动六角螺栓。两台机器人则在厂房里合力搬起一张三人沙发，走了一段，放下沙发，互换位置，又抬了起来。 马斯克特意强调，“这些都不是事先编排好的演示。Optimus整天都在自主完成这些任务。” 不过，最值得关注的是特斯拉两位工程师在X上补充的几段话。 特斯拉AI负责人Ashok Elluswamy透露，相比此前几代产品，Optimus Gen 3大幅增加了躯干和手部的自由度，这让机器人更加敏捷、灵巧，对提升机器人的自主能力至关重要。 另一位工程师Alex",
+      "titleZh": "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势",
+      "summaryZh": "（本文作者为 具身商业前哨，钛媒体经授权发布） 文 | 具身商业前哨 马斯克在X上说，再过一年左右，Optimus的球技很可能达到FIFA顶尖球员的水平。 2026年12月31日，特斯拉终于公布了第三代人形机器人Optimus Gen 3的首支演示视频。随后，特斯拉又单独放出了一场长约3分钟、未经剪辑的机器人足球赛。 两台机器人一对一，Optimus B率先破门，Optimus A扳平比分。直到比赛还剩40秒左右，场上还是1∶1。随后，A连进三球，以4∶1逆转取胜。 球场之外，Optimus还在货架前把水果、盒装饮料分拣到蓝色料箱里，用手指拧动六角螺栓。两台机器人则在厂房里合力搬起一张三人沙发，走了一段，放下沙发，互换位置，又抬了起来。 马斯克特意强调，“这些都不是事先编排好的演示。Optimus整天都在自主完成这些任务。” 不过，最值得关注的是特斯拉两位工程师在X上补充的几段话。 特斯拉AI负责人Ashok Elluswamy透露，相比此前几代产品，Optimus Gen 3大幅增加了躯干和手部的自由度，这让机器人更加敏捷、灵巧，对提升机器人的自主能力至关重要。 另一位工程师Alex",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8260200.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2027-01-02T01:52:13.000Z",
+      "author": "具身商业前哨",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "db2025b82078c90987",
+      "titleOriginal": "造车六年，富士康交了多少学费？",
+      "summaryOriginal": "（本文作者为 汽车财报，钛媒体经授权发布） 文 | 汽车财报 2027年1月6日即将在拉斯维加斯开幕的CES上，富士康将首次以集团身份参展，安排了两个展位：北馆展示AI基础设施、机器人和数字医疗，西馆专门留给汽车。 12月28日，旗下富智康公布了即将亮相的车载展品，包括集成智能座舱、辅助驾驶、自动泊车和车身控制的中央计算平台，以及面向L4级自动驾驶的车载通信设备。 在CES亮相之前，富士康的汽车业务刚刚经历了一个密集的签约与上市周期。12月1日，由旗下鸿华先进开发的三菱纯电动车ASX VR-e在澳大利亚和新西兰上市。 12月16日，富士康与波兰国资支持的汽车企业ElectroMobility Poland签下合资协议，计划组建资本规模约18亿欧元的汽车公司，富士康拟出资6亿欧元、持股32.6%，共同开发生产面向欧洲市场的电动汽车。 再往前推一两个月，富士康与三菱扶桑各持股50%组建的巴士合资公司Fuso Bus在日本正式运营，集团还宣布斥资1150亿日元收购三菱电机旗下车载业务子公司50%的股权。 如果只看这串年底动作，富士康的汽车版图似乎正在快速铺开。但拉回六年的时间跨度，这条路走得",
+      "titleZh": "造车六年，富士康交了多少学费？",
+      "summaryZh": "（本文作者为 汽车财报，钛媒体经授权发布） 文 | 汽车财报 2027年1月6日即将在拉斯维加斯开幕的CES上，富士康将首次以集团身份参展，安排了两个展位：北馆展示AI基础设施、机器人和数字医疗，西馆专门留给汽车。 12月28日，旗下富智康公布了即将亮相的车载展品，包括集成智能座舱、辅助驾驶、自动泊车和车身控制的中央计算平台，以及面向L4级自动驾驶的车载通信设备。 在CES亮相之前，富士康的汽车业务刚刚经历了一个密集的签约与上市周期。12月1日，由旗下鸿华先进开发的三菱纯电动车ASX VR-e在澳大利亚和新西兰上市。 12月16日，富士康与波兰国资支持的汽车企业ElectroMobility Poland签下合资协议，计划组建资本规模约18亿欧元的汽车公司，富士康拟出资6亿欧元、持股32.6%，共同开发生产面向欧洲市场的电动汽车。 再往前推一两个月，富士康与三菱扶桑各持股50%组建的巴士合资公司Fuso Bus在日本正式运营，集团还宣布斥资1150亿日元收购三菱电机旗下车载业务子公司50%的股权。 如果只看这串年底动作，富士康的汽车版图似乎正在快速铺开。但拉回六年的时间跨度，这条路走得",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8260225.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2027-01-02T01:49:27.000Z",
+      "author": "汽车财报",
+      "tags": [
+        "launch",
+        "投稿"
+      ],
+      "category": "launch",
+      "readingMinutes": 2
+    },
+    {
+      "id": "4c9f82aeb18bd21782",
+      "titleOriginal": "2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌",
+      "summaryOriginal": "图片由AI生成 作者 | 硅谷Tech news，编辑 | 孟菲斯 一个模型在长周期工程的测试里排第一，在人类专家都头疼的推理题上只拿到60.2%，两个结果出自同一次第三方评测。 12月31日，美东时间的跨年夜，xAI发布Grok 5。发布方给出的数字是1.8万亿参数的循环式架构、100万亿token训练量、22万张 英伟达 GPU、11天跑完预训练。演示环节中，它在一次会话中调动2.9万个智能体、生成450万行代码、把曼哈顿4.5万多栋建筑连同地铁系统搬进浏览器。 按惯例这次本该叫Grok 4.8，马斯克把代号改成了Grok 5，理由是：“新模型在 特斯拉 和 SpaceX 的真实工程基准上，已经超过了所有已公开发布的前沿模型，而且还在每天变强。叫它Grok 5是合理的。” 第三方评测显示，Artificial Analysis的综合智能指数上，Grok 5是60分，排在第三位，前面是Claude Opus 5.6的65分和GPT-6.3 Astra的61分，身后是Gemini 4 Neon的59分。虽然没有登顶，但这是它第一次挤进这份榜单的前三。 比名次更值得讨论的是，一家能把火箭",
+      "titleZh": "2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌",
+      "summaryZh": "图片由AI生成 作者 | 硅谷Tech news，编辑 | 孟菲斯 一个模型在长周期工程的测试里排第一，在人类专家都头疼的推理题上只拿到60.2%，两个结果出自同一次第三方评测。 12月31日，美东时间的跨年夜，xAI发布Grok 5。发布方给出的数字是1.8万亿参数的循环式架构、100万亿token训练量、22万张 英伟达 GPU、11天跑完预训练。演示环节中，它在一次会话中调动2.9万个智能体、生成450万行代码、把曼哈顿4.5万多栋建筑连同地铁系统搬进浏览器。 按惯例这次本该叫Grok 4.8，马斯克把代号改成了Grok 5，理由是：“新模型在 特斯拉 和 SpaceX 的真实工程基准上，已经超过了所有已公开发布的前沿模型，而且还在每天变强。叫它Grok 5是合理的。” 第三方评测显示，Artificial Analysis的综合智能指数上，Grok 5是60分，排在第三位，前面是Claude Opus 5.6的65分和GPT-6.3 Astra的61分，身后是Gemini 4 Neon的59分。虽然没有登顶，但这是它第一次挤进这份榜单的前三。 比名次更值得讨论的是，一家能把火箭",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8260199.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2027-01-02T01:05:56.000Z",
+      "author": "硅谷Tech news",
+      "tags": [
+        "research",
+        "主编精选文章",
+        "焦点",
+        "马斯克，那个让汽车也互联网的人",
+        "大模型"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "071dd774f25ff6a7fb",
+      "titleOriginal": "Edge AI Daily 早报（1月2日）",
+      "summaryOriginal": "作者 | Edge AI Daily 硅谷前沿： 一、希腊成欧盟首个实施未成年人社媒禁令的国家 1.希腊自2027年1月1日起对受法律涵盖的社交媒体服务实施15岁最低准入年龄，成为首个落地此类禁令的欧盟成员国；把关义务由平台承担，违规平台可能面临罚款，未成年人及其家长不因违反禁令受罚。年龄以出生当年1月1日为基准计算，2027年受限的是2013年及以后出生的用户，判断依据是出生年份而非是否过生日。 2.执行层面，Meta和TikTok承诺自2027年1月初起分批停用低于年龄门槛用户的存量账号，目标2月底前完成，首轮进度更新定于1月15日、之后每两周一次；希腊要求核验方式可靠、与风险相称并保护数据，政府提供的Kids Wallet和Gov.gr Wallet为可选工具。希腊并非全球首例，澳大利亚自2025年12月10日起要求平台防止未满16岁用户开设或保留账号，欧盟委员会2025年7月发布的未成年人保护指引则建议成员国在使用年龄验证的同时改进产品设计（默认私密、调整推荐、关闭自动播放）。 3.账号停用量属执行数据，而非政策成效结论。澳大利亚eSafety数据显示，主要平台在禁令初期已限制",
+      "titleZh": "Edge AI Daily 早报（1月2日）",
+      "summaryZh": "作者 | Edge AI Daily 硅谷前沿： 一、希腊成欧盟首个实施未成年人社媒禁令的国家 1.希腊自2027年1月1日起对受法律涵盖的社交媒体服务实施15岁最低准入年龄，成为首个落地此类禁令的欧盟成员国；把关义务由平台承担，违规平台可能面临罚款，未成年人及其家长不因违反禁令受罚。年龄以出生当年1月1日为基准计算，2027年受限的是2013年及以后出生的用户，判断依据是出生年份而非是否过生日。 2.执行层面，Meta和TikTok承诺自2027年1月初起分批停用低于年龄门槛用户的存量账号，目标2月底前完成，首轮进度更新定于1月15日、之后每两周一次；希腊要求核验方式可靠、与风险相称并保护数据，政府提供的Kids Wallet和Gov.gr Wallet为可选工具。希腊并非全球首例，澳大利亚自2025年12月10日起要求平台防止未满16岁用户开设或保留账号，欧盟委员会2025年7月发布的未成年人保护指引则建议成员国在使用年龄验证的同时改进产品设计（默认私密、调整推荐、关闭自动播放）。 3.账号停用量属执行数据，而非政策成效结论。澳大利亚eSafety数据显示，主要平台在禁令初期已限制",
+      "translated": true,
+      "url": "https://www.tmtpost.com/8260236.html",
+      "sourceId": "tmtpost",
+      "sourceName": "钛媒体",
+      "sourceSite": "https://www.tmtpost.com/",
+      "sourceColor": "#1c64f2",
+      "lang": "zh",
+      "publishedAt": "2027-01-02T00:12:08.000Z",
+      "author": "Edge AI Daily",
+      "tags": [
+        "research",
+        "AGI",
+        "大模型"
+      ],
+      "category": "research",
+      "readingMinutes": 2
+    },
+    {
+      "id": "e95e6495008e725cbf",
+      "titleOriginal": "2026 in LLMs: The year of tools in a loop",
+      "summaryOriginal": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt",
+      "titleZh": "2026年的大语言模型：工具循环的一年",
+      "summaryZh": "2026年对于大语言模型来说是不同凡响的一年。人工智能实验室找到了一种商业模式，让Anthropic的IPO市值达到万亿美元。如今，代理已成为一种有用的软件类别。软件开发的实践已经发生了翻天覆地的变化——说95%的代码是由人工智能编写的，已经不再令人惊讶。深蓝（Deep Blue）进军数学、密码学和游戏开发领域。我们正看到递归自我改进的最初迹象。这可不是小事。这篇博文是我每年的尝试",
+      "translated": true,
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "sourceId": "simonwillison",
+      "sourceName": "Simon Willison",
+      "sourceSite": "https://simonwillison.net/",
+      "sourceColor": "#2f6f4e",
+      "lang": "en",
+      "publishedAt": "2027-01-01T23:58:18.000Z",
+      "author": "",
+      "tags": [
+        "news",
+        "Agent",
+        "Coding"
+      ],
+      "category": "news",
+      "readingMinutes": 2
+    },
     {
       "id": "51d23a277cd237a07d",
       "titleOriginal": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -11219,165 +11376,6 @@
       ],
       "category": "news",
       "readingMinutes": 2
-    },
-    {
-      "id": "aeb6ccc70b9b6bc6d2",
-      "titleOriginal": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "summaryOriginal": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "titleZh": "搭载 GPT-6.3 Astra 的全新金融服务版 ChatGPT 更智能了",
-      "summaryZh": "探索搭载 GPT-6.3 Astra 的全新金融服务版 ChatGPT：更强大的金融推理能力、更出色的金融搜索功能、公司筛选工具以及更丰富的金融数据。",
-      "translated": true,
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "sourceId": "openai",
-      "sourceName": "OpenAI",
-      "sourceSite": "https://openai.com/news",
-      "sourceColor": "#10a37f",
-      "lang": "en",
-      "publishedAt": "2026-12-22T19:00:00.000Z",
-      "author": "",
-      "tags": [
-        "launch",
-        "Product"
-      ],
-      "category": "launch",
-      "readingMinutes": 2
-    },
-    {
-      "id": "562b229246284004aa",
-      "titleOriginal": "模型之上：拆解视频 AI 落地的三重技术跃迁",
-      "summaryOriginal": "",
-      "titleZh": "模型之上：拆解视频 AI 落地的三重技术跃迁",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T18:11:08.000Z",
-      "author": "火山引擎视频云",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "670cdb9d59b9e2a8c3",
-      "titleOriginal": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "summaryOriginal": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws.",
-      "titleZh": "Anthropic的新开源补丁报告中既有好消息也有坏消息",
-      "summaryZh": "Anthropic的Claude在为软件漏洞编写像样的补丁方面越来越出色，而不仅仅是发现漏洞。但最新数据显示，防御者仍被漏洞弄得焦头烂额。",
-      "translated": true,
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "sourceId": "wired",
-      "sourceName": "WIRED AI",
-      "sourceSite": "https://www.wired.com/tag/artificial-intelligence/",
-      "sourceColor": "#111111",
-      "lang": "en",
-      "publishedAt": "2026-12-22T18:00:43.000Z",
-      "author": "Lily Hay Newman",
-      "tags": [
-        "analysis",
-        "Security",
-        "Open Source"
-      ],
-      "category": "analysis",
-      "readingMinutes": 2
-    },
-    {
-      "id": "8100670d07e30f71bb",
-      "titleOriginal": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summaryOriginal": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "titleZh": "Cognition 将其 AI 编程代理 Devin 带到 iPhone 和 iPad 上",
-      "summaryZh": "现在，开发人员无需坐在电脑前，即可委派编码任务、审核拉取请求并合并代码。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-22T16:41:50.000Z",
-      "author": "Sarah Perez",
-      "tags": [
-        "news",
-        "AI",
-        "Apps",
-        "Exclusive",
-        "Devin"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3a0ec3f9a57a0e152d",
-      "titleOriginal": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
-      "summaryOriginal": "",
-      "titleZh": "从喂饱 DCU 到 Agent 修内核：海光与龙蜥的 2026",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/dKlU4VgMvxAoEaNo0gfF",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T16:40:06.000Z",
-      "author": "高梦霞",
-      "tags": [
-        "news",
-        "Agent"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "3324dadff882f40c33",
-      "titleOriginal": "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一",
-      "summaryOriginal": "",
-      "titleZh": "AI歌终于不腻了？Mureka V9.6 重登全球榜单第一",
-      "summaryZh": "",
-      "translated": true,
-      "url": "https://www.infoq.cn/article/80fqKks9XyAl4kxywAxd",
-      "sourceId": "infoq",
-      "sourceName": "InfoQ 中文",
-      "sourceSite": "https://www.infoq.cn/",
-      "sourceColor": "#0b6bcb",
-      "lang": "zh",
-      "publishedAt": "2026-12-22T16:24:13.000Z",
-      "author": "李文朋",
-      "tags": [
-        "news"
-      ],
-      "category": "news",
-      "readingMinutes": 2
-    },
-    {
-      "id": "d06ce4079344a29fe9",
-      "titleOriginal": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summaryOriginal": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "titleZh": "让你的缪斯女神和我方缪斯女神聊聊，我们会在日程表上安排时间。",
-      "summaryZh": "Meta 对社交网络未来的愿景包括您的 AI 代理与您的朋友和家人建立联系。",
-      "translated": true,
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "sourceId": "techcrunch",
-      "sourceName": "TechCrunch AI",
-      "sourceSite": "https://techcrunch.com/category/artificial-intelligence/",
-      "sourceColor": "#0a9e01",
-      "lang": "en",
-      "publishedAt": "2026-12-22T15:45:15.000Z",
-      "author": "Sarah Perez",
-      "tags": [
-        "news",
-        "AI",
-        "Social",
-        "Meta",
-        "muse"
-      ],
-      "category": "news",
-      "readingMinutes": 2
     }
   ],
   "sources": [
@@ -11387,7 +11385,7 @@
       "site": "https://openai.com/news",
       "lang": "en",
       "color": "#10a37f",
-      "count": 3
+      "count": 2
     },
     {
       "id": "deepmind",
@@ -11403,7 +11401,7 @@
       "site": "https://techcrunch.com/category/artificial-intelligence/",
       "lang": "en",
       "color": "#0a9e01",
-      "count": 29
+      "count": 27
     },
     {
       "id": "theverge",
@@ -11427,7 +11425,7 @@
       "site": "https://www.wired.com/tag/artificial-intelligence/",
       "lang": "en",
       "color": "#111111",
-      "count": 16
+      "count": 15
     },
     {
       "id": "thedecoder",
@@ -11451,7 +11449,7 @@
       "site": "https://simonwillison.net/",
       "lang": "en",
       "color": "#2f6f4e",
-      "count": 21
+      "count": 22
     },
     {
       "id": "oneusefulthing",
@@ -11491,7 +11489,7 @@
       "site": "https://www.tmtpost.com/",
       "lang": "zh",
       "color": "#1c64f2",
-      "count": 147
+      "count": 151
     },
     {
       "id": "infoq",
@@ -11499,13 +11497,13 @@
       "site": "https://www.infoq.cn/",
       "lang": "zh",
       "color": "#0b6bcb",
-      "count": 95
+      "count": 94
     }
   ],
   "stats": {
     "total": 500,
     "guides": 70,
-    "translated": 195,
+    "translated": 192,
     "sources": 14
   }
 }
